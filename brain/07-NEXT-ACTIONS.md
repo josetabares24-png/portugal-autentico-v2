@@ -4,6 +4,13 @@ Updated: **2026-09-25**
 
 This is the only priority queue agents should use unless new live data invalidates it.
 
+## P0 — 1/12/2026: correo y aprobación de Preview
+
+- **José:** reactivar o crear la clave de Brevo y actualizar `BREVO_API_KEY` en Vercel (401 «API Key is not enabled» en `/api/contact`). Comprobar que llegó el mensaje del 26/11.
+- ~~Revisar la Preview y las fechas de Visit Lisboa~~: aprobado y publicado el 1/12 (D-081); fechas confirmadas en Visit Lisboa.
+- **Antes del 7/1/2027:** comprobar que el bloque de temporada de la Home se ha ocultado solo y decidir el título de Navidad para después de Reyes.
+- **José:** guardar en `brain/data/` el export de GSC por página usado el 24/11 (baseline de E-024).
+
 ## P0 — measure the real internal journey
 
 Instrument the important internal decisions with GA4 `select_content`:

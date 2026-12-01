@@ -59,9 +59,22 @@ function leerSlugs() {
   return [...new Set([...desdeIndice, ...desdeArticulos])].sort();
 }
 
+// Mismo orden que `blogPostsByDate`, que es el que pagina /blog: fecha de
+// publicación descendente y, a igual fecha, el orden del archivo.
 function leerSlugsDelIndice() {
   const posts = fs.readFileSync(path.join(RAIZ, 'src/data/blog-posts.ts'), 'utf8');
-  return [...posts.matchAll(/id:\s*'([a-z0-9-]+)'/g)].map((m) => m[1]);
+  const meses = { ene: 1, feb: 2, mar: 3, abr: 4, may: 5, jun: 6, jul: 7, ago: 8, sep: 9, oct: 10, nov: 11, dic: 12 };
+  const aIso = (fecha) => {
+    const m = fecha.trim().toLowerCase().match(/^(\d{1,2})\s+([a-záéíóú]+)\s+(\d{4})$/);
+    return m && meses[m[2]] ? `${m[3]}-${String(meses[m[2]]).padStart(2, '0')}-${m[1].padStart(2, '0')}` : '';
+  };
+  const ids = [...posts.matchAll(/id:\s*'([a-z0-9-]+)'/g)].map((m) => m[1]);
+  const ordenados = [...posts.matchAll(/^\s*id: '([^']+)',[\s\S]*?^\s*fecha: '([^']+)'/gm)]
+    .map((m, index) => ({ id: m[1], publicado: aIso(m[2]), index }))
+    .sort((a, b) => b.publicado.localeCompare(a.publicado) || a.index - b.index)
+    .map((p) => p.id);
+  if (ordenados.length !== ids.length) throw new Error('No se pudo leer la fecha de todos los artículos del índice.');
+  return ordenados;
 }
 
 // ---------------------------------------------------------------------------

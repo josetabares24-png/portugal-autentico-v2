@@ -2,6 +2,9 @@ import { languageAlternates } from '@/lib/language-alternates';
 import type { Metadata } from 'next';
 import GrokHome from '@/components/home/GrokHome';
 
+// Regenera la portada cada día para que el bloque de temporada caduque solo.
+export const revalidate = 86400;
+
 const HOME_URL = 'https://estabaenlisboa.com';
 const HOME_DESCRIPTION = 'Organiza Lisboa con rutas por días, qué ver, transporte, zonas donde alojarte, comida y consejos prácticos, escritos y revisados desde la ciudad.';
 

@@ -1000,3 +1000,18 @@ Stay22 no se quita: los bloques manuales ya solo estaban en tres páginas con in
 
 También: `/llms.txt` (excluido del proxy de idioma), enlaces internos a patinetes, Lisboa en enero y el free tour de Belém, y títulos de manuelino, Graça, vida nocturna y free tours. Detalle: [[seo/2026-10-25-CIERRE-EXPERIMENTOS-Y-SEO]].
 
+## D-081 — Publicar la revisión de noviembre, el bloque de temporada y dos guías navideñas, 1/12/2026
+
+**Aprobado y publicado por José** («Perfecto aprobado pública»), después de revisar la Preview de `claude/peaceful-galileo-7kbdde`. El bloque «De temporada» de la Home ya tenía su aprobación visual (L-003: «está hermoso»).
+
+Se publica junto:
+- `rel="sponsored nofollow"` en los dos enlaces de Sinchi que no lo llevaban.
+- «Lisboa en enero» con las fechas de 2026 (Visit Lisboa: luces hasta el 6/1, Wonderland hasta el 3/1) y Navidad con «luces hasta el 6 de enero» tras el encendido.
+- Bloque «De temporada» en la Home (Navidad, Óbidos, Nochevieja), con ventana de fechas y `revalidate` diario; se oculta solo después del 6/1.
+- `/blog/pesebres-lisboa` y `/blog/dulces-navidad-portugal` (E-025), con fotos de Wikimedia Commons acreditadas. «Pesebre» y «nacimiento» por decisión de José; «belén» una sola vez.
+- `test:blog-chronology` y `smoke:blog` ya no fijan un artículo ni el orden alfabético.
+
+Validación antes del merge: typecheck, build, lint (0 errores; 2 avisos previos en archivos no tocados), títulos 19/19, sitemap 67/67, técnico 1.250/0, Grok 45/0 y renderizado 27/0, migración SEO 1.579/0, free tours 12/12, cronología OK. Fallos previos que no bloquean y no se tocan: `smoke:blog` (25: og:image en 10 artículos, «hero v2», ByBoat) y `smoke:english-pilot` (cuenta fija de 106 URL en el sitemap, que ya era 109 en `main`, y una comprobación de free tours ingleses que depende de datos en vivo).
+
+Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 24/11 para el baseline de E-024.
+

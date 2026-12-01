@@ -27,6 +27,130 @@ import { EDITORIAL_ITINERARIES } from '@/data/editorial-itineraries';
 import { EDITORIAL_CULTURE } from '@/data/editorial-culture';
 
 const articles: Record<string, Article> = {
+  'pesebres-lisboa': {
+    titulo: 'Pesebres en Lisboa: la Basílica da Estrela, la Sé y el Museu de Arte Antiga',
+    descripcion: 'Dónde ver pesebres en Lisboa: el de Machado de Castro en la Basílica da Estrela, con 500 piezas de corcho y terracota, el que firmó en 1766 en la Sé y la sala del nacimiento portugués del Museu Nacional de Arte Antiga.',
+    subtitulo: 'Se ven todo el año, no solo en diciembre, y dos de ellos están en la línea del tranvía 28.',
+    seoTitle: 'Pesebres en Lisboa: Basílica da Estrela, la Sé y el MNAA',
+    metaDescription: 'Dónde ver pesebres en Lisboa todo el año: el de la Basílica da Estrela, con 500 piezas, el de la Sé firmado en 1766 y la sala del Museu de Arte Antiga.',
+    imagen: '/images/commons/presepio-estrela-reis-magos-wikimedia.webp',
+    imageAlt: 'Figuras del pesebre de la Basílica da Estrela: los Reyes Magos de camino, con Jerusalén al fondo',
+    categoria: 'Cultura',
+    fecha: '1 Dic 2026',
+    fechaActualizacion: 'Verificado el 1 de diciembre de 2026',
+    dateModified: '2026-12-01',
+    minutos: 6,
+    links: [
+      { href: '/blog/lisboa-en-navidad', label: 'Lisboa en Navidad 2026' },
+      { href: '/blog/dulces-navidad-portugal', label: 'Dulces de Navidad en Portugal' },
+      { href: '/blog/tram-28-historia-guia', label: 'El tranvía 28: ruta y cómo usarlo' },
+      { href: '/blog/lisboa-card-vale-la-pena', label: 'Lisboa Card 2026: qué incluye y cuándo compensa' },
+      { href: '/blog/lisboa-cuando-llueve', label: 'Qué hacer en Lisboa cuando llueve' },
+    ],
+    fuentes: [
+      { label: 'Visit Lisboa: Basílica da Estrela (pesebre de Machado de Castro, 500 piezas de corcho y terracota)', href: 'https://www.visitlisboa.com/pt-pt/locais/basilica-da-estrela' },
+      { label: 'SIPA, inventario del patrimonio: Sé de Lisboa (capilla de Santo Ildefonso y pesebre firmado en 1766)', href: 'http://www.monumentos.gov.pt/site/app_pagesuser/SIPA.aspx?id=2196' },
+      { label: 'Infopédia: Sé Catedral de Lisboa', href: 'https://www.infopedia.pt/artigos/$se-catedral-de-lisboa' },
+      { label: 'Visit Lisboa: Museu Nacional de Arte Antiga (horario, cierres y Lisboa Card)', href: 'https://www.visitlisboa.com/pt-pt/locais/museu-nacional-de-arte-antiga' },
+      { label: 'Observador (9/12/2015): el MNAA abre una sala sobre la historia del nacimiento portugués', href: 'https://observador.pt/2015/12/09/museu-arte-antiga-inaugura-sala-historia-dos-presepios-portugueses/' },
+      { label: 'Público (13/12/2015): la historia del presépio portugués contada con sus piezas', href: 'https://www.publico.pt/2015/12/13/culturaipsilon/noticia/conhecer-a-historia-do-presepio-portugues-atraves-dos-presepios-1717144' },
+      { label: 'Observador (14/10/2026): el MNAA reabre el 21 de noviembre tras las obras', href: 'https://observador.pt/2026/10/14/museu-de-arte-antiga-reabre-a-21-de-novembro-com-atividades-e-entrada-gratuita/' },
+      { label: 'Time Out Lisboa: qué parte del MNAA reabre', href: 'https://www.timeout.pt/lisboa/pt/noticias/museu-nacional-de-arte-antiga-reabre-parcialmente-a-21-de-novembro-101326' },
+      { label: 'Dica de Portugal (2026): visita a la Basílica da Estrela y precio del pesebre', href: 'https://dicadeportugal.com/pontos-turisticos/basilica-da-estrela-em-lisboa/' },
+    ],
+    contenido: [
+      { tipo: 'parrafo', texto: 'En Portugal el pesebre (el nacimiento, o el belén, como dicen en España) se llama presépio, y los más bonitos de Lisboa son barrocos. Si solo vas a ver uno, que sea el de la Basílica da Estrela: es de Joaquim Machado de Castro y tiene unas 500 piezas de corcho y terracota, según Visit Lisboa. El segundo está en la Sé y lo firmó el mismo escultor en 1766. El tercero es una sala entera del Museu Nacional de Arte Antiga, que acaba de reabrir a medias tras las obras.' },
+
+      { tipo: 'subtitulo', texto: 'El pesebre de la Basílica da Estrela' },
+      { tipo: 'parrafo', texto: 'Machado de Castro es también el autor de la estatua ecuestre de D. José I que preside la Praça do Comércio, así que es fácil que ya hayas visto algo suyo sin saberlo. En la Estrela cambió de escala: cientos de figuras pequeñas de terracota sobre un paisaje de corcho.' },
+      { tipo: 'parrafo', texto: 'No es solo la Sagrada Familia. Hay pastores y Reyes Magos, una Jerusalén al fondo, ángeles en el cielo, escenas de calle con gente corriente y hasta la matanza de los inocentes.' },
+      { tipo: 'parrafo', texto: 'El pesebre no está en la nave, sino en una sala de la sacristía. La iglesia es de entrada libre y el pesebre se paga aparte: no hay tarifa oficial publicada y las guías de 2026 hablan de unos 2 €. Los horarios de esa sala no coinciden de una fuente a otra y no se visita durante las misas, así que mejor no dejarlo para última hora. Si la encuentras cerrada, pregunta en la basílica cuándo abre.' },
+      { tipo: 'parrafo', texto: 'La basílica tiene parada propia del tranvía 28 y, enfrente, el Jardim da Estrela.' },
+
+      { tipo: 'subtitulo', texto: 'El pesebre de la Sé, firmado en 1766' },
+      { tipo: 'parrafo', texto: 'En la catedral hay otro pesebre de Machado de Castro, más pequeño y más fácil de pasar por alto. Está en la antigua capilla de Santo Ildefonso, dentro de una vitrina, y en el friso lleva la firma y la fecha: «Joach Machado Castro inven. et fecit 1766», según la ficha del inventario de patrimonio (SIPA). Que esté firmado y fechado es lo que lo hace especial: de muchos pesebres barrocos portugueses no se sabe con seguridad quién los hizo.' },
+      { tipo: 'parrafo', texto: 'La visita turística de la Sé es de pago y se interrumpe durante las celebraciones. Antes de ir, mira en la web de la catedral el precio, el horario y si la capilla entra en el recorrido. El tranvía 28 para delante de la puerta.' },
+
+      { tipo: 'subtitulo', texto: 'La sala del nacimiento portugués del Museu de Arte Antiga' },
+      { tipo: 'parrafo', texto: 'En diciembre de 2015 el Museu Nacional de Arte Antiga (MNAA) abrió una sala dedicada a la historia del nacimiento portugués: 25 obras de barro pintado, desde el siglo XVI hasta principios del XIX. Lo más antiguo son unos fragmentos de un nacimiento del convento de Santa Catarina da Carnota, en Alenquer, de 1570.' },
+      { tipo: 'parrafo', texto: 'La sala discute una idea muy extendida: que cualquier nacimiento barroco portugués es de Machado de Castro. Pone nombre a otros barristas de la época, como António Ferreira o José Joaquim de Barros, conocido como Barros Laborão.' },
+      { tipo: 'nota', texto: 'El museo ha estado en obras y reabrió solo en parte el 21 de noviembre de 2026, con 16 salas renovadas; la galería de pintura europea sigue cerrada. No hay confirmación publicada de que la sala de los nacimientos esté entre las abiertas: compruébalo en la web del museo antes de ir.' },
+      { tipo: 'parrafo', texto: 'Según Visit Lisboa, el MNAA abre de martes a domingo de 10:00 a 18:00, con última entrada a las 17:30, y cierra los lunes, el 25 de diciembre y el 1 de enero. La entrada es gratis con la Lisboa Card.' },
+      { tipo: 'enlace', texto: 'Si vas a entrar en varios museos, mira si te compensa la tarjeta.', href: '/blog/lisboa-card-vale-la-pena', label: 'Lisboa Card 2026: qué incluye y cuándo compensa' },
+
+      { tipo: 'subtitulo', texto: 'Cómo verlos en una mañana' },
+      { tipo: 'parrafo', texto: 'La Estrela y la Sé están en la línea del tranvía 28, así que puedes ir de uno a otro sin cambiar de transporte. El MNAA queda en Janelas Verdes, mucho más cerca de la Estrela que de la Sé, así que tiene más sentido juntarlo con la Estrela.' },
+      { tipo: 'enlace', texto: 'Recorrido, paradas y cómo subir al 28 sin pasarte la mañana en la cola.', href: '/blog/tram-28-historia-guia', label: 'El tranvía 28: ruta y cómo usarlo' },
+      { tipo: 'enlace', texto: 'Luces, mercados y qué abre cada día de diciembre.', href: '/blog/lisboa-en-navidad', label: 'Lisboa en Navidad 2026' },
+    ],
+  },
+  'dulces-navidad-portugal': {
+    titulo: 'Dulces de Navidad en Portugal: bolo-rei, rabanadas, filhós y la cena del 24',
+    descripcion: 'Qué se come en Navidad en Portugal: la consoada del 24 con bacalao, las rabanadas, que son las torrijas de aquí, filhós, sonhos y azevias, el bolo-rei y dónde probarlos en Lisboa.',
+    subtitulo: 'Con una tabla para saber qué es cada dulce y a qué se parece en España.',
+    seoTitle: 'Dulces de Navidad en Portugal: bolo-rei, rabanadas y filhós',
+    metaDescription: 'Qué se come en Navidad en Portugal: bacalao en la cena del 24, rabanadas (las torrijas de aquí), filhós, sonhos, bolo-rei y dónde probarlos en Lisboa.',
+    imagen: '/images/commons/bolo-rei-natal-wikimedia.webp',
+    imageAlt: 'Bolo-rei, la corona de Navidad portuguesa con fruta escarchada y frutos secos',
+    categoria: 'Gastronomía',
+    fecha: '1 Dic 2026',
+    fechaActualizacion: 'Verificado el 1 de diciembre de 2026',
+    dateModified: '2026-12-01',
+    minutos: 6,
+    links: [
+      { href: '/blog/lisboa-en-navidad', label: 'Lisboa en Navidad 2026' },
+      { href: '/blog/pesebres-lisboa', label: 'Pesebres en Lisboa' },
+      { href: '/blog/bacalhau-plato-portugal', label: 'El bacalhau, el alma de la cocina portuguesa' },
+      { href: '/blog/gastronomia-portuguesa-guia', label: 'Gastronomía portuguesa: qué comer y dónde' },
+      { href: '/blog/pasteles-de-belem', label: 'Pastéis de Belém' },
+    ],
+    fuentes: [
+      { label: 'Visit Portugal: la cena de Nochebuena y la misa del gallo', href: 'https://www.visitportugal.com/en/content/christmas-eve-supper-and-midnight-mass' },
+      { label: 'idealista: comida tradicional portuguesa de Navidad por regiones', href: 'https://www.idealista.pt/es/news/node/62204' },
+      { label: 'idealista: platos típicos de Navidad en cada región', href: 'https://www.idealista.pt/news/node/67169' },
+      { label: 'Observador: el origen del bolo-rei', href: 'https://observador.pt/programas/a-historia-das-historias/a-origem-do-bolo-rei-desde-o-rei-sol-luis-xiv/' },
+      { label: 'SAPO Viagens: el bolo-rei, que también se llamó bolo-Arriaga', href: 'https://viagens.sapo.pt/saborear/gastronomia/artigos/sabia-que-o-bolo-rei-nao-e-portugues-e-que-se-chamou-bolo-arriaga-descubra-os-segredos-deste-bolo-tradicional-da-epoca-natalicia' },
+      { label: 'Confeitaria Nacional: historia del bolo-rei', href: 'https://confeitarianacional.com/sobre-nos/' },
+      { label: 'ADBP: Rossio Christmas Market 2026', href: 'https://www.adbaixapombalina.pt/rossio-christmas-market.html' },
+    ],
+    contenido: [
+      { tipo: 'parrafo', texto: 'En Portugal la comida grande de Navidad es la cena del 24, la consoada, y casi siempre hay bacalao. Los dulces llegan después y se quedan en la mesa hasta Reyes: rabanadas, filhós, sonhos, arroz doce y, en el centro, el bolo-rei. Si vienes de España, la sorpresa son las rabanadas: son torrijas, pero aquí son de Navidad y no de Semana Santa.' },
+
+      { tipo: 'subtitulo', texto: 'La cena del 24: bacalao con todo' },
+      { tipo: 'parrafo', texto: 'La consoada es una cena de familia y sin complicaciones: bacalao cocido con patatas, couves (berza) y huevo cocido, y en la mesa aceite y ajo para aliñar. En el Centro lo llaman bacalhau com todos y a veces le añaden garbanzos; en Trás-os-Montes, en lugar de bacalao puede haber pulpo cocido.' },
+      { tipo: 'parrafo', texto: 'Lo que sobra no se tira. El 25 a mediodía, en muchas casas, se saltea con ajo y aceite y se convierte en roupa velha, «ropa vieja». La otra opción para ese día es el pavo, habitual en Lisboa, o el cabrito asado, más típico del interior.' },
+      { tipo: 'enlace', texto: 'Por qué el bacalao seco pesa tanto en la cocina portuguesa.', href: '/blog/bacalhau-plato-portugal', label: 'El bacalhau, el alma de la cocina portuguesa' },
+
+      { tipo: 'subtitulo', texto: 'Los dulces de Navidad, uno a uno' },
+      { tipo: 'tabla', texto: 'Dulces de Navidad portugueses y lo más parecido en España', columnas: ['Dulce', 'Qué es', 'Lo más parecido en España'], filas: [
+        ['Rabanadas', 'Rebanadas de pan empapadas en leche o en vino, pasadas por huevo, fritas y cubiertas de azúcar y canela o de almíbar', 'Torrijas'],
+        ['Filhós', 'Masa de harina y huevo, frita y espolvoreada con azúcar y canela', 'Hojuelas o buñuelos, según la región'],
+        ['Sonhos', 'Bolitas de masa frita, huecas por dentro, con azúcar y canela o almíbar', 'Buñuelos de viento'],
+        ['Coscorões', 'Masa fina y crujiente, frita, con azúcar y canela', 'Orejas de carnaval'],
+        ['Azevias', 'Empanadillas fritas con relleno dulce de garbanzo o de boniato', 'Empanadillas dulces'],
+        ['Arroz doce', 'Arroz con leche, con limón y canela por encima', 'Arroz con leche'],
+        ['Aletria', 'Fideos finos cocidos en leche con huevo, limón y canela', 'Arroz con leche, pero con fideos'],
+        ['Bolo-rei', 'Corona de masa dulce con fruta escarchada y frutos secos por encima', 'Roscón de Reyes, sin relleno de nata'],
+        ['Bolo-rainha', 'La misma corona, sin fruta escarchada y con más frutos secos', 'No tiene equivalente directo'],
+      ] },
+      { tipo: 'parrafo', texto: 'Las rabanadas, las filhós y los sonhos son sobre todo de casa: con almíbar o con azúcar y canela, más gruesas o más finas según quién las haga. En algunas zonas del norte y del centro las filhós se estiran sobre la rodilla, y por eso las llaman filhós de joelho. En el Alentejo hay una variante de las azevias que llaman empanadilhas.' },
+
+      { tipo: 'subtitulo', texto: 'El bolo-rei, de Francia a la mesa portuguesa' },
+      { tipo: 'parrafo', texto: 'Es una corona de masa dulce con fruta escarchada y frutos secos por encima. La Confeitaria Nacional, en la Praça da Figueira, dice que fue ella quien trajo la receta de Francia, en 1875, y desde Lisboa se extendió al resto del país.' },
+      { tipo: 'parrafo', texto: 'Durante años llevó dentro una fava, una haba seca, y un pequeño regalo, el brinde. A quien le salía la fava le tocaba pagar el bolo-rei del año siguiente. Hoy ya no se meten dentro, por seguridad alimentaria.' },
+      { tipo: 'parrafo', texto: 'Con la República, en 1910, la palabra «rei» dejó de sentar bien y hubo pastelerías que lo vendieron como bolo nacional o bolo de Arriaga, por Manuel de Arriaga, el primer presidente.' },
+      { tipo: 'parrafo', texto: 'El bolo-rainha es la misma corona sin fruta escarchada y con más frutos secos. Si la fruta confitada no te gusta, es el que tienes que pedir.' },
+      { tipo: 'parrafo', texto: 'El bolo-rei hay que probarlo, aunque a mí personalmente no me encanta. Para mí, el dulce más rico que hay sigue siendo el pastel de nata, y ese se come todo el año.' },
+      { tipo: 'enlace', texto: 'Dónde probar los pastéis de nata y qué los hace distintos.', href: '/blog/pasteles-de-belem', label: 'Pastéis de Belém' },
+
+      { tipo: 'subtitulo', texto: 'Dónde probarlos en Lisboa' },
+      { tipo: 'parrafo', texto: 'El bolo-rei lo tienen casi todas las pastelarias de Lisboa desde noviembre hasta Reyes, y también los supermercados. En muchas pastelarias lo venden por porciones, así que no hace falta comprar uno entero para probarlo. En diciembre también es fácil encontrar rabanadas y sonhos.' },
+      { tipo: 'parrafo', texto: 'Si quieres el de la casa que dice haberlo traído, la Confeitaria Nacional está en la Praça da Figueira, al lado del Rossio, donde está el mercado de Navidad hasta el 21 de diciembre.' },
+      { tipo: 'parrafo', texto: 'Para el bacalao de la consoada, ten en cuenta que el 24 por la noche es una cena de familia y no todos los restaurantes abren: míralo antes de dar por hecho que encontrarás mesa.' },
+      { tipo: 'enlace', texto: 'Qué abre el 24, el 25 y el 31 de diciembre, y las fechas de luces y mercados.', href: '/blog/lisboa-en-navidad', label: 'Lisboa en Navidad 2026' },
+      { tipo: 'enlace', texto: 'El resto de la cocina portuguesa, plato a plato.', href: '/blog/gastronomia-portuguesa-guia', label: 'Gastronomía portuguesa: qué comer y dónde' },
+    ],
+  },
   'portugal-en-7-dias': {
     titulo: 'Portugal en 7 días: una ruta realista por Lisboa, Sintra y Oporto',
     descripcion: 'Itinerario de Portugal en 7 días para una primera visita: Lisboa, Sintra y Oporto con dos bases, un solo traslado grande y alternativas para Coimbra o el Duero.',
@@ -1042,14 +1166,14 @@ const articles: Record<string, Article> = {
   'lisboa-en-navidad': {
     titulo: 'Lisboa en Navidad 2026: luces, mercados y qué abre cada día',
     descripcion: 'El mercado del Rossio, las luces de la Baixa y Wonderland, con las fechas de 2026 ya publicadas por la Câmara, la ADBP y Visit Lisboa. Qué abre el 24, 25 y 31 y cómo es la Nochevieja.',
-    seoTitle: 'Navidad en Lisboa 2026: luces el 29 de noviembre',
-    metaDescription: 'Las luces se encienden el 29 de noviembre. Fechas del mercado del Rossio y de Wonderland, y qué abre el 24, el 25 y el 31 de diciembre.',
+    seoTitle: 'Navidad en Lisboa 2026: luces hasta el 6 de enero',
+    metaDescription: 'Luces en la Baixa del 29 de noviembre al 6 de enero. Fechas del mercado del Rossio y de Wonderland, y qué abre el 24, el 25 y el 31 de diciembre.',
     imagen: '/images/lisboa-originales/rua-augusta-arco-lisboa.webp',
     imageAlt: 'Rua Augusta con el Arco al fondo, el tramo central del paseo de las luces de Navidad en la Baixa',
     categoria: 'Planificación',
     fecha: '9 Oct 2026',
-    fechaActualizacion: 'Actualizado el 24 de noviembre de 2026',
-    dateModified: '2026-11-24',
+    fechaActualizacion: 'Actualizado el 1 de diciembre de 2026',
+    dateModified: '2026-12-01',
     minutos: 9,
     links: [
       { href: '/blog/festivales-eventos-lisboa-2026', label: 'Festivales y eventos en Lisboa 2026' },
@@ -1060,6 +1184,8 @@ const articles: Record<string, Article> = {
       { href: '/blog/excursiones-desde-lisboa', label: 'Excursiones desde Lisboa' },
       { href: '/blog/obidos-vila-natal', label: 'Óbidos Vila Natal 2026' },
       { href: '/blog/nochevieja-lisboa', label: 'Nochevieja en Lisboa 2026' },
+      { href: '/blog/dulces-navidad-portugal', label: 'Dulces de Navidad en Portugal' },
+      { href: '/blog/pesebres-lisboa', label: 'Pesebres en Lisboa' },
     ],
     fuentes: [
       { label: 'Câmara Municipal de Lisboa: inauguración de las iluminaciones de Natal 2026 (29 de noviembre)', href: 'https://www.lisboa.pt/cidade-informa/agenda/municipal/inauguracao-das-iluminacoes-de-natal-2026' },
@@ -1090,7 +1216,7 @@ const articles: Record<string, Article> = {
       { tipo: 'parrafo', texto: 'Lo que más me gusta de Lisboa en Navidad es el mercado del Rossio, pasear al anochecer por las calles iluminadas de la Baixa y Wonderland, en el Parque Eduardo VII. Los tres son gratis. Las fechas de 2026 ya están publicadas para los tres, y aquí las tienes. Donde todavía no hay horario de 2026, te dejo el de 2025 y lo digo. También tienes qué abre los días 24, 25 y 31.' },
       { tipo: 'lista', items: [
         'Mercado del Rossio: del 15 de noviembre al 21 de diciembre de 2026, según la ADBP. Entrada libre.',
-        'Luces: se encienden el domingo 29 de noviembre a las 18:30 en la Praça do Comércio, según la Câmara. Visit Lisboa las da hasta el 6 de enero.',
+        'Luces: la Câmara fijó la inauguración para el domingo 29 de noviembre en la Praça do Comércio. Visit Lisboa las da hasta el 6 de enero.',
         'Wonderland Lisboa: del 27 de noviembre de 2026 al 3 de enero de 2027, según Visit Lisboa, con entrada libre al recinto.',
         'El 25 de diciembre y el 1 de enero cierran el Castelo de São Jorge, los Jerónimos y la Torre de Belém. El Oceanário abre, con horario especial.',
         'Nochevieja: el programa de 2026 aún no está publicado. En 2025 fue una fiesta gratuita en la Praça do Comércio, con fuegos sobre el Tajo a medianoche.',
@@ -1102,12 +1228,13 @@ const articles: Record<string, Article> = {
       { tipo: 'lista', items: [
         'Empieza en el Rossio al caer la tarde, en el mercado de Navidad, que en 2026 abre de domingo a jueves de 10:00 a 22:00, y viernes, sábados y vísperas de festivo hasta las 23:00.',
         'Baja por la Rua Augusta cuando ya sea de noche. En 2025 las luces se encendían todos los días a las 17:30; el horario de 2026 aún no está publicado.',
-        'Termina en la Praça do Comércio, pasando bajo el Arco da Rua Augusta. Ahí está el árbol de Navidad de la ciudad, el que se enciende el 29 de noviembre.',
+        'Termina en la Praça do Comércio, pasando bajo el Arco da Rua Augusta. Ahí está el árbol de Navidad de la ciudad, que se estrena con las luces.',
       ] },
       { tipo: 'parrafo', texto: 'Si llueve se puede hacer igual, pero con calzado que agarre: el empedrado mojado resbala. Wonderland pide otra tarde: está en el Parque Eduardo VII (metro Parque o Marquês de Pombal) y a la vuelta puedes bajar andando por la Avenida da Liberdade hasta el Rossio.' },
+      { tipo: 'enlace', texto: 'Si te gustan los pesebres, en la Basílica da Estrela y en la Sé hay dos de Machado de Castro que se ven todo el año.', href: '/blog/pesebres-lisboa', label: 'Pesebres en Lisboa' },
 
       { tipo: 'subtitulo', texto: 'Las luces de Navidad' },
-      { tipo: 'parrafo', texto: 'Este año las luces se inauguran el domingo 29 de noviembre a las 18:30 en la Praça do Comércio, según la Câmara Municipal de Lisboa. Carlos Moedas enciende el árbol de la ciudad con un grupo de niños, la Orquestra Tejo toca una banda sonora original sincronizada con pirotecnia, canta Ana Moura y unos 300 drones dibujan figuras en el cielo durante ocho minutos. La noche acaba con otra tanda de fuegos. Visit Lisboa da las luces como activas del 29 de noviembre al 6 de enero. La instalación la gestiona la Associação Turismo de Lisboa.' },
+      { tipo: 'parrafo', texto: 'La Câmara Municipal de Lisboa fijó la inauguración para el domingo 29 de noviembre a las 18:30 en la Praça do Comércio, con este programa: Carlos Moedas encendía el árbol de la ciudad con un grupo de niños, la Orquestra Tejo tocaba una banda sonora original sincronizada con pirotecnia, cantaba Ana Moura y unos 300 drones dibujaban figuras en el cielo durante ocho minutos, antes de otra tanda de fuegos. Visit Lisboa da las luces como activas del 29 de noviembre al 6 de enero. La instalación la gestiona la Associação Turismo de Lisboa.' },
       { tipo: 'parrafo', texto: 'Para el horario nocturno de 2026 todavía no hay datos. En 2025, según la Câmara, se encendían a las 17:30 y se apagaban a medianoche de domingo a jueves, a la 01:00 los viernes y sábados, y a las 02:00 el día de Navidad y en Nochevieja. Estuvieron en 46 calles, plazas y avenidas.' },
 
       { tipo: 'subtitulo', texto: 'Mercados de Navidad' },
@@ -1120,6 +1247,7 @@ const articles: Record<string, Article> = {
       { tipo: 'parrafo', texto: 'El de Campo Pequeno solo se monta dos fines de semana largos.' },
       { tipo: 'parrafo', texto: 'En los mercados, lo clásico es la ginjinha, las castañas asadas, el vino caliente y el bolo-rei. Hay que probarlos, aunque a mí personalmente no me encantan.' },
       { tipo: 'enlace', texto: 'Para los mercados que abren todo el año, tienes la guía de mercados.', href: '/blog/mejores-mercados-lisboa', label: 'Mercados de Lisboa' },
+      { tipo: 'enlace', texto: 'Rabanadas, filhós, bolo-rei y lo que se cena el 24.', href: '/blog/dulces-navidad-portugal', label: 'Dulces de Navidad en Portugal' },
 
       { tipo: 'subtitulo', texto: 'Wonderland Lisboa' },
       { tipo: 'parrafo', texto: 'Es otro de mis planes de diciembre. Visit Lisboa lo presenta como el mayor mercado de Navidad del país: noria, pista de hielo, puestos de artesanía y comida en el Parque Eduardo VII. Entrar al recinto es gratis; la noria y otras atracciones se pagan aparte.' },
@@ -1478,8 +1606,8 @@ const articles: Record<string, Article> = {
     imageAlt: "Gente sentada al atardecer en un mirador de Lisboa, con el Castelo de São Jorge al fondo",
     categoria: "Planificación",
     fecha: "25 Oct 2026",
-    fechaActualizacion: "Verificado el 25 de octubre de 2026",
-    dateModified: "2026-10-25",
+    fechaActualizacion: "Actualizado el 1 de diciembre de 2026",
+    dateModified: "2026-12-01",
     minutos: 7,
     links: [
       { href: "/blog/nochevieja-lisboa", label: "Nochevieja en Lisboa 2026" },
@@ -1501,7 +1629,8 @@ const articles: Record<string, Article> = {
       { label: "MAAT: horario", href: "https://www.maat.pt/pt/planear-visita" },
       { label: "Parques de Sintra: preguntas frecuentes (días de cierre)", href: "https://www.parquesdesintra.pt/pt/planear-a-visita/faqs/" },
       { label: "Câmara Municipal de Lisboa: luces de Navidad 2025", href: "https://informacao.lisboa.pt/noticias/detalhe/lisboa-celebra-o-inicio-do-natal" },
-      { label: "Visit Lisboa: Wonderland Lisboa 2025", href: "https://www.visitlisboa.com/pt-pt/eventos/wonderland-lisboa_" },
+      { label: "Visit Lisboa: Christmas Lights 2026 (29 de noviembre al 6 de enero)", href: "https://www.visitlisboa.com/pt-pt/eventos/iluminaces-de-natal-2" },
+      { label: "Visit Lisboa: Wonderland Lisboa 2026 (27 de noviembre al 3 de enero)", href: "https://www.visitlisboa.com/pt-pt/eventos/wonderland-lisboa_" },
       { label: "Visit Lisboa: Feira da Ladra (fechas de 2027)", href: "https://www.visitlisboa.com/pt-pt/eventos/feira-da-ladra" },
       { label: "Visit Lisboa: Sábados da Ribeira (fechas de 2027)", href: "https://www.visitlisboa.com/pt-pt/eventos/sabados-da-ribeira" },
       { label: "Metro de Lisboa: tarifas ocasionales y zapping", href: "https://www.metrolisboa.pt/comprar/" },
@@ -1559,8 +1688,8 @@ const articles: Record<string, Article> = {
 
       { tipo: "subtitulo", texto: "Qué pasa en Lisboa en enero" },
       { tipo: "subseccion", texto: "Lo que queda de la Navidad" },
-      { tipo: "parrafo", texto: "Las fechas de esta temporada aún no están publicadas. En la de 2025, las luces de Navidad de la Baixa siguieron encendidas hasta el 6 de enero, y Wonderland Lisboa, en el Parque Eduardo VII, cerró el 4 de enero. Si el calendario se repite, la primera semana del mes aún queda algo; a partir del día 7, ya no." },
-      { tipo: "enlace", texto: "Luces, mercados y Wonderland, con las fechas que se van conociendo.", href: "/blog/lisboa-en-navidad", label: "Lisboa en Navidad 2026" },
+      { tipo: "parrafo", texto: "Según Visit Lisboa, las luces de Navidad de la Baixa siguen encendidas hasta el 6 de enero, y Wonderland Lisboa, en el Parque Eduardo VII, cierra el 3. La primera semana del mes aún queda algo; a partir del día 7, ya no." },
+      { tipo: "enlace", texto: "Luces, mercados y Wonderland, con las fechas de esta temporada.", href: "/blog/lisboa-en-navidad", label: "Lisboa en Navidad 2026" },
       { tipo: "subseccion", texto: "Reyes y el bolo-rei" },
       { tipo: "parrafo", texto: "El 6 de enero no es festivo en Portugal, así que ese día todo funciona con normalidad. Hasta Reyes, en las pastelerías verás el bolo-rei, la rosca de Navidad portuguesa, con fruta confitada y frutos secos." },
       { tipo: "subseccion", texto: "Mercadillos" },
@@ -5666,6 +5795,18 @@ const BLOG_POST_BY_ID = new Map(blogPosts.map((post) => [post.id, post]));
 // Solo admite preguntas que aporten información adicional al cuerpo. La
 // auditoría actual no encontró ninguna que cumpliera ese criterio.
 const AUDITED_ARTICLE_FAQS: Record<string, ArticleFaq[]> = {
+  'pesebres-lisboa': [
+    { q: '¿Dónde ver pesebres en Lisboa?', a: 'En la Basílica da Estrela, con el pesebre de Machado de Castro de unas 500 piezas; en la Sé, con otro pesebre suyo firmado en 1766, y en la sala del nacimiento portugués del Museu Nacional de Arte Antiga, si está abierta tras la reapertura parcial del museo.' },
+    { q: '¿Cuánto cuesta ver el pesebre de la Basílica da Estrela?', a: 'Se paga aparte; la iglesia es de entrada libre. No hay tarifa oficial publicada y las guías de 2026 hablan de unos 2 €.' },
+    { q: '¿El pesebre de la Estrela solo se puede ver en Navidad?', a: 'No, está expuesto todo el año. El horario de la sala cambia y no se visita durante las misas, así que conviene no dejarlo para última hora.' },
+    { q: '¿Qué es un presépio?', a: 'Es el pesebre o nacimiento en portugués; en España lo llaman belén. Los barrocos portugueses se hacían sobre todo en barro pintado, y el de la Estrela combina terracota y corcho.' },
+  ],
+  'dulces-navidad-portugal': [
+    { q: '¿Qué se come en Navidad en Portugal?', a: 'La cena importante es la del 24, la consoada: bacalao cocido con patatas, berza y huevo. De postre, rabanadas, filhós, sonhos, arroz doce y bolo-rei. El 25 se come roupa velha con lo que sobró, pavo o cabrito.' },
+    { q: '¿Qué diferencia hay entre el bolo-rei y el roscón de Reyes?', a: 'El bolo-rei lleva fruta escarchada y frutos secos por encima y no va relleno de nata. Además, no es solo del 6 de enero: está en las pastelerías desde noviembre.' },
+    { q: '¿Las rabanadas son torrijas?', a: 'Sí, es la misma idea: pan empapado, pasado por huevo y frito. Lo que cambia es el calendario: en Portugal son un dulce de Navidad.' },
+    { q: '¿Dónde comprar bolo-rei en Lisboa?', a: 'En casi cualquier pastelaria y en los supermercados, de noviembre a Reyes; muchas pastelarias lo venden por porciones. La Confeitaria Nacional, en la Praça da Figueira, dice que fue la primera en hacerlo en Portugal.' },
+  ],
   'palacio-da-pena-entradas': [
     { q: '¿Cuánto cuesta entrar al Palacio da Pena en 2026?', a: 'La Visita essencial (palacio y parque) cuesta 20 € para adultos y 18 € de 6 a 17 años y para mayores de 65. Los menores de 6 no pagan. La Visita total, con los Aposentos Privados, cuesta 45 €, y solo el parque, 12 €.' },
     { q: '¿Hace falta reservar hora?', a: 'Sí. El interior del palacio se visita con día y hora, y no hay tolerancia de retraso. La hora es la de entrada al palacio: calcula unos 30 minutos desde la puerta del parque.' },
@@ -5678,7 +5819,7 @@ const AUDITED_ARTICLE_FAQS: Record<string, ArticleFaq[]> = {
     { q: '¿Merece la pena ir con niebla?', a: 'Yo cambiaría el día. Con niebla se pierden buena parte de las vistas. Si tu entrada lo permite (las de la web oficial se pueden cambiar), pásala al día más despejado.' },
   ],
   'lisboa-en-navidad': [
-    { q: '¿Cuándo se encienden las luces de Navidad de Lisboa en 2026?', a: 'El domingo 29 de noviembre de 2026 a las 18:30, en la Praça do Comércio, según la Câmara Municipal. Visit Lisboa las da hasta el 6 de enero. El horario nocturno de 2026 no está publicado; en 2025 se encendían a las 17:30.' },
+    { q: '¿Hasta cuándo están las luces de Navidad de Lisboa en 2026?', a: 'Hasta el 6 de enero, según Visit Lisboa. La Câmara Municipal fijó la inauguración para el domingo 29 de noviembre de 2026 en la Praça do Comércio. El horario nocturno de 2026 no está publicado; en 2025 se encendían a las 17:30.' },
     { q: '¿Cuándo es el mercado de Navidad del Rossio en 2026?', a: 'Del 15 de noviembre al 21 de diciembre de 2026, según la organización (ADBP). Abre de 10:00 a 22:00 de domingo a jueves y hasta las 23:00 viernes, sábados y vísperas de festivo.' },
     { q: '¿Cuándo es Wonderland Lisboa 2026?', a: 'Del 27 de noviembre de 2026 al 3 de enero de 2027, según Visit Lisboa. Entrar al recinto es gratis.' },
     { q: '¿Qué está abierto en Lisboa el 25 de diciembre?', a: 'Poco de lo turístico: cierran el Castelo de São Jorge, los Jerónimos y la Torre de Belém. El Oceanário abre de 11:00 a 20:00. Las luces de la Baixa se pueden ver igual.' },
@@ -5706,7 +5847,7 @@ const AUDITED_ARTICLE_FAQS: Record<string, ArticleFaq[]> = {
     { q: "¿A qué hora anochece en enero?", a: "El 1 de enero el sol se pone a las 17:25 y el 31 a las 17:56. Amanece hacia las 7:50." },
     { q: "¿Qué está cerrado el 1 de enero?", a: "Casi todos los monumentos: el Castelo, los Jerónimos, la Torre de Belém, la Gulbenkian, el MAAT y la Pena. El Oceanário abre de 11:00 a 20:00." },
     { q: "¿El 6 de enero es festivo en Lisboa?", a: "No. Reyes no es festivo en Portugal, así que ese día todo abre con su horario normal." },
-    { q: "¿Siguen las luces de Navidad en enero?", a: "Las fechas de esta temporada aún no están publicadas. En la de 2025 estuvieron encendidas hasta el 6 de enero." },
+    { q: "¿Siguen las luces de Navidad en enero?", a: "Sí, hasta el 6 de enero, según Visit Lisboa. Wonderland Lisboa cierra antes, el 3 de enero." },
     { q: "¿Qué cierra los lunes?", a: "Los Jerónimos y la Torre de Belém cierran todos los lunes. El Castelo de São Jorge y el Oceanário abren todos los días." },
   ],
   'quinta-da-regaleira-entradas': [
@@ -5763,6 +5904,23 @@ const heroAlt: Record<string, string> = {
  * imágenes genéricas ni se describe un lugar que no aparece en la imagen.
  */
 const sectionPhotos: Record<string, Record<string, SectionPhoto>> = {
+  'pesebres-lisboa': {
+    'el-pesebre-de-la-basilica-da-estrela': {
+      src: '/images/commons/presepio-estrela-cenas-populares-wikimedia.webp',
+      alt: 'Figuras de gente corriente en el pesebre de la Basílica da Estrela, sobre un paisaje de corcho',
+    },
+  },
+  'dulces-navidad-portugal': {
+    'los-dulces-de-navidad-uno-a-uno': {
+      src: '/images/commons/rabanadas-natal-wikimedia.webp',
+      alt: 'Plato de rabanadas cubiertas de azúcar y canela en una mesa de Navidad portuguesa',
+    },
+    'donde-probarlos-en-lisboa': {
+      src: '/images/commons/filhos-wikimedia.webp',
+      alt: 'Filhós espolvoreadas con azúcar y canela',
+      position: '50% 40%',
+    },
+  },
   'estacion-oriente-lisboa': {
     'la-arquitectura-de-santiago-calatrava': {
       src: '/images/lisboa-originales/estacion-oriente-lisboa/estacion-oriente-lisboa-cubierta-calatrava-detalle.jpg',

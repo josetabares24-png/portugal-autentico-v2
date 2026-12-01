@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import type { SectionPhoto } from './article-types';
+import { PhotoAttribution } from '@/components/ui/PhotoAttribution';
 
 type ArticleFigureProps = {
   photo: SectionPhoto;
@@ -18,6 +19,8 @@ export function ArticleFigure({ photo }: ArticleFigureProps) {
         loading="lazy"
         style={photo.position ? { objectPosition: photo.position } : undefined}
       />
+      {/* Solo aparece en fotos de terceros registradas en photo-credits.ts. */}
+      <PhotoAttribution image={photo.src} />
     </figure>
   );
 }

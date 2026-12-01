@@ -1,5 +1,12 @@
 # Metrics system
 
+## 1 diciembre 2026 — Fuentes disponibles desde una sesión
+
+- **Vercel Web Analytics:** no activado en `portugal-autentico-v2` ni en `portugal-autentico-v2-prod-merge-phase2` (la API responde 404). No hay pageviews desde Vercel.
+- **Logs de Vercel:** el plan Hobby guarda los logs de ejecución 1 hora; solo los grupos de errores de 7 días sirven para diagnosticar después.
+- **Search Console:** sin acceso directo; el último dato es el manual del 11/11. El export usado para los títulos del 24/11 no está en el repositorio (ver E-024).
+- **Nuevo evento:** `select_content` con `content_type` `home_seasonal` (bloque de temporada de la Home, en Preview).
+
 ## 11 noviembre 2026 — GSC, 28 días móviles (reporte manual de José)
 
 **Fuente:** cifras compartidas expresamente por José en conversación el 2026-11-11; aún **no verificadas directamente** con extracción de Search Console.

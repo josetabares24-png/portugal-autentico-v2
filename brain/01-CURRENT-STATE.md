@@ -1,3 +1,36 @@
+## 1 diciembre 2026 (noche) — Publicado (D-081)
+
+José aprueba la Preview revisada («Perfecto aprobado pública»). Se fusiona `claude/peaceful-galileo-7kbdde` en `main` por PR: arreglos de la revisión, bloque de temporada, Navidad/enero y las guías `/blog/pesebres-lisboa` y `/blog/dulces-navidad-portugal`. Detalle y validación en [D-081](06-DECISIONS.md). Medir con E-024 y E-025.
+
+## 1 diciembre 2026 (tarde) — Bloque de temporada aprobado y dos guías navideñas en Preview
+
+**DECISIÓN de José:** aprueba el bloque «De temporada» de la Home («está hermoso») — cumple L-003 para ese cambio visual — y pide más artículos navideños con fotos libres de uso. Sigue sin merge a `main`: todo en `claude/peaceful-galileo-7kbdde`.
+
+**Comprobado en Visit Lisboa (ya accesible):** luces del 29/11/2026 al 06/01/2027 y Wonderland del 27/11/2026 al 03/01/2027; las fechas usadas en «Lisboa en enero» son correctas.
+
+**Nuevas guías (Preview), con el new-content gate de 03-SEO-DECISION-ENGINE:** el grupo de temporada tiene demanda probada (Navidad, Óbidos, Nochevieja) y dos subtemas no cubiertos, sin canibalizar (0 menciones de pesebres o belenes; dulces solo de pasada en Navidad):
+- `/blog/pesebres-lisboa` (antes `belenes-lisboa`, nunca publicada): Basílica da Estrela (Visit Lisboa: Machado de Castro, 500 piezas de corcho y terracota), Sé (SIPA: capilla de Santo Ildefonso, firmado en 1766) y sala del belén portugués del MNAA (2015). El MNAA reabrió **solo en parte** el 21/11/2026 y no hay confirmación de que esa sala esté abierta: el texto lo dice. Precio del belén de la Estrela sin tarifa oficial (guías de 2026: ~2 €).
+- `/blog/dulces-navidad-portugal`: consoada (Visit Portugal, idealista), rabanadas = torrijas pero de Navidad, tabla de equivalencias con España, bolo-rei (1875 según la Confeitaria Nacional, como ya dice la guía de Navidad; fava/brinde y «bolo de Arriaga» según Observador/SAPO).
+- Sin anécdotas en primera persona inventadas: si José quiere añadir experiencia propia, es suyo.
+- **Voz (L-002), DECISIÓN de José:** «utiliza nacimiento o pesebre». José es venezolano. Título y URL con «pesebres» (en plural, «nacimientos» se lee como nacimientos de bebés); «nacimiento» en singular para variar (sobre todo en la parte del MNAA); «belén» solo una vez, como la palabra de España. Se quitó «nuestras torrijas»: los textos no deben presentar a José como español.
+- Enlaces desde Navidad (dos bloques y `links`), relacionados en `blog-related.ts`. Sin bloques de afiliado.
+- **Revisión con las guías de voz (a petición de José, que preguntó si se habían usado):** no se habían leído `brain/content/2026-10-09-VOZ-JOSE.md` ni `2026-10-09-LADO-HUMANO.md` antes de escribir; solo L-002, MENTE §5 y `lint-editorial-natural` (sin clichés). Corregido después: fuera las listas que repetían la entradilla y la bajada (primera pantalla dos veces), cautelas repetidas reducidas, «no lo dejaría» → impersonal, fuera «merece la pena ir despacio». Añadidas dos frases reales de José ya publicadas: el bolo-rei «hay que probarlo, aunque a mí personalmente no me encanta» y el pastel de nata «el dulce más rico que hay». Fotos pasadas de `imagen` (marco de plano) a `sectionPhotos` (estilo fotográfico del sitio); `ArticleFigure` muestra créditos solo si la foto está en `photo-credits.ts`.
+- Las fotos dentro del texto ahora muestran autor, licencia y enlace (`PhotoAttribution` en el bloque `imagen`).
+
+**Fotos:** Wikimedia Commons, licencias CC BY-SA 3.0/4.0 y CC BY 2.0, registradas en `photo-credits.ts` y `public/images/commons/CREDITOS.md`. Wikimedia limita mucho la IP compartida del contenedor: solo admite miniaturas de tamaños estándar y pide esperas de hasta 10 minutos.
+
+**Entorno:** sesión movida al entorno personal «portugal-autentico-v2», que añade commons.wikimedia.org, upload.wikimedia.org, www.visitlisboa.com, www.lisboa.pt (responde 403 a scripts) y estabaenlisboa.com.
+
+## 1 diciembre 2026 — Estado real tras noviembre y correcciones en Preview
+
+**HECHO, producción `d8f6845` (Vercel READY, 24/11):** el rediseño Grok está publicado desde el 2/11 (`595a0a5`); la entrada de abajo que lo da «sin merge/producción» quedó superada. Después: Sinchi publicado e indexable el 8/11 (artículo patrocinado), Navidad con fechas oficiales de 2026 el 16/11, y el 24/11 títulos con precio/fecha (Navidad, Navegante, Óbidos, Oceanário, Regaleira), Óbidos sin la preventa de 6 € y plano oficial del Metro arriba. Revisión local del mismo commit: build y typecheck correctos; títulos 19/19, sitemap 67/67, técnico 1.230/1.230, migración SEO 1.553/0, Grok 45/0; sin errores de consola ni scroll horizontal en 6 rutas (móvil y escritorio).
+
+**Incidencia (HECHO):** Brevo responde `401 "API Key is not enabled"` en `/api/contact` (9/10 y 26/11 08:36 UTC). La ruta cae a SMTP y en 7 días no hay errores de SMTP registrados, así que el aviso probablemente llegó (HIPÓTESIS: el plan Hobby solo guarda 1 h de logs). Acción de José: reactivar o crear clave en Brevo y actualizar `BREVO_API_KEY` en Vercel; comprobar el mensaje del 26/11.
+
+**Preview en `claude/peaceful-galileo-7kbdde`, sin merge:** `rel="sponsored nofollow"` en los dos enlaces de Sinchi que no lo llevaban (WhatsApp y web del restaurante en la ficha); «Lisboa en enero» decía que las fechas de 2026 no estaban publicadas y ahora usa las de la guía de Navidad (Visit Lisboa: luces hasta el 6/1, Wonderland hasta el 3/1; visitlisboa.com no era accesible desde el contenedor, José debe confirmarlo); Navidad pasa a «luces hasta el 6 de enero» en título, meta y FAQ y deja de hablar del encendido en futuro, sin afirmar cómo fue la inauguración; bloque «De temporada» en la Home (Navidad, Óbidos y Nochevieja, tarjetas de texto con ventana de fechas, `revalidate` diario, `select_content` `home_seasonal`), **cambio visual pendiente de aprobación (L-003)**; `test:blog-chronology` ya no exige que ByBoat sea lo último y `smoke:blog` pagina en orden cronológico. Quedan 25 fallos previos de `smoke:blog` sin tocar: 10 artículos sin `og:image`, 12 «hero v2», ByBoat sin `BlogPosting` y 2 anclas. Experimento en [E-024](05-EXPERIMENTS.md).
+
+**Medición:** Vercel Web Analytics no está activado (404) y no hay acceso a GSC desde la sesión; último dato GSC es el manual del 11/11. Del efecto del rediseño no hay datos.
+
 ## 2 noviembre 2026 — Ajustes tras las capturas del iPhone
 
 José pide calendario contenido, menos explicación de tours, créditos plegables y pie más corto; delega decidir la portada del blog. Se mantiene blog sin hero y se adelantan artículos; input44px sin padding propio por el patrón del bugWebKit301648; se retiran pasos repetidos conservando FAQ/propina; créditos nativos con fuentes/licencias, pie498→327px a390 y13enlaces conservados. Build144/TypeScript, Grok43/render138/SEO1530/técnico1220,15vistas y a11y100 en3rutas pasan; lint0errores/1warningprevio. [Informe](../docs/mobile-feedback-2026-11-02.md), [decisión y límite Safari](MOBILE-FEEDBACK-2026-11-02.md). Misma PR134/borrador; cierre remoto exacto en su descripción. Pendiente comprobación física en iPhone, sin merge/producción.

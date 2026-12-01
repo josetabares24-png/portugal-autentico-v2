@@ -79,3 +79,48 @@ Datos en `src/data/photo-credits.ts`. Descargadas y comprobadas el 9/10/2026.
 - Licencia: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
 - Enlace: https://commons.wikimedia.org/wiki/File:Bel%C3%A9m_Tower_and_the_25_de_Abril_Bridge_in_the_background.jpg
 - Reducida a 1600 px de ancho y convertida a WebP el 1/11/2026; sin otros cambios. Comprobada en Commons el 1/11/2026.
+
+## bolo-rei-natal-wikimedia.webp
+
+- Archivo original: Bolo Rei - Natal.JPG
+- Qué muestra (según su ficha): Christmas food of Portugal (un bolo-rei)
+- Autor: José Conçalves
+- Licencia: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+- Enlace: https://commons.wikimedia.org/wiki/File:Bolo_Rei_-_Natal.JPG
+- Miniatura estándar de 1920 px de Commons, reducida a 1280 px y convertida a WebP el 1/12/2026; sin otros cambios. Comprobada en Commons el 1/12/2026.
+
+## filhos-wikimedia.webp
+
+- Archivo original: Filhós.jpg
+- Qué muestra (según su ficha): Filhós (sobremesa portuguesa)
+- Autor: Catmatias
+- Licencia: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+- Enlace: https://commons.wikimedia.org/wiki/File:Filh%C3%B3s.jpg
+- Miniatura estándar de 960 px de Commons, convertida a WebP el 1/12/2026; sin otros cambios. Comprobada en Commons el 1/12/2026.
+
+## rabanadas-natal-wikimedia.webp
+
+- Archivo original: Rabanadas, Christmas cakes (2135990222).jpg
+- Qué muestra (según su ficha): Rabanadas, Christmas cakes
+- Autor: Francisco Antunes
+- Licencia: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+- Enlace: https://commons.wikimedia.org/wiki/File:Rabanadas,_Christmas_cakes_(2135990222).jpg
+- Original de 800 px, solo convertido a WebP el 1/12/2026, sin reducir ni otros cambios. Comprobada en Commons el 1/12/2026.
+
+## presepio-estrela-reis-magos-wikimedia.webp
+
+- Archivo original: Presépio da Basílica da Estrela Jerusalem e os Reis Magos.jpg
+- Qué muestra (según su ficha): Jerusalém em fundo e os Reis Magos a caminho do encontro com o Menino Jesus
+- Autor: GualdimG
+- Licencia: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+- Enlace: https://commons.wikimedia.org/wiki/File:Pres%C3%A9pio_da_Bas%C3%ADlica_da_Estrela_Jerusalem_e_os_Reis_Magos.jpg
+- Miniatura estándar de 1920 px de Commons, reducida a 1280 px y convertida a WebP el 1/12/2026; sin otros cambios. Comprobada en Commons el 1/12/2026.
+
+## presepio-estrela-cenas-populares-wikimedia.webp
+
+- Archivo original: Presépio da Basílica da Estrela Cenas populares III.jpg
+- Qué muestra (según su ficha): Presépio da Basílica da Estrela, Cenas populares
+- Autor: GualdimG
+- Licencia: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+- Enlace: https://commons.wikimedia.org/wiki/File:Pres%C3%A9pio_da_Bas%C3%ADlica_da_Estrela_Cenas_populares_III.jpg
+- Miniatura estándar de 1920 px de Commons, reducida a 1280 px y convertida a WebP el 1/12/2026; sin otros cambios. Comprobada en Commons el 1/12/2026.

@@ -73,6 +73,8 @@ Examples:
 - Do not use "secret", "authentic", "best", "locals do X" as factual claims without evidence.
 - Avoid generic filler sections added only for word count.
 - Each article should link to the next genuinely useful article, not just a random related post.
+- Before writing any new text, read `brain/content/2026-10-09-VOZ-JOSE.md` (the only first-person facts José has given) and `brain/content/2026-10-09-LADO-HUMANO.md` (no first screen that says the same thing twice, no repeated caution, no unconfirmed first person), then run `node scripts/lint-editorial-natural.mjs` on the text. Don't write as if José were from Spain: he is Venezuelan.
+- Photos inside an article go in `sectionPhotos` (site photo style), not in an `imagen` block, which is for official maps and diagrams.
 
 ## Internal-link rule
 
