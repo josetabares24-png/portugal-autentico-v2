@@ -30,6 +30,7 @@ const articles: Record<string, Article> = {
   'pesebres-lisboa': {
     titulo: 'Pesebres en Lisboa: la Basílica da Estrela, la Sé y el Museu de Arte Antiga',
     descripcion: 'Dónde ver pesebres en Lisboa: el de Machado de Castro en la Basílica da Estrela, con 500 piezas de corcho y terracota, el que firmó en 1766 en la Sé y la sala del nacimiento portugués del Museu Nacional de Arte Antiga.',
+    subtitulo: 'Se ven todo el año, no solo en diciembre, y dos de ellos están en la línea del tranvía 28.',
     seoTitle: 'Pesebres en Lisboa: Basílica da Estrela, la Sé y el MNAA',
     metaDescription: 'Dónde ver pesebres en Lisboa todo el año: el de la Basílica da Estrela, con 500 piezas, el de la Sé firmado en 1766 y la sala del Museu de Arte Antiga.',
     imagen: '/images/commons/presepio-estrela-reis-magos-wikimedia.webp',
@@ -58,19 +59,12 @@ const articles: Record<string, Article> = {
       { label: 'Dica de Portugal (2026): visita a la Basílica da Estrela y precio del pesebre', href: 'https://dicadeportugal.com/pontos-turisticos/basilica-da-estrela-em-lisboa/' },
     ],
     contenido: [
-      { tipo: 'parrafo', texto: 'En Portugal el pesebre (el nacimiento, o el belén, como dicen en España) se llama presépio, y los más bonitos de Lisboa son barrocos y se pueden ver todo el año, no solo en diciembre. Si solo vas a ver uno, que sea el de la Basílica da Estrela: es de Joaquim Machado de Castro y tiene unas 500 piezas de corcho y terracota, según Visit Lisboa. El segundo está en la Sé y lo firmó el mismo escultor en 1766. El tercero es una sala entera del Museu Nacional de Arte Antiga, aunque este año conviene comprobar antes que esté abierta.' },
-      { tipo: 'lista', items: [
-        'Basílica da Estrela: el pesebre más grande, de Machado de Castro, con unas 500 piezas. Se paga aparte; no hay tarifa oficial publicada y las guías de 2026 hablan de unos 2 €.',
-        'Sé de Lisboa: un pesebre de terracota firmado y fechado por Machado de Castro en 1766, en la antigua capilla de Santo Ildefonso.',
-        'Museu Nacional de Arte Antiga: una sala dedicada al nacimiento portugués desde 2015, con piezas del siglo XVI a principios del XIX. El museo reabrió solo en parte el 21 de noviembre de 2026.',
-        'La Estrela y la Sé están en la línea del tranvía 28.',
-      ] },
+      { tipo: 'parrafo', texto: 'En Portugal el pesebre (el nacimiento, o el belén, como dicen en España) se llama presépio, y los más bonitos de Lisboa son barrocos. Si solo vas a ver uno, que sea el de la Basílica da Estrela: es de Joaquim Machado de Castro y tiene unas 500 piezas de corcho y terracota, según Visit Lisboa. El segundo está en la Sé y lo firmó el mismo escultor en 1766. El tercero es una sala entera del Museu Nacional de Arte Antiga, que acaba de reabrir a medias tras las obras.' },
 
       { tipo: 'subtitulo', texto: 'El pesebre de la Basílica da Estrela' },
-      { tipo: 'parrafo', texto: 'Machado de Castro es también el autor de la estatua ecuestre de D. José I que preside la Praça do Comércio, así que es fácil que ya hayas visto algo suyo sin saberlo. En la Estrela cambió de escala: unas 500 piezas pequeñas de corcho y terracota que llenan un paisaje entero.' },
-      { tipo: 'parrafo', texto: 'No es solo la Sagrada Familia. Hay pastores y Reyes Magos, una Jerusalén al fondo, ángeles en el cielo, escenas de calle con gente corriente y hasta la matanza de los inocentes. Merece la pena ir despacio y buscar los detalles pequeños.' },
-      { tipo: 'imagen', imagen: '/images/commons/presepio-estrela-cenas-populares-wikimedia.webp', caption: 'Figuras de gente corriente en el pesebre de la Basílica da Estrela.' },
-      { tipo: 'parrafo', texto: 'El pesebre no está en la nave: se ve en una sala de la sacristía y se paga aparte, mientras que la iglesia es de entrada libre. Los horarios de esa sala no coinciden de una fuente a otra y no se visita durante las misas, así que no lo dejaría para última hora. Si la encuentras cerrada, pregunta en la basílica cuándo abre.' },
+      { tipo: 'parrafo', texto: 'Machado de Castro es también el autor de la estatua ecuestre de D. José I que preside la Praça do Comércio, así que es fácil que ya hayas visto algo suyo sin saberlo. En la Estrela cambió de escala: cientos de figuras pequeñas de terracota sobre un paisaje de corcho.' },
+      { tipo: 'parrafo', texto: 'No es solo la Sagrada Familia. Hay pastores y Reyes Magos, una Jerusalén al fondo, ángeles en el cielo, escenas de calle con gente corriente y hasta la matanza de los inocentes.' },
+      { tipo: 'parrafo', texto: 'El pesebre no está en la nave, sino en una sala de la sacristía. La iglesia es de entrada libre y el pesebre se paga aparte: no hay tarifa oficial publicada y las guías de 2026 hablan de unos 2 €. Los horarios de esa sala no coinciden de una fuente a otra y no se visita durante las misas, así que mejor no dejarlo para última hora. Si la encuentras cerrada, pregunta en la basílica cuándo abre.' },
       { tipo: 'parrafo', texto: 'La basílica tiene parada propia del tranvía 28 y, enfrente, el Jardim da Estrela.' },
 
       { tipo: 'subtitulo', texto: 'El pesebre de la Sé, firmado en 1766' },
@@ -85,7 +79,7 @@ const articles: Record<string, Article> = {
       { tipo: 'enlace', texto: 'Si vas a entrar en varios museos, mira si te compensa la tarjeta.', href: '/blog/lisboa-card-vale-la-pena', label: 'Lisboa Card 2026: qué incluye y cuándo compensa' },
 
       { tipo: 'subtitulo', texto: 'Cómo verlos en una mañana' },
-      { tipo: 'parrafo', texto: 'La Estrela y la Sé están en la línea del tranvía 28, así que puedes ir de uno a otro sin cambiar de transporte. El MNAA queda en Janelas Verdes, mucho más cerca de la Estrela que de la Sé: si esa sala está abierta, combínalo con la Estrela.' },
+      { tipo: 'parrafo', texto: 'La Estrela y la Sé están en la línea del tranvía 28, así que puedes ir de uno a otro sin cambiar de transporte. El MNAA queda en Janelas Verdes, mucho más cerca de la Estrela que de la Sé, así que tiene más sentido juntarlo con la Estrela.' },
       { tipo: 'enlace', texto: 'Recorrido, paradas y cómo subir al 28 sin pasarte la mañana en la cola.', href: '/blog/tram-28-historia-guia', label: 'El tranvía 28: ruta y cómo usarlo' },
       { tipo: 'enlace', texto: 'Luces, mercados y qué abre cada día de diciembre.', href: '/blog/lisboa-en-navidad', label: 'Lisboa en Navidad 2026' },
     ],
@@ -93,6 +87,7 @@ const articles: Record<string, Article> = {
   'dulces-navidad-portugal': {
     titulo: 'Dulces de Navidad en Portugal: bolo-rei, rabanadas, filhós y la cena del 24',
     descripcion: 'Qué se come en Navidad en Portugal: la consoada del 24 con bacalao, las rabanadas, que son las torrijas de aquí, filhós, sonhos y azevias, el bolo-rei y dónde probarlos en Lisboa.',
+    subtitulo: 'Con una tabla para saber qué es cada dulce y a qué se parece en España.',
     seoTitle: 'Dulces de Navidad en Portugal: bolo-rei, rabanadas y filhós',
     metaDescription: 'Qué se come en Navidad en Portugal: bacalao en la cena del 24, rabanadas (las torrijas de aquí), filhós, sonhos, bolo-rei y dónde probarlos en Lisboa.',
     imagen: '/images/commons/bolo-rei-natal-wikimedia.webp',
@@ -120,13 +115,6 @@ const articles: Record<string, Article> = {
     ],
     contenido: [
       { tipo: 'parrafo', texto: 'En Portugal la comida grande de Navidad es la cena del 24, la consoada, y casi siempre hay bacalao. Los dulces llegan después y se quedan en la mesa hasta Reyes: rabanadas, filhós, sonhos, arroz doce y, en el centro, el bolo-rei. Si vienes de España, la sorpresa son las rabanadas: son torrijas, pero aquí son de Navidad y no de Semana Santa.' },
-      { tipo: 'lista', items: [
-        'Cena del 24 (consoada): bacalao cocido con patatas, berza y huevo, con aceite y ajo para aliñar.',
-        'Comida del 25: en muchas casas, roupa velha, lo que sobró del bacalao salteado con las patatas y la berza; en otras, pavo o cabrito asado.',
-        'Dulces de sartén: rabanadas, filhós, sonhos, coscorões y azevias.',
-        'De cuchara: arroz doce y aletria.',
-        'El bolo-rei se vende desde noviembre y se come hasta el 6 de enero, el Día de Reyes.',
-      ] },
 
       { tipo: 'subtitulo', texto: 'La cena del 24: bacalao con todo' },
       { tipo: 'parrafo', texto: 'La consoada es una cena de familia y sin complicaciones: bacalao cocido con patatas, couves (berza) y huevo cocido, y en la mesa aceite y ajo para aliñar. En el Centro lo llaman bacalhau com todos y a veces le añaden garbanzos; en Trás-os-Montes, en lugar de bacalao puede haber pulpo cocido.' },
@@ -145,15 +133,15 @@ const articles: Record<string, Article> = {
         ['Bolo-rei', 'Corona de masa dulce con fruta escarchada y frutos secos por encima', 'Roscón de Reyes, sin relleno de nata'],
         ['Bolo-rainha', 'La misma corona, sin fruta escarchada y con más frutos secos', 'No tiene equivalente directo'],
       ] },
-      { tipo: 'imagen', imagen: '/images/commons/rabanadas-natal-wikimedia.webp', caption: 'Rabanadas, las torrijas de la Navidad portuguesa.' },
       { tipo: 'parrafo', texto: 'Las rabanadas, las filhós y los sonhos son sobre todo de casa: con almíbar o con azúcar y canela, más gruesas o más finas según quién las haga. En algunas zonas del norte y del centro las filhós se estiran sobre la rodilla, y por eso las llaman filhós de joelho. En el Alentejo hay una variante de las azevias que llaman empanadilhas.' },
-      { tipo: 'imagen', imagen: '/images/commons/filhos-wikimedia.webp', caption: 'Filhós espolvoreadas con azúcar y canela.' },
 
       { tipo: 'subtitulo', texto: 'El bolo-rei, de Francia a la mesa portuguesa' },
       { tipo: 'parrafo', texto: 'Es una corona de masa dulce con fruta escarchada y frutos secos por encima. La Confeitaria Nacional, en la Praça da Figueira, dice que fue ella quien trajo la receta de Francia, en 1875, y desde Lisboa se extendió al resto del país.' },
       { tipo: 'parrafo', texto: 'Durante años llevó dentro una fava, una haba seca, y un pequeño regalo, el brinde. A quien le salía la fava le tocaba pagar el bolo-rei del año siguiente. Hoy ya no se meten dentro, por seguridad alimentaria.' },
       { tipo: 'parrafo', texto: 'Con la República, en 1910, la palabra «rei» dejó de sentar bien y hubo pastelerías que lo vendieron como bolo nacional o bolo de Arriaga, por Manuel de Arriaga, el primer presidente.' },
       { tipo: 'parrafo', texto: 'El bolo-rainha es la misma corona sin fruta escarchada y con más frutos secos. Si la fruta confitada no te gusta, es el que tienes que pedir.' },
+      { tipo: 'parrafo', texto: 'El bolo-rei hay que probarlo, aunque a mí personalmente no me encanta. Para mí, el dulce más rico que hay sigue siendo el pastel de nata, y ese se come todo el año.' },
+      { tipo: 'enlace', texto: 'Dónde probar los pastéis de nata y qué los hace distintos.', href: '/blog/pasteles-de-belem', label: 'Pastéis de Belém' },
 
       { tipo: 'subtitulo', texto: 'Dónde probarlos en Lisboa' },
       { tipo: 'parrafo', texto: 'El bolo-rei lo tienen casi todas las pastelarias de Lisboa desde noviembre hasta Reyes, y también los supermercados. En muchas pastelarias lo venden por porciones, así que no hace falta comprar uno entero para probarlo. En diciembre también es fácil encontrar rabanadas y sonhos.' },
@@ -5916,6 +5904,23 @@ const heroAlt: Record<string, string> = {
  * imágenes genéricas ni se describe un lugar que no aparece en la imagen.
  */
 const sectionPhotos: Record<string, Record<string, SectionPhoto>> = {
+  'pesebres-lisboa': {
+    'el-pesebre-de-la-basilica-da-estrela': {
+      src: '/images/commons/presepio-estrela-cenas-populares-wikimedia.webp',
+      alt: 'Figuras de gente corriente en el pesebre de la Basílica da Estrela, sobre un paisaje de corcho',
+    },
+  },
+  'dulces-navidad-portugal': {
+    'los-dulces-de-navidad-uno-a-uno': {
+      src: '/images/commons/rabanadas-natal-wikimedia.webp',
+      alt: 'Plato de rabanadas cubiertas de azúcar y canela en una mesa de Navidad portuguesa',
+    },
+    'donde-probarlos-en-lisboa': {
+      src: '/images/commons/filhos-wikimedia.webp',
+      alt: 'Filhós espolvoreadas con azúcar y canela',
+      position: '50% 40%',
+    },
+  },
   'estacion-oriente-lisboa': {
     'la-arquitectura-de-santiago-calatrava': {
       src: '/images/lisboa-originales/estacion-oriente-lisboa/estacion-oriente-lisboa-cubierta-calatrava-detalle.jpg',
