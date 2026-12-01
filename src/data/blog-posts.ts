@@ -14,6 +14,26 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'belenes-lisboa',
+    titulo: 'Belenes en Lisboa: la Basílica da Estrela, la Sé y el Museu de Arte Antiga',
+    excerpt: 'El belén de Machado de Castro en la Estrela, con 500 piezas de corcho y terracota, el que firmó en 1766 en la Sé y la sala del belén portugués del MNAA. Se ven todo el año.',
+    categoria: 'Cultura',
+    fecha: '1 Dic 2026',
+    dateModified: '2026-12-01',
+    autor: 'José Tabares',
+    imagen: '/images/commons/presepio-estrela-reis-magos-wikimedia.webp',
+  },
+  {
+    id: 'dulces-navidad-portugal',
+    titulo: 'Dulces de Navidad en Portugal: bolo-rei, rabanadas, filhós y la cena del 24',
+    excerpt: 'La consoada del 24 con bacalao, las rabanadas (las torrijas de aquí), filhós, sonhos y azevias, la historia del bolo-rei y dónde probarlos en Lisboa.',
+    categoria: 'Gastronomía',
+    fecha: '1 Dic 2026',
+    dateModified: '2026-12-01',
+    autor: 'José Tabares',
+    imagen: '/images/commons/bolo-rei-natal-wikimedia.webp',
+  },
+  {
     id: 'sinchi-restaurante-peruano-lisboa',
     titulo: 'Sinchi, cocina peruana en Alcântara',
     excerpt: 'Ceviche de corvina, platos criollos, pisco sour y la historia del chef Joseph Ríos. Conoce Sinchi en Lisboa y cómo reservar. Colaboración comercial.',

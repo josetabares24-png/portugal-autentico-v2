@@ -27,6 +27,142 @@ import { EDITORIAL_ITINERARIES } from '@/data/editorial-itineraries';
 import { EDITORIAL_CULTURE } from '@/data/editorial-culture';
 
 const articles: Record<string, Article> = {
+  'belenes-lisboa': {
+    titulo: 'Belenes en Lisboa: la Basílica da Estrela, la Sé y el Museu de Arte Antiga',
+    descripcion: 'Dónde ver belenes en Lisboa: el de Machado de Castro en la Basílica da Estrela, con 500 piezas de corcho y terracota, el que firmó en 1766 en la Sé y la sala del belén portugués del Museu Nacional de Arte Antiga.',
+    seoTitle: 'Belenes en Lisboa: Basílica da Estrela, la Sé y el MNAA',
+    metaDescription: 'Dónde ver belenes en Lisboa todo el año: el de la Basílica da Estrela, con 500 piezas, el de la Sé firmado en 1766 y la sala del Museu de Arte Antiga.',
+    imagen: '/images/commons/presepio-estrela-reis-magos-wikimedia.webp',
+    imageAlt: 'Figuras del belén de la Basílica da Estrela: los Reyes Magos de camino, con Jerusalén al fondo',
+    categoria: 'Cultura',
+    fecha: '1 Dic 2026',
+    fechaActualizacion: 'Verificado el 1 de diciembre de 2026',
+    dateModified: '2026-12-01',
+    minutos: 6,
+    links: [
+      { href: '/blog/lisboa-en-navidad', label: 'Lisboa en Navidad 2026' },
+      { href: '/blog/dulces-navidad-portugal', label: 'Dulces de Navidad en Portugal' },
+      { href: '/blog/tram-28-historia-guia', label: 'El tranvía 28: ruta y cómo usarlo' },
+      { href: '/blog/lisboa-card-vale-la-pena', label: 'Lisboa Card 2026: qué incluye y cuándo compensa' },
+      { href: '/blog/lisboa-cuando-llueve', label: 'Qué hacer en Lisboa cuando llueve' },
+    ],
+    fuentes: [
+      { label: 'Visit Lisboa: Basílica da Estrela (belén de Machado de Castro, 500 piezas de corcho y terracota)', href: 'https://www.visitlisboa.com/pt-pt/locais/basilica-da-estrela' },
+      { label: 'SIPA, inventario del patrimonio: Sé de Lisboa (capilla de Santo Ildefonso y belén firmado en 1766)', href: 'http://www.monumentos.gov.pt/site/app_pagesuser/SIPA.aspx?id=2196' },
+      { label: 'Infopédia: Sé Catedral de Lisboa', href: 'https://www.infopedia.pt/artigos/$se-catedral-de-lisboa' },
+      { label: 'Visit Lisboa: Museu Nacional de Arte Antiga (horario, cierres y Lisboa Card)', href: 'https://www.visitlisboa.com/pt-pt/locais/museu-nacional-de-arte-antiga' },
+      { label: 'Observador (9/12/2015): el MNAA abre una sala sobre la historia del belén portugués', href: 'https://observador.pt/2015/12/09/museu-arte-antiga-inaugura-sala-historia-dos-presepios-portugueses/' },
+      { label: 'Público (13/12/2015): la historia del belén portugués contada con belenes', href: 'https://www.publico.pt/2015/12/13/culturaipsilon/noticia/conhecer-a-historia-do-presepio-portugues-atraves-dos-presepios-1717144' },
+      { label: 'Observador (14/10/2026): el MNAA reabre el 21 de noviembre tras las obras', href: 'https://observador.pt/2026/10/14/museu-de-arte-antiga-reabre-a-21-de-novembro-com-atividades-e-entrada-gratuita/' },
+      { label: 'Time Out Lisboa: qué parte del MNAA reabre', href: 'https://www.timeout.pt/lisboa/pt/noticias/museu-nacional-de-arte-antiga-reabre-parcialmente-a-21-de-novembro-101326' },
+      { label: 'Dica de Portugal (2026): visita a la Basílica da Estrela y precio del belén', href: 'https://dicadeportugal.com/pontos-turisticos/basilica-da-estrela-em-lisboa/' },
+    ],
+    contenido: [
+      { tipo: 'parrafo', texto: 'En Portugal el belén se llama presépio, y los más bonitos de Lisboa son barrocos y se pueden ver todo el año, no solo en diciembre. Si solo vas a ver uno, que sea el de la Basílica da Estrela: es de Joaquim Machado de Castro y tiene unas 500 piezas de corcho y terracota, según Visit Lisboa. El segundo está en la Sé y lo firmó el mismo escultor en 1766. El tercero es una sala entera del Museu Nacional de Arte Antiga, aunque este año conviene comprobar antes que esté abierta.' },
+      { tipo: 'lista', items: [
+        'Basílica da Estrela: el belén más grande, de Machado de Castro, con unas 500 piezas. Se paga aparte; no hay tarifa oficial publicada y las guías de 2026 hablan de unos 2 €.',
+        'Sé de Lisboa: un belén de terracota firmado y fechado por Machado de Castro en 1766, en la antigua capilla de Santo Ildefonso.',
+        'Museu Nacional de Arte Antiga: una sala dedicada al belén portugués desde 2015, con piezas del siglo XVI a principios del XIX. El museo reabrió solo en parte el 21 de noviembre de 2026.',
+        'La Estrela y la Sé están en la línea del tranvía 28.',
+      ] },
+
+      { tipo: 'subtitulo', texto: 'El belén de la Basílica da Estrela' },
+      { tipo: 'parrafo', texto: 'Machado de Castro es también el autor de la estatua ecuestre de D. José I que preside la Praça do Comércio, así que es fácil que ya hayas visto algo suyo sin saberlo. En la Estrela cambió de escala: unas 500 piezas pequeñas de corcho y terracota que llenan un paisaje entero.' },
+      { tipo: 'parrafo', texto: 'No es solo el Nacimiento. Hay pastores y Reyes Magos, una Jerusalén al fondo, ángeles en el cielo, escenas de calle con gente corriente y hasta la matanza de los inocentes. Merece la pena ir despacio y buscar los detalles pequeños.' },
+      { tipo: 'imagen', imagen: '/images/commons/presepio-estrela-cenas-populares-wikimedia.webp', caption: 'Escenas de calle en el belén de la Basílica da Estrela.' },
+      { tipo: 'parrafo', texto: 'El belén no está en la nave: se ve en una sala de la sacristía y se paga aparte, mientras que la iglesia es de entrada libre. Los horarios de esa sala no coinciden de una fuente a otra y no se visita durante las misas, así que no lo dejaría para última hora. Si la encuentras cerrada, pregunta en la basílica cuándo abre.' },
+      { tipo: 'parrafo', texto: 'La basílica tiene parada propia del tranvía 28 y, enfrente, el Jardim da Estrela.' },
+
+      { tipo: 'subtitulo', texto: 'El belén de la Sé, firmado en 1766' },
+      { tipo: 'parrafo', texto: 'En la catedral hay otro belén de Machado de Castro, más pequeño y más fácil de pasar por alto. Está en la antigua capilla de Santo Ildefonso, dentro de una vitrina, y en el friso lleva la firma y la fecha: «Joach Machado Castro inven. et fecit 1766», según la ficha del inventario de patrimonio (SIPA). Que esté firmado y fechado es lo que lo hace especial: de muchos belenes barrocos portugueses no se sabe con seguridad quién los hizo.' },
+      { tipo: 'parrafo', texto: 'La visita turística de la Sé es de pago y se interrumpe durante las celebraciones. Antes de ir, mira en la web de la catedral el precio, el horario y si la capilla entra en el recorrido. El tranvía 28 para delante de la puerta.' },
+
+      { tipo: 'subtitulo', texto: 'La sala del belén portugués del Museu de Arte Antiga' },
+      { tipo: 'parrafo', texto: 'En diciembre de 2015 el Museu Nacional de Arte Antiga (MNAA) abrió una sala dedicada a la historia del belén portugués: 25 obras de barro pintado, desde el siglo XVI hasta principios del XIX. Lo más antiguo son unos fragmentos del belén del convento de Santa Catarina da Carnota, en Alenquer, de 1570.' },
+      { tipo: 'parrafo', texto: 'La sala discute una idea muy extendida: que cualquier belén barroco portugués es de Machado de Castro. Pone nombre a otros barristas de la época, como António Ferreira o José Joaquim de Barros, conocido como Barros Laborão.' },
+      { tipo: 'nota', texto: 'El museo ha estado en obras y reabrió solo en parte el 21 de noviembre de 2026, con 16 salas renovadas; la galería de pintura europea sigue cerrada. No hay confirmación publicada de que la sala de los belenes esté entre las abiertas: compruébalo en la web del museo antes de ir.' },
+      { tipo: 'parrafo', texto: 'Según Visit Lisboa, el MNAA abre de martes a domingo de 10:00 a 18:00, con última entrada a las 17:30, y cierra los lunes, el 25 de diciembre y el 1 de enero. La entrada es gratis con la Lisboa Card.' },
+      { tipo: 'enlace', texto: 'Si vas a entrar en varios museos, mira si te compensa la tarjeta.', href: '/blog/lisboa-card-vale-la-pena', label: 'Lisboa Card 2026: qué incluye y cuándo compensa' },
+
+      { tipo: 'subtitulo', texto: 'Cómo verlos en una mañana' },
+      { tipo: 'parrafo', texto: 'La Estrela y la Sé están en la línea del tranvía 28, así que puedes ir de uno a otro sin cambiar de transporte. El MNAA queda en Janelas Verdes, mucho más cerca de la Estrela que de la Sé: si la sala de los belenes está abierta, combínalo con la Estrela.' },
+      { tipo: 'enlace', texto: 'Recorrido, paradas y cómo subir al 28 sin pasarte la mañana en la cola.', href: '/blog/tram-28-historia-guia', label: 'El tranvía 28: ruta y cómo usarlo' },
+      { tipo: 'enlace', texto: 'Luces, mercados y qué abre cada día de diciembre.', href: '/blog/lisboa-en-navidad', label: 'Lisboa en Navidad 2026' },
+    ],
+  },
+  'dulces-navidad-portugal': {
+    titulo: 'Dulces de Navidad en Portugal: bolo-rei, rabanadas, filhós y la cena del 24',
+    descripcion: 'Qué se come en Navidad en Portugal: la consoada del 24 con bacalao, las rabanadas, que son las torrijas de aquí, filhós, sonhos y azevias, el bolo-rei y dónde probarlos en Lisboa.',
+    seoTitle: 'Dulces de Navidad en Portugal: bolo-rei, rabanadas y filhós',
+    metaDescription: 'Qué se come en Navidad en Portugal: bacalao en la cena del 24, rabanadas (las torrijas de aquí), filhós, sonhos, bolo-rei y dónde probarlos en Lisboa.',
+    imagen: '/images/commons/bolo-rei-natal-wikimedia.webp',
+    imageAlt: 'Bolo-rei, la corona de Navidad portuguesa con fruta escarchada y frutos secos',
+    categoria: 'Gastronomía',
+    fecha: '1 Dic 2026',
+    fechaActualizacion: 'Verificado el 1 de diciembre de 2026',
+    dateModified: '2026-12-01',
+    minutos: 6,
+    links: [
+      { href: '/blog/lisboa-en-navidad', label: 'Lisboa en Navidad 2026' },
+      { href: '/blog/belenes-lisboa', label: 'Belenes en Lisboa' },
+      { href: '/blog/bacalhau-plato-portugal', label: 'El bacalhau, el alma de la cocina portuguesa' },
+      { href: '/blog/gastronomia-portuguesa-guia', label: 'Gastronomía portuguesa: qué comer y dónde' },
+      { href: '/blog/pasteles-de-belem', label: 'Pastéis de Belém' },
+    ],
+    fuentes: [
+      { label: 'Visit Portugal: la cena de Nochebuena y la misa del gallo', href: 'https://www.visitportugal.com/en/content/christmas-eve-supper-and-midnight-mass' },
+      { label: 'idealista: comida tradicional portuguesa de Navidad por regiones', href: 'https://www.idealista.pt/es/news/node/62204' },
+      { label: 'idealista: platos típicos de Navidad en cada región', href: 'https://www.idealista.pt/news/node/67169' },
+      { label: 'Observador: el origen del bolo-rei', href: 'https://observador.pt/programas/a-historia-das-historias/a-origem-do-bolo-rei-desde-o-rei-sol-luis-xiv/' },
+      { label: 'SAPO Viagens: el bolo-rei, que también se llamó bolo-Arriaga', href: 'https://viagens.sapo.pt/saborear/gastronomia/artigos/sabia-que-o-bolo-rei-nao-e-portugues-e-que-se-chamou-bolo-arriaga-descubra-os-segredos-deste-bolo-tradicional-da-epoca-natalicia' },
+      { label: 'Confeitaria Nacional: historia del bolo-rei', href: 'https://confeitarianacional.com/sobre-nos/' },
+      { label: 'ADBP: Rossio Christmas Market 2026', href: 'https://www.adbaixapombalina.pt/rossio-christmas-market.html' },
+    ],
+    contenido: [
+      { tipo: 'parrafo', texto: 'En Portugal la comida grande de Navidad es la cena del 24, la consoada, y casi siempre hay bacalao. Los dulces llegan después y se quedan en la mesa hasta Reyes: rabanadas, filhós, sonhos, arroz doce y, en el centro, el bolo-rei. Si vienes de España, la sorpresa son las rabanadas: son nuestras torrijas, pero aquí son de Navidad y no de Semana Santa.' },
+      { tipo: 'lista', items: [
+        'Cena del 24 (consoada): bacalao cocido con patatas, berza y huevo, con aceite y ajo para aliñar.',
+        'Comida del 25: en muchas casas, roupa velha, lo que sobró del bacalao salteado con las patatas y la berza; en otras, pavo o cabrito asado.',
+        'Dulces de sartén: rabanadas, filhós, sonhos, coscorões y azevias.',
+        'De cuchara: arroz doce y aletria.',
+        'El bolo-rei se vende desde noviembre y se come hasta el 6 de enero, el Día de Reyes.',
+      ] },
+
+      { tipo: 'subtitulo', texto: 'La cena del 24: bacalao con todo' },
+      { tipo: 'parrafo', texto: 'La consoada es una cena de familia y sin complicaciones: bacalao cocido con patatas, couves (berza) y huevo cocido, y en la mesa aceite y ajo para aliñar. En el Centro lo llaman bacalhau com todos y a veces le añaden garbanzos; en Trás-os-Montes, en lugar de bacalao puede haber pulpo cocido.' },
+      { tipo: 'parrafo', texto: 'Lo que sobra no se tira. El 25 a mediodía, en muchas casas, se saltea con ajo y aceite y se convierte en roupa velha, «ropa vieja». La otra opción para ese día es el pavo, habitual en Lisboa, o el cabrito asado, más típico del interior.' },
+      { tipo: 'enlace', texto: 'Por qué el bacalao seco pesa tanto en la cocina portuguesa.', href: '/blog/bacalhau-plato-portugal', label: 'El bacalhau, el alma de la cocina portuguesa' },
+
+      { tipo: 'subtitulo', texto: 'Los dulces de Navidad, uno a uno' },
+      { tipo: 'tabla', texto: 'Dulces de Navidad portugueses y lo más parecido en España', columnas: ['Dulce', 'Qué es', 'Lo más parecido en España'], filas: [
+        ['Rabanadas', 'Rebanadas de pan empapadas en leche o en vino, pasadas por huevo, fritas y cubiertas de azúcar y canela o de almíbar', 'Torrijas'],
+        ['Filhós', 'Masa de harina y huevo, frita y espolvoreada con azúcar y canela', 'Hojuelas o buñuelos, según la región'],
+        ['Sonhos', 'Bolitas de masa frita, huecas por dentro, con azúcar y canela o almíbar', 'Buñuelos de viento'],
+        ['Coscorões', 'Masa fina y crujiente, frita, con azúcar y canela', 'Orejas de carnaval'],
+        ['Azevias', 'Empanadillas fritas con relleno dulce de garbanzo o de boniato', 'Empanadillas dulces'],
+        ['Arroz doce', 'Arroz con leche, con limón y canela por encima', 'Arroz con leche'],
+        ['Aletria', 'Fideos finos cocidos en leche con huevo, limón y canela', 'Arroz con leche, pero con fideos'],
+        ['Bolo-rei', 'Corona de masa dulce con fruta escarchada y frutos secos por encima', 'Roscón de Reyes, sin relleno de nata'],
+        ['Bolo-rainha', 'La misma corona, sin fruta escarchada y con más frutos secos', 'No tiene equivalente directo'],
+      ] },
+      { tipo: 'imagen', imagen: '/images/commons/rabanadas-natal-wikimedia.webp', caption: 'Rabanadas, las torrijas de la Navidad portuguesa.' },
+      { tipo: 'parrafo', texto: 'Las rabanadas, las filhós y los sonhos son sobre todo de casa: con almíbar o con azúcar y canela, más gruesas o más finas según quién las haga. En algunas zonas del norte y del centro las filhós se estiran sobre la rodilla, y por eso las llaman filhós de joelho. En el Alentejo hay una variante de las azevias que llaman empanadilhas.' },
+      { tipo: 'imagen', imagen: '/images/commons/filhos-wikimedia.webp', caption: 'Filhós espolvoreadas con azúcar.' },
+
+      { tipo: 'subtitulo', texto: 'El bolo-rei, de Francia a la mesa portuguesa' },
+      { tipo: 'parrafo', texto: 'Es una corona de masa dulce con fruta escarchada y frutos secos por encima. La Confeitaria Nacional, en la Praça da Figueira, dice que fue ella quien trajo la receta de Francia, en 1875, y desde Lisboa se extendió al resto del país.' },
+      { tipo: 'parrafo', texto: 'Durante años llevó dentro una fava, una haba seca, y un pequeño regalo, el brinde. A quien le salía la fava le tocaba pagar el bolo-rei del año siguiente. Hoy ya no se meten dentro, por seguridad alimentaria.' },
+      { tipo: 'parrafo', texto: 'Con la República, en 1910, la palabra «rei» dejó de sentar bien y hubo pastelerías que lo vendieron como bolo nacional o bolo de Arriaga, por Manuel de Arriaga, el primer presidente.' },
+      { tipo: 'parrafo', texto: 'El bolo-rainha es la misma corona sin fruta escarchada y con más frutos secos. Si la fruta confitada no te gusta, es el que tienes que pedir.' },
+
+      { tipo: 'subtitulo', texto: 'Dónde probarlos en Lisboa' },
+      { tipo: 'parrafo', texto: 'El bolo-rei lo tienen casi todas las pastelarias de Lisboa desde noviembre hasta Reyes, y también los supermercados. En muchas pastelarias lo venden por porciones, así que no hace falta comprar uno entero para probarlo. En diciembre también es fácil encontrar rabanadas y sonhos.' },
+      { tipo: 'parrafo', texto: 'Si quieres el de la casa que dice haberlo traído, la Confeitaria Nacional está en la Praça da Figueira, al lado del Rossio, donde está el mercado de Navidad hasta el 21 de diciembre.' },
+      { tipo: 'parrafo', texto: 'Para el bacalao de la consoada, ten en cuenta que el 24 por la noche es una cena de familia y no todos los restaurantes abren: míralo antes de dar por hecho que encontrarás mesa.' },
+      { tipo: 'enlace', texto: 'Qué abre el 24, el 25 y el 31 de diciembre, y las fechas de luces y mercados.', href: '/blog/lisboa-en-navidad', label: 'Lisboa en Navidad 2026' },
+      { tipo: 'enlace', texto: 'El resto de la cocina portuguesa, plato a plato.', href: '/blog/gastronomia-portuguesa-guia', label: 'Gastronomía portuguesa: qué comer y dónde' },
+    ],
+  },
   'portugal-en-7-dias': {
     titulo: 'Portugal en 7 días: una ruta realista por Lisboa, Sintra y Oporto',
     descripcion: 'Itinerario de Portugal en 7 días para una primera visita: Lisboa, Sintra y Oporto con dos bases, un solo traslado grande y alternativas para Coimbra o el Duero.',
@@ -1060,6 +1196,8 @@ const articles: Record<string, Article> = {
       { href: '/blog/excursiones-desde-lisboa', label: 'Excursiones desde Lisboa' },
       { href: '/blog/obidos-vila-natal', label: 'Óbidos Vila Natal 2026' },
       { href: '/blog/nochevieja-lisboa', label: 'Nochevieja en Lisboa 2026' },
+      { href: '/blog/dulces-navidad-portugal', label: 'Dulces de Navidad en Portugal' },
+      { href: '/blog/belenes-lisboa', label: 'Belenes en Lisboa' },
     ],
     fuentes: [
       { label: 'Câmara Municipal de Lisboa: inauguración de las iluminaciones de Natal 2026 (29 de noviembre)', href: 'https://www.lisboa.pt/cidade-informa/agenda/municipal/inauguracao-das-iluminacoes-de-natal-2026' },
@@ -1105,6 +1243,7 @@ const articles: Record<string, Article> = {
         'Termina en la Praça do Comércio, pasando bajo el Arco da Rua Augusta. Ahí está el árbol de Navidad de la ciudad, que se estrena con las luces.',
       ] },
       { tipo: 'parrafo', texto: 'Si llueve se puede hacer igual, pero con calzado que agarre: el empedrado mojado resbala. Wonderland pide otra tarde: está en el Parque Eduardo VII (metro Parque o Marquês de Pombal) y a la vuelta puedes bajar andando por la Avenida da Liberdade hasta el Rossio.' },
+      { tipo: 'enlace', texto: 'Si te gustan los belenes, en la Basílica da Estrela y en la Sé hay dos de Machado de Castro que se ven todo el año.', href: '/blog/belenes-lisboa', label: 'Belenes en Lisboa' },
 
       { tipo: 'subtitulo', texto: 'Las luces de Navidad' },
       { tipo: 'parrafo', texto: 'La Câmara Municipal de Lisboa fijó la inauguración para el domingo 29 de noviembre a las 18:30 en la Praça do Comércio, con este programa: Carlos Moedas encendía el árbol de la ciudad con un grupo de niños, la Orquestra Tejo tocaba una banda sonora original sincronizada con pirotecnia, cantaba Ana Moura y unos 300 drones dibujaban figuras en el cielo durante ocho minutos, antes de otra tanda de fuegos. Visit Lisboa da las luces como activas del 29 de noviembre al 6 de enero. La instalación la gestiona la Associação Turismo de Lisboa.' },
@@ -1120,6 +1259,7 @@ const articles: Record<string, Article> = {
       { tipo: 'parrafo', texto: 'El de Campo Pequeno solo se monta dos fines de semana largos.' },
       { tipo: 'parrafo', texto: 'En los mercados, lo clásico es la ginjinha, las castañas asadas, el vino caliente y el bolo-rei. Hay que probarlos, aunque a mí personalmente no me encantan.' },
       { tipo: 'enlace', texto: 'Para los mercados que abren todo el año, tienes la guía de mercados.', href: '/blog/mejores-mercados-lisboa', label: 'Mercados de Lisboa' },
+      { tipo: 'enlace', texto: 'Rabanadas, filhós, bolo-rei y lo que se cena el 24.', href: '/blog/dulces-navidad-portugal', label: 'Dulces de Navidad en Portugal' },
 
       { tipo: 'subtitulo', texto: 'Wonderland Lisboa' },
       { tipo: 'parrafo', texto: 'Es otro de mis planes de diciembre. Visit Lisboa lo presenta como el mayor mercado de Navidad del país: noria, pista de hielo, puestos de artesanía y comida en el Parque Eduardo VII. Entrar al recinto es gratis; la noria y otras atracciones se pagan aparte.' },
@@ -5667,6 +5807,18 @@ const BLOG_POST_BY_ID = new Map(blogPosts.map((post) => [post.id, post]));
 // Solo admite preguntas que aporten información adicional al cuerpo. La
 // auditoría actual no encontró ninguna que cumpliera ese criterio.
 const AUDITED_ARTICLE_FAQS: Record<string, ArticleFaq[]> = {
+  'belenes-lisboa': [
+    { q: '¿Dónde ver belenes en Lisboa?', a: 'En la Basílica da Estrela, con el belén de Machado de Castro de unas 500 piezas; en la Sé, con otro belén suyo firmado en 1766, y en la sala del belén portugués del Museu Nacional de Arte Antiga, si está abierta tras la reapertura parcial del museo.' },
+    { q: '¿Cuánto cuesta ver el belén de la Basílica da Estrela?', a: 'Se paga aparte; la iglesia es de entrada libre. No hay tarifa oficial publicada y las guías de 2026 hablan de unos 2 €.' },
+    { q: '¿El belén de la Estrela solo se puede ver en Navidad?', a: 'No, está expuesto todo el año. El horario de la sala cambia y no se visita durante las misas, así que conviene no dejarlo para última hora.' },
+    { q: '¿Qué es un presépio?', a: 'Es el belén en portugués. Los barrocos portugueses se hacían sobre todo en barro pintado, y el de la Estrela combina terracota y corcho.' },
+  ],
+  'dulces-navidad-portugal': [
+    { q: '¿Qué se come en Navidad en Portugal?', a: 'La cena importante es la del 24, la consoada: bacalao cocido con patatas, berza y huevo. De postre, rabanadas, filhós, sonhos, arroz doce y bolo-rei. El 25 se come roupa velha con lo que sobró, pavo o cabrito.' },
+    { q: '¿Qué diferencia hay entre el bolo-rei y el roscón de Reyes?', a: 'El bolo-rei lleva fruta escarchada y frutos secos por encima y no va relleno de nata. Además, no es solo del 6 de enero: está en las pastelerías desde noviembre.' },
+    { q: '¿Las rabanadas son torrijas?', a: 'Sí, es la misma idea: pan empapado, pasado por huevo y frito. Lo que cambia es el calendario: en Portugal son un dulce de Navidad.' },
+    { q: '¿Dónde comprar bolo-rei en Lisboa?', a: 'En casi cualquier pastelaria y en los supermercados, de noviembre a Reyes; muchas pastelarias lo venden por porciones. La Confeitaria Nacional, en la Praça da Figueira, dice que fue la primera en hacerlo en Portugal.' },
+  ],
   'palacio-da-pena-entradas': [
     { q: '¿Cuánto cuesta entrar al Palacio da Pena en 2026?', a: 'La Visita essencial (palacio y parque) cuesta 20 € para adultos y 18 € de 6 a 17 años y para mayores de 65. Los menores de 6 no pagan. La Visita total, con los Aposentos Privados, cuesta 45 €, y solo el parque, 12 €.' },
     { q: '¿Hace falta reservar hora?', a: 'Sí. El interior del palacio se visita con día y hora, y no hay tolerancia de retraso. La hora es la de entrada al palacio: calcula unos 30 minutos desde la puerta del parque.' },

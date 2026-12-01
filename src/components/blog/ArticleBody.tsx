@@ -14,6 +14,7 @@ import { CONTEXTUAL_BOOKING_PLACEMENTS } from '@/data/contextual-booking-placeme
 import { ArticleBookingRecommendations } from './ArticleBookingRecommendations';
 import { ArticleCallout } from './ArticleCallout';
 import { ArticleFigure } from './ArticleFigure';
+import { PhotoAttribution } from '@/components/ui/PhotoAttribution';
 import { ArticleEssentials } from './ArticleEssentials';
 import type { EditorialPilot } from '@/data/editorial-pilot';
 import { renderEditorialHeading, slugify } from './article-utils';
@@ -244,6 +245,8 @@ export function ArticleBody({
               ) : null}
             </figcaption>
           ) : null}
+          {/* Fotos de terceros con licencia libre: autor, licencia y enlace al original. */}
+          <PhotoAttribution image={bloque.imagen} />
         </figure>
       );
     }
