@@ -1,3 +1,7 @@
+## 1 diciembre 2026 (noche) — Publicado (D-081)
+
+José aprueba la Preview revisada («Perfecto aprobado pública»). Se fusiona `claude/peaceful-galileo-7kbdde` en `main` por PR: arreglos de la revisión, bloque de temporada, Navidad/enero y las guías `/blog/pesebres-lisboa` y `/blog/dulces-navidad-portugal`. Detalle y validación en [D-081](06-DECISIONS.md). Medir con E-024 y E-025.
+
 ## 1 diciembre 2026 (tarde) — Bloque de temporada aprobado y dos guías navideñas en Preview
 
 **DECISIÓN de José:** aprueba el bloque «De temporada» de la Home («está hermoso») — cumple L-003 para ese cambio visual — y pide más artículos navideños con fotos libres de uso. Sigue sin merge a `main`: todo en `claude/peaceful-galileo-7kbdde`.
