@@ -1042,14 +1042,14 @@ const articles: Record<string, Article> = {
   'lisboa-en-navidad': {
     titulo: 'Lisboa en Navidad 2026: luces, mercados y qué abre cada día',
     descripcion: 'El mercado del Rossio, las luces de la Baixa y Wonderland, con las fechas de 2026 ya publicadas por la Câmara, la ADBP y Visit Lisboa. Qué abre el 24, 25 y 31 y cómo es la Nochevieja.',
-    seoTitle: 'Navidad en Lisboa 2026: luces el 29 de noviembre',
-    metaDescription: 'Las luces se encienden el 29 de noviembre. Fechas del mercado del Rossio y de Wonderland, y qué abre el 24, el 25 y el 31 de diciembre.',
+    seoTitle: 'Navidad en Lisboa 2026: luces hasta el 6 de enero',
+    metaDescription: 'Luces en la Baixa del 29 de noviembre al 6 de enero. Fechas del mercado del Rossio y de Wonderland, y qué abre el 24, el 25 y el 31 de diciembre.',
     imagen: '/images/lisboa-originales/rua-augusta-arco-lisboa.webp',
     imageAlt: 'Rua Augusta con el Arco al fondo, el tramo central del paseo de las luces de Navidad en la Baixa',
     categoria: 'Planificación',
     fecha: '9 Oct 2026',
-    fechaActualizacion: 'Actualizado el 24 de noviembre de 2026',
-    dateModified: '2026-11-24',
+    fechaActualizacion: 'Actualizado el 1 de diciembre de 2026',
+    dateModified: '2026-12-01',
     minutos: 9,
     links: [
       { href: '/blog/festivales-eventos-lisboa-2026', label: 'Festivales y eventos en Lisboa 2026' },
@@ -1090,7 +1090,7 @@ const articles: Record<string, Article> = {
       { tipo: 'parrafo', texto: 'Lo que más me gusta de Lisboa en Navidad es el mercado del Rossio, pasear al anochecer por las calles iluminadas de la Baixa y Wonderland, en el Parque Eduardo VII. Los tres son gratis. Las fechas de 2026 ya están publicadas para los tres, y aquí las tienes. Donde todavía no hay horario de 2026, te dejo el de 2025 y lo digo. También tienes qué abre los días 24, 25 y 31.' },
       { tipo: 'lista', items: [
         'Mercado del Rossio: del 15 de noviembre al 21 de diciembre de 2026, según la ADBP. Entrada libre.',
-        'Luces: se encienden el domingo 29 de noviembre a las 18:30 en la Praça do Comércio, según la Câmara. Visit Lisboa las da hasta el 6 de enero.',
+        'Luces: la Câmara fijó la inauguración para el domingo 29 de noviembre en la Praça do Comércio. Visit Lisboa las da hasta el 6 de enero.',
         'Wonderland Lisboa: del 27 de noviembre de 2026 al 3 de enero de 2027, según Visit Lisboa, con entrada libre al recinto.',
         'El 25 de diciembre y el 1 de enero cierran el Castelo de São Jorge, los Jerónimos y la Torre de Belém. El Oceanário abre, con horario especial.',
         'Nochevieja: el programa de 2026 aún no está publicado. En 2025 fue una fiesta gratuita en la Praça do Comércio, con fuegos sobre el Tajo a medianoche.',
@@ -1102,12 +1102,12 @@ const articles: Record<string, Article> = {
       { tipo: 'lista', items: [
         'Empieza en el Rossio al caer la tarde, en el mercado de Navidad, que en 2026 abre de domingo a jueves de 10:00 a 22:00, y viernes, sábados y vísperas de festivo hasta las 23:00.',
         'Baja por la Rua Augusta cuando ya sea de noche. En 2025 las luces se encendían todos los días a las 17:30; el horario de 2026 aún no está publicado.',
-        'Termina en la Praça do Comércio, pasando bajo el Arco da Rua Augusta. Ahí está el árbol de Navidad de la ciudad, el que se enciende el 29 de noviembre.',
+        'Termina en la Praça do Comércio, pasando bajo el Arco da Rua Augusta. Ahí está el árbol de Navidad de la ciudad, que se estrena con las luces.',
       ] },
       { tipo: 'parrafo', texto: 'Si llueve se puede hacer igual, pero con calzado que agarre: el empedrado mojado resbala. Wonderland pide otra tarde: está en el Parque Eduardo VII (metro Parque o Marquês de Pombal) y a la vuelta puedes bajar andando por la Avenida da Liberdade hasta el Rossio.' },
 
       { tipo: 'subtitulo', texto: 'Las luces de Navidad' },
-      { tipo: 'parrafo', texto: 'Este año las luces se inauguran el domingo 29 de noviembre a las 18:30 en la Praça do Comércio, según la Câmara Municipal de Lisboa. Carlos Moedas enciende el árbol de la ciudad con un grupo de niños, la Orquestra Tejo toca una banda sonora original sincronizada con pirotecnia, canta Ana Moura y unos 300 drones dibujan figuras en el cielo durante ocho minutos. La noche acaba con otra tanda de fuegos. Visit Lisboa da las luces como activas del 29 de noviembre al 6 de enero. La instalación la gestiona la Associação Turismo de Lisboa.' },
+      { tipo: 'parrafo', texto: 'La Câmara Municipal de Lisboa fijó la inauguración para el domingo 29 de noviembre a las 18:30 en la Praça do Comércio, con este programa: Carlos Moedas encendía el árbol de la ciudad con un grupo de niños, la Orquestra Tejo tocaba una banda sonora original sincronizada con pirotecnia, cantaba Ana Moura y unos 300 drones dibujaban figuras en el cielo durante ocho minutos, antes de otra tanda de fuegos. Visit Lisboa da las luces como activas del 29 de noviembre al 6 de enero. La instalación la gestiona la Associação Turismo de Lisboa.' },
       { tipo: 'parrafo', texto: 'Para el horario nocturno de 2026 todavía no hay datos. En 2025, según la Câmara, se encendían a las 17:30 y se apagaban a medianoche de domingo a jueves, a la 01:00 los viernes y sábados, y a las 02:00 el día de Navidad y en Nochevieja. Estuvieron en 46 calles, plazas y avenidas.' },
 
       { tipo: 'subtitulo', texto: 'Mercados de Navidad' },
@@ -1478,8 +1478,8 @@ const articles: Record<string, Article> = {
     imageAlt: "Gente sentada al atardecer en un mirador de Lisboa, con el Castelo de São Jorge al fondo",
     categoria: "Planificación",
     fecha: "25 Oct 2026",
-    fechaActualizacion: "Verificado el 25 de octubre de 2026",
-    dateModified: "2026-10-25",
+    fechaActualizacion: "Actualizado el 1 de diciembre de 2026",
+    dateModified: "2026-12-01",
     minutos: 7,
     links: [
       { href: "/blog/nochevieja-lisboa", label: "Nochevieja en Lisboa 2026" },
@@ -1501,7 +1501,8 @@ const articles: Record<string, Article> = {
       { label: "MAAT: horario", href: "https://www.maat.pt/pt/planear-visita" },
       { label: "Parques de Sintra: preguntas frecuentes (días de cierre)", href: "https://www.parquesdesintra.pt/pt/planear-a-visita/faqs/" },
       { label: "Câmara Municipal de Lisboa: luces de Navidad 2025", href: "https://informacao.lisboa.pt/noticias/detalhe/lisboa-celebra-o-inicio-do-natal" },
-      { label: "Visit Lisboa: Wonderland Lisboa 2025", href: "https://www.visitlisboa.com/pt-pt/eventos/wonderland-lisboa_" },
+      { label: "Visit Lisboa: Christmas Lights 2026 (29 de noviembre al 6 de enero)", href: "https://www.visitlisboa.com/pt-pt/eventos/iluminaces-de-natal-2" },
+      { label: "Visit Lisboa: Wonderland Lisboa 2026 (27 de noviembre al 3 de enero)", href: "https://www.visitlisboa.com/pt-pt/eventos/wonderland-lisboa_" },
       { label: "Visit Lisboa: Feira da Ladra (fechas de 2027)", href: "https://www.visitlisboa.com/pt-pt/eventos/feira-da-ladra" },
       { label: "Visit Lisboa: Sábados da Ribeira (fechas de 2027)", href: "https://www.visitlisboa.com/pt-pt/eventos/sabados-da-ribeira" },
       { label: "Metro de Lisboa: tarifas ocasionales y zapping", href: "https://www.metrolisboa.pt/comprar/" },
@@ -1559,8 +1560,8 @@ const articles: Record<string, Article> = {
 
       { tipo: "subtitulo", texto: "Qué pasa en Lisboa en enero" },
       { tipo: "subseccion", texto: "Lo que queda de la Navidad" },
-      { tipo: "parrafo", texto: "Las fechas de esta temporada aún no están publicadas. En la de 2025, las luces de Navidad de la Baixa siguieron encendidas hasta el 6 de enero, y Wonderland Lisboa, en el Parque Eduardo VII, cerró el 4 de enero. Si el calendario se repite, la primera semana del mes aún queda algo; a partir del día 7, ya no." },
-      { tipo: "enlace", texto: "Luces, mercados y Wonderland, con las fechas que se van conociendo.", href: "/blog/lisboa-en-navidad", label: "Lisboa en Navidad 2026" },
+      { tipo: "parrafo", texto: "Según Visit Lisboa, las luces de Navidad de la Baixa siguen encendidas hasta el 6 de enero, y Wonderland Lisboa, en el Parque Eduardo VII, cierra el 3. La primera semana del mes aún queda algo; a partir del día 7, ya no." },
+      { tipo: "enlace", texto: "Luces, mercados y Wonderland, con las fechas de esta temporada.", href: "/blog/lisboa-en-navidad", label: "Lisboa en Navidad 2026" },
       { tipo: "subseccion", texto: "Reyes y el bolo-rei" },
       { tipo: "parrafo", texto: "El 6 de enero no es festivo en Portugal, así que ese día todo funciona con normalidad. Hasta Reyes, en las pastelerías verás el bolo-rei, la rosca de Navidad portuguesa, con fruta confitada y frutos secos." },
       { tipo: "subseccion", texto: "Mercadillos" },
@@ -5678,7 +5679,7 @@ const AUDITED_ARTICLE_FAQS: Record<string, ArticleFaq[]> = {
     { q: '¿Merece la pena ir con niebla?', a: 'Yo cambiaría el día. Con niebla se pierden buena parte de las vistas. Si tu entrada lo permite (las de la web oficial se pueden cambiar), pásala al día más despejado.' },
   ],
   'lisboa-en-navidad': [
-    { q: '¿Cuándo se encienden las luces de Navidad de Lisboa en 2026?', a: 'El domingo 29 de noviembre de 2026 a las 18:30, en la Praça do Comércio, según la Câmara Municipal. Visit Lisboa las da hasta el 6 de enero. El horario nocturno de 2026 no está publicado; en 2025 se encendían a las 17:30.' },
+    { q: '¿Hasta cuándo están las luces de Navidad de Lisboa en 2026?', a: 'Hasta el 6 de enero, según Visit Lisboa. La Câmara Municipal fijó la inauguración para el domingo 29 de noviembre de 2026 en la Praça do Comércio. El horario nocturno de 2026 no está publicado; en 2025 se encendían a las 17:30.' },
     { q: '¿Cuándo es el mercado de Navidad del Rossio en 2026?', a: 'Del 15 de noviembre al 21 de diciembre de 2026, según la organización (ADBP). Abre de 10:00 a 22:00 de domingo a jueves y hasta las 23:00 viernes, sábados y vísperas de festivo.' },
     { q: '¿Cuándo es Wonderland Lisboa 2026?', a: 'Del 27 de noviembre de 2026 al 3 de enero de 2027, según Visit Lisboa. Entrar al recinto es gratis.' },
     { q: '¿Qué está abierto en Lisboa el 25 de diciembre?', a: 'Poco de lo turístico: cierran el Castelo de São Jorge, los Jerónimos y la Torre de Belém. El Oceanário abre de 11:00 a 20:00. Las luces de la Baixa se pueden ver igual.' },
@@ -5706,7 +5707,7 @@ const AUDITED_ARTICLE_FAQS: Record<string, ArticleFaq[]> = {
     { q: "¿A qué hora anochece en enero?", a: "El 1 de enero el sol se pone a las 17:25 y el 31 a las 17:56. Amanece hacia las 7:50." },
     { q: "¿Qué está cerrado el 1 de enero?", a: "Casi todos los monumentos: el Castelo, los Jerónimos, la Torre de Belém, la Gulbenkian, el MAAT y la Pena. El Oceanário abre de 11:00 a 20:00." },
     { q: "¿El 6 de enero es festivo en Lisboa?", a: "No. Reyes no es festivo en Portugal, así que ese día todo abre con su horario normal." },
-    { q: "¿Siguen las luces de Navidad en enero?", a: "Las fechas de esta temporada aún no están publicadas. En la de 2025 estuvieron encendidas hasta el 6 de enero." },
+    { q: "¿Siguen las luces de Navidad en enero?", a: "Sí, hasta el 6 de enero, según Visit Lisboa. Wonderland Lisboa cierra antes, el 3 de enero." },
     { q: "¿Qué cierra los lunes?", a: "Los Jerónimos y la Torre de Belém cierran todos los lunes. El Castelo de São Jorge y el Oceanário abren todos los días." },
   ],
   'quinta-da-regaleira-entradas': [
