@@ -14,9 +14,9 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
-    id: 'belenes-lisboa',
-    titulo: 'Belenes en Lisboa: la Basílica da Estrela, la Sé y el Museu de Arte Antiga',
-    excerpt: 'El belén de Machado de Castro en la Estrela, con 500 piezas de corcho y terracota, el que firmó en 1766 en la Sé y la sala del belén portugués del MNAA. Se ven todo el año.',
+    id: 'pesebres-lisboa',
+    titulo: 'Pesebres en Lisboa: la Basílica da Estrela, la Sé y el Museu de Arte Antiga',
+    excerpt: 'El pesebre de Machado de Castro en la Estrela, con 500 piezas de corcho y terracota, el que firmó en 1766 en la Sé y la sala del nacimiento portugués del MNAA. Se ven todo el año.',
     categoria: 'Cultura',
     fecha: '1 Dic 2026',
     dateModified: '2026-12-01',
