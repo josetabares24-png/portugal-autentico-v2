@@ -58,7 +58,7 @@ const articles: Record<string, Article> = {
       { label: 'Dica de Portugal (2026): visita a la Basílica da Estrela y precio del belén', href: 'https://dicadeportugal.com/pontos-turisticos/basilica-da-estrela-em-lisboa/' },
     ],
     contenido: [
-      { tipo: 'parrafo', texto: 'En Portugal el belén se llama presépio, y los más bonitos de Lisboa son barrocos y se pueden ver todo el año, no solo en diciembre. Si solo vas a ver uno, que sea el de la Basílica da Estrela: es de Joaquim Machado de Castro y tiene unas 500 piezas de corcho y terracota, según Visit Lisboa. El segundo está en la Sé y lo firmó el mismo escultor en 1766. El tercero es una sala entera del Museu Nacional de Arte Antiga, aunque este año conviene comprobar antes que esté abierta.' },
+      { tipo: 'parrafo', texto: 'En Portugal el belén (el pesebre o el nacimiento, según de dónde vengas) se llama presépio, y los más bonitos de Lisboa son barrocos y se pueden ver todo el año, no solo en diciembre. Si solo vas a ver uno, que sea el de la Basílica da Estrela: es de Joaquim Machado de Castro y tiene unas 500 piezas de corcho y terracota, según Visit Lisboa. El segundo está en la Sé y lo firmó el mismo escultor en 1766. El tercero es una sala entera del Museu Nacional de Arte Antiga, aunque este año conviene comprobar antes que esté abierta.' },
       { tipo: 'lista', items: [
         'Basílica da Estrela: el belén más grande, de Machado de Castro, con unas 500 piezas. Se paga aparte; no hay tarifa oficial publicada y las guías de 2026 hablan de unos 2 €.',
         'Sé de Lisboa: un belén de terracota firmado y fechado por Machado de Castro en 1766, en la antigua capilla de Santo Ildefonso.',
@@ -119,7 +119,7 @@ const articles: Record<string, Article> = {
       { label: 'ADBP: Rossio Christmas Market 2026', href: 'https://www.adbaixapombalina.pt/rossio-christmas-market.html' },
     ],
     contenido: [
-      { tipo: 'parrafo', texto: 'En Portugal la comida grande de Navidad es la cena del 24, la consoada, y casi siempre hay bacalao. Los dulces llegan después y se quedan en la mesa hasta Reyes: rabanadas, filhós, sonhos, arroz doce y, en el centro, el bolo-rei. Si vienes de España, la sorpresa son las rabanadas: son nuestras torrijas, pero aquí son de Navidad y no de Semana Santa.' },
+      { tipo: 'parrafo', texto: 'En Portugal la comida grande de Navidad es la cena del 24, la consoada, y casi siempre hay bacalao. Los dulces llegan después y se quedan en la mesa hasta Reyes: rabanadas, filhós, sonhos, arroz doce y, en el centro, el bolo-rei. Si vienes de España, la sorpresa son las rabanadas: son torrijas, pero aquí son de Navidad y no de Semana Santa.' },
       { tipo: 'lista', items: [
         'Cena del 24 (consoada): bacalao cocido con patatas, berza y huevo, con aceite y ajo para aliñar.',
         'Comida del 25: en muchas casas, roupa velha, lo que sobró del bacalao salteado con las patatas y la berza; en otras, pavo o cabrito asado.',
@@ -5811,7 +5811,7 @@ const AUDITED_ARTICLE_FAQS: Record<string, ArticleFaq[]> = {
     { q: '¿Dónde ver belenes en Lisboa?', a: 'En la Basílica da Estrela, con el belén de Machado de Castro de unas 500 piezas; en la Sé, con otro belén suyo firmado en 1766, y en la sala del belén portugués del Museu Nacional de Arte Antiga, si está abierta tras la reapertura parcial del museo.' },
     { q: '¿Cuánto cuesta ver el belén de la Basílica da Estrela?', a: 'Se paga aparte; la iglesia es de entrada libre. No hay tarifa oficial publicada y las guías de 2026 hablan de unos 2 €.' },
     { q: '¿El belén de la Estrela solo se puede ver en Navidad?', a: 'No, está expuesto todo el año. El horario de la sala cambia y no se visita durante las misas, así que conviene no dejarlo para última hora.' },
-    { q: '¿Qué es un presépio?', a: 'Es el belén en portugués. Los barrocos portugueses se hacían sobre todo en barro pintado, y el de la Estrela combina terracota y corcho.' },
+    { q: '¿Qué es un presépio?', a: 'Es el belén, pesebre o nacimiento en portugués. Los barrocos portugueses se hacían sobre todo en barro pintado, y el de la Estrela combina terracota y corcho.' },
   ],
   'dulces-navidad-portugal': [
     { q: '¿Qué se come en Navidad en Portugal?', a: 'La cena importante es la del 24, la consoada: bacalao cocido con patatas, berza y huevo. De postre, rabanadas, filhós, sonhos, arroz doce y bolo-rei. El 25 se come roupa velha con lo que sobró, pavo o cabrito.' },

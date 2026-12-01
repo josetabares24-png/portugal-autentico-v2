@@ -8,6 +8,7 @@
 - `/blog/belenes-lisboa`: Basílica da Estrela (Visit Lisboa: Machado de Castro, 500 piezas de corcho y terracota), Sé (SIPA: capilla de Santo Ildefonso, firmado en 1766) y sala del belén portugués del MNAA (2015). El MNAA reabrió **solo en parte** el 21/11/2026 y no hay confirmación de que esa sala esté abierta: el texto lo dice. Precio del belén de la Estrela sin tarifa oficial (guías de 2026: ~2 €).
 - `/blog/dulces-navidad-portugal`: consoada (Visit Portugal, idealista), rabanadas = torrijas pero de Navidad, tabla de equivalencias con España, bolo-rei (1875 según la Confeitaria Nacional, como ya dice la guía de Navidad; fava/brinde y «bolo de Arriaga» según Observador/SAPO).
 - Sin anécdotas en primera persona inventadas: si José quiere añadir experiencia propia, es suyo.
+- **Voz (L-002):** José es venezolano y dice «pesebre». Se mantiene «belén» en título y URL (la palabra de España, que es lo que se busca) y la entradilla nombra también «pesebre» y «nacimiento». Corregido «nuestras torrijas», que le hacía hablar como español: el texto no debe presentar a José como de España.
 - Enlaces desde Navidad (dos bloques y `links`), relacionados en `blog-related.ts`. Sin bloques de afiliado.
 - Las fotos dentro del texto ahora muestran autor, licencia y enlace (`PhotoAttribution` en el bloque `imagen`).
 
