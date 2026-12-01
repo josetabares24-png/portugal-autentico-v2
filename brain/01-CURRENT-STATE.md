@@ -1,3 +1,20 @@
+## 1 diciembre 2026 (tarde) — Bloque de temporada aprobado y dos guías navideñas en Preview
+
+**DECISIÓN de José:** aprueba el bloque «De temporada» de la Home («está hermoso») — cumple L-003 para ese cambio visual — y pide más artículos navideños con fotos libres de uso. Sigue sin merge a `main`: todo en `claude/peaceful-galileo-7kbdde`.
+
+**Comprobado en Visit Lisboa (ya accesible):** luces del 29/11/2026 al 06/01/2027 y Wonderland del 27/11/2026 al 03/01/2027; las fechas usadas en «Lisboa en enero» son correctas.
+
+**Nuevas guías (Preview), con el new-content gate de 03-SEO-DECISION-ENGINE:** el grupo de temporada tiene demanda probada (Navidad, Óbidos, Nochevieja) y dos subtemas no cubiertos, sin canibalizar (0 menciones de belenes; dulces solo de pasada en Navidad):
+- `/blog/belenes-lisboa`: Basílica da Estrela (Visit Lisboa: Machado de Castro, 500 piezas de corcho y terracota), Sé (SIPA: capilla de Santo Ildefonso, firmado en 1766) y sala del belén portugués del MNAA (2015). El MNAA reabrió **solo en parte** el 21/11/2026 y no hay confirmación de que esa sala esté abierta: el texto lo dice. Precio del belén de la Estrela sin tarifa oficial (guías de 2026: ~2 €).
+- `/blog/dulces-navidad-portugal`: consoada (Visit Portugal, idealista), rabanadas = torrijas pero de Navidad, tabla de equivalencias con España, bolo-rei (1875 según la Confeitaria Nacional, como ya dice la guía de Navidad; fava/brinde y «bolo de Arriaga» según Observador/SAPO).
+- Sin anécdotas en primera persona inventadas: si José quiere añadir experiencia propia, es suyo.
+- Enlaces desde Navidad (dos bloques y `links`), relacionados en `blog-related.ts`. Sin bloques de afiliado.
+- Las fotos dentro del texto ahora muestran autor, licencia y enlace (`PhotoAttribution` en el bloque `imagen`).
+
+**Fotos:** Wikimedia Commons, licencias CC BY-SA 3.0/4.0 y CC BY 2.0, registradas en `photo-credits.ts` y `public/images/commons/CREDITOS.md`. Wikimedia limita mucho la IP compartida del contenedor: solo admite miniaturas de tamaños estándar y pide esperas de hasta 10 minutos.
+
+**Entorno:** sesión movida al entorno personal «portugal-autentico-v2», que añade commons.wikimedia.org, upload.wikimedia.org, www.visitlisboa.com, www.lisboa.pt (responde 403 a scripts) y estabaenlisboa.com.
+
 ## 1 diciembre 2026 — Estado real tras noviembre y correcciones en Preview
 
 **HECHO, producción `d8f6845` (Vercel READY, 24/11):** el rediseño Grok está publicado desde el 2/11 (`595a0a5`); la entrada de abajo que lo da «sin merge/producción» quedó superada. Después: Sinchi publicado e indexable el 8/11 (artículo patrocinado), Navidad con fechas oficiales de 2026 el 16/11, y el 24/11 títulos con precio/fecha (Navidad, Navegante, Óbidos, Oceanário, Regaleira), Óbidos sin la preventa de 6 € y plano oficial del Metro arriba. Revisión local del mismo commit: build y typecheck correctos; títulos 19/19, sitemap 67/67, técnico 1.230/1.230, migración SEO 1.553/0, Grok 45/0; sin errores de consola ni scroll horizontal en 6 rutas (móvil y escritorio).
