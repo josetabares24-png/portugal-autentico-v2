@@ -79,3 +79,21 @@ Datos en `src/data/photo-credits.ts`. Descargadas y comprobadas el 9/10/2026.
 - Licencia: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
 - Enlace: https://commons.wikimedia.org/wiki/File:Bel%C3%A9m_Tower_and_the_25_de_Abril_Bridge_in_the_background.jpg
 - Reducida a 1600 px de ancho y convertida a WebP el 1/11/2026; sin otros cambios. Comprobada en Commons el 1/11/2026.
+
+## bolo-rei-natal-wikimedia.webp
+
+- Archivo original: Bolo Rei - Natal.JPG
+- Qué muestra (según su ficha): Christmas food of Portugal (un bolo-rei)
+- Autor: José Conçalves
+- Licencia: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+- Enlace: https://commons.wikimedia.org/wiki/File:Bolo_Rei_-_Natal.JPG
+- Miniatura estándar de 1920 px de Commons, reducida a 1280 px y convertida a WebP el 1/12/2026; sin otros cambios. Comprobada en Commons el 1/12/2026.
+
+## filhos-wikimedia.webp
+
+- Archivo original: Filhós.jpg
+- Qué muestra (según su ficha): Filhós (sobremesa portuguesa)
+- Autor: Catmatias
+- Licencia: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+- Enlace: https://commons.wikimedia.org/wiki/File:Filh%C3%B3s.jpg
+- Miniatura estándar de 960 px de Commons, convertida a WebP el 1/12/2026; sin otros cambios. Comprobada en Commons el 1/12/2026.

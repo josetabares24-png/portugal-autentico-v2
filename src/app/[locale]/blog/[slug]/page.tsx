@@ -147,7 +147,7 @@ const articles: Record<string, Article> = {
       ] },
       { tipo: 'imagen', imagen: '/images/commons/rabanadas-natal-wikimedia.webp', caption: 'Rabanadas, las torrijas de la Navidad portuguesa.' },
       { tipo: 'parrafo', texto: 'Las rabanadas, las filhós y los sonhos son sobre todo de casa: con almíbar o con azúcar y canela, más gruesas o más finas según quién las haga. En algunas zonas del norte y del centro las filhós se estiran sobre la rodilla, y por eso las llaman filhós de joelho. En el Alentejo hay una variante de las azevias que llaman empanadilhas.' },
-      { tipo: 'imagen', imagen: '/images/commons/filhos-wikimedia.webp', caption: 'Filhós espolvoreadas con azúcar.' },
+      { tipo: 'imagen', imagen: '/images/commons/filhos-wikimedia.webp', caption: 'Filhós espolvoreadas con azúcar y canela.' },
 
       { tipo: 'subtitulo', texto: 'El bolo-rei, de Francia a la mesa portuguesa' },
       { tipo: 'parrafo', texto: 'Es una corona de masa dulce con fruta escarchada y frutos secos por encima. La Confeitaria Nacional, en la Praça da Figueira, dice que fue ella quien trajo la receta de Francia, en 1875, y desde Lisboa se extendió al resto del país.' },

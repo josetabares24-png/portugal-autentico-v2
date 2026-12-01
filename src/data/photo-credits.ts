@@ -92,6 +92,20 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/',
     sourceUrl: 'https://commons.wikimedia.org/wiki/File:Sintra_Portugal_Pal%C3%A1cio_da_Pena-01.jpg',
   },
+  '/images/commons/bolo-rei-natal-wikimedia.webp': {
+    subject: 'Bolo-rei, dulce de Navidad portugués',
+    author: 'José Conçalves',
+    license: 'CC BY-SA 3.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:Bolo_Rei_-_Natal.JPG',
+  },
+  '/images/commons/filhos-wikimedia.webp': {
+    subject: 'Filhós, dulce frito portugués',
+    author: 'Catmatias',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:Filh%C3%B3s.jpg',
+  },
 };
 
 export function getPhotoCredit(image?: string): PhotoCredit | undefined {
