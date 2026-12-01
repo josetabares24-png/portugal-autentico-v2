@@ -115,3 +115,12 @@ Datos en `src/data/photo-credits.ts`. Descargadas y comprobadas el 9/10/2026.
 - Licencia: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
 - Enlace: https://commons.wikimedia.org/wiki/File:Pres%C3%A9pio_da_Bas%C3%ADlica_da_Estrela_Jerusalem_e_os_Reis_Magos.jpg
 - Miniatura estándar de 1920 px de Commons, reducida a 1280 px y convertida a WebP el 1/12/2026; sin otros cambios. Comprobada en Commons el 1/12/2026.
+
+## presepio-estrela-cenas-populares-wikimedia.webp
+
+- Archivo original: Presépio da Basílica da Estrela Cenas populares III.jpg
+- Qué muestra (según su ficha): Presépio da Basílica da Estrela, Cenas populares
+- Autor: GualdimG
+- Licencia: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+- Enlace: https://commons.wikimedia.org/wiki/File:Pres%C3%A9pio_da_Bas%C3%ADlica_da_Estrela_Cenas_populares_III.jpg
+- Miniatura estándar de 1920 px de Commons, reducida a 1280 px y convertida a WebP el 1/12/2026; sin otros cambios. Comprobada en Commons el 1/12/2026.

@@ -69,7 +69,7 @@ const articles: Record<string, Article> = {
       { tipo: 'subtitulo', texto: 'El belén de la Basílica da Estrela' },
       { tipo: 'parrafo', texto: 'Machado de Castro es también el autor de la estatua ecuestre de D. José I que preside la Praça do Comércio, así que es fácil que ya hayas visto algo suyo sin saberlo. En la Estrela cambió de escala: unas 500 piezas pequeñas de corcho y terracota que llenan un paisaje entero.' },
       { tipo: 'parrafo', texto: 'No es solo el Nacimiento. Hay pastores y Reyes Magos, una Jerusalén al fondo, ángeles en el cielo, escenas de calle con gente corriente y hasta la matanza de los inocentes. Merece la pena ir despacio y buscar los detalles pequeños.' },
-      { tipo: 'imagen', imagen: '/images/commons/presepio-estrela-cenas-populares-wikimedia.webp', caption: 'Escenas de calle en el belén de la Basílica da Estrela.' },
+      { tipo: 'imagen', imagen: '/images/commons/presepio-estrela-cenas-populares-wikimedia.webp', caption: 'Figuras de gente corriente en el belén de la Basílica da Estrela.' },
       { tipo: 'parrafo', texto: 'El belén no está en la nave: se ve en una sala de la sacristía y se paga aparte, mientras que la iglesia es de entrada libre. Los horarios de esa sala no coinciden de una fuente a otra y no se visita durante las misas, así que no lo dejaría para última hora. Si la encuentras cerrada, pregunta en la basílica cuándo abre.' },
       { tipo: 'parrafo', texto: 'La basílica tiene parada propia del tranvía 28 y, enfrente, el Jardim da Estrela.' },
 

@@ -120,6 +120,13 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
     sourceUrl: 'https://commons.wikimedia.org/wiki/File:Pres%C3%A9pio_da_Bas%C3%ADlica_da_Estrela_Jerusalem_e_os_Reis_Magos.jpg',
   },
+  '/images/commons/presepio-estrela-cenas-populares-wikimedia.webp': {
+    subject: 'Belén de la Basílica da Estrela: escenas populares',
+    author: 'GualdimG',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:Pres%C3%A9pio_da_Bas%C3%ADlica_da_Estrela_Cenas_populares_III.jpg',
+  },
 };
 
 export function getPhotoCredit(image?: string): PhotoCredit | undefined {
