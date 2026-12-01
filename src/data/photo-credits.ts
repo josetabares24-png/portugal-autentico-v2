@@ -106,6 +106,20 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
     sourceUrl: 'https://commons.wikimedia.org/wiki/File:Filh%C3%B3s.jpg',
   },
+  '/images/commons/rabanadas-natal-wikimedia.webp': {
+    subject: 'Rabanadas, dulce de Navidad portugués',
+    author: 'Francisco Antunes',
+    license: 'CC BY 2.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by/2.0/',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:Rabanadas,_Christmas_cakes_(2135990222).jpg',
+  },
+  '/images/commons/presepio-estrela-reis-magos-wikimedia.webp': {
+    subject: 'Belén de la Basílica da Estrela: los Reyes Magos con Jerusalén al fondo',
+    author: 'GualdimG',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:Pres%C3%A9pio_da_Bas%C3%ADlica_da_Estrela_Jerusalem_e_os_Reis_Magos.jpg',
+  },
 };
 
 export function getPhotoCredit(image?: string): PhotoCredit | undefined {
