@@ -45,6 +45,22 @@ const experiences = [
   },
 ];
 
+// Guías de temporada: cada una se muestra solo entre sus fechas (UTC, ambas
+// incluidas). La Home se regenera cada día (revalidate en page.tsx), así que
+// el bloque desaparece solo cuando caduca la última guía.
+const seasonalGuides = [
+  { id: 'lisboa-en-navidad', when: 'Luces hasta el 6 de enero', from: '2026-11-15', until: '2027-01-06' },
+  { id: 'obidos-vila-natal', when: 'Hasta el 3 de enero, entrada 12 €', from: '2026-11-15', until: '2027-01-03' },
+  { id: 'nochevieja-lisboa', when: '31 de diciembre y 1 de enero', from: '2026-11-15', until: '2027-01-01' },
+];
+
+function activeSeasonalGuides(today = new Date().toISOString().slice(0, 10)) {
+  return seasonalGuides.flatMap((guide) => {
+    const post = blogPostsByDate.find((item) => item.id === guide.id);
+    return post && guide.from <= today && today <= guide.until ? [{ ...guide, title: post.titulo }] : [];
+  });
+}
+
 const moreGuides = [
   { title: 'Cómo moverte', description: 'Metro, tranvías y trenes sin confusiones.', href: '/blog/como-moverse-por-lisboa' },
   { title: 'Dónde comer', description: 'Comida portuguesa, mercados y presupuesto.', href: '/donde-comer-en-lisboa' },
@@ -55,6 +71,7 @@ const moreGuides = [
 ];
 
 export default function GrokHome() {
+  const seasonal = activeSeasonalGuides();
   return (
     <main id="main-content" className={s.page}>
       <section className={s.hero} aria-labelledby="home-grok-title">
@@ -82,6 +99,27 @@ export default function GrokHome() {
           <span>{item.subtitle}</span>
         </Link>)}
       </nav>
+
+      {seasonal.length > 0 && (
+        <section className={s.seasonal} aria-labelledby="home-seasonal-heading">
+          <div className={s.container}>
+            <div className={s.seasonalHeader}>
+              <p className={s.scriptLabel}>De temporada</p>
+              <h2 id="home-seasonal-heading" className={s.sectionHeading}>Navidad y fin de año</h2>
+            </div>
+            <ul className={s.seasonalGrid}>
+              {seasonal.map((guide) => (
+                <li key={guide.id}>
+                  <TrackedInternalLink href={'/blog/' + guide.id} contentType="home_seasonal" contentId={guide.id} className={s.seasonalCard}>
+                    <span className={s.seasonalWhen}>{guide.when}</span>
+                    <strong>{guide.title}</strong>
+                  </TrackedInternalLink>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       <section className={s.section} aria-labelledby="home-articles-heading">
         <div className={s.container}>
