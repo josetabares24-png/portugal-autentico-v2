@@ -1,3 +1,13 @@
+## 2 diciembre 2026 — Idiomas: tanda inglesa 2 y piloto pt-BR en Preview (D-082)
+
+José pide «copiar la web» en inglés y en portugués o italiano. Tras la propuesta ([IDIOMAS-2026-12-02](strategy/IDIOMAS-2026-12-02.md)) elige inglés por tandas y piloto en portugués de Brasil. Todo en Preview de `claude/peaceful-galileo-7kbdde`, sin merge.
+
+- **Inglés, tanda 2 (E-026):** 10 guías nuevas bajo `/en/` (Navegante, cómo moverse, tranvía 28, Oriente, patinetes, apps, cómo pagar, Volta, Time Out Market, Graça), elegidas por impresiones en español (GSC 14/9–11/10). Ediciones adaptadas con los datos verificados en español y fecha propia (`reviewed` 2/12, `checked` = fecha de la fuente española). Frases en primera persona solo las ya dadas por José (Navegante, Senhora do Monte, el portugués). La navegación sigue con las 5 guías del piloto; la portada `/en` añade «More practical guides». La regla de redirección de `/en/` se genera desde el registro de rutas (antes era una lista fija que convertía cualquier página nueva en un 308).
+- **Portugués de Brasil (E-027):** `/pt-br` con portada y 5 guías (aeropuerto, metrô, Navegante, 3 días, Pena), componentes propios en `src/components/portuguese/` copiados del diseño inglés, `lang="pt-BR"`, banner de cookies traducido y sin bloques de afiliado (se medirá primero la demanda). Free tours fuera: GuruWalk solo está integrado en es/en. Vocabulario de Brasil (metrô, ônibus, bonde, trem, ingresso) y espacio fijo entre «€» y la cifra.
+- **Infraestructura:** `language-alternates.ts` admite varios idiomas con `hreflang` recíproco es/en/pt-BR (x-default español); sitemap con fecha real para todas las páginas nuevas; proxy de idioma excluye `/pt-br`. La web española no enlaza visiblemente a otros idiomas (igual que con el inglés): solo `hreflang` y sitemap.
+- **Validación local:** typecheck, build, técnico 1.410/0 (141 páginas, incluidas las pt-BR), migración SEO 1.753/0, sitemap 67/67, inglés 524 comprobaciones con un único fallo previo (free tours en vivo), títulos 19/19, Grok 45/0 y 27/0, free tours 12/12.
+- **Pendiente de José:** revisión visual y de idioma de la Preview (L-003) y el export de GSC de `/en/` desde el 24/10 para E-019.
+
 ## 1 diciembre 2026 (noche) — Publicado (D-081)
 
 José aprueba la Preview revisada («Perfecto aprobado pública»). Se fusiona `claude/peaceful-galileo-7kbdde` en `main` por PR: arreglos de la revisión, bloque de temporada, Navidad/enero y las guías `/blog/pesebres-lisboa` y `/blog/dulces-navidad-portugal`. Detalle y validación en [D-081](06-DECISIONS.md). Medir con E-024 y E-025.
