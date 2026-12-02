@@ -21,8 +21,10 @@ export default async function proxy(req: NextRequest) {
     return NextResponse.redirect(redirectUrl, 308);
   }
 
-  // English pilot has its own root layout. Do not rewrite it into Spanish.
-  if (req.nextUrl.pathname === '/en' || req.nextUrl.pathname.startsWith('/en/')) {
+  // English and Brazilian Portuguese editions have their own root layouts.
+  // Do not rewrite them into Spanish.
+  const path = req.nextUrl.pathname;
+  if (path === '/en' || path.startsWith('/en/') || path === '/pt-br' || path.startsWith('/pt-br/')) {
     return NextResponse.next();
   }
 

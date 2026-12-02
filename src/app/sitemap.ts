@@ -1,5 +1,6 @@
-import { englishPilotRoutes } from '@/lib/language-alternates'
+import { englishPilotRoutes, portuguesePilotRoutes } from '@/lib/language-alternates'
 import englishArticles from '@/data/english-pilot-articles.json'
+import portugueseArticles from '@/data/portuguese-pilot-articles.json'
 import { MetadataRoute } from 'next'
 import { blogPosts } from '@/data/blog-posts'
 import { guidePackSlugs } from '@/data/guide-packs'
@@ -90,6 +91,9 @@ const CONTENT_LAST_MODIFIED: Record<string, string> = {
   '/en/lisbon-3-day-itinerary': '2026-10-23',
   '/en/pena-palace-tickets': '2026-10-26',
   '/en/lisbon-free-walking-tours': '2026-10-23',
+  // Piloto em português do Brasil (E-027): portada del 2/12; las guías llevan
+  // su fecha propia en portuguese-pilot-articles.json.
+  '/pt-br': '2026-12-02',
 };
 
 function withContentDate(entry: MetadataRoute.Sitemap[number]): MetadataRoute.Sitemap[number] {
@@ -197,6 +201,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     };
   });
 
+  const portugueseUrls: MetadataRoute.Sitemap = portuguesePilotRoutes.map(({ path }) => {
+    const article = portugueseArticles.find(({ slug }) => path === `/pt-br/${slug}`);
+    return {
+      url: baseUrl + path,
+      changeFrequency: 'monthly',
+      priority: 0.6,
+      ...(article ? { lastModified: new Date(`${article.reviewed}T00:00:00.000Z`) } : {}),
+    };
+  });
+
   // El índice del blog cambia cuando cambia su artículo más reciente.
   const newestPost = blogUrls.reduce<Date | undefined>((newest, { lastModified }) => {
     const date = lastModified instanceof Date ? lastModified : undefined;
@@ -205,7 +219,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const blogIndex = staticUrls.find(({ url }) => url === `${baseUrl}/blog`);
   if (blogIndex && newestPost) blogIndex.lastModified = newestPost;
 
-  return [...staticUrls, ...guideUrls, ...activityUrls, ...blogUrls, ...englishUrls].map(withContentDate).filter(({ url }) => {
+  return [...staticUrls, ...guideUrls, ...activityUrls, ...blogUrls, ...englishUrls, ...portugueseUrls].map(withContentDate).filter(({ url }) => {
     const { pathname, search, hash } = new URL(url);
     return !search && !hash && !isExcludedFromSitemap(pathname);
   });

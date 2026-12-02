@@ -1,0 +1,563 @@
+[
+  {
+    "slug": "aeroporto-de-lisboa-ao-centro",
+    "category": "Chegada",
+    "title": "Aeroporto de Lisboa ao centro: metrô, táxi e aplicativos",
+    "description": "Como escolher entre metrô, táxi ou carro por aplicativo na chegada a Lisboa, de acordo com o endereço, a bagagem e o horário do voo.",
+    "image": "/images/lisboa-originales/estacion-olaias-lisboa/estacion-olaias-lisboa-anden-columnas.jpg",
+    "imageAlt": "Plataforma de Olaias, na linha Vermelha do metrô que serve o aeroporto de Lisboa",
+    "answer": "O metrô é uma boa primeira opção quando a hospedagem fica perto de uma estação e você chega enquanto ele está funcionando. Táxi ou carro por aplicativo podem ser mais fáceis com muita bagagem, chegada tarde ou endereço no alto de uma ladeira. Planeje o trajeto até o endereço exato, incluindo a última caminhada.",
+    "essentials": [
+      ["Linha do metrô", "Vermelha, a partir da estação Aeroporto"],
+      ["Horário habitual do metrô", "6h30–1h; confira os avisos"],
+      ["Passagem Carris/Metro", "€ 1,90, mais o cartão reutilizável"],
+      ["Metrô por aproximação", "€ 1,92 por viagem"],
+      ["Chegada tarde", "Táxi ou carro por aplicativo"],
+      ["Antes de sair", "Salve o endereço exato da hospedagem"]
+    ],
+    "sections": [
+      {
+        "id": "escolha-o-trajeto",
+        "title": "Escolha de acordo com onde você vai ficar",
+        "paragraphs": [
+          "Baixa, Chiado, Alfama e a região da Avenida não têm a mesma caminhada final. Uma estação pode parecer perto no mapa e ainda assim deixar você diante de escadas ou de uma subida. Pergunte ao anfitrião qual entrada ou ponto de desembarque funciona melhor com malas.",
+          "Para uma ou duas pessoas com bagagem fácil de carregar e uma estação perto da porta, comece pelo metrô. Para uma família, várias malas grandes ou um voo tarde, compare o preço total de um carro com o trabalho de trocar de linha e caminhar."
+        ],
+        "rows": [
+          [
+            "Perto de uma estação de metrô",
+            "Metrô, depois de conferir as baldeações"
+          ],
+          [
+            "Várias malas ou caminhada final íngreme",
+            "Compare um carro até o endereço exato"
+          ],
+          ["Chegada depois do fim do metrô", "Táxi ou carro por aplicativo"],
+          [
+            "Vai seguir de trem",
+            "Planeje até Oriente ou a estação do seu bilhete"
+          ]
+        ]
+      },
+      {
+        "id": "metro-no-aeroporto",
+        "title": "Pegando o metrô na estação Aeroporto",
+        "paragraphs": [
+          "A estação Aeroporto fica na linha Vermelha. Escolha a conexão com o planejador oficial: a linha Vermelha faz baldeação com outras linhas em vez de levar todo mundo direto ao centro histórico. Alameda conecta com a linha Verde, e São Sebastião com a Azul.",
+          "Leia o destino indicado na plataforma e confira a estação final antes de embarcar. Mantenha o cartão ou o celular à mão até sair da rede: você passa pelas catracas na entrada e na saída. O tempo estimado de viagem não inclui o caminho do avião até o hotel."
+        ],
+        "links": [
+          [
+            "Planeje a rota no mapa oficial do metrô",
+            "https://www.metrolisboa.pt/en/travel/diagrams-and-maps/"
+          ],
+          ["Guia do metrô de Lisboa", "/pt-br/metro-de-lisboa"]
+        ]
+      },
+      {
+        "id": "pagando-a-primeira-viagem",
+        "title": "Pagando a primeira viagem",
+        "paragraphs": [
+          "O cartão Navegante ocasional, reutilizável, pode carregar uma passagem Carris/Metro, um bilhete de 24 horas ou saldo zapping. São produtos diferentes: escolha um antes de carregar o cartão. A passagem de € 1,90 e a viagem de metrô por aproximação de € 1,92 são opções separadas, não dois nomes para a mesma coisa.",
+          "Um cartão bancário por aproximação evita a fila das máquinas, mas cada pessoa precisa do seu. Use o mesmo cartão ou celular na entrada e na saída: o cartão físico e a versão dele na carteira digital do celular não são intercambiáveis nessa viagem. Confira com o seu banco as tarifas de compras em euros."
+        ],
+        "links": [
+          [
+            "Cartão Navegante: zapping, 24 horas e preços",
+            "/pt-br/cartao-navegante-lisboa"
+          ]
+        ]
+      },
+      {
+        "id": "taxi-e-bagagem",
+        "title": "Táxi, carro por aplicativo e o último trecho",
+        "paragraphs": [
+          "Use o ponto de táxi sinalizado ou o local de embarque indicado pelo aplicativo e pelo aeroporto, e confira os dados do carro e do motorista antes de entrar. No táxi, pergunte como são calculados a tarifa e os suplementos de bagagem em vez de supor um preço fixo para o centro.",
+          "Trânsito, demanda, número de pessoas e bagagem mudam a comparação. Um trajeto porta a porta ajuda principalmente quando a alternativa deixa você ao pé da ladeira, com malas e escadas. Tenha à mão a rua e o número da porta, não só o nome comercial da hospedagem."
+        ]
+      },
+      {
+        "id": "volta-ao-aeroporto",
+        "title": "Planejando a volta ao aeroporto",
+        "paragraphs": [
+          "Confira o terminal de partida na reserva da companhia aérea e some o transporte, o acesso ao terminal e o prazo de check-in ou de despacho de bagagem. O tempo do metrô é só uma parte da conta.",
+          "Para um voo muito cedo, decida o transporte na véspera. Confira os avisos de serviço e se o carro reservado tem o endereço certo de embarque. Tenha um plano B se o primeiro depender de uma única conexão de madrugada."
+        ]
+      }
+    ],
+    "sources": [
+      ["Metro Lisboa: tarifas", "https://www.metrolisboa.pt/en/buy/"],
+      [
+        "Metro Lisboa: horários",
+        "https://www.metrolisboa.pt/en/travel/timetables-and-frequency/"
+      ],
+      [
+        "Aeroporto de Lisboa: transporte",
+        "https://www.lisbonairport.pt/en/lis/access-parking/getting-to-and-from-the-airport/public-transportation"
+      ]
+    ],
+    "caption": "Olaias, na linha Vermelha que serve o aeroporto.",
+    "reviewed": "2026-12-02",
+    "checked": "2026-10-22"
+  },
+  {
+    "slug": "metro-de-lisboa",
+    "category": "Como se locomover",
+    "title": "Metrô de Lisboa: passagens, linhas, horário e aeroporto",
+    "description": "Como escolher a passagem, usar o pagamento por aproximação e se orientar nas quatro linhas do metrô de Lisboa sem confundir as tarifas.",
+    "image": "/images/lisboa-originales/estacion-olaias-lisboa/estacion-olaias-lisboa-hero-techo-colores.jpg",
+    "imageAlt": "O teto colorido da estação Olaias do metrô de Lisboa",
+    "answer": "O metrô de Lisboa tem quatro linhas, Azul, Amarela, Verde e Vermelha, e funciona normalmente das 6h30 à 1h. Para viagens avulsas, compare a passagem Carris/Metro (€ 1,90), a viagem zapping (€ 1,72) e o pagamento por aproximação (€ 1,92): cada opção tem regras próprias de pagamento e validade.",
+    "essentials": [
+      ["Linhas", "Azul · Amarela · Verde · Vermelha"],
+      ["Horário normal", "6h30–1h"],
+      ["Passagem Carris/Metro", "€ 1,90"],
+      ["Viagem zapping", "€ 1,72"],
+      ["Por aproximação", "€ 1,92"],
+      ["24 horas Carris/Metro", "€ 7,25"]
+    ],
+    "sections": [
+      {
+        "id": "mapa-e-linhas",
+        "title": "Comece pelo mapa e pela caminhada final",
+        "paragraphs": [
+          "A linha Vermelha serve o aeroporto. As linhas Azul e Verde são úteis para várias áreas centrais, e a Amarela liga outras partes da cidade. Escolha a estação mais próxima de uma entrada prática da hospedagem, não só o ponto mais perto no mapa.",
+          "As estações de baldeação permitem trocar de linha sem sair da rede. Na plataforma, use o nome da estação final para conferir o sentido. Conte as baldeações, e não só as paradas, se você viaja com crianças, malas ou mobilidade reduzida."
+        ],
+        "links": [
+          [
+            "Mapa oficial do metrô",
+            "https://www.metrolisboa.pt/en/travel/diagrams-and-maps/"
+          ]
+        ]
+      },
+      {
+        "id": "qual-passagem",
+        "title": "Qual passagem escolher",
+        "paragraphs": [
+          "Para poucas viagens de metrô, o cartão bancário é simples: você aproxima nas catracas. O zapping compensa se você já tem um cartão reutilizável e quer saldo para os operadores compatíveis; cada operador aplica suas regras e tarifas.",
+          "O bilhete de 24 horas Carris/Metro é outro produto. Por € 7,25, vale comparar com as viagens que você realmente vai fazer, principalmente se combinar metrô com os ônibus e bondes da Carris. Um dia caminhando pela Baixa e por Alfama pode não justificá-lo. A tarifa por aproximação do metrô não paga ônibus nem bonde."
+        ],
+        "rows": [
+          ["Viagem avulsa de metrô", "€ 1,92 por aproximação"],
+          ["Cartão reutilizável com saldo", "€ 1,72 por viagem zapping"],
+          ["Passagem Carris/Metro", "€ 1,90; confira a validade"],
+          [
+            "Várias viagens de Carris e metrô",
+            "Compare o bilhete de 24 horas, € 7,25"
+          ]
+        ]
+      },
+      {
+        "id": "navegante",
+        "title": "O cartão Navegante ocasional",
+        "paragraphs": [
+          "O cartão ocasional é reutilizável e diferente do passe mensal de quem mora aqui. Guarde-o depois da primeira viagem e use as máquinas para conferir o saldo ou o tipo de bilhete antes de recarregar. Cada pessoa precisa do seu cartão.",
+          "Um cartão com um tipo de bilhete carregado pode não aceitar outro produto até o primeiro ser usado. Leia a tela antes de comprar outro cartão. Guarde o comprovante da recarga até ter certeza de que funciona: ele ajuda a explicar um problema aos funcionários da estação."
+        ],
+        "links": [
+          [
+            "Cartão Navegante: zapping, 24 horas e preços",
+            "/pt-br/cartao-navegante-lisboa"
+          ]
+        ]
+      },
+      {
+        "id": "por-aproximacao",
+        "title": "Usando cartão bancário ou celular",
+        "paragraphs": [
+          "Use o mesmo meio de pagamento na entrada e na saída. Aproximar o cartão físico ao entrar e o celular ao sair pode contar como dois meios diferentes, mesmo que sejam da mesma conta.",
+          "Tire o cartão da carteira para a leitora não pegar outro. Cada pessoa precisa de um cartão ou aparelho; não tente passar um grupo com o mesmo cartão. Se a catraca não abrir, peça ajuda aos funcionários em vez de passar atrás de alguém."
+        ],
+        "links": [
+          [
+            "Regras do pagamento por aproximação",
+            "https://www.metrolisboa.pt/en/ride-on-metro-lisboa-with-contactless-payment-card/"
+          ]
+        ]
+      },
+      {
+        "id": "horario-e-aeroporto",
+        "title": "Horário, aeroporto e acessibilidade",
+        "paragraphs": [
+          "O serviço normal vai das 6h30 à 1h. A frequência muda por linha e horário, e obras temporárias podem afetar trajetos ou entradas de estação. Confira os avisos no dia se você depende de uma conexão tarde.",
+          "A estação do aeroporto fica na linha Vermelha. Some a baldeação, a caminhada até o hotel e as escadas rolantes ou elevadores. Se você precisa de acesso sem degraus, confira as estações e o estado dos elevadores: o símbolo do metrô no mapa não garante que todas as entradas sejam acessíveis."
+        ],
+        "links": [
+          [
+            "Horários oficiais",
+            "https://www.metrolisboa.pt/en/travel/timetables-and-frequency/"
+          ],
+          ["Do aeroporto ao centro", "/pt-br/aeroporto-de-lisboa-ao-centro"]
+        ]
+      }
+    ],
+    "sources": [
+      ["Metro Lisboa: tarifas", "https://www.metrolisboa.pt/en/buy/"],
+      [
+        "Metro Lisboa: mapa",
+        "https://www.metrolisboa.pt/en/travel/diagrams-and-maps/"
+      ],
+      [
+        "Metro Lisboa: horários",
+        "https://www.metrolisboa.pt/en/travel/timetables-and-frequency/"
+      ],
+      [
+        "Metro Lisboa: cartão ocasional",
+        "https://www.metrolisboa.pt/en/buy/viva-viagem-card/"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-11-24"
+  },
+  {
+    "slug": "cartao-navegante-lisboa",
+    "category": "Como se locomover",
+    "title": "Cartão Navegante Lisboa: zapping, 24 horas e preços",
+    "description": "Qual cartão comprar para alguns dias em Lisboa: o Navegante de € 0,50 com zapping, o bilhete de 24 horas, o pagamento por aproximação ou o Lisboa Card.",
+    "image": "/images/lisboa-originales/electrico-15e-caf-lisboa.jpg",
+    "imageAlt": "Bonde da linha 15E em Lisboa, usado com o cartão Navegante e as passagens da Carris",
+    "answer": "Para alguns dias em Lisboa, compre um cartão Navegante ocasional por pessoa (€ 0,50) e carregue saldo zapping: cada viagem de metrô, ônibus ou bonde sai por € 1,72. Num dia com cinco viagens ou mais, o bilhete de 24 horas Carris/Metro (€ 7,25) fica mais barato. Evite pagar a bordo do bonde: a mesma viagem custa € 3,30.",
+    "essentials": [
+      ["O cartão", "€ 0,50 por pessoa, reutilizável por um ano"],
+      ["Viagem zapping", "€ 1,72 metrô e Carris · € 2,05 trens da CP"],
+      ["24 horas Carris/Metro", "€ 7,25"],
+      [
+        "24 horas Carris/Metro/CP",
+        "€ 11,40, com as linhas de Sintra e Cascais"
+      ],
+      ["Por aproximação no metrô", "€ 1,92 por viagem"],
+      ["Pagando a bordo", "€ 2,30 ônibus · € 3,30 bonde"]
+    ],
+    "sections": [
+      {
+        "id": "o-que-comprar",
+        "title": "O que comprar para a sua viagem",
+        "paragraphs": [
+          "Eu mesmo me desloco por Lisboa de metrô com o Navegante. Para a maioria dos visitantes, o mesmo cartão com saldo zapping é a opção mais barata; a tabela mostra quando outra coisa compensa mais."
+        ],
+        "rows": [
+          [
+            "De três a sete dias, andando bastante a pé",
+            "Navegante + zapping; carregue € 10–15 e recarregue quando precisar"
+          ],
+          [
+            "Um dia com muitas viagens",
+            "Bilhete de 24 horas Carris/Metro, € 7,25"
+          ],
+          [
+            "Chegando ao aeroporto",
+            "Compre o cartão na estação de metrô Aeroporto e carregue zapping"
+          ],
+          [
+            "Um dia em Sintra ou Cascais",
+            "O zapping também vale nos trens da CP, € 2,05 por viagem"
+          ],
+          [
+            "Muitos museus em um a três dias",
+            "Faça a conta com o Lisboa Card, € 31 por 24 horas"
+          ],
+          [
+            "Uma viagem de metrô e nada mais",
+            "Aproxime um cartão bancário, € 1,92"
+          ]
+        ]
+      },
+      {
+        "id": "o-que-e-o-cartao",
+        "title": "O que é o cartão ocasional, e o que não é",
+        "paragraphs": [
+          "É um cartão de papelão com chip. Custa € 0,50 e não inclui nenhuma viagem: é onde você carrega o bilhete ou o saldo. Conforme o que você carrega, funciona no metrô, nos ônibus e bondes da Carris, nos trens urbanos da CP e nos barcos. Pode ser recarregado durante um ano a partir da compra.",
+          "O Navegante personalizado, com foto, serve para os passes mensais: € 40 para toda a área metropolitana e € 30 para um único município. É pensado para quem mora aqui; para as férias você não precisa dele.",
+          "Um cartão por pessoa. Mesmo com várias viagens carregadas, você não pode passar na catraca e entregar o cartão para quem vem atrás. Duas pessoas precisam de dois cartões."
+        ]
+      },
+      {
+        "id": "quando-compensa-24-horas",
+        "title": "Quando o bilhete de 24 horas compensa",
+        "paragraphs": [
+          "Com passagens avulsas de € 1,90, o bilhete de 24 horas (€ 7,25) fica mais barato a partir da quarta viagem: 4 × € 1,90 = € 7,60. Com zapping a € 1,72, quatro viagens custam € 6,88 e ainda saem mais em conta; a quinta leva a € 8,60. Até quatro viagens por dia, zapping; cinco ou mais, o bilhete de 24 horas.",
+          "Atenção às baldeações. Uma viagem zapping vale para um só operador, então metrô e depois bonde são dois descontos (€ 3,44). A passagem avulsa de € 1,90 cobre as duas se forem feitas em até 60 minutos. Num dia de muitas trocas entre metrô e bonde, o bilhete de 24 horas resolve o problema.",
+          "As 24 horas contam a partir da primeira validação, não à meia-noite. Se você ativar às 15h, ele vale até as 15h do dia seguinte."
+        ]
+      },
+      {
+        "id": "sintra-cascais-cacilhas",
+        "title": "Sintra, Cascais e o barco para Cacilhas",
+        "paragraphs": [
+          "Os trens para Sintra (saindo do Rossio) e para Cascais (saindo do Cais do Sodré) são da CP, e o Navegante funciona neles. Com zapping, cada viagem de trem custa € 2,05; sem zapping, a ida e volta de Lisboa a Sintra ou a Cascais custa € 5,10.",
+          "O bilhete de 24 horas Carris/Metro/CP (€ 11,40) custa € 4,15 a mais que o Carris/Metro, quase exatamente as duas viagens de trem com zapping (€ 4,10). Só compensa se você também for se deslocar muito por Lisboa nesse dia.",
+          "Em Sintra, o ônibus 434 que sobe até a Pena não está incluído em nenhum desses bilhetes. A CP vende um bilhete diário Train & Bus por € 14, que cobre a linha de Sintra e os ônibus 434 e 435. Para Cacilhas, do outro lado do rio, use o bilhete de 24 horas com Transtejo (€ 10,35) ou zapping."
+        ],
+        "links": [
+          [
+            "Palácio da Pena: qual ingresso comprar",
+            "/pt-br/palacio-da-pena-ingressos"
+          ]
+        ]
+      },
+      {
+        "id": "lisboa-card",
+        "title": "E o Lisboa Card?",
+        "paragraphs": [
+          "O Lisboa Card não é um Navegante: é o cartão turístico vendido pelo Turismo de Lisboa. Inclui o transporte público, inclusive os trens da CP para Sintra e Cascais, e a entrada em mais de 50 museus e monumentos. Custa € 31 por 24 horas, € 51 por 48 e € 62 por 72; para crianças de 4 a 15 anos, € 21, € 28 e € 35.",
+          "Um exemplo com preços oficiais: Jerónimos (€ 18), Torre de Belém (€ 15) e um dia de transporte (€ 7,25) somam € 40,25, contra € 31 do cartão de 24 horas. Se você só vai passear e ver um museu, não compensa.",
+          "Para os Jerónimos e a Torre de Belém é preciso reservar horário com o número do cartão, que você só tem depois de trocar o voucher pelo cartão físico. Os grandes monumentos nacionais fecham às segundas-feiras, então não ative o cartão numa segunda."
+        ]
+      },
+      {
+        "id": "onde-comprar-e-erros",
+        "title": "Onde comprar, e erros que custam dinheiro",
+        "paragraphs": [
+          "Compre e carregue o cartão nas máquinas das estações de metrô, inclusive a do aeroporto, e nas estações da CP, como Rossio e Cais do Sodré. O zapping se carrega a partir de € 3, com saldo máximo de € 40. Guarde o comprovante: ele é pedido para passar o saldo a um cartão novo se o seu parar de funcionar.",
+          "O cartão aceita um tipo de bilhete de cada vez. Com saldo zapping, a máquina não deixa carregar o bilhete de 24 horas até o saldo acabar. Carregue zapping em valores pequenos ou compre um segundo cartão para o dia de 24 horas.",
+          "Valide em todo bonde e ônibus, também com o bilhete de 24 horas, e não carregue um bilhete novo no meio de uma viagem validada: a CP avisa que isso pode anular a validação. E guarde o cartão ao ir embora; ele continua valendo por um ano."
+        ],
+        "links": [
+          [
+            "Metrô de Lisboa: passagens, linhas e horário",
+            "/pt-br/metro-de-lisboa"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Metro Lisboa: cartão Navegante ocasional",
+        "https://www.metrolisboa.pt/en/buy/viva-viagem-card/"
+      ],
+      [
+        "Metro Lisboa: tarifas, zapping e aproximação",
+        "https://www.metrolisboa.pt/en/buy/"
+      ],
+      [
+        "Carris: tarifas 2026, inclusive a bordo",
+        "https://www.carris.pt/en/discover/prices-table-2026/"
+      ],
+      [
+        "CP: Navegante ocasional nos trens urbanos",
+        "https://www.cp.pt/info/w/cartao-recarregavel-navegante-ocasional"
+      ],
+      [
+        "CP: preços dos trens urbanos de Lisboa 2026 (PDF)",
+        "https://cp.pt/info/documents/d/cp/precos-comboios-urbanos-lisboa"
+      ],
+      [
+        "Visit Lisboa Shop: Lisboa Card",
+        "https://shop.visitlisboa.com/pt/products/lisboa-card"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-11-24"
+  },
+  {
+    "slug": "lisboa-em-3-dias",
+    "category": "Primeira visita",
+    "title": "Lisboa em 3 dias: um roteiro com tempo para aproveitar",
+    "description": "Um plano prático de três dias pela Baixa, Chiado, Alfama e Belém, com uma decisão clara sobre incluir Sintra.",
+    "image": "/images/lisboa-originales/alfama-lisboa-tejados-rio-tejo.jpg",
+    "imageAlt": "Telhados de Alfama e o rio Tejo em Lisboa",
+    "answer": "Em três dias, deixe o primeiro para a Baixa e o Chiado, o segundo para Alfama e o morro do castelo e o terceiro para Belém. Se o Palácio da Pena for prioridade, reserve um dia inteiro para Sintra e encurte o roteiro de Lisboa, em vez de espremer o passeio numa tarde livre.",
+    "essentials": [
+      ["Tempo", "Três dias inteiros de passeio"],
+      ["Ritmo", "Caminhadas, ladeiras e pausas"],
+      ["Dia 1", "Baixa · Chiado · beira-rio"],
+      ["Dia 2", "Alfama · morro do castelo"],
+      ["Dia 3", "Belém, ou um dia inteiro em Sintra"],
+      ["Reserve antes", "As entradas com horário que você decidir incluir"]
+    ],
+    "sections": [
+      {
+        "id": "antes-de-comecar",
+        "title": "Monte o plano com os dias que você realmente tem",
+        "paragraphs": [
+          "Três noites nem sempre são três dias inteiros. Separe as meias jornadas de chegada e partida antes de fazer reservas. Se o voo chega tarde no primeiro dia, escolha as partes deste roteiro que mais importam em vez de correr para recuperar o tempo.",
+          "Salve o endereço da hospedagem, veja a previsão do tempo e coloque primeiro as reservas fixas na agenda. Deixe espaço entre um free tour e uma visita com horário marcado. Um roteiro por Lisboa funciona melhor agrupando lugares próximos do que seguindo uma lista longa de atrações."
+        ]
+      },
+      {
+        "id": "dia-um",
+        "title": "Dia um: Baixa, Chiado e o rio",
+        "paragraphs": [
+          "Comece pela parte baixa do centro, em volta do Rossio, da Rua Augusta e da Praça do Comércio. Essas ruas ajudam a entender como o centro se encaixa antes de subir as colinas. Siga para o Chiado quando estiver pronto para a subida, usando transporte se isso combinar melhor com a sua mobilidade.",
+          "Um free walking tour pode dar contexto no início da viagem. Escolha um cujo percurso e ponto de encontro correspondam a esta parte da cidade e deixe o resto da tarde livre. Não é preciso reservar vários passeios que repetem o mesmo centro.",
+          "Almoce perto do caminho e volte à beira-rio mais tarde se o tempo estiver bom. O importante é escolher em que bairro passar o tempo, não quantas ruas riscar da lista."
+        ]
+      },
+      {
+        "id": "dia-dois",
+        "title": "Dia dois: Alfama e o morro do castelo",
+        "paragraphs": [
+          "Use este dia para Alfama, suas ruelas e os miradouros de Santa Luzia e Portas do Sol. Há escadas, ladeiras e calçamento irregular. Planeje um percurso que vá descendo aos poucos em direção ao rio, em vez de subir várias vezes ao mesmo mirante.",
+          "Se quiser entrar no Castelo de São Jorge, confira as condições de entrada atuais e faça dele uma das visitas principais do dia. Deixe uma folga depois, em vez de marcar outra visita com horário logo abaixo do morro.",
+          "Se preferir uma visita guiada, confira se ela realmente percorre Alfama e se o nível de caminhada serve para todos. Um espetáculo de fado à noite é outra escolha: compare o programa, a exigência de jantar e o horário de término antes de reservar. Não é obrigatório só porque você está em Alfama."
+        ]
+      },
+      {
+        "id": "dia-tres",
+        "title": "Dia três: Belém, com poucas visitas",
+        "paragraphs": [
+          "Belém funciona melhor como uma parte da viagem do que como uma parada rápida entre bairros distantes. Decida qual interior você quer mesmo visitar e organize o passeio pela beira-rio e uma refeição em volta disso. Confira os dias de funcionamento antes de encaixar Belém na agenda.",
+          "Os Jerónimos e a beira-rio ficam perto, mas filas e entradas com horário podem consumir a manhã. Deixe tempo para caminhar e sentar. Uma foto em frente a um monumento e uma visita completa ao interior são compromissos diferentes.",
+          "Volte ao centro com tempo para a noite. Se a chuva ou o cansaço mudarem o plano, encurte a caminhada ao ar livre ou escolha uma visita coberta, em vez de tentar recuperar todas as paradas perdidas."
+        ]
+      },
+      {
+        "id": "opcao-sintra",
+        "title": "Se Sintra for a prioridade",
+        "paragraphs": [
+          "Trate Sintra como um dia inteiro, no lugar do dia de Belém. O Palácio da Pena fica acima da vila: o trem, o transporte local e a caminhada pelo parque fazem parte do caminho até o seu horário de entrada.",
+          "Reserve a visita que você quer de verdade e monte o dia de trás para frente a partir do horário de entrada. A Pena com outra visita longa a um interior pode lotar o dia. Deixe o centro da vila e o almoço como partes flexíveis e não marque nada apertado à noite em Lisboa."
+        ],
+        "links": [
+          [
+            "Palácio da Pena: qual ingresso comprar",
+            "/pt-br/palacio-da-pena-ingressos"
+          ]
+        ]
+      },
+      {
+        "id": "transporte-e-orcamento",
+        "title": "Transporte e orçamento",
+        "paragraphs": [
+          "Caminhe entre paradas próximas e use transporte público para os trajetos mais longos. O metrô não resolve todos os deslocamentos, principalmente para lugares cuja chegada final é de ônibus, bonde ou a pé. Confira o planejador oficial com os endereços reais do dia.",
+          "Um passe de transporte só compensa quando as viagens incluídas correspondem aos seus planos. Some as visitas pagas que você quer antes de pensar num cartão turístico. Deixe à vista as refeições, os deslocamentos e qualquer visita guiada opcional, e não conte a mesma inclusão duas vezes."
+        ],
+        "links": [
+          ["Metrô de Lisboa: passagens e linhas", "/pt-br/metro-de-lisboa"],
+          ["Cartão Navegante e tarifas", "/pt-br/cartao-navegante-lisboa"]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Metro Lisboa: planejamento de viagens",
+        "https://www.metrolisboa.pt/en/travel/"
+      ],
+      [
+        "Parques de Sintra: como chegar",
+        "https://www.parquesdesintra.pt/en/plan-your-visit/how-to-get-there/"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-10-22"
+  },
+  {
+    "slug": "palacio-da-pena-ingressos",
+    "category": "Sintra",
+    "title": "Palácio da Pena: qual ingresso comprar e como chegar",
+    "description": "O que conferir antes de comprar o ingresso do Palácio da Pena, como funciona o horário de entrada e quanto tempo reservar para subir desde Sintra.",
+    "image": "/images/commons/sintra-palacio-pena-wikimedia.webp",
+    "imageAlt": "As torres coloridas do Palácio da Pena, em Sintra",
+    "answer": "Escolha um ingresso que inclua o palácio se você quer entrar; o ingresso só do parque é outra visita. O horário de entrada no palácio não é a hora de chegar à estação de Sintra nem ao portão do parque. Deixe uma boa margem para o transporte local e a subida.",
+    "essentials": [
+      ["Visita Essencial, adulto", "€ 20 na tabela oficial"],
+      ["Só o parque, adulto", "€ 12 na tabela oficial"],
+      ["Horário do palácio", "9h30–18h30; confira o seu horário"],
+      ["Horário do parque", "9h–19h"],
+      ["Desde a estação de Sintra", "Transporte local, como o ônibus 434"],
+      ["A decisão principal", "Visita incluída · horário · regras de alteração"]
+    ],
+    "sections": [
+      {
+        "id": "escolha-a-visita",
+        "title": "Palácio e parque, ou só o parque?",
+        "paragraphs": [
+          "A Visita Essencial oficial para adulto custa € 20; a visita ao parque custa € 12. Outros tipos de visita e faixas etárias têm preços próprios. Decida se você quer ver os interiores do palácio antes de comparar ofertas.",
+          "Uma visita guiada ou um passeio de um dia saindo de Lisboa é outro produto. O transporte até a Pena não vem incluído automaticamente na entrada."
+        ],
+        "rows": [
+          [
+            "Interiores do palácio",
+            "A Visita Essencial oficial inclui o Palácio, o parque e os terraços."
+          ],
+          [
+            "Jardins e terraços",
+            "O ingresso oficial do parque inclui os jardins e os terraços, sem as salas do palácio."
+          ]
+        ],
+        "links": [
+          [
+            "Tipos de visita e preços oficiais",
+            "https://www.parquesdesintra.pt/en/plan-your-visit/opening-times-and-prices/"
+          ]
+        ]
+      },
+      {
+        "id": "horario-de-entrada",
+        "title": "Planeje a partir do horário de entrada",
+        "paragraphs": [
+          "O horário que você escolhe é o da visita ao palácio. Descer do trem em Sintra nessa hora deixa você atrasado para o transporte local e a subida pelo parque. Conte com filas, trânsito, caminhada e as instruções exatas do seu ingresso.",
+          "Tenha o ingresso à mão e chegue com margem para encontrar a entrada certa. A distância entre o acesso ao parque e o palácio pesa, principalmente com crianças ou com quem anda devagar. O site oficial indica um suplemento à parte para o transporte interno; confira o que ele faz e se o seu ingresso o inclui.",
+          "Evite marcar outra visita com horário perto da Pena. Um atraso na chegada afeta o resto do dia, e as regras de cancelamento de uma agência não são necessariamente as do próprio monumento."
+        ]
+      },
+      {
+        "id": "onde-comprar",
+        "title": "Bilheteria oficial ou revendedor?",
+        "paragraphs": [
+          "Compare a visita e as condições de alteração, não só o preço. Uma página de compra em português não torna dois ingressos equivalentes.",
+          "Na compra online da Visita Essencial oficial, a data e o horário podem ser alterados durante um ano, conforme as condições oficiais. Revendedores podem ter regras diferentes: leia-as antes de pagar."
+        ],
+        "links": [
+          [
+            "Bilheteria oficial da Pena",
+            "https://bilheteira.parquesdesintra.pt/"
+          ]
+        ]
+      },
+      {
+        "id": "desde-lisboa",
+        "title": "Como chegar à Pena saindo de Lisboa",
+        "paragraphs": [
+          "Pegue um trem da linha de Sintra numa estação de Lisboa que funcione para você e continue de Sintra até a Pena. A informação oficial de acesso indica o ônibus 434 para essa ligação. Confira o serviço do dia em vez de supor que o trem deixa você na porta do palácio.",
+          "O acesso de carro particular ao monumento é restrito. Não planeje ir dirigindo até a entrada: estacionamento, transporte ou uma caminhada em subida podem continuar sendo necessários. O transporte incluído num passeio guiado é um produto diferente do ingresso."
+        ],
+        "links": [
+          [
+            "Acessos e restrições oficiais",
+            "https://www.parquesdesintra.pt/en/plan-your-visit/how-to-get-there/"
+          ],
+          [
+            "Cartão Navegante: o trem e o ônibus 434",
+            "/pt-br/cartao-navegante-lisboa"
+          ]
+        ]
+      },
+      {
+        "id": "clima-e-caminhada",
+        "title": "Clima, caminhada e se combina com o seu dia",
+        "paragraphs": [
+          "A Pena fica nas serras de Sintra. Confira a previsão e os avisos oficiais de fechamento e leve calçado para ladeiras e piso molhado. Um dia de céu limpo em Lisboa não dispensa conferir as condições em Sintra.",
+          "Com mobilidade reduzida, leia as informações de acessibilidade do monumento antes de escolher o ingresso. Um transporte interno não significa que todo o palácio histórico e o parque sejam sem degraus. Se a própria subida for um problema, escolha a visita levando isso em conta."
+        ],
+        "links": [
+          [
+            "Informações oficiais de acessibilidade",
+            "https://www.parquesdesintra.pt/en/plan-your-visit/accessibility/"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Visita Essencial da Pena: inclusões e alterações",
+        "https://bilheteira.parquesdesintra.pt/info/parque-e-palacio-da-pena-visita-essencial/1198/en"
+      ],
+      [
+        "Parques de Sintra: horários e preços",
+        "https://www.parquesdesintra.pt/en/plan-your-visit/opening-times-and-prices/"
+      ],
+      [
+        "Parques de Sintra: acessos",
+        "https://www.parquesdesintra.pt/en/plan-your-visit/how-to-get-there/"
+      ],
+      [
+        "Parques de Sintra: bilheteria oficial",
+        "https://bilheteira.parquesdesintra.pt/"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-10-25"
+  }
+]

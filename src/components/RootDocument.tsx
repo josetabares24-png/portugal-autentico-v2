@@ -10,7 +10,7 @@ export default function RootDocument({
   bodyClassName,
 }: {
   children: React.ReactNode;
-  language?: 'es' | 'en';
+  language?: 'es' | 'en' | 'pt-BR';
   schema?: React.ReactNode;
   bodyClassName: string;
 }) {
@@ -22,7 +22,7 @@ export default function RootDocument({
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-primary focus:text-white focus:rounded focus:shadow-lg focus:outline-none"
         >
-          {language === 'es' ? 'Saltar al contenido principal' : 'Skip to main content'}
+          {language === 'es' ? 'Saltar al contenido principal' : language === 'pt-BR' ? 'Pular para o conteúdo principal' : 'Skip to main content'}
         </a>
         {children}
       </body>

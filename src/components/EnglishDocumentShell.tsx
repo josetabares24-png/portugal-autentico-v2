@@ -48,13 +48,14 @@ const plusJakarta = localFont({
 });
 
 
-export default function EnglishDocumentShell({ children, schema }: {
+/** Root document for the non-Spanish editions (English and Brazilian Portuguese). */
+export default function EnglishDocumentShell({ children, schema, language = 'en' }: {
   children: React.ReactNode;
   schema?: React.ReactNode;
-  language?: 'en';
+  language?: 'en' | 'pt-BR';
 }) {
   return (
-    <RootDocument language="en" schema={schema} bodyClassName={`${montserrat.variable} ${playfair.variable} ${plusJakarta.variable}`}>
+    <RootDocument language={language} schema={schema} bodyClassName={`${montserrat.variable} ${playfair.variable} ${plusJakarta.variable}`}>
       {children}
     </RootDocument>
   );

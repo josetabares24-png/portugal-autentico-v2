@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "path": "/pt-br",
+    "es": "/",
+    "label": "Comece aqui"
+  },
+  {
+    "path": "/pt-br/aeroporto-de-lisboa-ao-centro",
+    "es": "/blog/aeropuerto-lisboa-al-centro",
+    "label": "Do aeroporto",
+    "nav": true
+  },
+  {
+    "path": "/pt-br/metro-de-lisboa",
+    "es": "/blog/metro-lisboa-guia",
+    "label": "Metrô",
+    "nav": true
+  },
+  {
+    "path": "/pt-br/cartao-navegante-lisboa",
+    "es": "/blog/tarjeta-navegante-lisboa",
+    "label": "Navegante",
+    "nav": true
+  },
+  {
+    "path": "/pt-br/lisboa-em-3-dias",
+    "es": "/itinerarios/lisboa-3-dias-premium",
+    "label": "Três dias",
+    "nav": true
+  },
+  {
+    "path": "/pt-br/palacio-da-pena-ingressos",
+    "es": "/blog/palacio-da-pena-entradas",
+    "label": "Palácio da Pena",
+    "nav": true
+  }
+]
