@@ -1,3 +1,7 @@
+## 2 diciembre 2026 (noche, 4) — Publicado en producción (D-085)
+
+PR #147 fusionado (`62d2c2a`) tras typecheck, smoke SEO, GitGuardian y Vercel en verde. Producción READY (`dpl_DF8PVxKwUu6yMznmbLNF6jjd2Y4j`). Comprobado en estabaenlisboa.com: sitemap con 147 URL (105 es, 26 en, 16 pt); portada, Metro, `/en`, Belém, Lisboa Card, `/pt-br`, free tours y Metro en portugués responden 200, con `lang` correcto, selector de tres idiomas, indexables y sin «Brasil» visible; `smoke:english-pilot` contra producción 880/0; sin errores en tiempo de ejecución. **D0 de E-026, E-027, E-028 y E-029: 2/12/2026.** Siguiente lectura: indexación de las URL nuevas a 2–3 semanas (hacia el 16–23/12) con GSC.
+
 ## 2 diciembre 2026 (noche, 3) — Publicación aprobada (D-085)
 
 José aprueba publicar («Hazlo»). Se abre PR con todo lo de idiomas: diseño actual en `/en` y `/pt-br`, selector con banderas (Portugal para el portugués), ventas por idioma y las tandas (inglés 25 guías + portada, portugués 15 guías + portada). Sitemap de 111 a 147 URL. D0 de E-026–E-029 = despliegue en producción.
