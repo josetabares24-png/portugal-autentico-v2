@@ -134,8 +134,9 @@ export function getPhotoCredit(image?: string): PhotoCredit | undefined {
 }
 
 /** Cambio hecho al archivo original, para mostrarlo junto al crédito. */
-export function photoAdaptation(credit: PhotoCredit, lang: 'es' | 'en' = 'es'): string | undefined {
+export function photoAdaptation(credit: PhotoCredit, lang: 'es' | 'en' | 'pt-BR' = 'es'): string | undefined {
   if (credit.unmodified) return undefined;
+  if (lang === 'pt-BR') return 'reduzida e convertida para WebP';
   return lang === 'en' ? 'resized and converted to WebP' : 'reducida y convertida a WebP';
 }
 

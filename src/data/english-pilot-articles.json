@@ -23,6 +23,7 @@
           "Baixa, Chiado, Alfama and the Avenida area do not have the same final walk. A station can look close on a flat map and still leave you with stairs or a climb. Ask your host which entrance or drop-off point works best with luggage.",
           "For one or two travellers with manageable bags and a station near the door, start by checking the Metro route. For a family, several large cases or a late flight, compare the total price of a car with the work of changing trains and walking."
         ],
+        "columns": ["Your situation", "Best option"],
         "rows": [
           ["Near a Metro station", "Metro, after checking the line changes"],
           [
@@ -130,6 +131,7 @@
           "For a small number of Metro journeys, a bank card is simple because you can tap at the gates. Zapping can make sense if you already have a reusable card and want credit for compatible operators; each operator applies its own rules and fare.",
           "The Carris/Metro 24-hour ticket is a different product. At €7.25 it is worth comparing with the journeys you will actually make, especially if you combine Metro and Carris. A day spent walking through Baixa and Alfama may not justify it. Do not assume the Metro-only contactless fare pays for buses or trams too."
         ],
+        "columns": ["Journey", "Option"],
         "rows": [
           ["Occasional Metro ride", "€1.92 contactless"],
           ["Reusable card with Metro credit", "€1.72 per zapping journey"],
@@ -312,6 +314,7 @@
           "The official adult Essential Visit costs €20; the park visit costs €12. Other visit types and age categories have their own prices. Decide whether you want palace interiors before comparing offers.",
           "A guided visit or a day trip from Lisbon is a different product. Transport to Pena is not automatically included in admission."
         ],
+        "columns": ["You want to see", "Ticket"],
         "rows": [
           [
             "Palace interiors",
@@ -486,6 +489,7 @@
         "paragraphs": [
           "I get around Lisbon by Metro with a Navegante card myself. For most visitors the same card with zapping credit is the cheapest option; the table shows when something else is better."
         ],
+        "columns": ["Your trip", "What to buy"],
         "rows": [
           [
             "Three to seven days, mostly walking",
@@ -720,6 +724,7 @@
           "The official route lists stops and areas such as Martim Moniz, Graça, Voz do Operário, Portas do Sol, Miradouro de Santa Luzia, Sé, Baixa, Chiado, Praça Luís de Camões, Estrela and Campo de Ourique. That sequence explains why the 28E draws so many visitors.",
           "You do not need to ride the whole line. If your day already passes through Alfama, Chiado or Estrela, use the tram only where it saves a climb or links two visits."
         ],
+        "columns": ["Stop", "Why get off here"],
         "rows": [
           ["Graça", "The neighbourhood and its viewpoints"],
           [

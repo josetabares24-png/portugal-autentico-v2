@@ -6,9 +6,12 @@ import styles from './ArticleToc.module.css';
 
 type ArticleTocProps = {
   headings: ArticleHeading[];
+  /** Textos visibles; por defecto, los de las páginas españolas. */
+  title?: string;
+  navLabel?: string;
 };
 
-export function ArticleToc({ headings }: ArticleTocProps) {
+export function ArticleToc({ headings, title = 'En este artículo', navLabel = 'Índice del artículo' }: ArticleTocProps) {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
@@ -25,10 +28,10 @@ export function ArticleToc({ headings }: ArticleTocProps) {
     <aside className="article-toc order-first lg:order-none lg:sticky lg:top-24 lg:self-start">
       <details className={`article-toc-compact ${styles.toc}`} open={open} onToggle={(event) => setOpen(event.currentTarget.open)}>
         <summary className={styles.summary}>
-          <span>En este artículo</span>
+          <span>{title}</span>
           <span className="article-toc-compact-icon" aria-hidden="true">+</span>
         </summary>
-        <nav className="space-y-2" aria-label="Índice del artículo">
+        <nav className="space-y-2" aria-label={navLabel}>
           {headings.map((heading) => (
             <a key={heading.id} href={`#${heading.id}`} className="block transition-colors py-1">
               {heading.title}

@@ -128,24 +128,28 @@ for (const route of routes) {
           Boolean(answer[0].closest("[data-english-tours-hero]")) &&
           Boolean(main.querySelector('header a[href="#disponibilidad"]')),
       );
-    } else
+    } else {
+      // Same template as the Spanish articles: editorial header with the
+      // photograph, then the answer as the first paragraph of the body.
+      const order = [...main.querySelectorAll("p,h2")];
+      const firstSection = order.findIndex((e) => e.tagName === "H2");
       check(
         route.path,
-        "direct answer appears once before hero photograph",
+        "direct answer appears once before the first section",
         answer.length === 1 &&
-          Boolean(answer[0].closest("header")) &&
-          [...main.querySelector("header").querySelectorAll("p,img")].indexOf(
-            answer[0],
-          ) <
-            [
-              ...main.querySelector("header").querySelectorAll("p,img"),
-            ].findIndex((e) => e.tagName === "IMG"),
+          !answer[0].closest("header") &&
+          order.indexOf(answer[0]) < firstSection,
       );
+    }
   } else {
     check(
       route.path,
-      "home offers two contextual booking decisions",
-      d.querySelectorAll('#book-your-visit a[href^="/en/"]').length === 2,
+      "home offers three contextual booking decisions",
+      new Set(
+        [...d.querySelectorAll('#book-your-visit a[href^="/en/"]')].map((a) =>
+          a.getAttribute("href").split("#")[0],
+        ),
+      ).size === 3,
     );
     check(
       route.path,
@@ -179,9 +183,9 @@ for (const route of routes) {
     );
     check(
       route.path,
-      "one affiliate CTA after booking comparison",
+      "one affiliate CTA after the guide",
       bookingLinks.length === 1 &&
-        Boolean(bookingLinks[0].closest("#where-to-book")) &&
+        Boolean(bookingLinks[0].closest('[data-editorial-cta="final"]')) &&
         d.querySelectorAll('a[rel~="sponsored"]').length === 1,
     );
   }
@@ -272,7 +276,8 @@ for (const route of routes) {
         (s) =>
           s["@type"] === "BlogPosting" &&
           s.inLanguage === "en" &&
-          s.mainEntityOfPage === site + route.path,
+          (s.mainEntityOfPage?.["@id"] ?? s.mainEntityOfPage) ===
+            site + route.path,
       ),
     );
   check(

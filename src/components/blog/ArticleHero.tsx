@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import type { Article } from './article-types';
 import { PhotoAttribution } from '@/components/ui/PhotoAttribution';
+import { SPANISH_ARTICLE_LABELS, fillLabel, type ArticleLabels } from './article-labels';
 
 type ArticleHeroProps = {
   article: Article;
@@ -15,6 +16,7 @@ type ArticleHeroProps = {
    * viven en una ficha de actividad la cambian por Actividades.
    */
   breadcrumb?: { href: string; label: string; current?: string };
+  labels?: ArticleLabels;
 };
 
 export function ArticleHero({
@@ -25,12 +27,13 @@ export function ArticleHero({
   isEditorialV2,
   editorialPilot = false,
   breadcrumb = { href: '/blog', label: 'Blog' },
+  labels = SPANISH_ARTICLE_LABELS,
 }: ArticleHeroProps) {
   const byline = (
     <p className="article-meta uppercase tracking-widest mb-3">
       {article.categoria} &mdash; {article.fecha}
       {article.fechaActualizacion ? <> &mdash; {article.fechaActualizacion}</> : null}
-      {' '}&mdash; {article.minutos} min lectura &mdash; Por {authorName}
+      {' '}&mdash; {fillLabel(labels.readingTime, { n: article.minutos })} &mdash; {labels.by} {authorName}
     </p>
   );
   return (
@@ -39,7 +42,7 @@ export function ArticleHero({
       <div className="border-b border-border-soft">
         <div className="max-w-4xl mx-auto px-4 py-3">
           <nav className="article-breadcrumb flex items-center gap-2">
-            <Link href="/" className="hover:text-terracotta transition-colors">Inicio</Link>
+            <Link href={labels.homeHref} className="hover:text-terracotta transition-colors">{labels.home}</Link>
             <span>›</span>
             <Link href={breadcrumb.href} className="hover:text-terracotta transition-colors">{breadcrumb.label}</Link>
             <span>›</span>
@@ -91,7 +94,7 @@ export function ArticleHero({
               fetchPriority="high"
             />
           </div>
-          <figcaption><PhotoAttribution image={heroImage} /></figcaption>
+          <figcaption><PhotoAttribution image={heroImage} lang={labels.photoLang} /></figcaption>
         </figure>
       )}
       {editorialPilot && (

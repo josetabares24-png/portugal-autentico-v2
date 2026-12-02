@@ -23,6 +23,7 @@
           "Baixa, Chiado, Alfama e a região da Avenida não têm a mesma caminhada final. Uma estação pode parecer perto no mapa e ainda assim deixar você diante de escadas ou de uma subida. Pergunte ao anfitrião qual entrada ou ponto de desembarque funciona melhor com malas.",
           "Para uma ou duas pessoas com bagagem fácil de carregar e uma estação perto da porta, comece pelo metrô. Para uma família, várias malas grandes ou um voo tarde, compare o preço total de um carro com o trabalho de trocar de linha e caminhar."
         ],
+        "columns": ["Sua situação", "Melhor opção"],
         "rows": [
           [
             "Perto de uma estação de metrô",
@@ -138,6 +139,7 @@
           "Para poucas viagens de metrô, o cartão bancário é simples: você aproxima nas catracas. O zapping compensa se você já tem um cartão reutilizável e quer saldo para os operadores compatíveis; cada operador aplica suas regras e tarifas.",
           "O bilhete de 24 horas Carris/Metro é outro produto. Por € 7,25, vale comparar com as viagens que você realmente vai fazer, principalmente se combinar metrô com os ônibus e bondes da Carris. Um dia caminhando pela Baixa e por Alfama pode não justificá-lo. A tarifa por aproximação do metrô não paga ônibus nem bonde."
         ],
+        "columns": ["Viagem", "Opção"],
         "rows": [
           ["Viagem avulsa de metrô", "€ 1,92 por aproximação"],
           ["Cartão reutilizável com saldo", "€ 1,72 por viagem zapping"],
@@ -236,6 +238,7 @@
         "paragraphs": [
           "Eu mesmo me desloco por Lisboa de metrô com o Navegante. Para a maioria dos visitantes, o mesmo cartão com saldo zapping é a opção mais barata; a tabela mostra quando outra coisa compensa mais."
         ],
+        "columns": ["Sua viagem", "O que comprar"],
         "rows": [
           [
             "De três a sete dias, andando bastante a pé",
@@ -466,6 +469,7 @@
           "A Visita Essencial oficial para adulto custa € 20; a visita ao parque custa € 12. Outros tipos de visita e faixas etárias têm preços próprios. Decida se você quer ver os interiores do palácio antes de comparar ofertas.",
           "Uma visita guiada ou um passeio de um dia saindo de Lisboa é outro produto. O transporte até a Pena não vem incluído automaticamente na entrada."
         ],
+        "columns": ["Você quer ver", "Ingresso"],
         "rows": [
           [
             "Interiores do palácio",

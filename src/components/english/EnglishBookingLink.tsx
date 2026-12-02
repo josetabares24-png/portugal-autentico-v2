@@ -16,6 +16,7 @@ export default function EnglishBookingLink({
   placement = "english-contextual",
   content = "english-pilot",
   variant = "button",
+  className,
   children,
 }: {
   href: string | null;
@@ -24,6 +25,8 @@ export default function EnglishBookingLink({
   placement?: string;
   content?: string;
   variant?: "button" | "text" | "card" | "light";
+  /** Replaces the variant style, e.g. to reuse the article booking button. */
+  className?: string;
   children: React.ReactNode;
 }) {
   if (!href)
@@ -38,7 +41,7 @@ export default function EnglishBookingLink({
       href={href}
       target="_blank"
       rel="sponsored noopener noreferrer"
-      className={`inline-flex min-h-12 items-center gap-2 font-body text-sm font-bold leading-snug transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 ${variantStyles[variant]}`}
+      className={className ?? `inline-flex min-h-12 items-center gap-2 font-body text-sm font-bold leading-snug transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 ${variantStyles[variant]}`}
       onClick={() =>
         trackAffiliateClick({
           affiliate_partner: partner,

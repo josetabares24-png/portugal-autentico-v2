@@ -6,9 +6,15 @@ const grokBody = Heebo({ subsets: ["latin"], variable: "--grok-body", display: "
 const grokScript = Caveat({ subsets: ["latin"], variable: "--grok-script", display: "swap" });
 
 
-export default function DocumentShell({ children }: { children: React.ReactNode }) {
+/** Documento con el sistema visual del rediseño. Las ediciones en inglés y
+ *  portugués de Brasil lo usan con su idioma y su propio esquema WebSite. */
+export default function DocumentShell({ children, language = 'es', schema }: {
+  children: React.ReactNode;
+  language?: 'es' | 'en' | 'pt-BR';
+  schema?: React.ReactNode;
+}) {
   return (
-    <RootDocument bodyClassName={`${grokDisplay.variable} ${grokBody.variable} ${grokScript.variable} brand-es`}>
+    <RootDocument language={language} schema={schema} bodyClassName={`${grokDisplay.variable} ${grokBody.variable} ${grokScript.variable} brand-es`}>
       {children}
     </RootDocument>
   );

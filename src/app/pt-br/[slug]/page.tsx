@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import articles from "@/data/portuguese-pilot-articles.json";
 import { languageAlternates } from "@/lib/language-alternates";
-import PortugueseArticle from "@/components/portuguese/PortugueseArticle";
+import EditionArticle, { type EditionArticleData } from "@/components/editions/EditionArticle";
+import { PORTUGUESE_EDITION } from "@/lib/editions";
 
 export const dynamicParams = false;
 const BRAND_SUFFIX = " | Estaba en Lisboa";
@@ -55,5 +56,12 @@ export default async function PortugueseGuide({
   const { slug } = await params;
   const article = articles.find((a) => a.slug === slug);
   if (!article) notFound();
-  return <PortugueseArticle article={article} />;
+  return (
+    <EditionArticle
+      edition={PORTUGUESE_EDITION}
+      article={article as EditionArticleData}
+      reviewed={article.reviewed}
+      checked={article.checked}
+    />
+  );
 }

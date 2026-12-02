@@ -1,3 +1,12 @@
+## 2 diciembre 2026 (tarde) — Inglés y portugués con el diseño actual (Preview)
+
+**DECISIÓN de José:** las páginas en inglés y portugués «tienen el estilo de diseño viejo» y no valen, tampoco las inglesas ya publicadas. Se rehacen con el diseño del rediseño Grok (en producción desde el 2/11), reutilizando los componentes de la web española en vez de copias propias. Detalle en [D-082](06-DECISIONS.md). Sigue en Preview de `claude/peaceful-galileo-7kbdde`, sin merge (L-003).
+
+- **Qué cambia:** cabecera verde azulado, tipografías Abril Fatface/Heebo/Caveat, pie azul noche, portada con foto, accesos por tema y tarjetas, y la plantilla de artículo española (cabecera editorial, foto, «The essentials»/«O essencial», índice, tablas, fuentes verificadas, autor, guías relacionadas). En inglés: bloque de reserva de Pena con el marco de los artículos españoles, tarjetas de visitas en la portada y la página de free tours con la cabecera de reserva y el buscador. Sin cambios en textos, datos, URLs, `hreflang`, enlaces de afiliado ni campañas.
+- **Componentes:** `src/lib/editions.ts` (textos y enlaces de cada edición), `src/components/editions/EditionArticle.tsx` y `EditionHome.tsx`; borrados `EnglishArticle`, `EnglishNavigation`, `EnglishContents`, `EnglishDocumentShell` y `src/components/portuguese/`. La web española no cambia (los textos nuevos tienen el español por defecto).
+- **Validación local** (build con la referencia de GuruWalk como en producción): typecheck y build correctos; inglés 526/0 (el fallo previo de free tours desaparece con la referencia), técnico 1.410/0, migración SEO 1.753/0, sitemap 67/67, títulos 19/19, Grok 45/0 y 27/0, free tours 66/66. Sin errores de consola ni scroll horizontal en móvil y escritorio. `smoke:blog` mantiene sus fallos previos de artículos españoles; `smoke:editorial-template` necesita un snapshot local que no existe en el repo.
+- **Pendiente de José:** aprobar la Preview visual (L-003) antes de publicar la tanda 2, el piloto pt-BR y este cambio de diseño.
+
 ## 2 diciembre 2026 — Idiomas: tanda inglesa 2 y piloto pt-BR en Preview (D-082)
 
 José pide «copiar la web» en inglés y en portugués o italiano. Tras la propuesta ([IDIOMAS-2026-12-02](strategy/IDIOMAS-2026-12-02.md)) elige inglés por tandas y piloto en portugués de Brasil. Todo en Preview de `claude/peaceful-galileo-7kbdde`, sin merge.

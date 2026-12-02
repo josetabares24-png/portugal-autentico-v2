@@ -18,6 +18,7 @@ import { PhotoAttribution } from '@/components/ui/PhotoAttribution';
 import { ArticleEssentials } from './ArticleEssentials';
 import type { EditorialPilot } from '@/data/editorial-pilot';
 import { renderEditorialHeading, slugify } from './article-utils';
+import { SPANISH_ARTICLE_LABELS, type ArticleLabels } from './article-labels';
 
 type ArticleBodyProps = {
   article: Article;
@@ -35,6 +36,12 @@ type ArticleBodyProps = {
   bookings?: (ArticleBookingBlockProps & { beforeHeading?: string; position?: 'after-summary' })[];
   /** Propiedad heredada por compatibilidad; sin formulario mientras la newsletter esté pausada. */
   newsletterSlug?: string;
+  /** Textos fijos; las ediciones en otros idiomas pasan los suyos. */
+  labels?: ArticleLabels;
+  /** Contenido propio de una página (p. ej. un bloque de reserva) tras el cuerpo. */
+  afterContent?: React.ReactNode;
+  /** Sin párrafo de entrada cuando la cabecera propia de la página ya lo muestra. */
+  hideLead?: boolean;
 };
 
 export function ArticleBody({
@@ -47,6 +54,9 @@ export function ArticleBody({
   takeaways,
   bookings = [],
   editorial,
+  labels = SPANISH_ARTICLE_LABELS,
+  afterContent,
+  hideLead = false,
 }: ArticleBodyProps) {
   let bodyBlocks = article.contenido.slice(1);
   const originalLead = article.contenido.find((block) => block.tipo === 'parrafo');
@@ -101,7 +111,7 @@ export function ArticleBody({
           <h2 id={headingId} className="scroll-mt-28">
             {isEditorialV2 ? renderEditorialHeading(bloque.texto || '') : bloque.texto}
           </h2>
-          {photo && <ArticleFigure photo={photo} />}
+          {photo && <ArticleFigure photo={photo} lang={labels.photoLang} />}
         </Fragment>
       );
     }
@@ -131,7 +141,7 @@ export function ArticleBody({
       return (
         <ArticleCallout
           key={index}
-          label="Tip local"
+          label={labels.tip}
           className="article-info-box article-tip border-l-2 border-gold"
         >
           <p>{bloque.texto}</p>
@@ -140,7 +150,7 @@ export function ArticleBody({
     }
     if (bloque.tipo === 'nota') {
       return (
-        <ArticleCallout key={index} label="Dato verificado">
+        <ArticleCallout key={index} label={labels.note}>
           <p>{bloque.texto}</p>
         </ArticleCallout>
       );
@@ -176,7 +186,7 @@ export function ArticleBody({
     // los estilos de `nota`; solo cambia la etiqueta.
     if (bloque.tipo === 'aviso') {
       return (
-        <ArticleCallout key={index} label="Antes de ir">
+        <ArticleCallout key={index} label={labels.warning}>
           <p>{bloque.texto}</p>
         </ArticleCallout>
       );
@@ -226,7 +236,7 @@ export function ArticleBody({
         <figure key={index} className="article-figure article-figure-diagram">
           <Image
             src={bloque.imagen}
-            alt={caption || 'Imagen del artículo'}
+            alt={caption || labels.imageFallbackAlt}
             width={1800}
             height={1273}
             className="article-figure-diagram-img"
@@ -246,7 +256,7 @@ export function ArticleBody({
             </figcaption>
           ) : null}
           {/* Fotos de terceros con licencia libre: autor, licencia y enlace al original. */}
-          <PhotoAttribution image={bloque.imagen} />
+          <PhotoAttribution image={bloque.imagen} lang={labels.photoLang} />
         </figure>
       );
     }
@@ -271,16 +281,18 @@ export function ArticleBody({
   return (
     <article className="article-surface min-w-0">
       {/* Lead paragraph - primer párrafo destacado */}
-      <p className="article-lead" data-editorial-answer={editorial?.answer ? 'adapted' : undefined}>
-        {editorial?.answer ?? originalLead?.texto ?? seoDescription}
-      </p>
+      {hideLead ? null : (
+        <p className="article-lead" data-editorial-answer={editorial?.answer ? 'adapted' : undefined}>
+          {editorial?.answer ?? originalLead?.texto ?? seoDescription}
+        </p>
+      )}
 
       {editorial && <ArticleEssentials rows={editorial.rows} type={editorial.type} title={editorial.title} />}
 
       {/* Resumen */}
       {!editorial && takeaways.length > 0 && (
         <ArticleCallout
-          label="Lo esencial"
+          label={labels.essentials}
           className="article-info-box article-reading border-l-2 border-gold"
           labelClassName="article-box-label uppercase tracking-widest mb-3"
         >
@@ -334,7 +346,7 @@ export function ArticleBody({
         <>
           <hr className="my-12 border-border-soft" />
           <section className="article-faq article-reading">
-            <h3>Preguntas frecuentes</h3>
+            <h3>{labels.faq}</h3>
             <div className="space-y-0">
               {faqs.map((faq, i) => (
                 <details key={i} className="group border-t border-border-soft">
@@ -351,6 +363,7 @@ export function ArticleBody({
           </section>
         </>
       )}
+      {afterContent}
       <ArticleBookingRecommendations bookings={finalBookings} />
     </article>
   );
