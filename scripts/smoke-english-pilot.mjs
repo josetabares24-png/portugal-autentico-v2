@@ -106,14 +106,24 @@ for (const route of routes) {
       );
     else if (href.startsWith("/")) anchorTargets.add(href);
   }
-  const spanishNavLinks = [
-    ...d.querySelectorAll('nav[aria-label="Main navigation"] a'),
-  ].filter((a) => a.textContent.trim() === "Español");
+  // Header language selector (flags): Spanish and Portuguese links point to
+  // the same page when it exists, otherwise to that edition's home.
+  const switchLinks = (lang) =>
+    [...d.querySelectorAll('nav[aria-label="Main navigation"] a')].filter(
+      (a) => (a.getAttribute("hreflang") || a.getAttribute("hrefLang")) === lang,
+    );
+  const portugueseRoutes = JSON.parse(
+    await fs.readFile("src/data/portuguese-pilot-routes.json", "utf8"),
+  );
+  const portugueseTarget =
+    portugueseRoutes.find((r) => r.es === route.es)?.path ?? "/pt-br";
   check(
     route.path,
     "language switch retains article context",
-    spanishNavLinks.length === 2 &&
-      spanishNavLinks.every((a) => a.getAttribute("href") === route.es),
+    switchLinks("es").length === 1 &&
+      switchLinks("es")[0].getAttribute("href") === route.es &&
+      switchLinks("pt-BR").length === 1 &&
+      switchLinks("pt-BR")[0].getAttribute("href") === portugueseTarget,
   );
   if (route.path !== "/en") {
     const article = articles.find((a) => route.path.endsWith("/" + a.slug));

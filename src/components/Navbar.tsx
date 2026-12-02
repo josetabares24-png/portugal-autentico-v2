@@ -5,6 +5,8 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import Icon from '@/components/Icon';
+import LanguageSwitcher from '@/components/LanguageSwitcher';
+import type { SiteLanguage } from '@/lib/language-switch';
 
 // Mantener enlaces internos reales; no replicar las rutas .html de Grok.
 const SPANISH_LINKS = [
@@ -23,11 +25,8 @@ type NavbarProps = {
   homeHref?: string;
   homeLabel?: string;
   cta?: NavLink;
-  /**
-   * Enlace a la versión española de la página actual, al final del menú.
-   * `routes` relaciona cada ruta de esta edición con su página española.
-   */
-  languageSwitch?: { label: string; hrefLang: string; routes: readonly { path: string; es: string }[]; fallback: string };
+  /** Idioma de la página, para el selector de idioma con banderas. */
+  language?: SiteLanguage;
   labels?: { nav: string; openMenu: string; closeMenu: string };
 };
 
@@ -38,7 +37,7 @@ export default function Navbar({
   homeHref = '/',
   homeLabel = 'Estaba en Lisboa — Inicio',
   cta = { href: '/comprar-entradas', label: 'Ver entradas' },
-  languageSwitch,
+  language = 'es',
   labels = SPANISH_LABELS,
 }: NavbarProps = {}) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -47,13 +46,6 @@ export default function Navbar({
   const publicPathname = pathname.replace(/^\/es(?=\/|$)/, '') || '/';
   const isActive = (href: string) =>
     href === homeHref ? publicPathname === href : publicPathname === href || publicPathname.startsWith(href + '/');
-  const languageLink = languageSwitch
-    ? {
-        label: languageSwitch.label,
-        hrefLang: languageSwitch.hrefLang,
-        href: languageSwitch.routes.find((route) => route.path === pathname)?.es ?? languageSwitch.fallback,
-      }
-    : undefined;
 
   return (
     <nav
@@ -70,7 +62,7 @@ export default function Navbar({
         <div className="flex min-h-[68px] items-center justify-between gap-3 lg:min-h-[88px]">
           <Link href={homeHref} onClick={() => setMobileMenuOpen(false)} aria-label={homeLabel}
             className="shrink-0 rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ffcb05]">
-            <Image src="/brand/logo-v1-inverso.png" alt="Estaba en Lisboa" width={1200} height={500} sizes="(max-width: 1023px) 135px, 212px" priority className="h-[56px] w-auto lg:h-[88px]" />
+            <Image src="/brand/logo-v1-inverso.png" alt="Estaba en Lisboa" width={1200} height={500} sizes="(max-width: 1023px) 135px, 212px" priority className="h-[48px] w-auto min-[380px]:h-[56px] lg:h-[88px]" />
           </Link>
 
           <div className="hidden items-center justify-center gap-5 lg:flex xl:gap-7">
@@ -80,23 +72,20 @@ export default function Navbar({
                 {link.label}
               </Link>
             ))}
-            {languageLink ? (
-              <Link href={languageLink.href} hrefLang={languageLink.hrefLang} lang={languageLink.hrefLang}
-                className="inline-flex min-h-11 items-center border-l border-white/30 pl-5 font-body text-[12px] font-bold text-white/90 hover:text-[#ffec94] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#ffcb05]">
-                {languageLink.label}
-              </Link>
-            ) : null}
           </div>
 
-          <Link href={cta.href} className="inline-flex min-h-10 shrink-0 items-center justify-center rounded-[4px] bg-[#fcc603] px-2.5 font-body text-[11px] font-extrabold text-[#103442] transition-colors hover:bg-[#ffe276] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:px-4 sm:text-[13px]">
-            {cta.label}
-          </Link>
-          <button ref={mobileMenuToggle} type="button" onClick={() => setMobileMenuOpen((open) => !open)}
-            className="flex min-h-11 min-w-11 items-center justify-center rounded-sm text-white hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#ffcb05] lg:hidden"
-            aria-label={mobileMenuOpen ? labels.closeMenu : labels.openMenu}
-            aria-controls="main-mobile-menu" aria-expanded={mobileMenuOpen}>
-            <Icon name={mobileMenuOpen ? 'close' : 'menu'} size={27} aria-hidden="true" />
-          </button>
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-3">
+            <Link href={cta.href} className="inline-flex min-h-10 shrink-0 items-center justify-center rounded-[4px] bg-[#fcc603] px-2.5 font-body text-[11px] font-extrabold text-[#103442] transition-colors hover:bg-[#ffe276] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:px-4 sm:text-[13px]">
+              {cta.label}
+            </Link>
+            <LanguageSwitcher current={language} />
+            <button ref={mobileMenuToggle} type="button" onClick={() => setMobileMenuOpen((open) => !open)}
+              className="flex min-h-11 min-w-10 items-center justify-center rounded-sm text-white hover:bg-white/10 sm:min-w-11 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#ffcb05] lg:hidden"
+              aria-label={mobileMenuOpen ? labels.closeMenu : labels.openMenu}
+              aria-controls="main-mobile-menu" aria-expanded={mobileMenuOpen}>
+              <Icon name={mobileMenuOpen ? 'close' : 'menu'} size={27} aria-hidden="true" />
+            </button>
+          </div>
         </div>
         <div id="main-mobile-menu" hidden={!mobileMenuOpen} className="border-t border-white/20 pb-4 pt-2 lg:hidden">
           {navLinks.map((link) => (
@@ -106,12 +95,6 @@ export default function Navbar({
               {link.label}
             </Link>
           ))}
-          {languageLink ? (
-            <Link href={languageLink.href} hrefLang={languageLink.hrefLang} lang={languageLink.hrefLang} onClick={() => setMobileMenuOpen(false)}
-              className="flex min-h-12 items-center px-2 font-body text-sm font-semibold text-white/90 hover:bg-white/10">
-              {languageLink.label}
-            </Link>
-          ) : null}
         </div>
       </div>
     </nav>

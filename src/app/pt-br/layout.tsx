@@ -53,7 +53,7 @@ export default function PortugueseLayout({
         homeLabel={EDITION.nav.homeLabel}
         cta={EDITION.nav.cta}
         labels={EDITION.nav.labels}
-        languageSwitch={{ label: EDITION.nav.spanish, hrefLang: "es", routes: EDITION.routes, fallback: "/" }}
+        language={EDITION.lang}
       />
       {children}
       <Footer

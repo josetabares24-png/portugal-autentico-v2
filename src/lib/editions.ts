@@ -21,7 +21,6 @@ export type Edition = {
     cta: Link;
     homeLabel: string;
     labels: { nav: string; openMenu: string; closeMenu: string };
-    spanish: string;
   };
   footer: {
     homeLabel: string;
@@ -56,7 +55,6 @@ export const ENGLISH_EDITION: Edition = {
     cta: { href: '/en/lisbon-free-walking-tours', label: 'Walking tours' },
     homeLabel: 'Estaba en Lisboa — English guides',
     labels: { nav: 'Main navigation', openMenu: 'Open the menu', closeMenu: 'Close the menu' },
-    spanish: 'Español',
   },
   footer: {
     homeLabel: 'Estaba en Lisboa — English guides',
@@ -108,7 +106,6 @@ export const PORTUGUESE_EDITION: Edition = {
     cta: { href: '/pt-br/palacio-da-pena-ingressos', label: 'Palácio da Pena' },
     homeLabel: 'Estaba en Lisboa — guias em português',
     labels: { nav: 'Navegação principal', openMenu: 'Abrir o menu', closeMenu: 'Fechar o menu' },
-    spanish: 'Español',
   },
   footer: {
     homeLabel: 'Estaba en Lisboa — guias em português',
@@ -134,8 +131,8 @@ export const PORTUGUESE_EDITION: Edition = {
     ],
     note: {
       id: 'links-de-reserva',
-      title: 'Sobre os links',
-      text: 'Estes guias em português não têm links de afiliado. Quando houver, vamos avisar antes da compra.',
+      title: 'Sobre os links de reserva',
+      text: 'Alguns links de reserva são de afiliado. Se você reservar por eles, esta publicação pode receber uma comissão, sem custo extra para você. O fornecedor cuida da reserva, dos preços, das alterações e do cancelamento.',
     },
   },
   guidesLabel: 'Guias em português',

@@ -1,3 +1,9 @@
+## 2 diciembre 2026 (noche) — Selector de idioma con banderas y venta por idioma (Preview, D-083)
+
+José pide banderas en la cabecera para elegir idioma y vender entradas y tours según el idioma. Hecho en Preview, sin merge (L-003): selector Español / English / Português (Brasil) en toda la web, con la misma página en cada idioma cuando existe. Venta solo donde hay producto en ese idioma, comprobado hoy: Tiqets en inglés y portugués (Pena, Oceanário, Castelo) y la página de free tours en portugués de Brasil de GuruWalk. Inglés: Oceanário en Oriente y tour de miradores en Graça. Portugués: Pena, «Lisboa em 3 dias» (free tours y Castelo) y la portada. Esto cambia E-027 (antes sin afiliados) y la regla de no enlazar idiomas desde la web española: ver [D-083](06-DECISIONS.md). Entorno: se añadieron www.tiqets.com y www.guruwalk.com a la red permitida para comprobar fichas.
+
+Validación local: typecheck, lint y build correctos; inglés 538/0, técnico 1.410/0, migración SEO 1.753/0, sitemap 67/67, títulos 19/19, Grok 45/0 y 27/0, free tours 66/66. Sin desbordes a 360 y 390 px ni errores de consola.
+
 ## 2 diciembre 2026 (tarde) — Inglés y portugués con el diseño actual (Preview)
 
 **DECISIÓN de José:** las páginas en inglés y portugués «tienen el estilo de diseño viejo» y no valen, tampoco las inglesas ya publicadas. Se rehacen con el diseño del rediseño Grok (en producción desde el 2/11), reutilizando los componentes de la web española en vez de copias propias. Detalle en [D-082](06-DECISIONS.md). Sigue en Preview de `claude/peaceful-galileo-7kbdde`, sin merge (L-003).

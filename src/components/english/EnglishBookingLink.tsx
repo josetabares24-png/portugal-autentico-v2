@@ -17,6 +17,8 @@ export default function EnglishBookingLink({
   content = "english-pilot",
   variant = "button",
   className,
+  unavailableText = "Booking links are temporarily unavailable. Use the official information linked above.",
+  newTabText = "affiliate link, opens in a new tab",
   children,
 }: {
   href: string | null;
@@ -27,15 +29,13 @@ export default function EnglishBookingLink({
   variant?: "button" | "text" | "card" | "light";
   /** Replaces the variant style, e.g. to reuse the article booking button. */
   className?: string;
+  /** Shown instead of the link when the affiliate URL cannot be built. */
+  unavailableText?: string;
+  /** Screen-reader note after the link text, in the page language. */
+  newTabText?: string;
   children: React.ReactNode;
 }) {
-  if (!href)
-    return (
-      <p>
-        Booking links are temporarily unavailable. Use the official information
-        linked above.
-      </p>
-    );
+  if (!href) return <p>{unavailableText}</p>;
   return (
     <a
       href={href}
@@ -58,7 +58,7 @@ export default function EnglishBookingLink({
     >
       {children}
       <span aria-hidden="true">↗</span>
-      <span className="sr-only"> (affiliate link, opens in a new tab)</span>
+      <span className="sr-only"> ({newTabText})</span>
     </a>
   );
 }

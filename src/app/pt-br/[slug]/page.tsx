@@ -4,6 +4,7 @@ import articles from "@/data/portuguese-pilot-articles.json";
 import { languageAlternates } from "@/lib/language-alternates";
 import EditionArticle, { type EditionArticleData } from "@/components/editions/EditionArticle";
 import { PORTUGUESE_EDITION } from "@/lib/editions";
+import { portugueseGuideBooking } from "@/components/editions/guide-bookings";
 
 export const dynamicParams = false;
 const BRAND_SUFFIX = " | Estaba en Lisboa";
@@ -62,6 +63,7 @@ export default async function PortugueseGuide({
       article={article as EditionArticleData}
       reviewed={article.reviewed}
       checked={article.checked}
+      afterContent={portugueseGuideBooking(slug)}
     />
   );
 }

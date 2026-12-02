@@ -4,6 +4,7 @@ import articles from "@/data/english-pilot-articles.json";
 import { languageAlternates } from "@/lib/language-alternates";
 import Link from "next/link";
 import EditionArticle, { type EditionArticleData } from "@/components/editions/EditionArticle";
+import { englishGuideBooking } from "@/components/editions/guide-bookings";
 import EnglishPenaBooking from "@/components/english/EnglishPenaBooking";
 import EnglishTourSelection from "@/components/english/EnglishTourSelection";
 import FreeTourLiveFinder from "@/components/free-tours/FreeTourLiveFinder";
@@ -164,5 +165,13 @@ export default async function EnglishGuide({
     );
   }
 
-  return <EditionArticle edition={ENGLISH_EDITION} article={data} reviewed={reviewed} checked={checked} />;
+  return (
+    <EditionArticle
+      edition={ENGLISH_EDITION}
+      article={data}
+      reviewed={reviewed}
+      checked={checked}
+      afterContent={englishGuideBooking(slug)}
+    />
+  );
 }
