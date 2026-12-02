@@ -187,7 +187,7 @@ function portugueseFreeTours(placement: string): EditionBookingOption {
     label: 'Free tour · Em português',
     title: 'Free tours em português em Lisboa',
     facts: [
-      ['Onde', 'Página do GuruWalk com free tours em Lisboa em português do Brasil: centro histórico, Alfama, mirantes e outros.'],
+      ['Onde', 'Página do GuruWalk com free tours em Lisboa em português: centro histórico, Alfama, mirantes e outros.'],
       ['Pagamento', 'Você reserva sem pagar antes e dá uma gorjeta ao guia no fim.'],
       ['Antes de reservar', 'Confira o idioma, o ponto de encontro e o nível de caminhada de cada passeio.'],
     ],

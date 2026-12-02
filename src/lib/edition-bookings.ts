@@ -64,7 +64,7 @@ export function localizedTiqetsUrl(
   }
 }
 
-/** GuruWalk's own page of Lisbon free tours in Brazilian Portuguese (checked 2 December 2026). */
+/** GuruWalk's own page of Lisbon free tours in Portuguese (/ft/pt-br/lisboa, checked 2 December 2026). */
 export const GURUWALK_PT_BR_LISBON = 'https://www.guruwalk.com/ft/pt-br/lisboa';
 export const PORTUGUESE_TOURS_CAMPAIGN = 'free-tours-lisboa-pt-br';
 

@@ -78,7 +78,7 @@ const visits: EditionVisit[] = [
     badge: "A pé",
     kicker: "Passeio a pé",
     title: "Free tours em português",
-    text: "Passeios a pé em português do Brasil pelo centro, Alfama e mirantes. Você reserva sem pagar antes e dá uma gorjeta ao guia no fim.",
+    text: "Passeios a pé em português pelo centro, Alfama e mirantes. Você reserva sem pagar antes e dá uma gorjeta ao guia no fim.",
     note: "Gorjeta no fim",
     cta: "Ver passeios",
   },

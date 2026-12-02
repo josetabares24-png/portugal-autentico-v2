@@ -20,7 +20,7 @@ export const SITE_LANGUAGES: readonly {
 }[] = [
   { code: 'es', short: 'ES', name: 'Español', home: '/', homeNote: 'Web en español', switchLabel: 'Cambiar idioma' },
   { code: 'en', short: 'EN', name: 'English', home: '/en', homeNote: 'English guides', switchLabel: 'Change language' },
-  { code: 'pt-BR', short: 'PT', name: 'Português (Brasil)', home: '/pt-br', homeNote: 'Guias em português', switchLabel: 'Mudar idioma' },
+  { code: 'pt-BR', short: 'PT', name: 'Português', home: '/pt-br', homeNote: 'Guias em português', switchLabel: 'Mudar idioma' },
 ];
 
 const REGISTRY: Record<Exclude<SiteLanguage, 'es'>, readonly { path: string; es: string }[]> = {

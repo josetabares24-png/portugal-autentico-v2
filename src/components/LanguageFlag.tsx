@@ -3,8 +3,8 @@ import type { SiteLanguage } from '@/lib/language-switch';
 /*
  * Banderas simplificadas para el selector de idioma (decorativas: el idioma
  * siempre va también en texto). España para el español, Reino Unido para el
- * inglés (la edición usa inglés británico) y Brasil para el portugués de
- * Brasil, como hace GuruWalk en su selector.
+ * inglés (la edición usa inglés británico) y Portugal para el portugués
+ * (decisión de José, 2/12/2026: el selector no menciona Brasil).
  */
 export default function LanguageFlag({ language, className = '' }: { language: SiteLanguage; className?: string }) {
   const common = {
@@ -30,11 +30,12 @@ export default function LanguageFlag({ language, className = '' }: { language: S
       </svg>
     );
   return (
-    <svg viewBox="0 0 30 21" preserveAspectRatio="none" {...common}>
-      <rect width="30" height="21" fill="#009C3B" />
-      <path d="M15 2.5L27.5 10.5L15 18.5L2.5 10.5Z" fill="#FFDF00" />
-      <circle cx="15" cy="10.5" r="5" fill="#002776" />
-      <path d="M10.2 9.4C13.3 8.9 16.9 9.7 19.8 11.6" stroke="#fff" strokeWidth="1" fill="none" />
+    <svg viewBox="0 0 30 20" preserveAspectRatio="none" {...common}>
+      <rect width="30" height="20" fill="#DA291C" />
+      <rect width="12" height="20" fill="#046A38" />
+      <circle cx="12" cy="10" r="4.4" fill="none" stroke="#FFE900" strokeWidth="1.5" />
+      <path d="M10 7.4H14V11.2C14 12.4 13.1 13.2 12 13.2C10.9 13.2 10 12.4 10 11.2Z" fill="#fff" />
+      <path d="M10.8 8.2H13.2V11.1C13.2 11.8 12.7 12.3 12 12.3C11.3 12.3 10.8 11.8 10.8 11.1Z" fill="#DA291C" />
     </svg>
   );
 }

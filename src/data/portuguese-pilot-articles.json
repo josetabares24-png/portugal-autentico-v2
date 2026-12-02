@@ -766,7 +766,7 @@
     "slug": "como-pagar-em-portugal",
     "category": "Dinheiro",
     "title": "Como pagar em Portugal: cartão, dinheiro e caixa eletrônico",
-    "description": "Cartão ou dinheiro em Portugal: bandeiras aceitas, Multibanco e outros caixas eletrônicos, as duas tarifas que se confundem e pagar em euros ou reais.",
+    "description": "Cartão ou dinheiro em Portugal: bandeiras aceitas, Multibanco e outros caixas eletrônicos, as duas tarifas que se confundem e em que moeda pagar.",
     "image": "/images/lisboa-originales/esquina-baixa-pombalina-lisboa-01.webp",
     "imageAlt": "Esquina de prédios da Baixa Pombalina, em Lisboa",
     "answer": "Leve um cartão e um pouco de dinheiro em euros. Antes de pedir, confirme se o seu cartão é aceito: ter maquininha não significa que a loja aceite todas as bandeiras. Antes de sacar ou aceitar uma conversão de moeda, confira as tarifas. Nenhuma forma de pagar é livre de custos para todo cartão e todo banco.",
@@ -775,7 +775,10 @@
       ["Dinheiro", "Um pouco para tascas, mercados e gorjetas"],
       ["Caixas eletrônicos", "Multibanco é a rede nacional dos bancos"],
       ["No caixa", "Leia a tarifa dele na tela antes de confirmar"],
-      ["Euros ou reais?", "Normalmente euros; compare os dois valores antes"],
+      [
+        "Euros ou outra moeda?",
+        "Normalmente euros; compare os dois valores antes"
+      ],
       ["Gorjeta", "Normalmente em dinheiro, nunca obrigatória"]
     ],
     "sections": [
@@ -805,10 +808,10 @@
         ]
       },
       {
-        "id": "euros-ou-reais",
-        "title": "Pagar em euros ou em reais?",
+        "id": "euros-ou-outra-moeda",
+        "title": "Pagar em euros ou na moeda do seu cartão?",
         "paragraphs": [
-          "Se o seu cartão é em reais ou em outra moeda que não o euro, a maquininha ou o caixa eletrônico pode perguntar se você quer pagar em euros ou na sua moeda. Isso é a conversão dinâmica de moeda. Se escolher a sua moeda, valem a taxa e a margem da loja ou do operador; se escolher euros, a conversão fica com o seu banco ou a bandeira do cartão.",
+          "Se o seu cartão é em outra moeda que não o euro, a maquininha ou o caixa eletrônico pode perguntar se você quer pagar em euros ou na sua moeda. Isso é a conversão dinâmica de moeda. Se escolher a sua moeda, valem a taxa e a margem da loja ou do operador; se escolher euros, a conversão fica com o seu banco ou a bandeira do cartão.",
           "Nenhuma opção é automaticamente melhor em todos os casos, mas a margem da maquininha costuma ser menos favorável. Quando a tela mostrar dois valores, com e sem conversão, leve um segundo para comparar."
         ]
       },
@@ -1211,7 +1214,7 @@
         "paragraphs": [
           "O TheFork é muito usado em Portugal para reservar mesa, principalmente onde chegar sem reserva significa esperar. Use para reservar, mais do que para caçar descontos. O Glovo serve se numa noite você preferir comer em casa.",
           "Se você vem de fora da zona do euro, uma conta como Revolut ou Wise evita a margem de câmbio do seu banco. Quando a maquininha oferecer cobrar na sua moeda, compare com o valor em euros: a taxa da maquininha costuma ser pior.",
-          "Você não vai precisar de tradutor, mas o português de Portugal tem outro sotaque e algumas palavras diferentes do Brasil. Nas placas e nos aplicativos você vai ver comboio (trem), autocarro (ônibus), elétrico (bonde) e casa de banho (banheiro)."
+          "Nas placas e nos aplicativos você vai ver as palavras usadas em Portugal: comboio (trem), autocarro (ônibus), elétrico (bonde) e casa de banho (banheiro)."
         ],
         "links": [["Como pagar em Portugal", "/pt-br/como-pagar-em-portugal"]]
       }
@@ -1302,10 +1305,10 @@
     "slug": "free-tours-em-lisboa",
     "category": "Passeios",
     "title": "Free tours em Lisboa em português: como funcionam e como escolher",
-    "description": "Free tours em português do Brasil em Lisboa: como funciona a gorjeta, como conferir o idioma de cada saída, o nível de caminhada e quando vale ter um guia.",
+    "description": "Free tours em português em Lisboa: como funciona a gorjeta, como conferir o idioma de cada saída, o nível de caminhada e quando vale ter um guia.",
     "image": "/images/lisboa-originales/rua-augusta-arco-lisboa.webp",
     "imageAlt": "O arco da Rua Augusta e o centro de Lisboa",
-    "answer": "Há free tours em Lisboa em português do Brasil: o GuruWalk tem uma página com passeios pelo centro histórico, Alfama, os mirantes e outros temas. Você reserva sem pagar antes e dá uma gorjeta ao guia no fim. Para a primeira visita, um passeio pelo centro histórico ajuda a entender o resto; escolha Alfama se quer ladeiras e ruas antigas.",
+    "answer": "Há free tours em Lisboa em português: o GuruWalk tem uma página com passeios pelo centro histórico, Alfama, os mirantes e outros temas. Você reserva sem pagar antes e dá uma gorjeta ao guia no fim. Para a primeira visita, um passeio pelo centro histórico ajuda a entender o resto; escolha Alfama se quer ladeiras e ruas antigas.",
     "essentials": [
       ["Idioma", "Confira se a saída que você reserva é em português"],
       ["Reserva", "Sem pagamento antecipado"],
@@ -1322,7 +1325,7 @@
         "id": "o-que-ha",
         "title": "O que há em português",
         "paragraphs": [
-          "A página de free tours em Lisboa em português do Brasil do GuruWalk, consultada em 2 de dezembro de 2026, reunia passeios pelo centro histórico, por Alfama, pelos mirantes, por Chiado e Baixa e sobre o terremoto de 1755, entre outros. A lista muda com os guias e as datas: confira o que existe para o seu dia."
+          "A página de free tours em Lisboa em português do GuruWalk, consultada em 2 de dezembro de 2026, reunia passeios pelo centro histórico, por Alfama, pelos mirantes, por Chiado e Baixa e sobre o terremoto de 1755, entre outros. A lista muda com os guias e as datas: confira o que existe para o seu dia."
         ]
       },
       {
@@ -1362,7 +1365,7 @@
     ],
     "sources": [
       [
-        "GuruWalk: free tours em Lisboa em português do Brasil",
+        "GuruWalk: free tours em Lisboa em português",
         "https://www.guruwalk.com/ft/pt-br/lisboa"
       ]
     ],
