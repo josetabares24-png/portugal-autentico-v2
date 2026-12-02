@@ -1015,3 +1015,14 @@ Validación antes del merge: typecheck, build, lint (0 errores; 2 avisos previos
 
 Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 24/11 para el baseline de E-024.
 
+## D-082 — Idiomas: inglés por tandas y piloto en portugués de Brasil, 2/12/2026
+
+**Decisión de José** (elige entre opciones tras la propuesta [IDIOMAS-2026-12-02](strategy/IDIOMAS-2026-12-02.md)): no copiar toda la web de una vez. Inglés por tandas de unas 10 páginas, medidas 28 días cada una; segundo idioma: portugués de Brasil, piloto de 6 páginas como el inglés. Italiano descartado por ahora (mercado menor según Turismo de Lisboa 2025; nadie del proyecto lo revisa).
+
+- **Tanda inglesa 2 (E-026):** las 10 páginas con más impresiones en español (GSC 14/9–11/10/2026) sin versión inglesa: Navegante, Oriente, cómo pagar, Time Out Market, cómo moverse, Volta (devolución de envases), tranvía 28, apps, Graça y patinetes. Ediciones adaptadas con el mismo formato del piloto (respuesta, datos clave, secciones, fuentes), no traducción literal.
+- **Piloto pt-BR (E-027):** `/pt-br/` con portada, aeropuerto, Metro, Navegante, 3 días y Pena. Free tours fuera: GuruWalk solo está integrado en español e inglés y no consta oferta en portugués.
+- Registro de equivalencias común para es/en/pt-BR con `hreflang` recíproco; páginas españolas intactas salvo esa etiqueta.
+- Sin frases en primera persona de José en otros idiomas salvo las ya dadas por él; ejemplos y productos para el lector de cada idioma.
+- Las páginas de E-023 (cómo pagar, cómo moverse, Oriente, Time Out, Graça) ganan `hreflang` a su versión inglesa: anotarlo al leer E-023.
+- Visual (L-003): Preview antes de publicar. Pendiente de José: export de GSC de `/en/` desde el 24/10 (E-019).
+
