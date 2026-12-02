@@ -1,4 +1,5 @@
 import { englishPilotRoutes } from '@/lib/language-alternates'
+import englishArticles from '@/data/english-pilot-articles.json'
 import { MetadataRoute } from 'next'
 import { blogPosts } from '@/data/blog-posts'
 import { guidePackSlugs } from '@/data/guide-packs'
@@ -80,8 +81,10 @@ const CONTENT_LAST_MODIFIED: Record<string, string> = {
   '/actividades/parque-eduardo-vii': '2026-10-09',
   '/actividades/tasca-tradicional': '2026-10-09',
   '/actividades/cristo-rei': '2026-10-09',
-  // Versión inglesa: publicada y retocada el 23/10 (PR #116).
-  '/en': '2026-10-26',
+  // Versión inglesa: publicada y retocada el 23/10 (PR #116). La portada
+  // cambió el 2/12 con la segunda tanda; las guías nuevas llevan su fecha
+  // propia (`reviewed`) en english-pilot-articles.json.
+  '/en': '2026-12-02',
   '/en/lisbon-airport-to-city-centre': '2026-10-23',
   '/en/lisbon-metro-guide': '2026-10-23',
   '/en/lisbon-3-day-itinerary': '2026-10-23',
@@ -183,7 +186,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return entry;
   });
 
-  const englishUrls: MetadataRoute.Sitemap = englishPilotRoutes.map(({path}) => ({ url: baseUrl + path, changeFrequency: 'monthly', priority: 0.6 }));
+  const englishUrls: MetadataRoute.Sitemap = englishPilotRoutes.map(({ path }) => {
+    const article = englishArticles.find(({ slug }) => path === `/en/${slug}`);
+    const reviewed = article && 'reviewed' in article ? article.reviewed : undefined;
+    return {
+      url: baseUrl + path,
+      changeFrequency: 'monthly',
+      priority: 0.6,
+      ...(reviewed ? { lastModified: new Date(`${reviewed}T00:00:00.000Z`) } : {}),
+    };
+  });
 
   // El índice del blog cambia cuando cambia su artículo más reciente.
   const newestPost = blogUrls.reduce<Date | undefined>((newest, { lastModified }) => {

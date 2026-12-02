@@ -357,10 +357,12 @@ for (const bad of ["/en/unpublished-pilot-guide", "/no-existe-english-pilot"]) {
 }
 const xml = await (await fetch(base + "/sitemap.xml")).text();
 const sitemap = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
+// The total changes with every new article; what matters is no duplicates
+// and every English page listed exactly once (checked below).
 check(
   "/sitemap.xml",
-  "100 Spanish plus6 English URLs",
-  sitemap.length === 106,
+  "no duplicate URLs",
+  new Set(sitemap).size === sitemap.length,
   String(sitemap.length),
 );
 for (const route of routes)

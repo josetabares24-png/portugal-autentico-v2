@@ -37,6 +37,8 @@ const homeGuideTitles: Record<string, string> = {
   "pena-palace-tickets": "Pena Palace: which ticket to choose",
   "lisbon-free-walking-tours": "Walking tours in English",
 };
+const firstGuides = articles.filter((a) => a.slug in homeGuideTitles);
+const moreGuides = articles.filter((a) => !(a.slug in homeGuideTitles));
 
 export default function EnglishHome() {
   return (
@@ -91,7 +93,7 @@ export default function EnglishHome() {
             Five decisions that make the trip easier.
           </h2>
           <div className="mt-7">
-            {articles.map((a, i) => (
+            {firstGuides.map((a, i) => (
               <Link
                 key={a.slug}
                 href={"/en/" + a.slug}
@@ -119,6 +121,44 @@ export default function EnglishHome() {
           </div>
         </div>
       </section>
+      {moreGuides.length > 0 ? (
+        <section
+          id="more-guides"
+          aria-labelledby="more-guides-title"
+          className="mx-auto max-w-6xl scroll-mt-20 px-6 py-10 md:py-14"
+        >
+          <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-terracotta">
+            Once you are here
+          </p>
+          <h2
+            id="more-guides-title"
+            className="max-w-xl font-display text-3xl font-semibold not-italic leading-tight md:text-4xl"
+          >
+            More practical guides.
+          </h2>
+          <div className="mt-7 grid gap-x-10 sm:grid-cols-2">
+            {moreGuides.map((a) => (
+              <Link
+                key={a.slug}
+                href={"/en/" + a.slug}
+                className="group grid grid-cols-[minmax(0,1fr)_16px] gap-3 border-t border-border-soft py-5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
+              >
+                <div>
+                  <h3 className="font-display text-xl font-semibold not-italic leading-tight transition-colors group-hover:text-terracotta">
+                    {a.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-text-secondary">
+                    {a.description}
+                  </p>
+                </div>
+                <span aria-hidden="true" className="self-center text-terracotta">
+                  ↗
+                </span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      ) : null}
       <EnglishVisitChoices />
       <section className="mx-auto grid max-w-6xl gap-6 px-6 py-10 md:grid-cols-2 md:gap-16 md:py-14">
         <h2 className="max-w-md font-display text-3xl font-semibold not-italic leading-tight">

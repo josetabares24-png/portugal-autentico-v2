@@ -29,7 +29,7 @@ export default function EnglishNavigation() {
           />
         </Link>
         <div className="hidden items-center gap-5 xl:flex">
-          {routes.slice(1).map((r) => (
+          {routes.filter((r) => "nav" in r && r.nav).map((r) => (
             <Link
               key={r.path}
               href={r.path}
@@ -69,7 +69,7 @@ export default function EnglishNavigation() {
               }
             }}
           >
-            {routes.map((r) => (
+            {routes.filter((r, i) => i === 0 || ("nav" in r && r.nav)).map((r) => (
               <Link
                 key={r.path}
                 href={r.path}

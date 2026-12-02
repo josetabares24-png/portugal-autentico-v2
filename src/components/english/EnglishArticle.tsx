@@ -20,6 +20,11 @@ import { TourismBookingHero } from "@/components/booking/TourismBookingHero";
 
 type Article = (typeof articles)[number];
 const SITE = "https://estabaenlisboa.com";
+const englishDate = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+/** "2026-10-22" → "22 October 2026". */
+function formatEnglishDate(iso: string) {
+  return englishDate.format(new Date(`${iso}T00:00:00Z`));
+}
 function EnglishEssentials({ article }: { article: Article }) {
   return (
     <>
@@ -68,8 +73,12 @@ export default function EnglishArticle({ article }: { article: Article }) {
     : null;
   const isTours = article.slug === "lisbon-free-walking-tours";
   const isPena = article.slug === "pena-palace-tickets";
-  const reviewedDate = isPena ? englishPenaTicket.checkedAt : isTours ? "2026-10-23" : "2026-10-22";
-  const reviewedDay = isPena ? "25" : isTours ? "23" : "22";
+  // Articles added after the pilot carry their own dates: when the English
+  // edition was written and when the Spanish source last checked the facts.
+  const ownReviewed = "reviewed" in article ? article.reviewed : undefined;
+  const ownChecked = "checked" in article ? article.checked : undefined;
+  const reviewedDate = isPena ? englishPenaTicket.checkedAt : isTours ? "2026-10-23" : ownReviewed ?? "2026-10-22";
+  const checkedDate = isPena ? englishPenaTicket.checkedAt : ownChecked ?? reviewedDate;
   const schema = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -192,7 +201,7 @@ export default function EnglishArticle({ article }: { article: Article }) {
                   </Link>{" "}
                   · {isPena ? "Ticket details reviewed" : "English edition reviewed"}{" "}
                   <time dateTime={reviewedDate}>
-                    {reviewedDay} October 2026
+                    {formatEnglishDate(reviewedDate)}
                   </time>
                 </p>
                 <nav
@@ -368,7 +377,7 @@ export default function EnglishArticle({ article }: { article: Article }) {
               ))}
             <details className="mt-6 border-y border-border-soft py-5">
               <summary className="min-h-11 cursor-pointer text-sm font-semibold">
-                {isPena ? "Ticket details checked" : "Facts checked"} · {reviewedDay} October 2026
+                {isPena ? "Ticket details checked" : "Facts checked"} · {formatEnglishDate(checkedDate)}
               </summary>
               <ul className="mt-3 space-y-3 text-sm">
                 {article.sources.map(([label, href]) => (
