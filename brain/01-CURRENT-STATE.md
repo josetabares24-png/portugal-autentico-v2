@@ -1,3 +1,7 @@
+## 2 diciembre 2026 (noche, 3) — Publicación aprobada (D-085)
+
+José aprueba publicar («Hazlo»). Se abre PR con todo lo de idiomas: diseño actual en `/en` y `/pt-br`, selector con banderas (Portugal para el portugués), ventas por idioma y las tandas (inglés 25 guías + portada, portugués 15 guías + portada). Sitemap de 111 a 147 URL. D0 de E-026–E-029 = despliegue en producción.
+
 ## 2 diciembre 2026 (noche, 2) — Tandas más rápidas: 10 guías en inglés y 10 en portugués (Preview, D-084)
 
 José quiere multiplicar el SEO y delega el cómo. En Preview, sin merge: tanda inglesa 3 (E-028, ahora 25 guías inglesas) y tanda portuguesa 2 (E-029, ahora 15 guías pt-BR, con una de free tours en portugués). Selección por impresiones en español; mercados sustituida por miradores (horarios sin comprobar). Ventas nuevas solo con producto comprobado en ese idioma: Jerónimos, Lisboa Card, Oceanário y tours de GuruWalk en inglés; free tours en portugués. El sitemap pasa a 147 URL.

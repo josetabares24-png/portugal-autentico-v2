@@ -1052,3 +1052,11 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **Frases de José usadas, todas de VOZ-JOSE:** Senhora do Monte (miradores, Graça), «lo que le enseño a un amigo» (barrios) y el pastel de nata (Belém).
 - **Bandera y nombre del portugués, 2/12/2026 (DECISIÓN de José):** «En bandera pon la de Portugal y no especifiques Brasil; siento que a los portugueses les desagradaría ver eso». El selector muestra la bandera de Portugal y «Português» (antes Brasil y «Português (Brasil)»). Se quitó «do Brasil» de los textos visibles (free tours, portada) y las menciones a reales y a «diferente do Brasil» en cómo pagar y aplicaciones. Se mantiene, sin mostrarse, el `hreflang="pt-BR"` y el `lang="pt-BR"`: el vocabulario de las guías sigue siendo el de Brasil (ônibus, trem, bonde, você), que es el público que busca guías de Lisboa en portugués; cambiar el `hreflang` a `pt` haría competir las páginas en Google Portugal con contenido pensado para Brasil. Si José quiere también vocabulario neutro o de Portugal, es otra decisión (más trabajo y otro público).
 
+## D-085 — Publicar idiomas, selector y ventas por idioma, 2/12/2026
+
+**José aprueba** tras la Preview: «Hazlo» (respuesta a «dime “aprobado” y lo publico»). Cumple L-003 para el cambio visual de la cabecera (selector con banderas en toda la web) y para el diseño de las ediciones en otros idiomas.
+
+- Se publica por PR todo lo de la rama `claude/peaceful-galileo-7kbdde` desde `930bbee`: D-082 (tandas, piloto portugués), corrección de diseño de las ediciones, D-083 (selector y ventas por idioma, bandera de Portugal) y D-084 (tanda inglesa 3 y portuguesa 2).
+- **Sitemap:** de 111 URL en producción (105 en español y 6 en inglés) a 147 (105 en español, 26 en inglés y 16 en portugués).
+- **Medición:** D0 de E-026, E-027, E-028 y E-029 = día del despliegue en producción. Primera lectura: indexación a 2–3 semanas.
+
