@@ -7,26 +7,131 @@
   {
     "path": "/en/lisbon-airport-to-city-centre",
     "es": "/blog/aeropuerto-lisboa-al-centro",
-    "label": "From the airport"
+    "label": "From the airport",
+    "nav": true
   },
   {
     "path": "/en/lisbon-metro-guide",
     "es": "/blog/metro-lisboa-guia",
-    "label": "Metro"
+    "label": "Metro",
+    "nav": true
   },
   {
     "path": "/en/lisbon-3-day-itinerary",
     "es": "/itinerarios/lisboa-3-dias-premium",
-    "label": "Three days"
+    "label": "Three days",
+    "nav": true
   },
   {
     "path": "/en/pena-palace-tickets",
     "es": "/blog/palacio-da-pena-entradas",
-    "label": "Pena tickets"
+    "label": "Pena tickets",
+    "nav": true
   },
   {
     "path": "/en/lisbon-free-walking-tours",
     "es": "/free-tours-lisboa",
-    "label": "Walking tours"
+    "label": "Walking tours",
+    "nav": true
+  },
+  {
+    "path": "/en/lisbon-navegante-card",
+    "es": "/blog/tarjeta-navegante-lisboa",
+    "label": "Navegante card"
+  },
+  {
+    "path": "/en/getting-around-lisbon",
+    "es": "/blog/como-moverse-por-lisboa",
+    "label": "Getting around"
+  },
+  {
+    "path": "/en/lisbon-tram-28",
+    "es": "/blog/tram-28-historia-guia",
+    "label": "Tram 28"
+  },
+  {
+    "path": "/en/lisbon-oriente-station",
+    "es": "/blog/estacion-oriente-lisboa",
+    "label": "Oriente station"
+  },
+  {
+    "path": "/en/lisbon-e-scooters",
+    "es": "/blog/patinetes-electricos-lisboa",
+    "label": "E-scooters"
+  },
+  {
+    "path": "/en/lisbon-travel-apps",
+    "es": "/blog/mejores-apps-lisboa",
+    "label": "Useful apps"
+  },
+  {
+    "path": "/en/paying-in-portugal",
+    "es": "/blog/como-pagar-en-portugal",
+    "label": "Paying in Portugal"
+  },
+  {
+    "path": "/en/portugal-bottle-deposit-volta",
+    "es": "/blog/volta-portugal-devolucion-envases",
+    "label": "Bottle deposit (Volta)"
+  },
+  {
+    "path": "/en/time-out-market-lisbon",
+    "es": "/blog/time-out-market-lisboa",
+    "label": "Time Out Market"
+  },
+  {
+    "path": "/en/graca-lisbon",
+    "es": "/blog/graca-lisboa-que-ver",
+    "label": "Graça"
+  },
+  {
+    "path": "/en/lisbon-olaias-station",
+    "es": "/blog/estacion-olaias-lisboa",
+    "label": "Olaias station"
+  },
+  {
+    "path": "/en/parque-das-nacoes-lisbon",
+    "es": "/blog/parque-das-nacoes-lisboa-que-ver",
+    "label": "Parque das Nações"
+  },
+  {
+    "path": "/en/baixa-lisbon",
+    "es": "/blog/baixa-lisboa-que-ver",
+    "label": "Baixa"
+  },
+  {
+    "path": "/en/lisbon-neighbourhoods",
+    "es": "/blog/barrios-imprescindibles",
+    "label": "Neighbourhoods"
+  },
+  {
+    "path": "/en/lisbon-viewpoints",
+    "es": "/blog/mejores-miradores-lisboa",
+    "label": "Viewpoints"
+  },
+  {
+    "path": "/en/coffee-in-lisbon",
+    "es": "/blog/donde-tomar-cafe-lisboa",
+    "label": "Coffee"
+  },
+  {
+    "path": "/en/lisboa-card",
+    "es": "/blog/lisboa-card-vale-la-pena",
+    "label": "Lisboa Card"
+  },
+  {
+    "path": "/en/what-is-fado",
+    "es": "/blog/fado-historia-origen",
+    "label": "Fado"
+  },
+  {
+    "path": "/en/manueline-style",
+    "es": "/blog/arquitectura-manuelina-lisboa",
+    "label": "Manueline style"
+  },
+  {
+    "path": "/en/belem-lisbon",
+    "es": "/blog/belem-barrio-guia",
+    "label": "Belém"
   }
 ]

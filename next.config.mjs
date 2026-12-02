@@ -4,6 +4,16 @@ import { readFileSync } from 'node:fs';
 const seoPolicy = JSON.parse(readFileSync(new URL('./src/data/seo-url-policy.json', import.meta.url), 'utf8'));
 const migratedSources = new Set(seoPolicy.redirects.map(({ source }) => source));
 
+// English pages are listed once, in the route registry; every other /en/ path
+// keeps redirecting to its Spanish legacy destination.
+const englishRoutes = JSON.parse(readFileSync(new URL('./src/data/english-pilot-routes.json', import.meta.url), 'utf8'));
+const englishSlugs = englishRoutes
+  .map(({ path }) => path.replace(/^\/en\/?/, ''))
+  .filter(Boolean);
+const englishKeep = [...englishSlugs, 'presupuesto', 'transporte', 'tours', 'guia-practica', 'blog/tarjeta-lisboa-card-vale-pena']
+  .map((slug) => `${slug}$`)
+  .join('|');
+
 const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
 
 /** @type {import('next').NextConfig} */
@@ -141,7 +151,7 @@ const nextConfig = {
       // Redirecciones de versiones en/ko a español (sitio monoidioma)
       // /en is the explicitly approved English pilot; other legacy aliases remain.
       { source: '/ko', destination: '/', permanent: true },
-      { source: '/en/:path((?!lisbon-airport-to-city-centre$|lisbon-metro-guide$|lisbon-3-day-itinerary$|pena-palace-tickets$|lisbon-free-walking-tours$|presupuesto$|transporte$|tours$|guia-practica$|blog/tarjeta-lisboa-card-vale-pena$).*)', destination: '/:path', permanent: true },
+      { source: `/en/:path((?!${englishKeep}).*)`, destination: '/:path', permanent: true },
       { source: '/ko/:path((?!presupuesto$|transporte$|tours$|guia-practica$|blog/tarjeta-lisboa-card-vale-pena$).*)', destination: '/:path', permanent: true },
     ];
 

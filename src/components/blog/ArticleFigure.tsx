@@ -4,9 +4,10 @@ import { PhotoAttribution } from '@/components/ui/PhotoAttribution';
 
 type ArticleFigureProps = {
   photo: SectionPhoto;
+  lang?: 'es' | 'en' | 'pt-BR';
 };
 
-export function ArticleFigure({ photo }: ArticleFigureProps) {
+export function ArticleFigure({ photo, lang = 'es' }: ArticleFigureProps) {
   return (
     <figure className="article-figure">
       <Image
@@ -20,7 +21,7 @@ export function ArticleFigure({ photo }: ArticleFigureProps) {
         style={photo.position ? { objectPosition: photo.position } : undefined}
       />
       {/* Solo aparece en fotos de terceros registradas en photo-credits.ts. */}
-      <PhotoAttribution image={photo.src} />
+      <PhotoAttribution image={photo.src} lang={lang} />
     </figure>
   );
 }

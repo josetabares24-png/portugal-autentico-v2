@@ -1015,3 +1015,48 @@ Validación antes del merge: typecheck, build, lint (0 errores; 2 avisos previos
 
 Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 24/11 para el baseline de E-024.
 
+## D-082 — Idiomas: inglés por tandas y piloto en portugués de Brasil, 2/12/2026
+
+**Decisión de José** (elige entre opciones tras la propuesta [IDIOMAS-2026-12-02](strategy/IDIOMAS-2026-12-02.md)): no copiar toda la web de una vez. Inglés por tandas de unas 10 páginas, medidas 28 días cada una; segundo idioma: portugués de Brasil, piloto de 6 páginas como el inglés. Italiano descartado por ahora (mercado menor según Turismo de Lisboa 2025; nadie del proyecto lo revisa).
+
+- **Tanda inglesa 2 (E-026):** las 10 páginas con más impresiones en español (GSC 14/9–11/10/2026) sin versión inglesa: Navegante, Oriente, cómo pagar, Time Out Market, cómo moverse, Volta (devolución de envases), tranvía 28, apps, Graça y patinetes. Ediciones adaptadas con el mismo formato del piloto (respuesta, datos clave, secciones, fuentes), no traducción literal.
+- **Piloto pt-BR (E-027):** `/pt-br/` con portada, aeropuerto, Metro, Navegante, 3 días y Pena. Free tours fuera: GuruWalk solo está integrado en español e inglés y no consta oferta en portugués.
+- Registro de equivalencias común para es/en/pt-BR con `hreflang` recíproco; páginas españolas intactas salvo esa etiqueta.
+- Sin frases en primera persona de José en otros idiomas salvo las ya dadas por él; ejemplos y productos para el lector de cada idioma.
+- Las páginas de E-023 (cómo pagar, cómo moverse, Oriente, Time Out, Graça) ganan `hreflang` a su versión inglesa: anotarlo al leer E-023.
+- Visual (L-003): Preview antes de publicar. Pendiente de José: export de GSC de `/en/` desde el 24/10 (E-019).
+- **Corrección de diseño, 2/12/2026 (DECISIÓN de José):** «Tiene el estilo de diseño viejo antes de la reconstrucción general así que no vale incluso la de en inglés». Las ediciones en inglés (todas, también el piloto ya publicado) y en portugués dejan sus componentes propios (crema, Playfair, terracota) y usan los mismos del rediseño Grok que el español: `DocumentShell`, `Navbar`, `Footer`, `ArticleHero`, `ArticleBody`, `ArticleToc`, `ArticleSources`, `ArticleFooter` y el CSS de `GrokHome` para las portadas. Esos componentes aceptan textos por props con el español por defecto (`article-labels.ts`); cada edición vive en `src/lib/editions.ts` y las guías se convierten al formato de los artículos españoles en `EditionArticle`. Regla desde ahora: **ninguna edición en otro idioma tiene diseño propio**; si cambia el diseño español, cambian todas.
+
+## D-083 — Selector de idioma con banderas y venta por idioma, 2/12/2026
+
+**Petición de José:** «sería bonito … en el header original la bandera y la gente seleccione el idioma y tratar de vender tickets y tours según sea el idioma también». En Preview de `claude/peaceful-galileo-7kbdde`, sin merge (L-003: cambia la cabecera de toda la web española).
+
+- **Cambia lo decidido en D-082/E-027 (aviso, no LOCKED):** hasta ahora la web española no enlazaba visiblemente a otros idiomas (solo `hreflang` y sitemap) y el piloto pt-BR iba sin afiliados para medir primero la demanda. Desde ahora: selector visible en todas las páginas y afiliados en pt-BR. Efecto en la medición: GSC (impresiones y clics orgánicos de E-019/E-026/E-027) no cambia; las visitas de GA4 a `/en` y `/pt-br` sí incluirán gente que llega desde la web española, así que al medir hay que separar por fuente. El evento `select_content` con `content_type=language_switch` mide cuánta gente cambia de idioma.
+- **Selector:** botón con la bandera del idioma actual (y el código en pantallas medianas) junto al botón amarillo; abre Español / English / Português (Brasil). Si la página existe en ese idioma (registro de equivalencias), lleva a ella; si no, a la portada de esa edición y lo dice («English guides», «Guias em português»). Banderas: España, Reino Unido (la edición usa inglés británico) y Brasil (portugués de Brasil, igual que el selector de GuruWalk). En móviles de menos de 380 px el logo baja de 56 a 48 px para que quepa. Sustituye el enlace «Español» de las ediciones.
+- **Venta por idioma, solo producto que existe en ese idioma (comprobado el 2/12 en Tiqets y GuruWalk):**
+  - Tiqets tiene la misma ficha en inglés y en portugués (de Portugal) para Pena (p1120392), Oceanário (p975260) y Castelo de São Jorge (p1106063); rutas leídas del `hreflang` de la ficha española, en `src/lib/edition-bookings.ts`, con nuestro `partner` y campaña propia (`web_ptbr_…`, `web_en_oriente_oceanario`).
+  - GuruWalk tiene una página de free tours de Lisboa en portugués de Brasil (`/ft/pt-br/lisboa`); nuestra integración en vivo solo admite es/en/de/it, así que en portugués se enlaza esa página con la referencia, sin buscador.
+  - Inglés: Oceanário al final de la guía de Oriente (la guía ya lo da como la visita principal de la zona) y el tour de miradores en inglés (53664, pasa por Graça y Senhora do Monte) al final de la guía de Graça.
+  - Portugués: entrada de Pena al final de su guía; free tours en portugués y Castelo (cancelación gratis hasta 24 h) al final de «Lisboa em 3 dias»; bloque «Visitas para planejar antes» en la portada (free tours, Pena, 3 días). Nota de afiliados del pie y de la portada actualizada.
+  - Condiciones copiadas de las fichas: Pena y Oceanário no reembolsables ni cambiables; Castelo, cancelación y cambio gratis hasta 24 h antes. Sin precios (cambian por fecha).
+- **Sin tocar:** contenido de las guías, URLs, `hreflang`, campañas y bloques existentes en español e inglés.
+
+## D-084 — Acelerar las tandas de idiomas, 2/12/2026
+
+**José:** «la idea es que así multipliquemos el SEO» y, ante la propuesta, «hazlo como tú creas correcto». Es delegación estratégica, no aprobación visual: todo sigue en Preview hasta su «aprobado» (L-003).
+
+- **Cambia D-082:** ya no se espera 28 días entre tandas. Se publican tandas de 10 seguidas y la primera señal es la indexación a 2–3 semanas de cada tanda; impresiones y clics a 28/60 días siguen siendo la medida de E-026/E-028/E-029.
+- **Inglés, tanda 3 (E-028):** Olaias, Parque das Nações, Baixa, barrios, miradores, café, Lisboa Card, fado, estilo manuelino y Belém, elegidas por impresiones en español (GSC 14/9–11/10) entre las páginas sin versión inglesa. Mercados se cambió por miradores: sus horarios no se pudieron volver a comprobar en la revisión del 19/10 (Fase 6D) y no se publican horarios sin fecha de comprobación. En barrios y Belém, que la Fase 6B dejó pendientes de revisión factual, solo se mantienen hechos con fuente; las horas de la Torre se remiten a la web oficial.
+- **Portugués, tanda 2 (E-029):** cómo moverse, Oriente, cómo pagar, Time Out, Volta, Graça, bonde 28, aplicaciones, patinetes y free tours en portugués, adaptadas desde las guías inglesas ya verificadas (mismas fuentes y fechas). Cambios para el lector brasileño: pagar en euros o en reales, vocabulario de Portugal frente a Brasil en la guía de aplicaciones (comboio, autocarro, elétrico, casa de banho) en lugar de la frase de José sobre aprender portugués. La guía de free tours se basa en la página de GuruWalk en portugués de Brasil, consultada el 2/12.
+- **Ventas nuevas (D-083, solo producto comprobado en ese idioma el 2/12):** inglés: Oceanário en Parque das Nações, tour del centro en Baixa, Jerónimos y tour de Belém en Belém, Jerónimos en manuelino y Lisboa Card en su guía (Tiqets: cancelación hasta las 23:59 del día anterior, vale canjeable hasta 28 días después de la fecha elegida, distinto de la tienda oficial). Portugués: free tours en su guía. Menú portugués con «Free tours» como botón principal.
+- **Frases de José usadas, todas de VOZ-JOSE:** Senhora do Monte (miradores, Graça), «lo que le enseño a un amigo» (barrios) y el pastel de nata (Belém).
+- **Bandera y nombre del portugués, 2/12/2026 (DECISIÓN de José):** «En bandera pon la de Portugal y no especifiques Brasil; siento que a los portugueses les desagradaría ver eso». El selector muestra la bandera de Portugal y «Português» (antes Brasil y «Português (Brasil)»). Se quitó «do Brasil» de los textos visibles (free tours, portada) y las menciones a reales y a «diferente do Brasil» en cómo pagar y aplicaciones. Se mantiene, sin mostrarse, el `hreflang="pt-BR"` y el `lang="pt-BR"`: el vocabulario de las guías sigue siendo el de Brasil (ônibus, trem, bonde, você), que es el público que busca guías de Lisboa en portugués; cambiar el `hreflang` a `pt` haría competir las páginas en Google Portugal con contenido pensado para Brasil. Si José quiere también vocabulario neutro o de Portugal, es otra decisión (más trabajo y otro público).
+
+## D-085 — Publicar idiomas, selector y ventas por idioma, 2/12/2026
+
+**José aprueba** tras la Preview: «Hazlo» (respuesta a «dime “aprobado” y lo publico»). Cumple L-003 para el cambio visual de la cabecera (selector con banderas en toda la web) y para el diseño de las ediciones en otros idiomas.
+
+- Se publica por PR todo lo de la rama `claude/peaceful-galileo-7kbdde` desde `930bbee`: D-082 (tandas, piloto portugués), corrección de diseño de las ediciones, D-083 (selector y ventas por idioma, bandera de Portugal) y D-084 (tanda inglesa 3 y portuguesa 2).
+- **Sitemap:** de 111 URL en producción (105 en español y 6 en inglés) a 147 (105 en español, 26 en inglés y 16 en portugués).
+- **Medición:** D0 de E-026, E-027, E-028 y E-029 = día del despliegue en producción. Primera lectura: indexación a 2–3 semanas.
+

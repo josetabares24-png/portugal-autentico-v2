@@ -1,119 +1,91 @@
 import Image from "next/image";
-import Link from "next/link";
-import { getPhotoCredit } from "@/data/photo-credits";
+import { PhotoAttribution } from "@/components/ui/PhotoAttribution";
 import EnglishGuideLink from "./EnglishGuideLink";
+import s from "@/components/home/GrokHome.module.css";
 
-const penaImage = "/images/commons/sintra-palacio-pena-wikimedia.webp";
+/*
+ * Visits to plan ahead from the English home, with the activity cards of the
+ * Spanish home. Destinations and tracking placements are unchanged.
+ */
+const visits = [
+  {
+    id: "walking-tours",
+    href: "/en/lisbon-free-walking-tours#disponibilidad",
+    placement: "home-walking-tours",
+    photo: "/images/lisboa-originales/rua-augusta-arco-lisboa.webp",
+    alt: "Rua Augusta and the arch in the centre of Lisbon",
+    badge: "On foot",
+    kicker: "Explore on foot",
+    title: "A walking tour in English",
+    text: "Check departures for your date. Reserve without paying in advance and leave a tip for your guide after the walk.",
+    note: "Tip after the walk",
+    cta: "Find a tour",
+  },
+  {
+    id: "pena",
+    href: "/en/pena-palace-tickets",
+    placement: "home-pena-tickets",
+    photo: "/images/commons/sintra-palacio-pena-wikimedia.webp",
+    alt: "The yellow and red towers of Pena Palace in Sintra",
+    badge: "Full day",
+    kicker: "A day in Sintra",
+    title: "Choose your Pena Palace visit",
+    text: "Palace rooms or park only? Compare admission, change conditions and the journey up from Sintra before choosing your ticket.",
+    note: "Timed entry",
+    cta: "Compare tickets",
+  },
+  {
+    id: "three-days",
+    href: "/en/lisbon-3-day-itinerary",
+    placement: "home-three-days",
+    photo: "/images/lisboa-originales/alfama-rua-da-adica-lisboa.jpg",
+    alt: "A street in Alfama, Lisbon",
+    badge: "Route",
+    kicker: "First visit",
+    title: "Three days, planned by neighbourhood",
+    text: "Baixa and Chiado, Alfama and the castle hill, then Belém, with a clear choice about adding Sintra.",
+    note: "Free guide",
+    cta: "See the route",
+  },
+];
 
 export default function EnglishVisitChoices() {
-  const credit = getPhotoCredit(penaImage);
   return (
-    <section
-      id="book-your-visit"
-      aria-labelledby="visits-title"
-      className="scroll-mt-24 border-y border-border-soft bg-white/40"
-    >
-      <div className="mx-auto max-w-6xl px-6 py-10 md:py-14">
-        <div className="mb-8 grid gap-4 md:grid-cols-2 md:gap-16">
-          <div>
-            <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-terracotta">
-              Tours & tickets
-            </p>
-            <h2
-              id="visits-title"
-              className="font-display text-3xl font-semibold not-italic leading-tight md:text-4xl"
-            >
-              Two visits to plan ahead.
-            </h2>
-          </div>
-          <p className="max-w-lg self-end text-base leading-relaxed text-text-secondary">
-            Choose a walk in English, or work out which Pena ticket includes the
-            visit you want. Start with the details, then pick a date.
+    <section id="book-your-visit" className={s.activitySection} aria-labelledby="visits-title">
+      <div className={s.container}>
+        <div className={s.centerHeading}>
+          <p className={s.scriptLabel}>Tours & tickets</p>
+          <h2 id="visits-title" className={s.sectionHeading}>
+            Visits to plan ahead
+          </h2>
+          <p className={s.sectionLead}>
+            Reservations are completed with the named provider. Some booking links in the guides are affiliate links.
           </p>
         </div>
-        <div className="grid gap-9 md:grid-cols-2 md:gap-10">
-          <div>
-            <EnglishGuideLink
-              href="/en/lisbon-free-walking-tours#disponibilidad"
-              placement="home-walking-tours"
-              className="group block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-night"
-            >
-              <div className="relative aspect-[16/9] overflow-hidden">
-                <Image
-                  src="/images/lisboa-originales/rua-augusta-arco-lisboa.webp"
-                  alt="Rua Augusta and the arch in the centre of Lisbon"
-                  fill
-                  sizes="(max-width:768px) 100vw, 540px"
-                  className="object-cover transition-transform duration-500 motion-safe:group-hover:scale-[1.025]"
-                />
+        <div className={s.activityGrid}>
+          {visits.map((visit) => (
+            <article className={s.activityCard} key={visit.id}>
+              <EnglishGuideLink href={visit.href} placement={visit.placement}>
+                <div className={s.activityPhoto}>
+                  <Image src={visit.photo} alt={visit.alt} fill sizes="(max-width: 640px) 100vw, 33vw" />
+                  <span className={s.activityBadge}>{visit.badge}</span>
+                </div>
+              </EnglishGuideLink>
+              <div className={s.activityBody}>
+                <span className={s.activityKicker}>{visit.kicker}</span>
+                <h3>{visit.title}</h3>
+                <p>{visit.text}</p>
+                <div className={s.activityAction}>
+                  <small>{visit.note}</small>
+                  <EnglishGuideLink href={visit.href} placement={`${visit.placement}-button`} className={s.tealButton}>
+                    {visit.cta}
+                  </EnglishGuideLink>
+                </div>
               </div>
-              <p className="mt-5 text-xs font-bold uppercase tracking-[0.12em] text-terracotta">
-                Explore on foot
-              </p>
-              <h3 className="mt-2 font-display text-2xl font-semibold not-italic">
-                A walking tour in English
-              </h3>
-              <p className="mt-3 max-w-md text-sm leading-relaxed text-text-secondary">
-                Check departures for your date. Reserve without paying in
-                advance and leave a tip for your guide after the walk.
-              </p>
-              <span className="mt-4 inline-flex min-h-11 items-center gap-3 border-b border-terracotta text-sm font-bold">
-                Find a tour for your date <span aria-hidden="true">→</span>
-              </span>
-            </EnglishGuideLink>
-          </div>
-          <div>
-            <EnglishGuideLink
-              href="/en/pena-palace-tickets"
-              placement="home-pena-tickets"
-              className="group block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-night"
-            >
-              <div className="relative aspect-[16/9] overflow-hidden">
-                <Image
-                  src={penaImage}
-                  alt="The yellow and red towers of Pena Palace in Sintra"
-                  fill
-                  sizes="(max-width:768px) 100vw, 540px"
-                  className="object-cover transition-transform duration-500 motion-safe:group-hover:scale-[1.025]"
-                />
-              </div>
-              <p className="mt-5 text-xs font-bold uppercase tracking-[0.12em] text-terracotta">
-                A day in Sintra
-              </p>
-              <h3 className="mt-2 font-display text-2xl font-semibold not-italic">
-                Choose your Pena Palace visit
-              </h3>
-              <p className="mt-3 max-w-md text-sm leading-relaxed text-text-secondary">
-                Palace rooms or park only? Compare admission, change conditions
-                and the journey up from Sintra before choosing your ticket.
-              </p>
-              <span className="mt-4 inline-flex min-h-11 items-center gap-3 border-b border-terracotta text-sm font-bold">
-                Compare Pena tickets <span aria-hidden="true">→</span>
-              </span>
-            </EnglishGuideLink>
-            {credit ? (
-              <p className="mt-3 text-xs leading-relaxed text-text-secondary">
-                Photo: {credit.author} /{" "}
-                <Link className="underline" href={credit.sourceUrl}>
-                  Wikimedia Commons
-                </Link>
-                ,{" "}
-                <Link
-                  className="underline"
-                  href={credit.licenseUrl || credit.sourceUrl}
-                >
-                  {credit.license}
-                </Link>
-                . Cropped.
-              </p>
-            ) : null}
-          </div>
+              <PhotoAttribution image={visit.photo} lang="en" />
+            </article>
+          ))}
         </div>
-        <p className="mt-8 max-w-3xl border-t border-border-soft pt-4 text-xs leading-relaxed text-text-secondary">
-          Reservations are completed with the named provider. Some booking links
-          in the guides are affiliate links; check the final inclusions and
-          conditions before reserving.
-        </p>
       </div>
     </section>
   );

@@ -106,14 +106,24 @@ for (const route of routes) {
       );
     else if (href.startsWith("/")) anchorTargets.add(href);
   }
-  const spanishNavLinks = [
-    ...d.querySelectorAll('nav[aria-label="Main navigation"] a'),
-  ].filter((a) => a.textContent.trim() === "Español");
+  // Header language selector (flags): Spanish and Portuguese links point to
+  // the same page when it exists, otherwise to that edition's home.
+  const switchLinks = (lang) =>
+    [...d.querySelectorAll('nav[aria-label="Main navigation"] a')].filter(
+      (a) => (a.getAttribute("hreflang") || a.getAttribute("hrefLang")) === lang,
+    );
+  const portugueseRoutes = JSON.parse(
+    await fs.readFile("src/data/portuguese-pilot-routes.json", "utf8"),
+  );
+  const portugueseTarget =
+    portugueseRoutes.find((r) => r.es === route.es)?.path ?? "/pt-br";
   check(
     route.path,
     "language switch retains article context",
-    spanishNavLinks.length === 2 &&
-      spanishNavLinks.every((a) => a.getAttribute("href") === route.es),
+    switchLinks("es").length === 1 &&
+      switchLinks("es")[0].getAttribute("href") === route.es &&
+      switchLinks("pt-BR").length === 1 &&
+      switchLinks("pt-BR")[0].getAttribute("href") === portugueseTarget,
   );
   if (route.path !== "/en") {
     const article = articles.find((a) => route.path.endsWith("/" + a.slug));
@@ -128,24 +138,28 @@ for (const route of routes) {
           Boolean(answer[0].closest("[data-english-tours-hero]")) &&
           Boolean(main.querySelector('header a[href="#disponibilidad"]')),
       );
-    } else
+    } else {
+      // Same template as the Spanish articles: editorial header with the
+      // photograph, then the answer as the first paragraph of the body.
+      const order = [...main.querySelectorAll("p,h2")];
+      const firstSection = order.findIndex((e) => e.tagName === "H2");
       check(
         route.path,
-        "direct answer appears once before hero photograph",
+        "direct answer appears once before the first section",
         answer.length === 1 &&
-          Boolean(answer[0].closest("header")) &&
-          [...main.querySelector("header").querySelectorAll("p,img")].indexOf(
-            answer[0],
-          ) <
-            [
-              ...main.querySelector("header").querySelectorAll("p,img"),
-            ].findIndex((e) => e.tagName === "IMG"),
+          !answer[0].closest("header") &&
+          order.indexOf(answer[0]) < firstSection,
       );
+    }
   } else {
     check(
       route.path,
-      "home offers two contextual booking decisions",
-      d.querySelectorAll('#book-your-visit a[href^="/en/"]').length === 2,
+      "home offers three contextual booking decisions",
+      new Set(
+        [...d.querySelectorAll('#book-your-visit a[href^="/en/"]')].map((a) =>
+          a.getAttribute("href").split("#")[0],
+        ),
+      ).size === 3,
     );
     check(
       route.path,
@@ -179,9 +193,9 @@ for (const route of routes) {
     );
     check(
       route.path,
-      "one affiliate CTA after booking comparison",
+      "one affiliate CTA after the guide",
       bookingLinks.length === 1 &&
-        Boolean(bookingLinks[0].closest("#where-to-book")) &&
+        Boolean(bookingLinks[0].closest('[data-editorial-cta="final"]')) &&
         d.querySelectorAll('a[rel~="sponsored"]').length === 1,
     );
   }
@@ -272,7 +286,8 @@ for (const route of routes) {
         (s) =>
           s["@type"] === "BlogPosting" &&
           s.inLanguage === "en" &&
-          s.mainEntityOfPage === site + route.path,
+          (s.mainEntityOfPage?.["@id"] ?? s.mainEntityOfPage) ===
+            site + route.path,
       ),
     );
   check(
@@ -357,10 +372,12 @@ for (const bad of ["/en/unpublished-pilot-guide", "/no-existe-english-pilot"]) {
 }
 const xml = await (await fetch(base + "/sitemap.xml")).text();
 const sitemap = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
+// The total changes with every new article; what matters is no duplicates
+// and every English page listed exactly once (checked below).
 check(
   "/sitemap.xml",
-  "100 Spanish plus6 English URLs",
-  sitemap.length === 106,
+  "no duplicate URLs",
+  new Set(sitemap).size === sitemap.length,
   String(sitemap.length),
 );
 for (const route of routes)

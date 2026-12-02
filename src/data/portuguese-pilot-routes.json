@@ -1,0 +1,87 @@
+[
+  {
+    "path": "/pt-br",
+    "es": "/",
+    "label": "Comece aqui"
+  },
+  {
+    "path": "/pt-br/aeroporto-de-lisboa-ao-centro",
+    "es": "/blog/aeropuerto-lisboa-al-centro",
+    "label": "Do aeroporto",
+    "nav": true
+  },
+  {
+    "path": "/pt-br/metro-de-lisboa",
+    "es": "/blog/metro-lisboa-guia",
+    "label": "Metrô",
+    "nav": true
+  },
+  {
+    "path": "/pt-br/cartao-navegante-lisboa",
+    "es": "/blog/tarjeta-navegante-lisboa",
+    "label": "Navegante",
+    "nav": true
+  },
+  {
+    "path": "/pt-br/lisboa-em-3-dias",
+    "es": "/itinerarios/lisboa-3-dias-premium",
+    "label": "Três dias",
+    "nav": true
+  },
+  {
+    "path": "/pt-br/palacio-da-pena-ingressos",
+    "es": "/blog/palacio-da-pena-entradas",
+    "label": "Palácio da Pena",
+    "nav": true
+  },
+  {
+    "path": "/pt-br/como-se-locomover-em-lisboa",
+    "es": "/blog/como-moverse-por-lisboa",
+    "label": "Como se locomover"
+  },
+  {
+    "path": "/pt-br/estacao-do-oriente-lisboa",
+    "es": "/blog/estacion-oriente-lisboa",
+    "label": "Estação do Oriente"
+  },
+  {
+    "path": "/pt-br/como-pagar-em-portugal",
+    "es": "/blog/como-pagar-en-portugal",
+    "label": "Como pagar"
+  },
+  {
+    "path": "/pt-br/time-out-market-lisboa",
+    "es": "/blog/time-out-market-lisboa",
+    "label": "Time Out Market"
+  },
+  {
+    "path": "/pt-br/volta-devolucao-de-embalagens",
+    "es": "/blog/volta-portugal-devolucion-envases",
+    "label": "Volta"
+  },
+  {
+    "path": "/pt-br/bonde-28-lisboa",
+    "es": "/blog/tram-28-historia-guia",
+    "label": "Bonde 28"
+  },
+  {
+    "path": "/pt-br/graca-lisboa",
+    "es": "/blog/graca-lisboa-que-ver",
+    "label": "Graça"
+  },
+  {
+    "path": "/pt-br/aplicativos-para-lisboa",
+    "es": "/blog/mejores-apps-lisboa",
+    "label": "Aplicativos"
+  },
+  {
+    "path": "/pt-br/patinetes-eletricos-lisboa",
+    "es": "/blog/patinetes-electricos-lisboa",
+    "label": "Patinetes"
+  },
+  {
+    "path": "/pt-br/free-tours-em-lisboa",
+    "es": "/free-tours-lisboa",
+    "label": "Free tours"
+  }
+]

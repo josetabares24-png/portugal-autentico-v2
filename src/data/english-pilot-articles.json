@@ -23,6 +23,7 @@
           "Baixa, Chiado, Alfama and the Avenida area do not have the same final walk. A station can look close on a flat map and still leave you with stairs or a climb. Ask your host which entrance or drop-off point works best with luggage.",
           "For one or two travellers with manageable bags and a station near the door, start by checking the Metro route. For a family, several large cases or a late flight, compare the total price of a car with the work of changing trains and walking."
         ],
+        "columns": ["Your situation", "Best option"],
         "rows": [
           ["Near a Metro station", "Metro, after checking the line changes"],
           [
@@ -130,6 +131,7 @@
           "For a small number of Metro journeys, a bank card is simple because you can tap at the gates. Zapping can make sense if you already have a reusable card and want credit for compatible operators; each operator applies its own rules and fare.",
           "The Carris/Metro 24-hour ticket is a different product. At €7.25 it is worth comparing with the journeys you will actually make, especially if you combine Metro and Carris. A day spent walking through Baixa and Alfama may not justify it. Do not assume the Metro-only contactless fare pays for buses or trams too."
         ],
+        "columns": ["Journey", "Option"],
         "rows": [
           ["Occasional Metro ride", "€1.92 contactless"],
           ["Reusable card with Metro credit", "€1.72 per zapping journey"],
@@ -312,9 +314,16 @@
           "The official adult Essential Visit costs €20; the park visit costs €12. Other visit types and age categories have their own prices. Decide whether you want palace interiors before comparing offers.",
           "A guided visit or a day trip from Lisbon is a different product. Transport to Pena is not automatically included in admission."
         ],
+        "columns": ["You want to see", "Ticket"],
         "rows": [
-          ["Palace interiors", "The official Essential Visit includes the New Palace, park and terraces."],
-          ["Gardens and terraces", "The official park ticket includes the grounds and terraces, without the palace rooms."]
+          [
+            "Palace interiors",
+            "The official Essential Visit includes the New Palace, park and terraces."
+          ],
+          [
+            "Gardens and terraces",
+            "The official park ticket includes the grounds and terraces, without the palace rooms."
+          ]
         ],
         "links": [
           [
@@ -456,5 +465,1797 @@
     "sources": [
       ["GuruWalk: Lisbon tours in English", "https://www.guruwalk.com/lisbon"]
     ]
+  },
+  {
+    "slug": "lisbon-navegante-card",
+    "category": "Getting around",
+    "title": "Lisbon Navegante card: zapping, 24-hour tickets and prices",
+    "description": "Which card to buy for a few days in Lisbon: the €0.50 Navegante with zapping credit, the 24-hour ticket, contactless or the Lisboa Card, with 2026 fares.",
+    "image": "/images/lisboa-originales/electrico-15e-caf-lisboa.jpg",
+    "imageAlt": "Tram 15E in Lisbon, used with Navegante and Carris tickets",
+    "answer": "For a few days in Lisbon, buy one Navegante occasional card per person (€0.50) and load it with zapping credit: each Metro, bus or tram journey then costs €1.72. On a day with five or more journeys, the 24-hour Carris/Metro ticket (€7.25) works out cheaper. Avoid paying on board a tram: the same journey costs €3.30.",
+    "essentials": [
+      ["The card", "€0.50 per person, reusable for a year"],
+      ["Zapping journey", "€1.72 Metro and Carris · €2.05 CP trains"],
+      ["24-hour Carris/Metro", "€7.25"],
+      ["24-hour Carris/Metro/CP", "€11.40, with the Sintra and Cascais lines"],
+      ["Contactless at the Metro gates", "€1.92 per journey"],
+      ["Paying on board", "€2.30 bus · €3.30 tram"]
+    ],
+    "sections": [
+      {
+        "id": "what-to-buy",
+        "title": "What to buy for your trip",
+        "paragraphs": [
+          "I get around Lisbon by Metro with a Navegante card myself. For most visitors the same card with zapping credit is the cheapest option; the table shows when something else is better."
+        ],
+        "columns": ["Your trip", "What to buy"],
+        "rows": [
+          [
+            "Three to seven days, mostly walking",
+            "Navegante + zapping; load €10–15 and top up when needed"
+          ],
+          ["A day with many journeys", "24-hour Carris/Metro ticket, €7.25"],
+          [
+            "Arriving at the airport",
+            "Buy the card at Aeroporto Metro station and load zapping"
+          ],
+          [
+            "A day in Sintra or Cascais",
+            "Zapping also works on CP trains, €2.05 per journey"
+          ],
+          [
+            "Many museums in one to three days",
+            "Compare the Lisboa Card, €31 for 24 hours"
+          ],
+          [
+            "One Metro ride and nothing else",
+            "Tap a contactless bank card, €1.92"
+          ]
+        ]
+      },
+      {
+        "id": "what-the-card-is",
+        "title": "What the occasional card is, and what it is not",
+        "paragraphs": [
+          "It is a cardboard card with a chip. It costs €0.50 and includes no journeys: it is what you load a ticket or credit onto. Depending on what you load, it works on the Metro, on Carris buses and trams, on CP urban trains and on the ferries. You can reload it for a year from the day you buy it.",
+          "The personalised Navegante, with your photo, is for monthly passes: €40 for the whole metropolitan area, €30 for a single municipality. It is meant for residents; you do not need it for a holiday.",
+          "One card per person. Even with several journeys loaded, you cannot go through the gate and hand the card back to the next person. Two travellers need two cards."
+        ]
+      },
+      {
+        "id": "when-24-hours-pays",
+        "title": "When the 24-hour ticket pays off",
+        "paragraphs": [
+          "With €1.90 single tickets, the 24-hour ticket (€7.25) is cheaper from the fourth journey: 4 × €1.90 = €7.60. With zapping at €1.72, four journeys cost €6.88 and are still cheaper; the fifth takes you to €8.60. Up to four journeys in a day, zapping; five or more, the 24-hour ticket.",
+          "Watch the changes. A zapping journey is valid for one operator, so Metro and then tram are two deductions (€3.44). The €1.90 single ticket covers both if you make them within 60 minutes. On a day of many Metro and tram changes, the 24-hour ticket removes the problem.",
+          "The 24 hours start from the first validation, not at midnight. Activate it at 15:00 and it lasts until 15:00 the next day."
+        ]
+      },
+      {
+        "id": "sintra-cascais-ferry",
+        "title": "Sintra, Cascais and the ferry to Cacilhas",
+        "paragraphs": [
+          "Trains to Sintra (from Rossio) and Cascais (from Cais do Sodré) are run by CP, and the Navegante works on them. With zapping, each train journey costs €2.05; without it, a return trip from Lisbon to Sintra or Cascais costs €5.10.",
+          "The 24-hour Carris/Metro/CP ticket (€11.40) costs €4.15 more than the Carris/Metro one, almost exactly the two train journeys with zapping (€4.10). It only pays off if you will also move around a lot in Lisbon that day.",
+          "In Sintra, bus 434 up to Pena is not included in any of these tickets. CP sells a Train & Bus day ticket for €14 that covers the Sintra line and buses 434 and 435. For Cacilhas, across the river, use the 24-hour ticket with Transtejo (€10.35) or zapping."
+        ],
+        "links": [["Pena Palace tickets", "/en/pena-palace-tickets"]]
+      },
+      {
+        "id": "lisboa-card",
+        "title": "And the Lisboa Card?",
+        "paragraphs": [
+          "The Lisboa Card is not a Navegante: it is the tourist card sold by Turismo de Lisboa. It includes public transport, CP trains to Sintra and Cascais among them, and entry to more than 50 museums and monuments. It costs €31 for 24 hours, €51 for 48 and €62 for 72; for children aged 4 to 15, €21, €28 and €35.",
+          "An example with official prices: Jerónimos (€18), Belém Tower (€15) and a day of transport (€7.25) add up to €40.25, against €31 for the 24-hour card. If you will only walk and see one museum, it does not pay off.",
+          "For Jerónimos and Belém Tower you must book a time slot with your card number, which you only have after exchanging the voucher for the physical card. The big national monuments close on Mondays, so do not activate the card on a Monday."
+        ]
+      },
+      {
+        "id": "buying-and-mistakes",
+        "title": "Where to buy it, and mistakes that cost money",
+        "paragraphs": [
+          "Buy and load the card at the machines in Metro stations, the airport one included, and at CP stations such as Rossio and Cais do Sodré. Zapping loads start at €3, with a €40 maximum balance. Keep the receipt: you need it to move the balance to a new card if yours stops working.",
+          "The card holds one ticket type at a time. With zapping credit on it, the machine will not let you add a 24-hour ticket until the credit is used. Load zapping in small amounts, or buy a second card for the 24-hour day.",
+          "Validate on every tram and bus, also with a 24-hour ticket, and do not load a new ticket in the middle of a validated journey: CP warns that it can cancel the validation. And keep the card when you leave; it still works for a year."
+        ],
+        "links": [
+          ["Lisbon Metro: tickets, lines and hours", "/en/lisbon-metro-guide"],
+          ["Getting around Lisbon", "/en/getting-around-lisbon"]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Metro Lisboa: occasional Navegante card",
+        "https://www.metrolisboa.pt/en/buy/viva-viagem-card/"
+      ],
+      [
+        "Metro Lisboa: fares, zapping and contactless",
+        "https://www.metrolisboa.pt/en/buy/"
+      ],
+      [
+        "Carris: 2026 fares, including on-board prices",
+        "https://www.carris.pt/en/discover/prices-table-2026/"
+      ],
+      [
+        "CP: Navegante occasional card on urban trains",
+        "https://www.cp.pt/info/w/cartao-recarregavel-navegante-ocasional"
+      ],
+      [
+        "CP: Lisbon urban train prices 2026 (PDF)",
+        "https://cp.pt/info/documents/d/cp/precos-comboios-urbanos-lisboa"
+      ],
+      [
+        "Visit Lisboa Shop: Lisboa Card",
+        "https://shop.visitlisboa.com/pt/products/lisboa-card"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-11-24"
+  },
+  {
+    "slug": "getting-around-lisbon",
+    "category": "Getting around",
+    "title": "Getting around Lisbon: Metro, trams, buses and trains",
+    "description": "Which transport to use for each journey in Lisbon: Metro across the city, trams as an experience, buses, trains to Belém, Sintra and Cascais, and taxis.",
+    "image": "/images/funicular-bica-turistas.jpg",
+    "imageAlt": "People waiting next to the Bica funicular on a steep Lisbon street",
+    "answer": "On a first visit, walk between nearby neighbourhoods and use the Metro for longer distances. Take the train to Sintra or Cascais, and compare tram, train or bus for Belém. Keep a taxi or ride-hailing app for luggage, late nights and awkward connections. In Lisbon, the hill you avoid matters as much as the distance.",
+    "essentials": [
+      ["Metro hours", "06:30–01:00"],
+      ["Carris/Metro single ticket", "€1.90, valid for 60 minutes"],
+      ["Zapping journey", "€1.72"],
+      ["24-hour Carris/Metro", "€7.25"],
+      ["Belém", "Tram 15E, train from Cais do Sodré or bus"],
+      ["Sintra · Cascais", "CP trains from Rossio · Cais do Sodré"]
+    ],
+    "sections": [
+      {
+        "id": "metro",
+        "title": "The Metro: fast for clear distances",
+        "paragraphs": [
+          "The Metro is the most predictable way to move between connected areas: the airport, Saldanha, Marquês, Baixa-Chiado, Cais do Sodré and Oriente, among others. It does not reach every historic neighbourhood, but it saves many long journeys above ground.",
+          "From the airport it is practical with manageable luggage and accommodation near a station. Aeroporto to Saldanha takes about 20 minutes, but many central addresses need a change of line."
+        ],
+        "links": [
+          ["Lisbon Metro: tickets, lines and hours", "/en/lisbon-metro-guide"],
+          [
+            "Lisbon Airport to the city centre",
+            "/en/lisbon-airport-to-city-centre"
+          ]
+        ]
+      },
+      {
+        "id": "trams",
+        "title": "Trams: an icon, not always efficient transport",
+        "paragraphs": [
+          "Tram 28 is famous for good reason: narrow streets, steep hills and a very recognisable Lisbon. It can also be full, slow and queued. If you want it as an experience, try early or late in the afternoon; if you just need to get somewhere, it may not be the best tool.",
+          "For Belém, look at the 15E: Carris publishes its route between Praça da Figueira and Algés via Cais do Sodré and Belém. It does not leave from Martim Moniz. Works can change stops or replace sections with buses, so check the service on the day."
+        ],
+        "links": [["Tram 28: route, stops and queues", "/en/lisbon-tram-28"]]
+      },
+      {
+        "id": "buses-and-lifts",
+        "title": "Buses, lifts and funiculars",
+        "paragraphs": [
+          "Buses fill the gaps the Metro leaves: viewpoints, residential areas and places that are awkward on foot. They depend on traffic and are less intuitive on a first visit. The Carris app shows buses and trams in real time, which turns guessing into a usable option.",
+          "Lisbon’s lifts and funiculars exist because the city really climbs. After the Glória funicular accident in September 2025 they were closed for checks. In October 2026 Bica, Lavra and Santa Justa were still closed with no reopening date, and Carris expects a new Glória lift around 2029. The Graça funicular reopened on 30 April 2026. Check Carris before counting on one to get up a hill."
+        ]
+      },
+      {
+        "id": "trains",
+        "title": "Trains to Belém, Sintra and Cascais",
+        "paragraphs": [
+          "For Cascais, the usual train leaves from Cais do Sodré, on a line that also serves Belém. For Sintra, the train from Rossio is the most direct for anyone staying in the centre. CP prices urban trains by zone and journey: check its planner rather than assuming a single fare.",
+          "Do not combine Sintra and Cascais in one day if you want to enjoy them. It works on paper, but the day becomes a series of waits. On a first visit, choose one day trip and do it well."
+        ],
+        "links": [["Pena Palace tickets", "/en/pena-palace-tickets"]]
+      },
+      {
+        "id": "walking",
+        "title": "Walking, with a strategy",
+        "paragraphs": [
+          "Baixa is easy on foot, Chiado asks for a climb, Alfama for patience and Graça for strong legs. When you can, start at the top and walk down, and group nearby viewpoints instead of spreading them over different days.",
+          "In summer, avoid long climbs at midday; in the rain, the Portuguese pavement (calçada) is slippery. With limited mobility, a pushchair or tired legs, favour flat areas such as Baixa, parts of Avenida da Liberdade, Parque das Nações and the riverside."
+        ]
+      },
+      {
+        "id": "tickets-taxis-night",
+        "title": "Tickets, taxis and getting back at night",
+        "paragraphs": [
+          "The Navegante occasional card (€0.50) holds single tickets or zapping credit, and each traveller needs their own. For several journeys, compare the 24-hour tickets: Carris/Metro €7.25, with the Cacilhas ferry €10.35, with CP trains €11.40. Contactless at the Metro gates costs €1.92 per journey and covers only the Metro.",
+          "Taxis, Uber and Bolt are good for one-off journeys: arriving with luggage, coming back late or skipping a hill. At the airport, use the official ranks and pick-up zones or the app, not someone offering a ride inside the terminal. The Metro does not run all night, so if you go out in Bairro Alto, Cais do Sodré or Santos, decide beforehand how you will get back."
+        ],
+        "links": [
+          ["Navegante card and fares", "/en/lisbon-navegante-card"],
+          ["E-scooters in Lisbon", "/en/lisbon-e-scooters"]
+        ]
+      }
+    ],
+    "sources": [
+      ["Metro Lisboa: buying tickets", "https://www.metrolisboa.pt/en/buy/"],
+      [
+        "Metro Lisboa: contactless bank cards",
+        "https://www.metrolisboa.pt/en/ride-on-metro-lisboa-with-contactless-payment-card/"
+      ],
+      [
+        "Carris: 2026 fares",
+        "https://www.carris.pt/en/discover/prices-table-2026/"
+      ],
+      [
+        "Carris: service changes",
+        "https://www.carris.pt/viaje/alteracoes-de-servico/"
+      ],
+      [
+        "Carris: route of line 15E",
+        "https://www.carris.pt/en/travel/carreiras/15e/"
+      ],
+      ["CP: Lisbon urban trains", "https://www.cp.pt/info/en/lisbon"],
+      [
+        "Lisbon Airport: public transport",
+        "https://www.lisbonairport.pt/en/lis/access-parking/getting-to-and-from-the-airport/public-transportation?language=en"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-15"
+  },
+  {
+    "slug": "lisbon-tram-28",
+    "category": "Getting around",
+    "title": "Lisbon Tram 28: route, stops, fares and queues",
+    "description": "A practical guide to Lisbon’s Tram 28: the route, the most useful stops on a first visit, 2026 fares and how to check service changes before you queue.",
+    "image": "/images/tranvia-28.jpg",
+    "imageAlt": "Yellow Lisbon tram in a narrow street of the historic centre",
+    "answer": "Tram 28, Carris line 28E, runs through several of Lisbon’s most visited neighbourhoods: Graça, Alfama, Baixa, Chiado, Estrela and Campo de Ourique. It is useful transport but often full. Ride the stretch that saves you a climb, board with a loaded card rather than paying €3.30 on board, and check the official route on the day: works and events often change it.",
+    "essentials": [
+      ["Line", "28E, run by Carris"],
+      ["Usual route", "Martim Moniz – Campo de Ourique (Prazeres)"],
+      ["Paying on board", "€3.30"],
+      ["Zapping journey", "€1.72"],
+      ["Carris/Metro single ticket", "€1.90"],
+      ["24-hour Carris/Metro", "€7.25"]
+    ],
+    "sections": [
+      {
+        "id": "route",
+        "title": "Where the route goes",
+        "paragraphs": [
+          "The official route lists stops and areas such as Martim Moniz, Graça, Voz do Operário, Portas do Sol, Miradouro de Santa Luzia, Sé, Baixa, Chiado, Praça Luís de Camões, Estrela and Campo de Ourique. That sequence explains why the 28E draws so many visitors.",
+          "You do not need to ride the whole line. If your day already passes through Alfama, Chiado or Estrela, use the tram only where it saves a climb or links two visits."
+        ],
+        "columns": ["Stop", "Why get off here"],
+        "rows": [
+          ["Graça", "The neighbourhood and its viewpoints"],
+          [
+            "Portas do Sol / Santa Luzia",
+            "One of the best-known viewpoints in Alfama"
+          ],
+          ["Sé", "Start or finish a walk through lower Alfama"],
+          ["Chiado / Praça Luís de Camões", "Chiado, Bairro Alto and Bica"],
+          ["Estrela", "The basilica and the garden"],
+          ["Campo de Ourique (Prazeres)", "Western end of the usual route"]
+        ]
+      },
+      {
+        "id": "fares",
+        "title": "What it costs in 2026",
+        "paragraphs": [
+          "Carris charges €3.30 to pay on board a tram in 2026. With a valid ticket, a Carris/Metro single costs €1.90, a zapping journey €1.72 and the 24-hour Carris/Metro ticket €7.25. Touch the card on the reader every time you board, also with a 24-hour ticket."
+        ],
+        "links": [["Navegante card and fares", "/en/lisbon-navegante-card"]]
+      },
+      {
+        "id": "queues",
+        "title": "Avoiding long waits",
+        "paragraphs": [
+          "Demand changes with the time, the season and service incidents. Rather than chasing a perfect hour, look at the queue and decide: if the tram arrives full or the wait breaks your plan, carry on walking or take another Carris or Metro connection and pick up the 28E on another stretch.",
+          "Early morning and the end of the day are usually easier than peak sightseeing hours, but there is no guarantee of a seat. Boarding at an intermediate stop does not guarantee one either: the tram may arrive full."
+        ],
+        "links": [["Graça: viewpoints and a walk", "/en/graca-lisbon"]]
+      },
+      {
+        "id": "check-the-service",
+        "title": "Check the official service before you go",
+        "paragraphs": [
+          "Look at the Carris page for line 28E on the day; in October 2026 it showed the Martim Moniz – Campo de Ourique (Prazeres) route with temporary notices. A works site or an event can move the terminus, split the service or replace part of the route with buses."
+        ],
+        "links": [["Getting around Lisbon", "/en/getting-around-lisbon"]]
+      }
+    ],
+    "sources": [
+      [
+        "Carris: line 28E, route and timetable",
+        "https://www.carris.pt/viaje/carreiras/28e/"
+      ],
+      [
+        "Carris: 2026 fares",
+        "https://www.carris.pt/en/discover/prices-table-2026/"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-21"
+  },
+  {
+    "slug": "lisbon-oriente-station",
+    "category": "Getting around",
+    "title": "Lisbon Oriente station: trains, Metro, buses and what to see",
+    "description": "How Gare do Oriente works as eastern Lisbon’s transport hub, which part is Santiago Calatrava’s design and what to see in Parque das Nações next door.",
+    "image": "/images/lisboa-originales/estacion-oriente-lisboa/estacion-oriente-lisboa-tren-cubierta-calatrava.jpg",
+    "imageAlt": "Train standing under the glass and steel roof of Oriente station in Lisbon",
+    "answer": "Oriente is the big transport hub of eastern Lisbon: long-distance, regional and urban trains, the Red Metro line and buses meet next to Parque das Nações. If you visit the Oceanário or catch a train, you will probably pass through it. Its glass and steel roof belongs to Santiago Calatrava’s railway terminal, opened on 19 May 1998 for Expo 98.",
+    "essentials": [
+      ["Trains", "Long-distance, regional and urban"],
+      ["Metro", "Red line: Olaias, Alameda, airport"],
+      ["Opened", "19 May 1998, for Expo 98"],
+      ["Railway terminal", "Santiago Calatrava"],
+      ["Metro station", "A separate work, by Sanchez Jorge"],
+      ["Next door", "Parque das Nações and the Oceanário"]
+    ],
+    "sections": [
+      {
+        "id": "how-it-works",
+        "title": "How the hub is laid out",
+        "paragraphs": [
+          "Gare do Oriente is organised in levels. Trains run on top, under the big roof; the Metro is below; walkways connect with the bus terminal and the street. Do not think of it as a single hall: each mode has its own entrances and boards, and changing may mean going down, across and up again.",
+          "Inside, think in three steps: find your mode of transport, find its level, confirm the platform or bay. The signs comboios (trains), metro and autocarros (buses) help more than the shape of the building."
+        ]
+      },
+      {
+        "id": "architecture",
+        "title": "Calatrava’s roof, and what is not his",
+        "paragraphs": [
+          "Infraestruturas de Portugal credits Santiago Calatrava with the railway station, opened on 19 May 1998 to serve the international exhibition. Its most visible element is the modular glass and steel roof over the upper platforms; from below, the modules repeat like a geometric grove and filter the light onto the tracks.",
+          "The underground Metro station is not Calatrava’s. Metro de Lisboa credits its architecture to Sanchez Jorge, also opened in 1998, with an art programme related to the oceans."
+        ]
+      },
+      {
+        "id": "connections",
+        "title": "Using it without losing time",
+        "paragraphs": [
+          "Platforms, bays and times change, so check your ticket or the operator’s planner instead of memorising a list. For Sintra, Cascais and other destinations, another Lisbon station is often more direct.",
+          "The Red line links Oriente with Olaias, Alameda and the airport; from much of the centre you will need a change. If you arrive by taxi or app, say whether you need trains or buses: Oriente covers a bigger area than the map suggests. With a train to catch, find the platform first and look at the roof afterwards."
+        ],
+        "links": [
+          ["Lisbon Metro: tickets, lines and hours", "/en/lisbon-metro-guide"],
+          ["Getting around Lisbon", "/en/getting-around-lisbon"]
+        ]
+      },
+      {
+        "id": "around-the-station",
+        "title": "What to see around the station",
+        "paragraphs": [
+          "You come out in Parque das Nações, a flat, contemporary district by the Tagus. The Vasco da Gama shopping centre faces the station; the riverside promenade and the Oceanário are within walking distance.",
+          "The Oceanário is the main visit and needs more time than the station. The area works well with children, in intermittent rain and as a break from the hills of the historic centre. It is worth the trip if you are already going to Parque das Nações or like contemporary architecture; with only a few hours in Lisbon, it is a long way from the old town for a quick photo."
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Infraestruturas de Portugal: Oriente station",
+        "https://www.infraestruturasdeportugal.pt/sites/default/files/pdfs/flipbook/RotasdosAzulejosLinhadoNorte/71/"
+      ],
+      [
+        "Metro de Lisboa: art at Oriente",
+        "https://www.metrolisboa.pt/viver/arte-nas-estacoes-2__trashed/oriente/"
+      ],
+      [
+        "Metro de Lisboa: history of the network",
+        "https://www.metrolisboa.pt/institucional/conhecer/historia-do-metro/"
+      ],
+      [
+        "Oceanário de Lisboa: how to get there",
+        "https://oceanario.pt/planear-a-visita/como-chegar/"
+      ],
+      [
+        "CP: timetables and planner",
+        "https://www.cp.pt/passageiros/pt/como-viajar/horarios"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-21"
+  },
+  {
+    "slug": "lisbon-e-scooters",
+    "category": "Getting around",
+    "title": "E-scooters in Lisbon: prices, apps and where to park",
+    "description": "How to rent an e-scooter in Lisbon, check the price before you unlock it, ride where it is allowed and end the rental without leaving the meter running.",
+    "image": "/images/reserva/img_1415.jpg",
+    "imageAlt": "Riverside promenade and cable cars in Parque das Nações, Lisbon",
+    "answer": "An e-scooter can solve a short trip in Lisbon, but it does not make the hills comfortable or guarantee savings. Before unlocking one, check three things in the app: what it costs, where you can ride and where you can end the rental. There is no single city price: Bolt and Lime combine an unlock fee with per-minute rates that vary by place and time.",
+    "essentials": [
+      ["In Portuguese", "Trotineta"],
+      ["Apps", "Bolt and Lime, among others"],
+      ["Price", "Unlock fee plus minutes, shown in the app"],
+      ["Pavements", "For pedestrians"],
+      ["Pedestrian crossings", "Get off and walk the scooter"],
+      ["Ending the ride", "Park where allowed and wait for confirmation"]
+    ],
+    "sections": [
+      {
+        "id": "price",
+        "title": "Check the price before you unlock",
+        "paragraphs": [
+          "Bolt explains that the cost combines unlocking and minutes, with amounts that vary by location. Lime also refers you to the app for the current rate and warns that it varies by place, time and plan. There is no Lisbon price per minute here because the official pages do not give a single verifiable local fare.",
+          "For pay-as-you-go, add the unlock fee and the minutes you expect at the rate your app shows, plus any extra charge listed before you confirm. Count the time it takes to find your way and an allowed parking spot. Two people need two scooters and two rentals: compare the total with other options."
+        ]
+      },
+      {
+        "id": "apps",
+        "title": "Choosing an app and preparing the ride",
+        "paragraphs": [
+          "Check the map in Bolt or Lime for the vehicles and zones available at that moment; having the app installed does not guarantee a scooter near you. In Bolt, do not confuse scooter rental with ordering a car.",
+          "Before starting, check the battery, your destination and where parking is allowed, and make sure your phone will work at the end of the ride. Planning the route after unlocking means paying while you decide where to go."
+        ],
+        "links": [["Useful apps for Lisbon", "/en/lisbon-travel-apps"]]
+      },
+      {
+        "id": "rules",
+        "title": "Where to ride and where to park",
+        "paragraphs": [
+          "Lisbon City Council’s Liberdade Responsável campaign reminds riders that pavements are for pedestrians, passengers are not allowed and traffic lights apply. At pedestrian crossings, get off and walk the scooter. Keep your phone away while riding and wear a helmet.",
+          "A wide riverside promenade does not mean you can ride all of it or park anywhere. When you park, leave ramps, doors, crossings and walkways clear, and think of someone with a pushchair or a wheelchair."
+        ]
+      },
+      {
+        "id": "ending-the-ride",
+        "title": "Ending the ride without leaving the meter running",
+        "paragraphs": [
+          "Park where the app allows and follow its steps to finish, including a photo if it asks for one. Wait for the confirmation and check the receipt: Lime states that charging continues until the ride ends and the scooter is locked. If you cannot end it, contact support from the app and keep evidence of the place, time and error.",
+          "It makes sense for a specific trip with an allowed route, a decent surface and parking near your arrival. It makes less sense for exploring Alfama’s narrow streets or stopping every few minutes for photos. Hills, cobbles and tram rails need attention: if the ground is wet or you do not feel safe, switch to something else."
+        ],
+        "links": [["Getting around Lisbon", "/en/getting-around-lisbon"]]
+      }
+    ],
+    "sources": [
+      ["Bolt: renting and using scooters", "https://bolt.eu/en/scooters/"],
+      [
+        "Lime: ride costs and fees",
+        "https://help.li.me/hc/pt/articles/115004914208-Custos-e-taxas-de-viagem"
+      ],
+      [
+        "Lisbon City Council: Liberdade Responsável",
+        "https://www.lisboa.pt/liberdade-responsavel"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-18"
+  },
+  {
+    "slug": "lisbon-travel-apps",
+    "category": "Practical",
+    "title": "Useful apps for Lisbon: transport, maps and payments",
+    "description": "The few apps that solve real Lisbon problems: one for every transport operator, offline maps for Alfama, ride-hailing, table bookings and exchange rates.",
+    "image": "/images/turista-tranvia-28.jpg",
+    "imageAlt": "Traveller checking a phone in a Lisbon street as a tram passes",
+    "answer": "Four or five apps are enough. Citymapper puts all of Lisbon’s transport operators in one route, and Google Maps keeps working in Alfama when the signal drops if you download the map before going out. Bolt and Uber cover one-off rides, TheFork books tables and Google Translate’s camera reads handwritten menus. Free Now stopped operating in Portugal in 2023.",
+    "essentials": [
+      ["Routes", "Citymapper"],
+      ["Maps", "Google Maps, with the offline map downloaded"],
+      ["Rides", "Bolt and Uber"],
+      ["Tables", "TheFork"],
+      ["Menus and signs", "Google Translate camera, Portuguese offline"],
+      ["Buses and trams in real time", "Carris app"]
+    ],
+    "sections": [
+      {
+        "id": "transport",
+        "title": "Transport: one app that joins them all",
+        "paragraphs": [
+          "Lisbon’s problem is not a lack of transport but the number of operators: Metro, Carris for buses and trams, CP and Fertagus for trains, Transtejo and Soflusa for the river ferries, Metro Sul do Tejo across the river. Knowing which one you need is half the work.",
+          "Citymapper solves that: it combines the operators and gives you the whole route. If you install only one app, make it this one. For longer stays, the Carris app shows buses and trams in real time, and the navegante app lets you load your card and check the balance without finding a machine."
+        ],
+        "links": [
+          ["Getting around Lisbon", "/en/getting-around-lisbon"],
+          ["Navegante card and fares", "/en/lisbon-navegante-card"]
+        ]
+      },
+      {
+        "id": "maps",
+        "title": "Google Maps, with the map downloaded",
+        "paragraphs": [
+          "Download the offline map before the trip. In Alfama, Mouraria and Graça the streets are narrow, the buildings tall and the signal drops just when you are lost among alleys that follow no logic. With the map downloaded, GPS keeps working without data."
+        ]
+      },
+      {
+        "id": "rides",
+        "title": "Bolt and Uber, and the one that no longer works here",
+        "paragraphs": [
+          "For one-off journeys, with luggage, late at night or to skip a climb, Bolt and Uber both work in Lisbon. Prices are usually similar, so check both before booking. Free Now stopped operating in Portugal on 3 April 2023, although many app lists still recommend it.",
+          "Traditional taxis are perfectly valid, especially from the official rank at the airport. What to avoid is accepting a ride from someone offering one inside the terminal. Bolt and Lime also rent e-scooters."
+        ],
+        "links": [["E-scooters in Lisbon", "/en/lisbon-e-scooters"]]
+      },
+      {
+        "id": "food-money-language",
+        "title": "Food, money and language",
+        "paragraphs": [
+          "TheFork is widely used in Portugal for booking tables, especially where turning up without a reservation means waiting. Use it to book more than to hunt for discounts. Glovo works if one evening you would rather eat in.",
+          "If you come from outside the euro area, an account such as Revolut or Wise avoids your bank’s exchange margin. Wherever you come from, when a card terminal offers to charge you in your own currency, compare it with the euro price: the terminal’s rate is usually worse.",
+          "Many people in Lisbon speak English, so you will not need a translator to order a coffee. Google Translate’s camera helps with a handwritten menu or a timetable; download Portuguese for offline use. Portuguese took me a while when I arrived, but it is not that hard."
+        ],
+        "links": [["Paying in Portugal", "/en/paying-in-portugal"]]
+      }
+    ],
+    "sources": [
+      ["Citymapper: Lisbon", "https://citymapper.com/lisboa"],
+      [
+        "Carris: service changes",
+        "https://www.carris.pt/viaje/alteracoes-de-servico/"
+      ],
+      ["Metro Lisboa: buying tickets", "https://www.metrolisboa.pt/en/buy/"],
+      ["CP: Lisbon urban trains", "https://www.cp.pt/info/en/lisbon"]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-21"
+  },
+  {
+    "slug": "paying-in-portugal",
+    "category": "Money",
+    "title": "Paying in Portugal: cards, cash and cash machines",
+    "description": "Card or cash in Portugal: which cards shops accept, Multibanco and other cash machines, the two fees people confuse and paying in euros or your currency.",
+    "image": "/images/lisboa-originales/esquina-baixa-pombalina-lisboa-01.webp",
+    "imageAlt": "Corner with cafés and shops in Lisbon’s Baixa",
+    "answer": "Bring a card and a little cash in euros. Before you order, check that your card is accepted: having a card terminal does not mean a shop takes every brand. Before taking out cash or accepting a currency conversion, check the fees. No way of paying is free of charges for every card and bank.",
+    "essentials": [
+      ["Cards", "Shops can choose which brands they accept"],
+      ["Cash", "A little for tascas, markets and tips"],
+      ["Cash machines", "Multibanco is the national bank network"],
+      ["At the machine", "Read its own fee on screen before confirming"],
+      ["Euros or your currency?", "Usually euros; compare both prices first"],
+      ["Tips", "Usually in cash, never compulsory"]
+    ],
+    "sections": [
+      {
+        "id": "how-much-cash",
+        "title": "How much cash to bring",
+        "paragraphs": [
+          "Less than people think, but not none. Lisbon pays by card as a matter of course, and you can go days without touching a note. Cash still solves specific situations: small neighbourhood tascas, markets, a kiosk at a viewpoint, tips and shops with a minimum spend for cards.",
+          "Bring a small amount for the first days and top up as you go, rather than carrying the whole budget. If you come from outside the euro area, changing everything before you leave rarely pays off.",
+          "This guide does not recommend any bank or provider: conditions change often and depend on your country and contract. A few days before travelling, check what your own cards charge for paying and for withdrawing cash abroad, and their daily limits."
+        ]
+      },
+      {
+        "id": "where-cards-work",
+        "title": "Where cards work and where they do not",
+        "paragraphs": [
+          "According to Banco de Portugal, shops are not obliged to accept cards and can choose the brands and types they take. If yours is Visa or Mastercard, look for those logos or ask before ordering: accepting Multibanco does not mean accepting your card. The accepted cards should be displayed.",
+          "Debit or credit makes little difference at the till. It matters when withdrawing cash, which many banks treat as a cash advance on a credit card, and for deposits: some hotels and car hire companies prefer or require a credit card to block a guarantee."
+        ]
+      },
+      {
+        "id": "cash-machines",
+        "title": "Cash machines and the two fees",
+        "paragraphs": [
+          "Most cash machines in Portugal belong to Multibanco, the national interbank network, with a blue and green logo. In tourist areas you will also see machines run by independent operators; their fees are set by the operator, not your bank, and are usually less favourable.",
+          "A withdrawal abroad can carry two separate charges: your own bank’s fee, which is in your contract and your banking app, and the machine operator’s fee, which must appear on screen before you confirm, when you can still cancel. With a fixed fee per withdrawal, a few larger withdrawals cost less than many small ones."
+        ]
+      },
+      {
+        "id": "euros-or-your-currency",
+        "title": "Euros or your currency?",
+        "paragraphs": [
+          "If your card is in a currency other than the euro, the card terminal or cash machine may ask whether to pay in euros or in your currency. This is dynamic currency conversion. Choose your currency and the shop’s or operator’s rate and margin apply; choose euros and your bank or card network does the conversion.",
+          "Neither is automatically better in every case, but the terminal’s margin is usually less favourable. When the screen shows two prices, with and without conversion, take a second to compare them."
+        ]
+      },
+      {
+        "id": "contactless-and-exchange",
+        "title": "Contactless, MB WAY and changing money",
+        "paragraphs": [
+          "Contactless is everywhere, with cards, phones and watches; above a certain amount you will be asked for a PIN or phone authentication. MB WAY, the payment app of the Portuguese banking network, is widely used by residents but designed for Portuguese accounts, so as a visitor you probably do not need it.",
+          "If you need to change cash, bureaux de change in very touristy areas and at airports are almost always the most expensive. A “0% commission” sign can hide the margin in the exchange rate: ask how many euros you will receive in total before handing anything over."
+        ],
+        "links": [
+          [
+            "Paying for transport: Navegante card and fares",
+            "/en/lisbon-navegante-card"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Banco de Portugal: card acceptance in shops",
+        "https://clientebancario.bportugal.pt/pt-pt/aceitacao-de-cartoes"
+      ],
+      [
+        "Banco de Portugal: bank customer portal",
+        "https://clientebancario.bportugal.pt/"
+      ],
+      [
+        "Banco de Portugal: bank fee comparator",
+        "https://www.bportugal.pt/comparadorcomissoes"
+      ],
+      [
+        "Multibanco (SIBS): Portugal’s cash machine network",
+        "https://www.multibanco.pt/"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-21"
+  },
+  {
+    "slug": "portugal-bottle-deposit-volta",
+    "category": "Practical",
+    "title": "Volta in Portugal: returning bottles and cans for 10 cents",
+    "description": "What the Volta symbol means, why some drinks carry a 10-cent deposit and how to return the bottles and cans during a trip to Lisbon.",
+    "image": "/images/volta-devolucion-envases-portugal.webp",
+    "imageAlt": "Volta logo and a plastic bottle with Portugal’s deposit-return symbol",
+    "answer": "If a drink in Portugal costs 10 cents more because of its container, check the label before throwing it away. The Volta symbol means you paid a refundable deposit: return the bottle or can at a collection point in the system and get the 10 cents back. Keep it whole, empty and with its cap.",
+    "essentials": [
+      ["Deposit", "€0.10 per container"],
+      ["Running since", "10 April 2026"],
+      ["What", "Plastic bottles and cans with the Volta symbol"],
+      ["Condition", "Empty, not crushed, label readable, cap on"],
+      ["Where", "Machines, manual points and kiosks"],
+      ["Refund", "Voucher, cash, shop credit or donation"]
+    ],
+    "sections": [
+      {
+        "id": "what-volta-is",
+        "title": "What Volta is",
+        "paragraphs": [
+          "Volta is the brand of Portugal’s deposit-return system for drinks containers, running since 10 April 2026. It covers the plastic bottles and cans included in the system: look for the Volta symbol, not just the material.",
+          "The deposit is €0.10 per container, refunded when you return it in good condition; ten accepted containers make €1. It is money you paid in advance, not a discount. A glass bottle or a container without the symbol does not become returnable by taking it to a machine."
+        ]
+      },
+      {
+        "id": "how-to-return",
+        "title": "How to return a bottle or a can",
+        "paragraphs": [
+          "Empty it and keep it whole, without crushing it or damaging the label: the barcode must be readable and bottles need their cap. You do not need to wash it.",
+          "At a machine, put the containers in one by one and follow the instructions. When you finish, complete the operation and take the receipt or choose the refund option offered. Do not walk away after the last can without checking how you will get the money back."
+        ]
+      },
+      {
+        "id": "where-in-lisbon",
+        "title": "Where to return them in Lisbon",
+        "paragraphs": [
+          "The network combines machines, manual collection points and kiosks. Many are linked to supermarkets, but not every shop has one. Volta points and kiosks accept system containers bought elsewhere; bars and restaurants only have to take back the ones they sold."
+        ],
+        "links": [
+          [
+            "Official Volta map of return points",
+            "https://volta.com.pt/onde-devolver/"
+          ]
+        ]
+      },
+      {
+        "id": "getting-the-money",
+        "title": "Getting the money back",
+        "paragraphs": [
+          "Depending on the point, the refund can be a voucher you can turn into cash, shop credit, a loyalty card balance or a donation. In supermarkets and hypermarkets you can ask for cash; you do not have to spend it there. Machine vouchers are valid for a year.",
+          "On a short stay, return them during a normal shop and before your last day: a bag of bottles next to your suitcase is no guarantee you will find a point on the way to the airport. If a machine rejects a container, check the symbol, the cap and the barcode, ask the staff or try another point. Containers outside the system go in the normal recycling."
+        ],
+        "links": [["Paying in Portugal", "/en/paying-in-portugal"]]
+      }
+    ],
+    "sources": [
+      [
+        "DGAE: launch and operation of the deposit system",
+        "https://dgeconomia.gov.pt/comunicacao/noticias/sistema-de-deposito-e-reembolso.aspx"
+      ],
+      [
+        "Volta: containers, returns and refunds",
+        "https://volta.com.pt/perguntas-frequentes/"
+      ],
+      [
+        "SDR Portugal: collection points and refund options",
+        "https://sdrportugal.pt/pontos-de-recolha/"
+      ],
+      ["Volta: map of return points", "https://volta.com.pt/onde-devolver/"]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-18"
+  },
+  {
+    "slug": "time-out-market-lisbon",
+    "category": "Food",
+    "title": "Time Out Market Lisbon: how it works and is it worth it",
+    "description": "An independent guide to Time Out Market Lisbon: how the stalls and shared tables work, what you might spend, opening hours and when it is worth going.",
+    "image": "/images/lisboa-originales/time-out-market-lisboa/time-out-market-lisboa-interior-puestos-comida.jpg",
+    "imageAlt": "Inside Time Out Market Lisbon, with food stalls and shared tables",
+    "answer": "Time Out Market Lisboa works very well for a group with different tastes who want to eat in the same place, without booking, in central Cais do Sodré. It works less well if you want quiet, table service or the cheapest meal possible. It occupies part of the historic Mercado da Ribeira and opens daily from 10:00 to midnight.",
+    "essentials": [
+      ["Where", "Mercado da Ribeira, opposite Cais do Sodré"],
+      ["Hours", "Daily 10:00–00:00; each stall sets its own"],
+      ["How it works", "Order at each stall, sit at shared tables"],
+      ["Booking", "Tables cannot be reserved"],
+      ["Payment", "Credit or debit card, according to its FAQ"],
+      ["Good for", "Groups with different tastes, rainy days"]
+    ],
+    "sections": [
+      {
+        "id": "how-it-works",
+        "title": "What it is and how it works",
+        "paragraphs": [
+          "The food hall opened in 2014 inside Mercado da Ribeira, a market that opened in 1882. Both share the same roof: one part keeps the traditional market and the other is designed for eating. Here, “market” does not mean low prices or everyday neighbourhood life.",
+          "Each stall runs its own queue, payment and kitchen. You order at the counter and find a seat at the shared tables, which cannot be booked. In a group, agree on a meeting point and expect the dishes to be ready at different times."
+        ]
+      },
+      {
+        "id": "stalls-and-prices",
+        "title": "Stalls, menus and what you might spend",
+        "paragraphs": [
+          "You choose by stall. Examples from the official directory checked on 15 October 2026: Marisqueira Azul (fish and seafood), Duro de Matar (Mexican, including tacos and quesadillas), Manteigaria Silva (cheese and charcuterie boards, a different business from the Manteigaria pastry shop), Terra do Bacalhau (pastéis de bacalhau), Manteigaria (pastéis de nata) and Gelato Davvero (ice cream).",
+          "There is no single useful price. Add the dish, a drink and a side or dessert before queuing: a sharing board, tacos and a seafood dish are not the same budget. The market competes on variety, location and convenience for groups, not on being the cheapest meal in Lisbon. With allergies or vegan or gluten-free needs, ask the stall staff."
+        ],
+        "links": [
+          [
+            "Official list of restaurants",
+            "https://www.timeout.com/time-out-market-lisboa/restaurants"
+          ]
+        ]
+      },
+      {
+        "id": "when-and-how",
+        "title": "When to go and how to get there",
+        "paragraphs": [
+          "The general opening hours do not mean every stall serves its full menu until midnight. Lunch and dinner peaks are the busiest, especially at weekends; arriving a little before or after makes it easier to find a table.",
+          "The market is on Avenida 24 de Julho, opposite the Cais do Sodré transport hub, with Metro, trains, buses and ferries; from Chiado you can walk down. If you are taking the train to Cascais or a ferry, fit the meal in before or after rather than crossing the city just for the market."
+        ],
+        "links": [["Getting around Lisbon", "/en/getting-around-lisbon"]]
+      },
+      {
+        "id": "worth-it",
+        "title": "Is it worth it?",
+        "paragraphs": [
+          "Yes, if you value variety, are in a group or are already at Cais do Sodré. No, if you want the cheapest food, a local atmosphere without tourists or a calm dinner with table service. Walking in to look at the menus and the crowd costs a few minutes, and you can decide there.",
+          "Alternatives are close: the traditional part of Mercado da Ribeira in the same building, and restaurants and tascas in Cais do Sodré, Bica and Santos, where a meal can be calmer or cheaper."
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Time Out Market Lisboa: official information",
+        "https://www.timeout.com/time-out-market-lisboa"
+      ],
+      [
+        "Time Out Market Lisboa: official list of restaurants",
+        "https://www.timeout.com/time-out-market-lisboa/restaurants"
+      ],
+      [
+        "Time Out Market Lisboa: bookings, payments and FAQ",
+        "https://www.timeout.com/time-out-market-lisboa/faqs"
+      ],
+      [
+        "Lisbon City Council: Mercado da Ribeira",
+        "https://www.lisboa.pt/pontos-de-interesse/detalhe/mercado-da-ribeira"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-10-15"
+  },
+  {
+    "slug": "graca-lisbon",
+    "category": "Neighbourhoods",
+    "title": "Graça in Lisbon: viewpoints and a walk without extra climbs",
+    "description": "A short walk through Graça with Miradouro da Graça and Senhora do Monte, planned to avoid unnecessary climbs and finish with a view over Lisbon.",
+    "image": "/images/miradouro-grupo-atardecer.jpg",
+    "imageAlt": "People looking over Lisbon from a viewpoint in Graça at sunset",
+    "answer": "Graça sits on a hill above Alfama and Mouraria and has two of Lisbon’s best-known viewpoints: Miradouro da Graça, next to the church, and Senhora do Monte, a few minutes further up. Take transport up, walk between the two viewpoints and come down on foot towards Mouraria or Alfama instead of climbing twice.",
+    "essentials": [
+      ["Viewpoints", "Miradouro da Graça · Senhora do Monte"],
+      ["Getting up", "By transport, to save your legs"],
+      ["Best time", "Senhora do Monte at sunset"],
+      ["Way down", "On foot towards Mouraria or Alfama"],
+      ["Shade and seats", "At Miradouro da Graça"],
+      ["Tram 28", "Reaches Graça; do not depend on a seat"]
+    ],
+    "sections": [
+      {
+        "id": "miradouro-da-graca",
+        "title": "Miradouro da Graça",
+        "paragraphs": [
+          "Graça explains why Lisbon is lived vertically: residential streets on top of a hill, some of the city’s best-known viewpoints and natural links down to Alfama and Mouraria.",
+          "Miradouro da Graça is next to the church and looks over the city and the Tagus. It has shade and room to sit, so it is an easy stop; it does not need a long visit."
+        ]
+      },
+      {
+        "id": "senhora-do-monte",
+        "title": "Senhora do Monte",
+        "paragraphs": [
+          "A few minutes uphill is Senhora do Monte, one of the highest points in this part of Lisbon. From there you can pick out the castle, Baixa, the Tagus estuary and much of the centre. It is my favourite viewpoint in Lisbon; if you can, go up at sunset."
+        ]
+      },
+      {
+        "id": "route",
+        "title": "A simple route without repeating hills",
+        "paragraphs": [
+          "Take transport up to Graça. Start at Largo da Graça and the church, continue to Miradouro da Graça and climb to Senhora do Monte. Afterwards, walk down towards Mouraria or Alfama instead of going back the same way.",
+          "Tram 28 reaches Graça and can be part of the walk, but do not build the visit around getting a seat. If the queue is long, use other transport and enjoy the neighbourhood on foot."
+        ],
+        "links": [
+          ["Tram 28: route, stops and queues", "/en/lisbon-tram-28"],
+          ["Getting around Lisbon", "/en/getting-around-lisbon"]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Visit Lisboa: Miradouro da Graça",
+        "https://www.visitlisboa.com/es/sitios/mirador-de-graca"
+      ],
+      [
+        "Visit Lisboa: Miradouro da Senhora do Monte",
+        "https://www.visitlisboa.com/pt-pt/locais/miradouro-da-senhora-do-monte"
+      ],
+      [
+        "Visit Lisboa: Igreja da Graça",
+        "https://www.visitlisboa.com/pt-pt/sobre-o-turismo-de-lisboa/associados/igreja-da-graca"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-21"
+  },
+  {
+    "slug": "lisbon-olaias-station",
+    "category": "Architecture",
+    "title": "Olaias station, Lisbon: the Metro stop worth a detour",
+    "description": "Why Olaias is Lisbon’s most striking Metro station, who designed it, how to get there on the Red Line and how long to spend there.",
+    "image": "/images/lisboa-originales/estacion-olaias-lisboa/estacion-olaias-lisboa-techo-arte.jpg",
+    "imageAlt": "Coloured ceiling and art pieces above the platforms of Olaias Metro station",
+    "answer": "Olaias is a Red Line Metro station that opened in 1998, designed by the architect Tomás Taveira. Its tall columns, coloured surfaces and suspended pieces make it look nothing like the rest of the network. Twenty to thirty minutes is enough, and it fits easily on the way to Oriente, further along the same line.",
+    "essentials": [
+      ["Line", "Red Line, between Alameda and Bela Vista"],
+      ["Time needed", "20 to 30 minutes"],
+      ["Cost", "Only your Metro fare"],
+      ["Architecture", "Tomás Taveira"],
+      [
+        "Art",
+        "Pedro Cabrita Reis, Graça Pereira Coutinho, Pedro Calapez and Rui Sanches"
+      ],
+      ["Combine with", "Oriente station, on the same line"]
+    ],
+    "sections": [
+      {
+        "id": "what-makes-it-different",
+        "title": "What makes Olaias different",
+        "paragraphs": [
+          "The first surprise is the height. The terrain forced the builders to create a very tall space above the platforms, and that technical need became the station’s strongest feature. The columns seem to hold up a hall far larger than you expect at a neighbourhood stop.",
+          "The colour is part of the structure, not added decoration. Red, yellow, blue and green surfaces run across ceilings, walls and lighting, so the station changes as you move. It makes more sense walking along the platform than in a single photo."
+        ]
+      },
+      {
+        "id": "who-did-what",
+        "title": "Architecture and art: who did what",
+        "paragraphs": [
+          "The architecture is by Tomás Taveira. Metro de Lisboa credits the art to Pedro Cabrita Reis, Graça Pereira Coutinho, Pedro Calapez and Rui Sanches. It is a collective work, not a station decorated by one person.",
+          "Olaias opened with the first section of the Red Line in May 1998, while eastern Lisbon was being transformed for Expo 98. The most distinctive part is at train level; if you only look at the entrance hall, you miss it."
+        ]
+      },
+      {
+        "id": "visiting-and-photos",
+        "title": "How to visit and take photos",
+        "paragraphs": [
+          "Take the Red Line to Olaias, between Alameda and Bela Vista. Walk the platforms, look up at the ceiling and wait for a train to give your photos a sense of scale. It is not a stop to make with suitcases on the way to the airport: it loses its appeal when you are watching your luggage.",
+          "The columns give clear lines and the ceiling works with wide shots. A phone is enough if you keep the verticals straight and wait for a quieter moment. Stay behind the safety line and keep doors and stairs clear: it is a working station."
+        ],
+        "links": [
+          [
+            "Lisbon Metro: tickets, lines and opening hours",
+            "/en/lisbon-metro-guide"
+          ]
+        ]
+      },
+      {
+        "id": "combine",
+        "title": "What to combine it with",
+        "paragraphs": [
+          "Oriente is the natural pairing. It is on the same Red Line and shows another side of 1998 Lisbon: a large transport hub, Parque das Nações and the riverside. Olaias is colour, scale and an indoor space; Oriente is structure, roof and movement.",
+          "There is no need to fill a day with stations. If your plans are in the historic centre, treat Olaias as a short stop on the way east."
+        ],
+        "links": [
+          [
+            "Oriente station: Calatrava’s roof and connections",
+            "/en/lisbon-oriente-station"
+          ],
+          ["Parque das Nações: what to see", "/en/parque-das-nacoes-lisbon"]
+        ]
+      },
+      {
+        "id": "worth-the-detour",
+        "title": "Is it worth the detour?",
+        "paragraphs": [
+          "Yes, if you have already seen the essentials of Lisbon or if architecture and photography are part of your trip. It also makes sense if you are heading to Oriente and can spare half an hour.",
+          "It should not come before Alfama, Belém or a first walk through Baixa. On a one- or two-day trip, your time is better spent above ground. Olaias is an extra layer: it shows that Lisbon also built a contemporary identity underground."
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Metro de Lisboa: Olaias station",
+        "https://www.metrolisboa.pt/viajar/olaias/"
+      ],
+      [
+        "Metro de Lisboa: art at Olaias",
+        "https://www.metrolisboa.pt/viver/arte-nas-estacoes-2/olaias/"
+      ],
+      [
+        "Metro de Lisboa: history of the network",
+        "https://www.metrolisboa.pt/institucional/conhecer/historia-do-metro/"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-08-28"
+  },
+  {
+    "slug": "parque-das-nacoes-lisbon",
+    "category": "Neighbourhoods",
+    "title": "Parque das Nações, Lisbon: what to see and how long to spend",
+    "description": "Oriente station, the Oceanário, the riverside walk and the cable car in Lisbon’s Expo 98 district, with the time each one needs.",
+    "image": "/images/actividades/oceanario-de-lisboa.webp",
+    "imageAlt": "The Oceanário de Lisboa seen from the promenade in Parque das Nações",
+    "answer": "Parque das Nações is the flat, modern district by the Tagus that grew out of Expo 98. Start at Oriente station and walk to the river. If you are going to the Oceanário, make it the centre of the visit: the Oceanário estimates 1½ to 2 hours inside. Allow about two hours for the station and the riverside, and half a day with the Oceanário.",
+    "essentials": [
+      ["When it fits", "Trips of four or five days, or a break from the hills"],
+      ["Start at", "Oriente station (Red Line)"],
+      ["Oceanário", "1½ to 2 hours inside, according to the Oceanário"],
+      ["Riverside", "Flat and open; easy with children and pushchairs"],
+      ["Cable car", "About 1,230 m, 8 to 12 minutes; optional"],
+      ["Time", "Two hours; half a day with the Oceanário"]
+    ],
+    "sections": [
+      {
+        "id": "start-at-oriente",
+        "title": "Start at Oriente station",
+        "paragraphs": [
+          "Oriente is the district’s transport hub and an architectural stop in itself. From the station you can walk to the riverfront without taking anything else.",
+          "On a very short first trip, Parque das Nações should not come before the historic centre. It fits well when you have four or five days and want to see a different Lisbon from Alfama or Baixa."
+        ],
+        "links": [
+          [
+            "Oriente station: architecture and connections",
+            "/en/lisbon-oriente-station"
+          ]
+        ]
+      },
+      {
+        "id": "oceanario",
+        "title": "The Oceanário needs the most time",
+        "paragraphs": [
+          "The Oceanário is at Doca dos Olivais. Its own visitor information estimates an average visit of 1½ to 2 hours. If you include it, plan the rest of the walk around it rather than squeezing it in between other stops."
+        ]
+      },
+      {
+        "id": "riverside",
+        "title": "A walk along the Tagus",
+        "paragraphs": [
+          "The riverside is flat and works well for walking without a fixed plan. It is one of the easiest parts of Lisbon for families, pushchairs and anyone who wants a break from the climbs of the historic centre."
+        ]
+      },
+      {
+        "id": "cable-car",
+        "title": "The cable car is optional",
+        "paragraphs": [
+          "According to Visit Lisboa, the cable car runs for about 1,230 metres along the estuary and the ride takes 8 to 12 minutes. Take it if you want the view from above; if you are short of time, the walk already shows you the area."
+        ]
+      },
+      {
+        "id": "how-long",
+        "title": "How long to spend",
+        "paragraphs": [
+          "The Red Line is the most direct way to get here from much of the city."
+        ],
+        "columns": ["Your plan", "Time"],
+        "rows": [
+          ["Oriente and the riverside walk", "About two hours"],
+          ["Adding the Oceanário", "Half a day"],
+          [
+            "Adding the cable car",
+            "8 to 12 minutes for the ride, plus any queue"
+          ]
+        ],
+        "links": [["Lisbon Metro: tickets and lines", "/en/lisbon-metro-guide"]]
+      }
+    ],
+    "sources": [
+      [
+        "Oceanário de Lisboa: plan your visit",
+        "https://oceanario.pt/planear-visita/"
+      ],
+      [
+        "Visit Lisboa: Telecabine Lisboa",
+        "https://www.visitlisboa.com/pt-pt/locais/telecabine-lisboa"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-21"
+  },
+  {
+    "slug": "baixa-lisbon",
+    "category": "Neighbourhoods",
+    "title": "Baixa, Lisbon: what to see on a walk through the centre",
+    "description": "An easy walk through Lisbon’s Baixa: Rossio, Praça da Figueira, Rua Augusta, the Santa Justa lift and Praça do Comércio, in a sensible order.",
+    "image": "/images/lisboa-originales/baixa-pombalina-lisboa-02.webp",
+    "imageAlt": "Buildings and a street in Lisbon’s Baixa",
+    "answer": "Baixa is the easiest part of Lisbon to find your way around: after the 1755 earthquake it was rebuilt on a grid, and you can walk almost in a straight line from Rossio to the Tagus. Start at Rossio, use Rua Augusta as your spine, finish at Praça do Comércio and continue to Chiado or Alfama from there.",
+    "essentials": [
+      ["Suits", "A first visit and getting your bearings"],
+      ["Start at", "Rossio, then Praça da Figueira"],
+      ["Spine", "Rua Augusta and its side streets"],
+      ["Finish at", "Praça do Comércio, by the river"],
+      ["Slopes", "Flat in Baixa; uphill towards Chiado and Carmo"],
+      ["Santa Justa lift", "Check Carris before counting on it"]
+    ],
+    "sections": [
+      {
+        "id": "rossio",
+        "title": "Start at Rossio",
+        "paragraphs": [
+          "Rossio is the gateway to the centre. From here you can see the station, walk over to Praça da Figueira and head towards the river before any climbing."
+        ]
+      },
+      {
+        "id": "rua-augusta",
+        "title": "Rua Augusta and the Baixa grid",
+        "paragraphs": [
+          "Rua Augusta is pedestrian and runs through the middle of Baixa. Use it as your spine and step into the side streets, instead of staying on the shopping street the whole way."
+        ]
+      },
+      {
+        "id": "praca-do-comercio",
+        "title": "Praça do Comércio and the Tagus",
+        "paragraphs": [
+          "At the end of Rua Augusta, the arch opens onto Praça do Comércio and the river. It is a good place to decide whether to continue to Alfama or go back up through Chiado."
+        ]
+      },
+      {
+        "id": "santa-justa",
+        "title": "The Santa Justa lift and Carmo",
+        "paragraphs": [
+          "The lift was built to link Baixa with the Carmo area above it. On 23 September 2026, Carris listed it as temporarily closed. You can still see it from Baixa; while it stays closed, walk up to Carmo and Chiado and check the Carris service notices to see whether it has reopened."
+        ]
+      },
+      {
+        "id": "quick-route",
+        "title": "A quick route through Baixa",
+        "paragraphs": [
+          "This order keeps the walk flat until the end, when you choose which hill to take next."
+        ],
+        "columns": ["Stop", "Why stop here"],
+        "rows": [
+          ["Rossio", "The gateway to the centre"],
+          ["Praça da Figueira", "A short detour before heading south"],
+          ["Rua Augusta", "The pedestrian spine of Baixa"],
+          [
+            "Santa Justa lift",
+            "Seen from below; walk up to Carmo if it is closed"
+          ],
+          [
+            "Praça do Comércio",
+            "Open to the river; choose Chiado or Alfama next"
+          ]
+        ],
+        "links": [
+          [
+            "Three days in Lisbon: a route with time to enjoy it",
+            "/en/lisbon-3-day-itinerary"
+          ],
+          ["Free walking tours in Lisbon", "/en/lisbon-free-walking-tours"]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Carris: Santa Justa lift service notice",
+        "https://www.carris.pt/viaje/alteracoes-de-servico/elevador-sta-justa-miradouro-encerrado/"
+      ],
+      [
+        "Visit Lisboa: Portuguese pavement route",
+        "https://www.visitlisboa.com/es/lisbon-stories/14-route-du-pavage-portugais/pois"
+      ],
+      [
+        "Visit Portugal: Lisbon and Baixa",
+        "https://www.visitportugal.com/pt-pt/node/73775"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-23"
+  },
+  {
+    "slug": "lisbon-neighbourhoods",
+    "category": "Neighbourhoods",
+    "title": "Lisbon neighbourhoods: five areas and who each one suits",
+    "description": "Baixa-Chiado, Alfama, Bairro Alto, Belém and Príncipe Real compared: what each area is like, who it suits and the downsides to know first.",
+    "image": "/images/lisboa-originales/alfama-rua-da-adica-lisboa.jpg",
+    "imageAlt": "A street in Alfama, Lisbon",
+    "answer": "Lisbon changes a lot from one hill to the next. For a short first trip, Baixa-Chiado is the most practical base. Alfama has the old streets and the views, and the steepest climbs. Bairro Alto is for nights out, Belém for monuments by the river, and Príncipe Real is the calmer, more contemporary option.",
+    "essentials": [
+      ["First visit", "Baixa-Chiado"],
+      ["Old streets and views", "Alfama"],
+      ["Nights out", "Bairro Alto"],
+      ["Monuments by the river", "Belém"],
+      ["Calmer and contemporary", "Príncipe Real"],
+      [
+        "Undecided",
+        "First nights in Baixa, last ones somewhere with more character"
+      ]
+    ],
+    "sections": [
+      {
+        "id": "baixa-chiado",
+        "title": "Baixa-Chiado: the centre",
+        "paragraphs": [
+          "After the 1755 earthquake, Baixa was rebuilt with a grid of streets, uniform buildings and large squares. Baixa is fairly flat; Chiado is uphill from it. Keep the two apart when you choose where to stay or plan a walk.",
+          "Rua Augusta links Rossio with Praça do Comércio and passes under an arch that frames the Tagus. The shops and restaurants along it are aimed at visitors, but it is worth walking at least once. Chiado adds bookshops, theatres and literary cafés such as A Brasileira, where a statue of Fernando Pessoa sits outside.",
+          "It suits a first visit, short trips and limited mobility. The downsides are higher restaurant prices and a more touristy feel. Go early, when Praça do Comércio is still empty."
+        ],
+        "links": [["Baixa: a walk through the centre", "/en/baixa-lisbon"]]
+      },
+      {
+        "id": "alfama",
+        "title": "Alfama: the medieval streets",
+        "paragraphs": [
+          "Alfama survived the 1755 earthquake better than most of the city, so it keeps its medieval layout of narrow lanes and steep stairs. Getting a little lost is part of the visit.",
+          "It is closely linked to fado, although Mouraria also has a central place in that history. Santa Luzia and Portas do Sol look over the rooftops and the river, and the Castelo de São Jorge is at the top of the hill.",
+          "The climbs cannot be avoided, carrying luggage up is hard work, tram 28 can be heard early in the morning, and in high season the main streets fill with groups. It suits couples, photographers and second visits more than travellers with limited mobility."
+        ],
+        "links": [
+          ["Lisbon viewpoints: which to choose", "/en/lisbon-viewpoints"]
+        ]
+      },
+      {
+        "id": "bairro-alto",
+        "title": "Bairro Alto: nights out",
+        "paragraphs": [
+          "By day, Bairro Alto looks like an ordinary residential area. In the evening, dozens of very small bars open and people drink in the street, moving from one bar to the next.",
+          "If you come for the nightlife, there is no better location. If you want to sleep, Thursday to Saturday nights can be loud until very late. During the week it is much quieter."
+        ]
+      },
+      {
+        "id": "belem",
+        "title": "Belém: monuments by the water",
+        "paragraphs": [
+          "Belém has the Jerónimos Monastery, Belém Tower and the Padrão dos Descobrimentos, plus a riverside promenade and more space than the centre. It is also home to the Pastéis de Belém bakery.",
+          "It suits history lovers, families and quiet days. It is further from the centre and has little nightlife, so it works better as a day out than as a base."
+        ],
+        "links": [
+          [
+            "Belém: monuments, pastéis and how to plan the visit",
+            "/en/belem-lisbon"
+          ]
+        ]
+      },
+      {
+        "id": "principe-real",
+        "title": "Príncipe Real: calmer and contemporary",
+        "paragraphs": [
+          "Príncipe Real has Portuguese design shops, specialty cafés and restaurants in old buildings. Its garden, with a large cedar whose branches form a natural canopy, is the centre of the neighbourhood. It is also one of the most openly LGBT+ areas of Lisbon.",
+          "Prices are higher, the main monuments are further away and you climb to get there. It suits longer stays and travellers who prefer a quieter base."
+        ]
+      },
+      {
+        "id": "choose",
+        "title": "How to choose",
+        "paragraphs": [
+          "When a friend visits Lisbon for the first time, I take them to Bairro Alto, the Time Out Market, LX Factory, Pink Street (Rua Nova do Carvalho), Alfama and the viewpoints.",
+          "If you cannot decide, book the first nights in Baixa to get your bearings and the last ones in a neighbourhood with more character."
+        ],
+        "columns": ["Area", "Suits", "Watch out for"],
+        "rows": [
+          ["Baixa-Chiado", "First visit, short trips", "Touristy prices"],
+          ["Alfama", "Views, old streets, fado", "Steep climbs and crowds"],
+          ["Bairro Alto", "Nights out", "Noise until late at weekends"],
+          ["Belém", "Monuments and quiet days", "Distance from the centre"],
+          ["Príncipe Real", "Longer, calmer stays", "Higher prices and a climb"]
+        ],
+        "links": [["Time Out Market Lisbon", "/en/time-out-market-lisbon"]]
+      }
+    ],
+    "sources": [
+      [
+        "Visit Lisboa: Miradouro de Santa Luzia",
+        "https://www.visitlisboa.com/pt-pt/locais/miradouro-de-santa-luzia"
+      ],
+      [
+        "Visit Lisboa: Miradouro de São Pedro de Alcântara",
+        "https://www.visitlisboa.com/pt-pt/locais/miradouro-de-s-pedro-de-alcantara"
+      ],
+      ["A Brasileira do Chiado", "https://www.abrasileira.pt/"],
+      [
+        "Museus e Monumentos de Portugal: Jerónimos Monastery",
+        "https://www.museusemonumentos.pt/pt/museus-e-monumentos/mosteiro-dos-jeronimos-e-capela-de-sao-jeronimo"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-10-24"
+  },
+  {
+    "slug": "lisbon-viewpoints",
+    "category": "Viewpoints",
+    "title": "Lisbon viewpoints: which miradouros to choose",
+    "description": "How to choose Lisbon’s viewpoints by area: Senhora do Monte, Graça, Santa Luzia, Portas do Sol, São Pedro de Alcântara and Santa Catarina.",
+    "image": "/images/lisboa-originales/rio-tejo-por-do-sol-lisboa.webp",
+    "imageAlt": "The Tagus at sunset seen from a Lisbon viewpoint",
+    "answer": "Choose viewpoints that fit the neighbourhoods you are already walking through instead of trying to see them all. In the east, go up to Senhora do Monte and walk down through Graça, Santa Luzia and Portas do Sol into Alfama. In the west, combine São Pedro de Alcântara with Chiado and Bairro Alto, and finish at Santa Catarina. All of them are free.",
+    "essentials": [
+      ["Widest view", "Senhora do Monte, in Graça"],
+      ["View and a rest", "Miradouro da Graça, with shade and benches"],
+      ["Walking through Alfama", "Santa Luzia and Portas do Sol, together"],
+      ["Chiado or Bairro Alto", "São Pedro de Alcântara"],
+      ["Bica or Cais do Sodré", "Santa Catarina, late in the day"],
+      ["Cost", "Free: public spaces"]
+    ],
+    "sections": [
+      {
+        "id": "senhora-do-monte",
+        "title": "Senhora do Monte: the widest view",
+        "paragraphs": [
+          "Senhora do Monte is in Graça and looks over the castle, Baixa, the Tagus and much of the city. It sits above most of the historic route, so take transport up and start walking down from here.",
+          "It is my favourite viewpoint, especially at sunset."
+        ]
+      },
+      {
+        "id": "graca",
+        "title": "Miradouro da Graça: a view and a rest",
+        "paragraphs": [
+          "Miradouro da Graça, officially named after Sophia de Mello Breyner Andresen, is next to the church and former convent. Lisbon City Council lists it as open 24 hours. Shade and benches make it an easier place to rest than viewpoints with little space."
+        ],
+        "links": [
+          [
+            "Graça: viewpoints and a walk without extra climbs",
+            "/en/graca-lisbon"
+          ]
+        ]
+      },
+      {
+        "id": "santa-luzia-portas-do-sol",
+        "title": "Santa Luzia and Portas do Sol: Alfama from above",
+        "paragraphs": [
+          "Santa Luzia is on the edge of Alfama and combines the view with tile panels, a small garden and the outline of the neighbourhood’s churches. Portas do Sol is very close by and gives the classic view over Alfama’s rooftops.",
+          "Treat them as one stop on the same walk and spend longer at whichever has the better light when you arrive. There is no need to cross the city just for them."
+        ]
+      },
+      {
+        "id": "sao-pedro-de-alcantara",
+        "title": "São Pedro de Alcântara: the city from the other side",
+        "paragraphs": [
+          "From São Pedro de Alcântara you look across to Baixa and the castle hill. It is at the top of the Glória funicular and fits well with Chiado, Príncipe Real or Bairro Alto."
+        ]
+      },
+      {
+        "id": "santa-catarina",
+        "title": "Santa Catarina: the river and the bridge",
+        "paragraphs": [
+          "Santa Catarina, also known as Adamastor, faces the Tagus estuary and the 25 de Abril Bridge. Visit Lisboa highlights its atmosphere at the end of the afternoon. If you are around Cais do Sodré or Bica, it makes more sense than crossing to Graça just for the sunset."
+        ]
+      },
+      {
+        "id": "routes",
+        "title": "Two routes without repeating climbs",
+        "paragraphs": [
+          "Do not do both routes on the same day if you are already covering several neighbourhoods. If it is overcast or raining, move the viewpoints to another time rather than forcing them."
+        ],
+        "columns": ["Route", "Viewpoints in order"],
+        "rows": [
+          [
+            "East",
+            "Senhora do Monte → Graça → Santa Luzia → Portas do Sol → Alfama"
+          ],
+          [
+            "West",
+            "São Pedro de Alcântara → Chiado or Bairro Alto → Santa Catarina"
+          ]
+        ],
+        "links": [["Getting around Lisbon", "/en/getting-around-lisbon"]]
+      }
+    ],
+    "sources": [
+      [
+        "Visit Lisboa: Miradouro de Santa Luzia",
+        "https://www.visitlisboa.com/pt-pt/locais/miradouro-de-santa-luzia"
+      ],
+      [
+        "Visit Lisboa: Miradouro da Senhora do Monte",
+        "https://www.visitlisboa.com/pt-pt/locais/miradouro-da-senhora-do-monte"
+      ],
+      [
+        "Lisbon City Council: Miradouro da Graça",
+        "https://www.lisboa.pt/pontos-de-interesse/detalhe/miradouro-sophia-de-mello-breyner-andresen-miradouro-da-graca-1"
+      ],
+      [
+        "Visit Lisboa: Miradouro de São Pedro de Alcântara",
+        "https://www.visitlisboa.com/pt-pt/locais/miradouro-de-s-pedro-de-alcantara"
+      ],
+      [
+        "Visit Lisboa: Miradouro de Santa Catarina",
+        "https://www.visitlisboa.com/pt-pt/locais/miradouro-de-santa-catarina"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-02-10"
+  },
+  {
+    "slug": "coffee-in-lisbon",
+    "category": "Food and drink",
+    "title": "Coffee in Lisbon: what to order and where to go",
+    "description": "Bica, galão and where to drink them in Lisbon: a neighbourhood pastelaria, the historic A Brasileira in Chiado or specialty coffee at Fábrica.",
+    "image": "/images/bica-cafe-mapa.jpg",
+    "imageAlt": "A bica, a Portuguese espresso, on a café table next to a map",
+    "answer": "In Lisbon an espresso is a bica and a milky coffee served in a glass is a galão. For an everyday coffee, the pastelaria on your way will do. Go to A Brasileira in Chiado for its history, and to one of the Fábrica Coffee Roasters cafés if you want specialty coffee.",
+    "essentials": [
+      ["Espresso", "Bica"],
+      ["Milky coffee in a glass", "Galão"],
+      ["A quick coffee", "Any pastelaria on your way"],
+      ["History", "A Brasileira, Rua Garrett, Chiado (1905)"],
+      ["Specialty coffee", "Fábrica Coffee Roasters"],
+      ["Prices", "Vary by café and by counter, table or terrace"]
+    ],
+    "sections": [
+      {
+        "id": "what-to-order",
+        "title": "What to order: bica and galão",
+        "paragraphs": [
+          "Visit Portugal explains that an espresso is popularly called a bica, and that a galão is coffee with milk served in a glass. The prices it publishes are a guide only: they change from place to place and depending on whether you stand at the counter, sit at a table or use the terrace.",
+          "If you just want to try the coffee people drink every day, walk into a pastelaria on your way and ask for a bica. It does not need to be an outing."
+        ]
+      },
+      {
+        "id": "a-brasileira",
+        "title": "A Brasileira: for the history",
+        "paragraphs": [
+          "A Brasileira is on Rua Garrett in Chiado and opened in 1905. It became part of the literary and artistic life of the area and is linked to figures such as Fernando Pessoa. Go for that history and the room itself; nobody can claim it serves the best coffee in the city."
+        ],
+        "links": [
+          [
+            "Lisbon neighbourhoods: Baixa-Chiado and others",
+            "/en/lisbon-neighbourhoods"
+          ]
+        ]
+      },
+      {
+        "id": "fabrica",
+        "title": "Fábrica Coffee Roasters: for specialty coffee",
+        "paragraphs": [
+          "Fábrica Coffee Roasters works with specialty coffee and has several cafés in Lisbon. Its official directory, consulted on 24 October 2026, listed Rua das Portas de Santo Antão, Rua do Comércio, Santos and São Mamede. Check the directory for the café and its hours before you go. Here the interest is the coffee and the roasting, not a historic café."
+        ]
+      },
+      {
+        "id": "everyday",
+        "title": "If you just want to sit down",
+        "paragraphs": [
+          "You do not need a famous address. A pastelaria or traditional café covers breakfast, a mid-morning break or the coffee after lunch. Crossing Lisbon just for an espresso rarely makes sense.",
+          "Check the price before sitting on a terrace. A national reference price does not replace the price list of each café."
+        ],
+        "columns": ["You want", "Go to"],
+        "rows": [
+          ["A quick bica", "The pastelaria or café on your way"],
+          ["Coffee with history", "A Brasileira, if you are already in Chiado"],
+          ["Specialty coffee", "The Fábrica café nearest to you"],
+          ["Breakfast or a snack", "A nearby pastelaria"]
+        ],
+        "links": [
+          [
+            "Paying in Portugal: cards, cash and cash machines",
+            "/en/paying-in-portugal"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Visit Portugal: useful information and indicative prices",
+        "https://www.visitportugal.com/es/sobre-portugal/info-util"
+      ],
+      ["A Brasileira do Chiado", "https://www.abrasileira.pt/"],
+      [
+        "Fábrica Coffee Roasters: find a store",
+        "https://fabricacoffeeroasters.com/pt/pages/find-a-store"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-10-24"
+  },
+  {
+    "slug": "lisboa-card",
+    "category": "Tickets",
+    "title": "Lisboa Card: what it includes and when it pays off",
+    "description": "Is the Lisboa Card worth it? What it includes, official prices, booking Belém with the card and when paying separately makes more sense.",
+    "image": "/images/lisboa-originales/tranvia-turistico-baixa-lisboa-01.webp",
+    "imageAlt": "A tram in Baixa, Lisbon",
+    "answer": "The Lisboa Card pays off when you pack several museums, monuments and public transport journeys into one to three days. It is rarely worth it for a slow trip of neighbourhoods, viewpoints and one or two paid visits. List the paid places you will actually visit, add your journeys and compare the total with the price of the card.",
+    "essentials": [
+      ["Durations", "24, 48 or 72 hours"],
+      ["Adult price", "€31 / €51 / €62 at the official shop"],
+      ["Child (4–15)", "€21 / €28 / €35"],
+      ["Includes", "Public transport, free entry to 51+ places and discounts"],
+      [
+        "Belém",
+        "Jerónimos and Belém Tower need a time slot booked with the physical card"
+      ],
+      [
+        "Sintra",
+        "CP trains are included; check whether the palaces you want are"
+      ]
+    ],
+    "sections": [
+      {
+        "id": "what-it-is",
+        "title": "What the Lisboa Card is",
+        "paragraphs": [
+          "It is a tourist card that combines public transport with free entry or discounts at cultural sites. The official shop sells it for 24, 48 or 72 hours, for adults and for children aged 4 to 15. The physical card starts when you first use it: fill in the date and time, sign it and validate it on public transport.",
+          "These were the official shop prices in July 2026. The shop said they were valid until 31 March 2027 and offered a 5 % online discount. Treat them as current prices, not permanent ones."
+        ],
+        "columns": ["Card", "Adult", "Child (4–15)"],
+        "rows": [
+          ["24 hours", "€31.00", "€21.00"],
+          ["48 hours", "€51.00", "€28.00"],
+          ["72 hours", "€62.00", "€35.00"]
+        ]
+      },
+      {
+        "id": "what-it-includes",
+        "title": "What it includes",
+        "paragraphs": [
+          "According to Visit Lisboa and the official shop, the card includes unlimited public transport for its duration, free entry to more than 51 museums, monuments and sights, and more than 45 discounts on cultural services, tours, leisure and shops.",
+          "Transport covers the Metro, Carris buses, trams, funiculars and lifts within the card’s conditions, and CP urban trains on the routes CP lists, such as Sintra, Cascais and Azambuja. Visit Lisboa mentions faster access at some sites; do not read it as a promise to skip every queue."
+        ]
+      },
+      {
+        "id": "when-it-pays-off",
+        "title": "When it pays off",
+        "paragraphs": [
+          "It can pay off on a busy day in Belém: transport from the centre, one or two major monuments, another museum and transport back. Close-together sights you really want to enter are where the card works best.",
+          "It can also suit a first visit if you would rather not think about every ticket. That is fine, as long as you know you are paying for convenience as well as possible savings."
+        ]
+      },
+      {
+        "id": "when-it-does-not",
+        "title": "When it probably does not",
+        "paragraphs": [
+          "It rarely pays off on a relaxed trip, with few monuments, or if you care more about neighbourhoods, viewpoints, cafés and walks by the river. A lot of Lisbon’s best value is free: Alfama, Graça, squares, gardens, views and streets where nothing sits behind a ticket desk.",
+          "Do not buy it just for Sintra either. The train can be part of the benefits, but that does not mean the entry to the most popular palaces is included. Check the official list for your travel dates first."
+        ],
+        "links": [
+          [
+            "Pena Palace tickets: choose the visit, then the time",
+            "/en/pena-palace-tickets"
+          ]
+        ]
+      },
+      {
+        "id": "how-to-calculate",
+        "title": "How to work it out in five minutes",
+        "paragraphs": [
+          "Open the official list and mark only the places already in your plan. Look up the current price of each one on its official website and add the journeys you would make anyway. If the total comes close to the price of the card, consider it seriously; if not, do not force it.",
+          "Work it out day by day. A 48- or 72-hour card only pays off if those days are full of included visits. A day walking in Alfama or at the beach adds little to the card."
+        ],
+        "links": [
+          [
+            "Getting around Lisbon: which ticket to use",
+            "/en/getting-around-lisbon"
+          ]
+        ]
+      },
+      {
+        "id": "booking-and-card",
+        "title": "Bookings, daily limits and the physical card",
+        "paragraphs": [
+          "Buying online at the official shop gives you a voucher to exchange for the physical card at an Ask Me Lisboa desk; the official voucher is valid for 6 months. For some monuments you cannot book a time slot until you have the number of the physical card, and places are limited each day. This matters if you are only in Lisbon for a few days and want a specific slot in Belém.",
+          "Temporary closures also change what the card is worth. In July 2026 the official shop listed several sites closed for works and daily limits at Belém Tower and Jerónimos. Check the official page just before buying."
+        ],
+        "columns": ["Common mistake", "Instead"],
+        "rows": [
+          ["Buying the card before planning", "Write your route first"],
+          ["Activating it at the wrong time", "Start it on your busiest day"],
+          [
+            "Turning up at Jerónimos or the Tower without a slot",
+            "Book the time slot with the card number"
+          ],
+          [
+            "Counting every discount as a saving",
+            "Count only what you would buy anyway"
+          ],
+          ["Not checking closures", "Look at the official page before you go"]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Visit Lisboa: Lisboa Card",
+        "https://www.visitlisboa.com/en/p/lisboa-card"
+      ],
+      [
+        "Visit Lisboa official shop: Lisboa Card",
+        "https://shop.visitlisboa.com/products/lisboa-card"
+      ],
+      ["CP: Lisboa Card benefits", "https://www.cp.pt/info/w/lisboa-card"],
+      [
+        "Visit Lisboa: Belém Tower",
+        "https://www.visitlisboa.com/en/places/torre-de-belem"
+      ],
+      [
+        "Visit Lisboa: Jerónimos Monastery",
+        "https://www.visitlisboa.com/en/places/jeronimos-monastery"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-07-22"
+  },
+  {
+    "slug": "what-is-fado",
+    "category": "Culture",
+    "title": "Fado: what it means and where it comes from",
+    "description": "What the word fado means, what is known about its origins in 19th-century Lisbon, how it sounds and why UNESCO lists it as world heritage.",
+    "image": "/images/fado-tasca-noche.jpg",
+    "imageAlt": "A small tavern in Lisbon at night",
+    "answer": "Fado is a Portuguese song tradition closely tied to Lisbon. The word comes from the Latin for fate. It took shape in the popular Lisbon of the 19th century, with no single proven origin, and is sung by a solo voice with a Portuguese guitar and a guitar. UNESCO added it to its list of intangible cultural heritage in 2011.",
+    "essentials": [
+      ["Meaning", "Fate, from Latin"],
+      ["Origin", "Popular Lisbon of the 19th century; no single proven theory"],
+      ["Sound", "Solo voice, Portuguese guitar and guitar"],
+      ["Themes", "Love, loss, daily life, the neighbourhood and irony"],
+      ["Key names", "Maria Severa (1820–1846) and Amália Rodrigues"],
+      ["UNESCO", "Intangible cultural heritage since 2011"]
+    ],
+    "sections": [
+      {
+        "id": "meaning",
+        "title": "What the word fado means",
+        "paragraphs": [
+          "Visit Lisboa explains that fado comes from Latin and refers to fate. That root fits many of its themes: love and heartbreak, jealousy, tragedy, absence and situations the singer cannot control.",
+          "That does not make every fado sad. The tradition includes bohemian, satirical and lighter songs, so calling it simply sad Portuguese music leaves out much of it."
+        ]
+      },
+      {
+        "id": "origin",
+        "title": "Where fado comes from",
+        "paragraphs": [
+          "Its presence in the popular Lisbon of the 19th century is well documented. The Museu do Fado places it in the city’s places of leisure and gathering: streets, taverns and other spots where people sang informally.",
+          "Earlier influences are harder to separate. Visit Lisboa gathers several historical theories and UNESCO describes a multicultural synthesis of Afro-Brazilian traditions, local genres, music from rural Portugal and 19th-century urban song. The honest answer is that fado has no single moment of invention and no known founder."
+        ]
+      },
+      {
+        "id": "neighbourhoods",
+        "title": "Mouraria, Alfama and popular Lisbon",
+        "paragraphs": [
+          "Fado became especially linked to Lisbon’s old neighbourhoods. Mouraria is tied to Maria Severa, one of the legendary figures of the 19th century; Alfama keeps a strong connection with fado houses; and the tradition spread to other parts of the city."
+        ],
+        "links": [
+          [
+            "Lisbon neighbourhoods: five areas compared",
+            "/en/lisbon-neighbourhoods"
+          ]
+        ]
+      },
+      {
+        "id": "sound",
+        "title": "How it sounds",
+        "paragraphs": [
+          "UNESCO describes the traditional form as a solo voice, male or female, accompanied by an acoustic guitar and a Portuguese guitar. The Portuguese guitar, with its rounded body and twelve metal strings, is one of the sounds that make fado recognisable almost at once.",
+          "The line-up can be larger and contemporary fado takes many forms, but the relationship between voice, lyrics and guitar remains central."
+        ]
+      },
+      {
+        "id": "severa-and-amalia",
+        "title": "Maria Severa and Amália Rodrigues",
+        "paragraphs": [
+          "Maria Severa Onofriana, born in 1820 and died in 1846, holds a founding place in fado’s imagination. The Museu do Fado and Visit Lisboa tell the story of her relationship with the Count of Vimioso, which became one of the great myths of the genre. She did not invent fado; she represents an early stage when this music moved through popular and bohemian Lisbon.",
+          "In the 20th century, Amália Rodrigues took fado far beyond Lisbon and became its best-known international figure. The Museu do Fado dates its international consolidation especially from the 1950s, through her career. New generations of singers followed, which is why fado is both historical heritage and a living genre."
+        ]
+      },
+      {
+        "id": "unesco-and-saudade",
+        "title": "UNESCO, and is fado the same as saudade?",
+        "paragraphs": [
+          "In 2011 UNESCO added ‘Fado, urban popular song of Portugal’ to its Representative List of the Intangible Cultural Heritage of Humanity. The nomination highlights its role in identity, its transmission between generations and the community of singers, writers, musicians and associations that keep it alive, in fado houses and in community settings.",
+          "Fado does not mean saudade. Saudade, a recurring idea in Portuguese culture, explains part of the repertoire, but fado means fate, and saudade is one of the feelings that can appear within it."
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "UNESCO: Fado, urban popular song of Portugal",
+        "https://ich.unesco.org/en/RL/fado-urban-popular-song-of-portugal-00563"
+      ],
+      [
+        "Museu do Fado: history of fado",
+        "https://www.museudofado.pt/historia-do-fado"
+      ],
+      [
+        "Visit Lisboa: Fado route",
+        "https://www.visitlisboa.com/pt-pt/lisbon-stories/1-percorso-fado"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-03-22"
+  },
+  {
+    "slug": "manueline-style",
+    "category": "Culture",
+    "title": "Manueline style in Portugal: what it is and how to spot it",
+    "description": "What the Manueline style is, the symbols that give it away and where to see it in Lisbon, with the Jerónimos Monastery and Belém Tower as examples.",
+    "image": "/images/actividades/mosteiro-dos-jeronimos-claustro.webp",
+    "imageAlt": "The carved stone cloister of the Jerónimos Monastery in Belém",
+    "answer": "Manueline is a Portuguese style from the reign of King Manuel I, between the late 15th and early 16th centuries. It keeps a late Gothic structure and covers it with royal, religious and maritime symbols. Look first for the armillary sphere and the Cross of the Order of Christ. In Lisbon, the Jerónimos Monastery and Belém Tower are the clearest examples.",
+    "essentials": [
+      ["Period", "Reign of Manuel I, late 15th to early 16th century"],
+      ["Base", "Late Gothic, with Renaissance influences"],
+      ["First clue", "The armillary sphere, Manuel I’s emblem"],
+      ["Second clue", "The Cross of the Order of Christ"],
+      ["Also look for", "Carved ropes, knots, plants and sea motifs"],
+      ["Where in Lisbon", "Jerónimos Monastery and Belém Tower"]
+    ],
+    "sections": [
+      {
+        "id": "what-it-is",
+        "title": "What the Manueline style is",
+        "paragraphs": [
+          "Visit Portugal describes it as a very specific Portuguese interpretation of Gothic, in structure and decoration, that emerged during the reign of Manuel I. The name ‘Manueline’ was coined later, in the 19th century.",
+          "Not every early 16th-century building is Manueline, and a single sea motif does not make one. Look at the whole: a late Gothic structure, natural forms, royal and religious symbols, and very dense decoration on doorways, windows, cloisters and columns."
+        ]
+      },
+      {
+        "id": "features",
+        "title": "The features to look for",
+        "paragraphs": [
+          "You will recognise the style more easily from the repetition of this vocabulary than from any one detail."
+        ],
+        "columns": ["Look for", "What it is"],
+        "rows": [
+          [
+            "Armillary sphere",
+            "Manuel I’s personal emblem and the easiest sign to spot"
+          ],
+          [
+            "Cross of the Order of Christ",
+            "Links the decoration with the spiritual and political power of the time"
+          ],
+          ["Ropes, knots and sea forms", "References to navigation"],
+          ["Leaves, branches and animals", "Natural forms that fill the stone"],
+          ["Gothic structure", "The base the decoration transforms"]
+        ]
+      },
+      {
+        "id": "jeronimos",
+        "title": "Jerónimos Monastery: the main example in Lisbon",
+        "paragraphs": [
+          "The Jerónimos Monastery in Belém is the clearest place to understand the style. Património Cultural presents it as the jewel of Manueline architecture, combining late Gothic and Renaissance elements with royal, Christian and natural symbols. Work began in 1501.",
+          "Do not try to see everything at once. Look first at the doorways and columns, then at the cloister, and finally at the symbols that repeat. The building reads differently once you start recognising its language."
+        ],
+        "links": [
+          [
+            "Belém: monuments, pastéis and how to plan the visit",
+            "/en/belem-lisbon"
+          ]
+        ]
+      },
+      {
+        "id": "belem-tower",
+        "title": "Belém Tower: Manueline by the Tagus",
+        "paragraphs": [
+          "Belém Tower was commissioned by Manuel I and, with the Jerónimos, forms one of the groups most associated with the style. Here the decoration is combined with the defensive role of a tower at the entrance to the Tagus estuary.",
+          "Seeing both on the same day shows two uses of the same artistic language, a great monastery and a fortification, and helps more than memorising a list of features."
+        ]
+      },
+      {
+        "id": "elsewhere",
+        "title": "Manueline elsewhere in Portugal",
+        "paragraphs": [
+          "Manueline is not only in Lisbon. Visit Portugal also points to the Batalha Monastery, the Convent of Christ in Tomar, the Monastery of Jesus in Setúbal and examples in Sintra."
+        ]
+      },
+      {
+        "id": "spot-it",
+        "title": "How to spot it in under a minute",
+        "paragraphs": [
+          "Look for the armillary sphere, then the Cross of Christ. Check for carved ropes, knots, plants or sea motifs. Notice whether the structure still looks Gothic under all the decoration, and whether the building dates from Manuel I’s reign in the early 16th century.",
+          "To see it in Lisbon, spend a morning or an afternoon in Belém: the Jerónimos first, then Belém Tower. With those two you will recognise the symbols when they appear elsewhere in Portugal."
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Visit Portugal: the Manueline style",
+        "https://www.visitportugal.com/pt-pt/node/73866"
+      ],
+      [
+        "Património Cultural: Jerónimos Monastery and Belém Tower",
+        "https://www.patrimoniocultural.gov.pt/pat_mun/mosteiros-dos-jeronimos-e-torre-de-belem-em-lisboa/"
+      ],
+      [
+        "Visit Portugal: World Heritage",
+        "https://www.visitportugal.com/pt-pt/content/patrimonio-mundial"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-03-11"
+  },
+  {
+    "slug": "belem-lisbon",
+    "category": "Neighbourhoods",
+    "title": "Belém, Lisbon: monuments, pastéis and how to plan the visit",
+    "description": "How to plan Belém: the Jerónimos Monastery, Belém Tower, the Padrão dos Descobrimentos and Pastéis de Belém, in an order that avoids the worst queues.",
+    "image": "/images/actividades/torre-de-belem-lisboa.webp",
+    "imageAlt": "Belém Tower beside the Tagus",
+    "answer": "Belém is on the Tagus about six kilometres west of the centre and has Lisbon’s best-known monuments: the Jerónimos Monastery, Belém Tower and the Padrão dos Descobrimentos, plus the Pastéis de Belém bakery. Give it at least half a day. Arrive when the Jerónimos opens, go straight to the cloister, and leave the Padrão and the riverside for later. The Jerónimos and the Tower close on Mondays.",
+    "essentials": [
+      ["Time", "Half a day at least; a full day with museums"],
+      ["Start with", "The Jerónimos cloister, at opening time"],
+      ["Closed", "Jerónimos and Belém Tower, on Mondays"],
+      [
+        "Tickets",
+        "Buy online; compare the combined ticket with two single tickets"
+      ],
+      ["Pastéis de Belém", "Expect a queue; eat them warm"],
+      ["Getting there", "Tram 15E or a riverside walk or ride"]
+    ],
+    "sections": [
+      {
+        "id": "jeronimos",
+        "title": "The Jerónimos Monastery",
+        "paragraphs": [
+          "Built from 1501 in the Manueline style, with carved ropes, crosses of the Order of Christ and sea motifs, the Jerónimos is the great Manueline building in Lisbon. The church columns are slender and richly worked, and people often sit in the cloister in no hurry to leave.",
+          "Go at opening time and head straight for the cloister before the tour groups arrive. Buy your ticket online. If you are also visiting the Tower, compare the combined ticket with the two single tickets before choosing."
+        ],
+        "links": [
+          [
+            "Manueline style: what it is and how to spot it",
+            "/en/manueline-style"
+          ]
+        ]
+      },
+      {
+        "id": "belem-tower",
+        "title": "Belém Tower",
+        "paragraphs": [
+          "Belém Tower was built in the early 16th century as a fortress in the Tagus; the shoreline has since moved and it now stands by the bank. It combines military architecture with fine Manueline decoration.",
+          "Inside there are several floors linked by very narrow stairs, and the view from the top terrace is the reward. Queues can be long in summer: arrive early or book ahead, and check the current hours on the Museus e Monumentos de Portugal page."
+        ]
+      },
+      {
+        "id": "pasteis",
+        "title": "Pastéis de Belém",
+        "paragraphs": [
+          "The Pastéis de Belém bakery has been open since 1837, in a building of tiled rooms that lead into one another. The queue can be long. Eat the pastéis warm, with cinnamon and icing sugar.",
+          "I eat pastéis de nata anywhere: for me they are the best sweet there is. Here, the tradition and the setting are part of it."
+        ]
+      },
+      {
+        "id": "padrao-and-museums",
+        "title": "The Padrão dos Descobrimentos and the museums",
+        "paragraphs": [
+          "The Padrão dos Descobrimentos is a monument built in 1960 for the 500th anniversary of the death of Prince Henry the Navigator: a stone ship’s prow with figures of navigators, cartographers and poets of the Age of Discoveries. A lift takes you to the top for the view.",
+          "Nearby, depending on your interests, are the Museu de Marinha (navy museum), the Museu dos Coches (royal coaches) and the MAAT (contemporary art, architecture and technology)."
+        ]
+      },
+      {
+        "id": "plan",
+        "title": "A simple order for the day",
+        "paragraphs": [
+          "Belém’s monuments are close to one another, so the order matters more than the transport. Go back to the centre by tram or along the river."
+        ],
+        "columns": ["When", "What"],
+        "rows": [
+          ["Opening time", "Jerónimos, starting with the cloister"],
+          ["Late morning", "Belém Tower"],
+          ["Midday", "Pastéis de Belém and lunch nearby"],
+          [
+            "Afternoon",
+            "Padrão dos Descobrimentos and a museum if you want one"
+          ],
+          ["Late afternoon", "Back along the river"]
+        ],
+        "links": [
+          ["Free walking tours in Lisbon", "/en/lisbon-free-walking-tours"],
+          ["Lisboa Card: when it pays off", "/en/lisboa-card"]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Museus e Monumentos de Portugal: Jerónimos Monastery",
+        "https://www.museusemonumentos.pt/pt/museus-e-monumentos/mosteiro-dos-jeronimos-e-capela-de-sao-jeronimo"
+      ],
+      [
+        "Museus e Monumentos de Portugal: Belém Tower",
+        "https://www.museusemonumentos.pt/pt/museus-e-monumentos/torre-de-belem"
+      ],
+      ["Pastéis de Belém", "https://pasteisdebelem.pt/"]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-03-21"
   }
 ]

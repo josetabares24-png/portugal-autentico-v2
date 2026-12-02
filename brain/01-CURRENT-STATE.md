@@ -1,3 +1,40 @@
+## 2 diciembre 2026 (noche, 3) — Publicación aprobada (D-085)
+
+José aprueba publicar («Hazlo»). Se abre PR con todo lo de idiomas: diseño actual en `/en` y `/pt-br`, selector con banderas (Portugal para el portugués), ventas por idioma y las tandas (inglés 25 guías + portada, portugués 15 guías + portada). Sitemap de 111 a 147 URL. D0 de E-026–E-029 = despliegue en producción.
+
+## 2 diciembre 2026 (noche, 2) — Tandas más rápidas: 10 guías en inglés y 10 en portugués (Preview, D-084)
+
+José quiere multiplicar el SEO y delega el cómo. En Preview, sin merge: tanda inglesa 3 (E-028, ahora 25 guías inglesas) y tanda portuguesa 2 (E-029, ahora 15 guías pt-BR, con una de free tours en portugués). Selección por impresiones en español; mercados sustituida por miradores (horarios sin comprobar). Ventas nuevas solo con producto comprobado en ese idioma: Jerónimos, Lisboa Card, Oceanário y tours de GuruWalk en inglés; free tours en portugués. El sitemap pasa a 147 URL.
+
+Validación local: typecheck, lint y build correctos; inglés 880/0 (26 páginas), técnico 1.610/0 (161 páginas), migración SEO 1.973/0, sitemap 67/67, títulos 19/19, Grok 45/0 y 27/0, free tours 66/66; sin desbordes ni errores de consola en las páginas revisadas.
+
+Pendiente de José: «aprobado» para publicar todo lo que hay en la rama (diseño de ediciones, selector, ventas y las tres tandas).
+
+## 2 diciembre 2026 (noche) — Selector de idioma con banderas y venta por idioma (Preview, D-083)
+
+José pide banderas en la cabecera para elegir idioma y vender entradas y tours según el idioma. Hecho en Preview, sin merge (L-003): selector Español / English / Português (Brasil) en toda la web, con la misma página en cada idioma cuando existe. Venta solo donde hay producto en ese idioma, comprobado hoy: Tiqets en inglés y portugués (Pena, Oceanário, Castelo) y la página de free tours en portugués de Brasil de GuruWalk. Inglés: Oceanário en Oriente y tour de miradores en Graça. Portugués: Pena, «Lisboa em 3 dias» (free tours y Castelo) y la portada. Esto cambia E-027 (antes sin afiliados) y la regla de no enlazar idiomas desde la web española: ver [D-083](06-DECISIONS.md). Entorno: se añadieron www.tiqets.com y www.guruwalk.com a la red permitida para comprobar fichas.
+
+Validación local: typecheck, lint y build correctos; inglés 538/0, técnico 1.410/0, migración SEO 1.753/0, sitemap 67/67, títulos 19/19, Grok 45/0 y 27/0, free tours 66/66. Sin desbordes a 360 y 390 px ni errores de consola.
+
+## 2 diciembre 2026 (tarde) — Inglés y portugués con el diseño actual (Preview)
+
+**DECISIÓN de José:** las páginas en inglés y portugués «tienen el estilo de diseño viejo» y no valen, tampoco las inglesas ya publicadas. Se rehacen con el diseño del rediseño Grok (en producción desde el 2/11), reutilizando los componentes de la web española en vez de copias propias. Detalle en [D-082](06-DECISIONS.md). Sigue en Preview de `claude/peaceful-galileo-7kbdde`, sin merge (L-003).
+
+- **Qué cambia:** cabecera verde azulado, tipografías Abril Fatface/Heebo/Caveat, pie azul noche, portada con foto, accesos por tema y tarjetas, y la plantilla de artículo española (cabecera editorial, foto, «The essentials»/«O essencial», índice, tablas, fuentes verificadas, autor, guías relacionadas). En inglés: bloque de reserva de Pena con el marco de los artículos españoles, tarjetas de visitas en la portada y la página de free tours con la cabecera de reserva y el buscador. Sin cambios en textos, datos, URLs, `hreflang`, enlaces de afiliado ni campañas.
+- **Componentes:** `src/lib/editions.ts` (textos y enlaces de cada edición), `src/components/editions/EditionArticle.tsx` y `EditionHome.tsx`; borrados `EnglishArticle`, `EnglishNavigation`, `EnglishContents`, `EnglishDocumentShell` y `src/components/portuguese/`. La web española no cambia (los textos nuevos tienen el español por defecto).
+- **Validación local** (build con la referencia de GuruWalk como en producción): typecheck y build correctos; inglés 526/0 (el fallo previo de free tours desaparece con la referencia), técnico 1.410/0, migración SEO 1.753/0, sitemap 67/67, títulos 19/19, Grok 45/0 y 27/0, free tours 66/66. Sin errores de consola ni scroll horizontal en móvil y escritorio. `smoke:blog` mantiene sus fallos previos de artículos españoles; `smoke:editorial-template` necesita un snapshot local que no existe en el repo.
+- **Pendiente de José:** aprobar la Preview visual (L-003) antes de publicar la tanda 2, el piloto pt-BR y este cambio de diseño.
+
+## 2 diciembre 2026 — Idiomas: tanda inglesa 2 y piloto pt-BR en Preview (D-082)
+
+José pide «copiar la web» en inglés y en portugués o italiano. Tras la propuesta ([IDIOMAS-2026-12-02](strategy/IDIOMAS-2026-12-02.md)) elige inglés por tandas y piloto en portugués de Brasil. Todo en Preview de `claude/peaceful-galileo-7kbdde`, sin merge.
+
+- **Inglés, tanda 2 (E-026):** 10 guías nuevas bajo `/en/` (Navegante, cómo moverse, tranvía 28, Oriente, patinetes, apps, cómo pagar, Volta, Time Out Market, Graça), elegidas por impresiones en español (GSC 14/9–11/10). Ediciones adaptadas con los datos verificados en español y fecha propia (`reviewed` 2/12, `checked` = fecha de la fuente española). Frases en primera persona solo las ya dadas por José (Navegante, Senhora do Monte, el portugués). La navegación sigue con las 5 guías del piloto; la portada `/en` añade «More practical guides». La regla de redirección de `/en/` se genera desde el registro de rutas (antes era una lista fija que convertía cualquier página nueva en un 308).
+- **Portugués de Brasil (E-027):** `/pt-br` con portada y 5 guías (aeropuerto, metrô, Navegante, 3 días, Pena), componentes propios en `src/components/portuguese/` copiados del diseño inglés, `lang="pt-BR"`, banner de cookies traducido y sin bloques de afiliado (se medirá primero la demanda). Free tours fuera: GuruWalk solo está integrado en es/en. Vocabulario de Brasil (metrô, ônibus, bonde, trem, ingresso) y espacio fijo entre «€» y la cifra.
+- **Infraestructura:** `language-alternates.ts` admite varios idiomas con `hreflang` recíproco es/en/pt-BR (x-default español); sitemap con fecha real para todas las páginas nuevas; proxy de idioma excluye `/pt-br`. La web española no enlaza visiblemente a otros idiomas (igual que con el inglés): solo `hreflang` y sitemap.
+- **Validación local:** typecheck, build, técnico 1.410/0 (141 páginas, incluidas las pt-BR), migración SEO 1.753/0, sitemap 67/67, inglés 524 comprobaciones con un único fallo previo (free tours en vivo), títulos 19/19, Grok 45/0 y 27/0, free tours 12/12.
+- **Pendiente de José:** revisión visual y de idioma de la Preview (L-003) y el export de GSC de `/en/` desde el 24/10 para E-019.
+
 ## 1 diciembre 2026 (noche) — Publicado (D-081)
 
 José aprueba la Preview revisada («Perfecto aprobado pública»). Se fusiona `claude/peaceful-galileo-7kbdde` en `main` por PR: arreglos de la revisión, bloque de temporada, Navidad/enero y las guías `/blog/pesebres-lisboa` y `/blog/dulces-navidad-portugal`. Detalle y validación en [D-081](06-DECISIONS.md). Medir con E-024 y E-025.

@@ -1,15 +1,18 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
+import { SPANISH_ARTICLE_LABELS, type ArticleLabels } from './article-labels';
 
 type ArticleFooterProps = {
   authorName: string;
   beforeAuthor?: ReactNode;
+  labels?: ArticleLabels;
 };
 
 export function ArticleFooter({
   authorName,
   beforeAuthor,
+  labels = SPANISH_ARTICLE_LABELS,
 }: ArticleFooterProps) {
   return (
     <>
@@ -25,10 +28,10 @@ export function ArticleFooter({
           className="mt-0.5 h-11 w-11 shrink-0 rounded-full object-cover"
         />
         <div className="min-w-0">
-          <p className="article-author-name">Escrito por {authorName}</p>
+          <p className="article-author-name">{labels.writtenBy} {authorName}</p>
           <p className="article-author-bio">
-            Vivo en Lisboa y escribo estas guías combinando experiencia propia con investigación y fuentes oficiales.{' '}
-            <Link href="/sobre-nosotros">Más sobre mí</Link>
+            {labels.authorBio}{' '}
+            <Link href="/sobre-nosotros">{labels.aboutAuthor}</Link>
             {' · '}
             <a
               href="https://instagram.com/estabaenlisboa"

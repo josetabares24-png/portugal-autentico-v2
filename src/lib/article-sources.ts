@@ -17,13 +17,13 @@ export function deduplicateArticleSources(sources: ArticleSource[]): ArticleSour
 }
 
 /** Format an explicit verification date; modification/publication dates are not inferred. */
-export function formatSourceVerificationDate(value?: string): string | undefined {
+export function formatSourceVerificationDate(value?: string, locale = 'es-ES'): string | undefined {
   if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return undefined;
 
   const date = new Date(`${value}T00:00:00.000Z`);
   if (Number.isNaN(date.getTime()) || date.toISOString().slice(0, 10) !== value) return undefined;
 
-  return new Intl.DateTimeFormat('es-ES', {
+  return new Intl.DateTimeFormat(locale, {
     day: 'numeric',
     month: 'long',
     year: 'numeric',
