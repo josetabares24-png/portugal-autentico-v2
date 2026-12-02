@@ -83,5 +83,55 @@
     "path": "/en/graca-lisbon",
     "es": "/blog/graca-lisboa-que-ver",
     "label": "Graça"
+  },
+  {
+    "path": "/en/lisbon-olaias-station",
+    "es": "/blog/estacion-olaias-lisboa",
+    "label": "Olaias station"
+  },
+  {
+    "path": "/en/parque-das-nacoes-lisbon",
+    "es": "/blog/parque-das-nacoes-lisboa-que-ver",
+    "label": "Parque das Nações"
+  },
+  {
+    "path": "/en/baixa-lisbon",
+    "es": "/blog/baixa-lisboa-que-ver",
+    "label": "Baixa"
+  },
+  {
+    "path": "/en/lisbon-neighbourhoods",
+    "es": "/blog/barrios-imprescindibles",
+    "label": "Neighbourhoods"
+  },
+  {
+    "path": "/en/lisbon-viewpoints",
+    "es": "/blog/mejores-miradores-lisboa",
+    "label": "Viewpoints"
+  },
+  {
+    "path": "/en/coffee-in-lisbon",
+    "es": "/blog/donde-tomar-cafe-lisboa",
+    "label": "Coffee"
+  },
+  {
+    "path": "/en/lisboa-card",
+    "es": "/blog/lisboa-card-vale-la-pena",
+    "label": "Lisboa Card"
+  },
+  {
+    "path": "/en/what-is-fado",
+    "es": "/blog/fado-historia-origen",
+    "label": "Fado"
+  },
+  {
+    "path": "/en/manueline-style",
+    "es": "/blog/arquitectura-manuelina-lisboa",
+    "label": "Manueline style"
+  },
+  {
+    "path": "/en/belem-lisbon",
+    "es": "/blog/belem-barrio-guia",
+    "label": "Belém"
   }
 ]

@@ -5,6 +5,7 @@ import { languageAlternates } from "@/lib/language-alternates";
 import EditionArticle, { type EditionArticleData } from "@/components/editions/EditionArticle";
 import { PORTUGUESE_EDITION } from "@/lib/editions";
 import { portugueseGuideBooking } from "@/components/editions/guide-bookings";
+import { PORTUGUESE_TOURS_CAMPAIGN, guruwalkAffiliateUrl } from "@/lib/edition-bookings";
 
 export const dynamicParams = false;
 const BRAND_SUFFIX = " | Estaba en Lisboa";
@@ -57,10 +58,20 @@ export default async function PortugueseGuide({
   const { slug } = await params;
   const article = articles.find((a) => a.slug === slug);
   if (!article) notFound();
+  const data = article as EditionArticleData;
+  // GuruWalk as a source keeps the referral, as on the English tours page.
+  const withSourceRef: EditionArticleData = {
+    ...data,
+    sources: data.sources.map(([label, href]) =>
+      /(^|\.)guruwalk\.com$/.test(new URL(href).hostname)
+        ? [label, guruwalkAffiliateUrl(href, PORTUGUESE_TOURS_CAMPAIGN, "sources") ?? href]
+        : [label, href],
+    ),
+  };
   return (
     <EditionArticle
       edition={PORTUGUESE_EDITION}
-      article={article as EditionArticleData}
+      article={withSourceRef}
       reviewed={article.reviewed}
       checked={article.checked}
       afterContent={portugueseGuideBooking(slug)}

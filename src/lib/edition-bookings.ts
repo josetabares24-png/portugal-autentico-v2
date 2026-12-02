@@ -18,6 +18,16 @@ const TIQETS_PATHS = {
     en: '/en/lisbon-attractions-c76528/tickets-for-oceanario-de-lisboa-p975260/',
     pt: '/pt/atracoes-lisboa-c76528/bilhetes-para-oceanario-de-lisboa-bilhete-de-entrada-p975260/',
   },
+  jeronimos: {
+    product: 'p1012358',
+    en: '/en/lisbon-attractions-c76528/tickets-for-jeronimos-monastery-entry-p1012358/',
+    pt: '/pt/atracoes-lisboa-c76528/bilhetes-para-mosteiro-dos-jeronimos-bilhete-de-entrada-p1012358/',
+  },
+  'lisboa-card': {
+    product: 'p974847',
+    en: '/en/lisbon-attractions-c76528/tickets-for-lisbon-card-p974847/',
+    pt: '/pt/atracoes-lisboa-c76528/bilhetes-para-lisboa-card-51-atracoes-e-transportes-publicos-p974847/',
+  },
   'castelo-sao-jorge': {
     product: 'p1106063',
     en: '/en/lisbon-attractions-c76528/tickets-for-castelo-de-sao-jorge-entry-audio-guide-p1106063/',
@@ -33,7 +43,8 @@ export function localizedTiqetsUrl(
   language: 'en' | 'pt',
   campaign: string,
 ): string | null {
-  const original = findProductById(productId)?.links.article?.url;
+  const links = findProductById(productId)?.links;
+  const original = links?.article?.url ?? links?.activities?.url;
   const paths = TIQETS_PATHS[productId];
   if (!original) return null;
   try {

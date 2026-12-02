@@ -42,26 +42,117 @@ function portugueseDisclosure(provider: string) {
   );
 }
 
-const viewpoints = englishTours.find((tour) => tour.key === 'viewpoints');
+const tour = (key: string) => englishTours.find((item) => item.key === key);
+const viewpoints = tour('viewpoints');
+
+function englishOceanario(campaign: string, placement: string): EditionBookingOption {
+  return {
+    id: 'booking',
+    label: 'Ticket · Oceanário de Lisboa',
+    title: 'Oceanário tickets',
+    facts: [
+      ['Included', 'Entry to the Oceanário, with its permanent and temporary exhibitions.'],
+      ['Last admission', 'One hour before closing.'],
+      ['Changes and refunds', 'This ticket is non-refundable and cannot be rescheduled.'],
+    ],
+    note: 'Select your date on Tiqets to see the final price.',
+    href: localizedTiqetsUrl('oceanario', 'en', campaign),
+    partner: 'tiqets',
+    campaign,
+    placement,
+    content: 'oceanario-english',
+    cta: 'Check Oceanário dates on Tiqets',
+    disclosure: englishDisclosure('Tiqets'),
+  };
+}
+
+function englishJeronimos(id: string, campaign: string, placement: string): EditionBookingOption {
+  return {
+    id,
+    label: 'Ticket · Jerónimos Monastery',
+    title: 'Jerónimos Monastery tickets',
+    facts: [
+      ['Included', 'The monastery, the 16th-century cloister and the former monks’ refectory.'],
+      ['Not included', 'The National Archaeology Museum and fast-track entry.'],
+      ['Opening', '09:30 to 17:30, closed on Mondays.'],
+      ['Changes and refunds', 'This ticket is non-refundable and cannot be rescheduled.'],
+    ],
+    note: 'Select your date and time on Tiqets to see the final price.',
+    href: localizedTiqetsUrl('jeronimos', 'en', campaign),
+    partner: 'tiqets',
+    campaign,
+    placement,
+    content: 'jeronimos-english',
+    cta: 'Check Jerónimos dates on Tiqets',
+    disclosure: englishDisclosure('Tiqets'),
+  };
+}
+
+function englishWalk(key: string, id: string, label: string, route: string, placement: string): EditionBookingOption[] {
+  const walk = tour(key);
+  if (!walk) return [];
+  return [
+    {
+      id,
+      label,
+      title: walk.name,
+      facts: [
+        ['Route', route],
+        ['Duration', `${walk.duration}, in English.`],
+        ['Before you book', walk.consideration],
+        ['Payment', 'Reserve without paying in advance and tip your guide after the walk.'],
+      ],
+      href: guruwalkAffiliateUrl(walk.url, ENGLISH_TOURS_CAMPAIGN, placement),
+      partner: 'guruwalk',
+      campaign: ENGLISH_TOURS_CAMPAIGN,
+      placement: `${placement}-after-guide`,
+      content: walk.key,
+      cta: 'Check English dates on GuruWalk',
+      disclosure: englishDisclosure('GuruWalk'),
+    },
+  ];
+}
 
 const ENGLISH: Record<string, () => EditionBookingOption[]> = {
-  'lisbon-oriente-station': () => [
+  'lisbon-oriente-station': () => [englishOceanario('web_en_oriente_oceanario', 'oriente-after-guide')],
+  'parque-das-nacoes-lisbon': () => [englishOceanario('web_en_parque-das-nacoes_oceanario', 'parque-das-nacoes-after-guide')],
+  'baixa-lisbon': () =>
+    englishWalk(
+      'first-visit',
+      'booking',
+      'Walking tour · Lisbon centre in English',
+      'An introduction across Chiado, Baixa and the old city.',
+      'baixa',
+    ),
+  'belem-lisbon': () => [
+    englishJeronimos('booking', 'web_en_belem_jeronimos', 'belem-after-guide'),
+    ...englishWalk(
+      'belem',
+      'booking-walk',
+      'Walking tour · Belém in English',
+      'A riverside walk in Belém about the Age of Discoveries.',
+      'belem',
+    ),
+  ],
+  'manueline-style': () => [englishJeronimos('booking', 'web_en_manueline_jeronimos', 'manueline-after-guide')],
+  'lisboa-card': () => [
     {
       id: 'booking',
-      label: 'Ticket · Oceanário de Lisboa',
-      title: 'Oceanário tickets',
+      label: 'Card · Lisboa Card',
+      title: 'Lisboa Card on Tiqets',
       facts: [
-        ['Included', 'Entry to the Oceanário, with its permanent and temporary exhibitions.'],
-        ['Last admission', 'One hour before closing.'],
-        ['Changes and refunds', 'This ticket is non-refundable and cannot be rescheduled.'],
+        ['Validity', '24, 48 or 72 hours from activation.'],
+        ['Included', 'Public transport (bus, Metro, tram and lifts) and entry to 51 museums and monuments, including the Jerónimos, Belém Tower and São Jorge Castle.'],
+        ['Voucher', 'Exchange it for the physical card at a redemption point, up to 28 days after the date you choose.'],
+        ['Changes and refunds', 'Cancellation and rescheduling are possible until 23:59 the day before.'],
       ],
-      note: 'Select your date on Tiqets to see the final price.',
-      href: localizedTiqetsUrl('oceanario', 'en', 'web_en_oriente_oceanario'),
+      note: 'Tiqets’ conditions can differ from the official shop’s, for example in how long the voucher lasts. Select your card on Tiqets to see the final price.',
+      href: localizedTiqetsUrl('lisboa-card', 'en', 'web_en_lisboa-card'),
       partner: 'tiqets',
-      campaign: 'web_en_oriente_oceanario',
-      placement: 'oriente-after-guide',
-      content: 'oceanario-english',
-      cta: 'Check Oceanário dates on Tiqets',
+      campaign: 'web_en_lisboa-card',
+      placement: 'lisboa-card-after-guide',
+      content: 'lisboa-card-english',
+      cta: 'Check the Lisboa Card on Tiqets',
       disclosure: englishDisclosure('Tiqets'),
     },
   ],
@@ -90,7 +181,28 @@ const ENGLISH: Record<string, () => EditionBookingOption[]> = {
       : [],
 };
 
+function portugueseFreeTours(placement: string): EditionBookingOption {
+  return {
+    id: 'reserva',
+    label: 'Free tour · Em português',
+    title: 'Free tours em português em Lisboa',
+    facts: [
+      ['Onde', 'Página do GuruWalk com free tours em Lisboa em português do Brasil: centro histórico, Alfama, mirantes e outros.'],
+      ['Pagamento', 'Você reserva sem pagar antes e dá uma gorjeta ao guia no fim.'],
+      ['Antes de reservar', 'Confira o idioma, o ponto de encontro e o nível de caminhada de cada passeio.'],
+    ],
+    href: guruwalkAffiliateUrl(GURUWALK_PT_BR_LISBON, PORTUGUESE_TOURS_CAMPAIGN, placement),
+    partner: 'guruwalk',
+    campaign: PORTUGUESE_TOURS_CAMPAIGN,
+    placement: `${placement}-after-guide`,
+    content: 'guruwalk-pt-br',
+    cta: 'Ver free tours em português',
+    disclosure: portugueseDisclosure('GuruWalk'),
+  };
+}
+
 const PORTUGUESE: Record<string, () => EditionBookingOption[]> = {
+  'free-tours-em-lisboa': () => [portugueseFreeTours('free-tours')],
   'palacio-da-pena-ingressos': () => [
     {
       id: 'reserva',
@@ -112,23 +224,7 @@ const PORTUGUESE: Record<string, () => EditionBookingOption[]> = {
     },
   ],
   'lisboa-em-3-dias': () => [
-    {
-      id: 'reserva',
-      label: 'Free tour · Em português',
-      title: 'Free tours em português em Lisboa',
-      facts: [
-        ['Onde', 'Página do GuruWalk com free tours em Lisboa em português do Brasil: centro histórico, Alfama, mirantes e outros.'],
-        ['Pagamento', 'Você reserva sem pagar antes e dá uma gorjeta ao guia no fim.'],
-        ['Antes de reservar', 'Confira o idioma, o ponto de encontro e o nível de caminhada de cada passeio.'],
-      ],
-      href: guruwalkAffiliateUrl(GURUWALK_PT_BR_LISBON, PORTUGUESE_TOURS_CAMPAIGN, '3-dias'),
-      partner: 'guruwalk',
-      campaign: PORTUGUESE_TOURS_CAMPAIGN,
-      placement: '3-dias-after-guide',
-      content: 'guruwalk-pt-br',
-      cta: 'Ver free tours em português',
-      disclosure: portugueseDisclosure('GuruWalk'),
-    },
+    portugueseFreeTours('3-dias'),
     {
       id: 'reserva-castelo',
       label: 'Ingresso · Castelo de São Jorge',

@@ -1,3 +1,11 @@
+## 2 diciembre 2026 (noche, 2) — Tandas más rápidas: 10 guías en inglés y 10 en portugués (Preview, D-084)
+
+José quiere multiplicar el SEO y delega el cómo. En Preview, sin merge: tanda inglesa 3 (E-028, ahora 25 guías inglesas) y tanda portuguesa 2 (E-029, ahora 15 guías pt-BR, con una de free tours en portugués). Selección por impresiones en español; mercados sustituida por miradores (horarios sin comprobar). Ventas nuevas solo con producto comprobado en ese idioma: Jerónimos, Lisboa Card, Oceanário y tours de GuruWalk en inglés; free tours en portugués. El sitemap pasa a 147 URL.
+
+Validación local: typecheck, lint y build correctos; inglés 880/0 (26 páginas), técnico 1.610/0 (161 páginas), migración SEO 1.973/0, sitemap 67/67, títulos 19/19, Grok 45/0 y 27/0, free tours 66/66; sin desbordes ni errores de consola en las páginas revisadas.
+
+Pendiente de José: «aprobado» para publicar todo lo que hay en la rama (diseño de ediciones, selector, ventas y las tres tandas).
+
 ## 2 diciembre 2026 (noche) — Selector de idioma con banderas y venta por idioma (Preview, D-083)
 
 José pide banderas en la cabecera para elegir idioma y vender entradas y tours según el idioma. Hecho en Preview, sin merge (L-003): selector Español / English / Português (Brasil) en toda la web, con la misma página en cada idioma cuando existe. Venta solo donde hay producto en ese idioma, comprobado hoy: Tiqets en inglés y portugués (Pena, Oceanário, Castelo) y la página de free tours en portugués de Brasil de GuruWalk. Inglés: Oceanário en Oriente y tour de miradores en Graça. Portugués: Pena, «Lisboa em 3 dias» (free tours y Castelo) y la portada. Esto cambia E-027 (antes sin afiliados) y la regla de no enlazar idiomas desde la web española: ver [D-083](06-DECISIONS.md). Entorno: se añadieron www.tiqets.com y www.guruwalk.com a la red permitida para comprobar fichas.

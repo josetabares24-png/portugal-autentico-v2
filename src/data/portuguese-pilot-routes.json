@@ -33,5 +33,55 @@
     "es": "/blog/palacio-da-pena-entradas",
     "label": "Palácio da Pena",
     "nav": true
+  },
+  {
+    "path": "/pt-br/como-se-locomover-em-lisboa",
+    "es": "/blog/como-moverse-por-lisboa",
+    "label": "Como se locomover"
+  },
+  {
+    "path": "/pt-br/estacao-do-oriente-lisboa",
+    "es": "/blog/estacion-oriente-lisboa",
+    "label": "Estação do Oriente"
+  },
+  {
+    "path": "/pt-br/como-pagar-em-portugal",
+    "es": "/blog/como-pagar-en-portugal",
+    "label": "Como pagar"
+  },
+  {
+    "path": "/pt-br/time-out-market-lisboa",
+    "es": "/blog/time-out-market-lisboa",
+    "label": "Time Out Market"
+  },
+  {
+    "path": "/pt-br/volta-devolucao-de-embalagens",
+    "es": "/blog/volta-portugal-devolucion-envases",
+    "label": "Volta"
+  },
+  {
+    "path": "/pt-br/bonde-28-lisboa",
+    "es": "/blog/tram-28-historia-guia",
+    "label": "Bonde 28"
+  },
+  {
+    "path": "/pt-br/graca-lisboa",
+    "es": "/blog/graca-lisboa-que-ver",
+    "label": "Graça"
+  },
+  {
+    "path": "/pt-br/aplicativos-para-lisboa",
+    "es": "/blog/mejores-apps-lisboa",
+    "label": "Aplicativos"
+  },
+  {
+    "path": "/pt-br/patinetes-eletricos-lisboa",
+    "es": "/blog/patinetes-electricos-lisboa",
+    "label": "Patinetes"
+  },
+  {
+    "path": "/pt-br/free-tours-em-lisboa",
+    "es": "/free-tours-lisboa",
+    "label": "Free tours"
   }
 ]

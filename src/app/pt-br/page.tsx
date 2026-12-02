@@ -4,7 +4,6 @@ import EditionHome, { type EditionHomeContent } from "@/components/editions/Edit
 import { PORTUGUESE_EDITION } from "@/lib/editions";
 import homeStyles from "@/components/home/GrokHome.module.css";
 import EditionVisitChoices, { type EditionVisit } from "@/components/editions/EditionVisitChoices";
-import { GURUWALK_PT_BR_LISBON, PORTUGUESE_TOURS_CAMPAIGN, guruwalkAffiliateUrl } from "@/lib/edition-bookings";
 
 export const metadata: Metadata = {
   title: {
@@ -44,14 +43,14 @@ const content: EditionHomeContent = {
   quickLinks: [
     { href: "/pt-br/lisboa-em-3-dias", label: "Lisboa em 3 dias" },
     { href: "/pt-br/palacio-da-pena-ingressos", label: "Palácio da Pena" },
-    { href: "/pt-br/metro-de-lisboa", label: "Metrô" },
-    { href: "/pt-br/cartao-navegante-lisboa", label: "Navegante" },
+    { href: "/pt-br/free-tours-em-lisboa", label: "Free tours" },
+    { href: "/pt-br/bonde-28-lisboa", label: "Bonde 28" },
   ],
   categoriesLabel: "Explore Lisboa por tema",
   categories: [
     { href: "/pt-br/aeroporto-de-lisboa-ao-centro", label: "Chegada", subtitle: "Do aeroporto" },
     { href: "/pt-br/metro-de-lisboa", label: "Metrô", subtitle: "Linhas e passagens" },
-    { href: "/pt-br/cartao-navegante-lisboa", label: "Navegante", subtitle: "Qual cartão" },
+    { href: "/pt-br/como-pagar-em-portugal", label: "Dinheiro", subtitle: "Cartão ou dinheiro" },
     { href: "/pt-br/lisboa-em-3-dias", label: "Três dias", subtitle: "Primeiro roteiro" },
     { href: "/pt-br/palacio-da-pena-ingressos", label: "Sintra", subtitle: "Palácio da Pena" },
   ],
@@ -65,26 +64,21 @@ const content: EditionHomeContent = {
     { title: "Links de afiliado avisados", text: "Algumas reservas são links de afiliado. Avisamos antes de você reservar." },
     { title: "Revisado antes de publicar", text: "Atualizamos as dicas quando algo muda; confira os detalhes em cada guia." },
   ],
-  aboutText: "Estes guias são escritos e revisados em Lisboa por José Tabares. Por enquanto, a edição em português tem cinco guias; o resto do site está em espanhol.",
+  aboutText: "Estes guias são escritos e revisados em Lisboa por José Tabares. A edição em português está crescendo aos poucos; o resto do site está em espanhol.",
   aboutLink: "Conheça o José (em espanhol)",
 };
 
 const visits: EditionVisit[] = [
   {
     id: "free-tours",
+    href: "/pt-br/free-tours-em-lisboa",
     placement: "home-free-tours",
-    affiliate: {
-      href: guruwalkAffiliateUrl(GURUWALK_PT_BR_LISBON, PORTUGUESE_TOURS_CAMPAIGN, "home"),
-      partner: "guruwalk",
-      campaign: PORTUGUESE_TOURS_CAMPAIGN,
-      content: "guruwalk-pt-br",
-    },
     photo: "/images/lisboa-originales/rua-augusta-arco-lisboa.webp",
     alt: "Rua Augusta e o arco no centro de Lisboa",
     badge: "A pé",
     kicker: "Passeio a pé",
     title: "Free tours em português",
-    text: "O GuruWalk reúne passeios a pé em português do Brasil pelo centro, Alfama e mirantes. Você reserva sem pagar antes e dá uma gorjeta ao guia no fim.",
+    text: "Passeios a pé em português do Brasil pelo centro, Alfama e mirantes. Você reserva sem pagar antes e dá uma gorjeta ao guia no fim.",
     note: "Gorjeta no fim",
     cta: "Ver passeios",
   },

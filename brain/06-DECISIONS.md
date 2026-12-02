@@ -1041,3 +1041,13 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
   - Condiciones copiadas de las fichas: Pena y Oceanário no reembolsables ni cambiables; Castelo, cancelación y cambio gratis hasta 24 h antes. Sin precios (cambian por fecha).
 - **Sin tocar:** contenido de las guías, URLs, `hreflang`, campañas y bloques existentes en español e inglés.
 
+## D-084 — Acelerar las tandas de idiomas, 2/12/2026
+
+**José:** «la idea es que así multipliquemos el SEO» y, ante la propuesta, «hazlo como tú creas correcto». Es delegación estratégica, no aprobación visual: todo sigue en Preview hasta su «aprobado» (L-003).
+
+- **Cambia D-082:** ya no se espera 28 días entre tandas. Se publican tandas de 10 seguidas y la primera señal es la indexación a 2–3 semanas de cada tanda; impresiones y clics a 28/60 días siguen siendo la medida de E-026/E-028/E-029.
+- **Inglés, tanda 3 (E-028):** Olaias, Parque das Nações, Baixa, barrios, miradores, café, Lisboa Card, fado, estilo manuelino y Belém, elegidas por impresiones en español (GSC 14/9–11/10) entre las páginas sin versión inglesa. Mercados se cambió por miradores: sus horarios no se pudieron volver a comprobar en la revisión del 19/10 (Fase 6D) y no se publican horarios sin fecha de comprobación. En barrios y Belém, que la Fase 6B dejó pendientes de revisión factual, solo se mantienen hechos con fuente; las horas de la Torre se remiten a la web oficial.
+- **Portugués, tanda 2 (E-029):** cómo moverse, Oriente, cómo pagar, Time Out, Volta, Graça, bonde 28, aplicaciones, patinetes y free tours en portugués, adaptadas desde las guías inglesas ya verificadas (mismas fuentes y fechas). Cambios para el lector brasileño: pagar en euros o en reales, vocabulario de Portugal frente a Brasil en la guía de aplicaciones (comboio, autocarro, elétrico, casa de banho) en lugar de la frase de José sobre aprender portugués. La guía de free tours se basa en la página de GuruWalk en portugués de Brasil, consultada el 2/12.
+- **Ventas nuevas (D-083, solo producto comprobado en ese idioma el 2/12):** inglés: Oceanário en Parque das Nações, tour del centro en Baixa, Jerónimos y tour de Belém en Belém, Jerónimos en manuelino y Lisboa Card en su guía (Tiqets: cancelación hasta las 23:59 del día anterior, vale canjeable hasta 28 días después de la fecha elegida, distinto de la tienda oficial). Portugués: free tours en su guía. Menú portugués con «Free tours» como botón principal.
+- **Frases de José usadas, todas de VOZ-JOSE:** Senhora do Monte (miradores, Graça), «lo que le enseño a un amigo» (barrios) y el pastel de nata (Belém).
+

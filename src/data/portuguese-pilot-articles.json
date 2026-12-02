@@ -563,5 +563,810 @@
     ],
     "reviewed": "2026-12-02",
     "checked": "2026-10-25"
+  },
+  {
+    "slug": "como-se-locomover-em-lisboa",
+    "category": "Como se locomover",
+    "title": "Como se locomover em Lisboa: metrô, bonde, ônibus e trem",
+    "description": "Qual transporte usar em cada trajeto em Lisboa: metrô para cruzar a cidade, bonde como experiência, ônibus, trens para Belém, Sintra e Cascais, e táxi.",
+    "image": "/images/funicular-bica-turistas.jpg",
+    "imageAlt": "Turistas ao lado do elevador da Bica, em Lisboa",
+    "answer": "Na primeira visita, caminhe entre bairros próximos e use o metrô para distâncias maiores. Pegue o trem para Sintra ou Cascais e compare bonde, trem ou ônibus para Belém. Deixe o táxi ou o aplicativo para malas, voltas tarde da noite e conexões complicadas. Em Lisboa, a ladeira que você evita conta tanto quanto a distância.",
+    "essentials": [
+      ["Horário do metrô", "6h30–1h"],
+      ["Passagem Carris/Metro", "€ 1,90, válida por 60 minutos"],
+      ["Viagem com zapping", "€ 1,72"],
+      ["Bilhete de 24 horas Carris/Metro", "€ 7,25"],
+      ["Belém", "Bonde 15E, trem a partir do Cais do Sodré ou ônibus"],
+      ["Sintra · Cascais", "Trens da CP a partir do Rossio · do Cais do Sodré"]
+    ],
+    "sections": [
+      {
+        "id": "metro",
+        "title": "Metrô: rápido para distâncias claras",
+        "paragraphs": [
+          "O metrô é a forma mais previsível de se deslocar entre áreas ligadas à rede: aeroporto, Saldanha, Marquês, Baixa-Chiado, Cais do Sodré e Oriente, entre outras. Não chega a todos os bairros históricos, mas evita muitos trajetos longos na superfície.",
+          "Do aeroporto, é prático com malas fáceis de carregar e hospedagem perto de uma estação. De Aeroporto a Saldanha são uns 20 minutos, mas muitos endereços centrais exigem uma baldeação."
+        ],
+        "links": [
+          [
+            "Metrô de Lisboa: passagens, linhas e horário",
+            "/pt-br/metro-de-lisboa"
+          ],
+          [
+            "Do aeroporto de Lisboa ao centro",
+            "/pt-br/aeroporto-de-lisboa-ao-centro"
+          ]
+        ]
+      },
+      {
+        "id": "bondes",
+        "title": "Bondes: um ícone, nem sempre um transporte eficiente",
+        "paragraphs": [
+          "O bonde 28 é famoso com razão: ruas estreitas, ladeiras e uma Lisboa muito reconhecível. Também pode estar lotado, ser lento e ter fila. Se você quer a experiência, tente cedo ou no fim da tarde; se só precisa chegar a algum lugar, talvez não seja a melhor opção.",
+          "Para Belém, veja o 15E: a Carris publica o percurso entre a Praça da Figueira e Algés, passando pelo Cais do Sodré e por Belém. Ele não sai do Martim Moniz. Obras podem mudar paradas ou trocar trechos por ônibus, então confira o serviço no dia."
+        ],
+        "links": [
+          ["Bonde 28: percurso, paradas e filas", "/pt-br/bonde-28-lisboa"]
+        ]
+      },
+      {
+        "id": "onibus-e-elevadores",
+        "title": "Ônibus, elevadores e funiculares",
+        "paragraphs": [
+          "Os ônibus cobrem o que o metrô deixa de fora: mirantes, bairros residenciais e lugares difíceis a pé. Dependem do trânsito e são menos intuitivos na primeira visita. O aplicativo da Carris mostra ônibus e bondes em tempo real, o que ajuda muito.",
+          "Os elevadores e funiculares existem porque a cidade sobe de verdade. Depois do acidente do Elevador da Glória, em setembro de 2025, eles foram fechados para inspeção. Em outubro de 2026, Bica, Lavra e Santa Justa continuavam fechados sem data de reabertura, e a Carris previa um novo Elevador da Glória por volta de 2029. O funicular da Graça reabriu em 30 de abril de 2026. Confira a Carris antes de contar com um deles para subir uma ladeira."
+        ]
+      },
+      {
+        "id": "trens",
+        "title": "Trens para Belém, Sintra e Cascais",
+        "paragraphs": [
+          "Para Cascais, o trem habitual sai do Cais do Sodré, numa linha que também passa por Belém. Para Sintra, o trem a partir do Rossio é o mais direto para quem está no centro. A CP cobra os trens urbanos por zona e trajeto: use o planejador dela em vez de supor uma tarifa única.",
+          "Não junte Sintra e Cascais no mesmo dia se quiser aproveitar. No papel funciona, mas o dia vira uma sequência de esperas. Na primeira visita, escolha um passeio de um dia e faça bem feito."
+        ],
+        "links": [
+          [
+            "Palácio da Pena: qual ingresso comprar",
+            "/pt-br/palacio-da-pena-ingressos"
+          ]
+        ]
+      },
+      {
+        "id": "a-pe",
+        "title": "A pé, com estratégia",
+        "paragraphs": [
+          "A Baixa é fácil a pé, o Chiado pede uma subida, Alfama pede paciência e a Graça, pernas fortes. Quando puder, comece por cima e vá descendo, e junte mirantes próximos em vez de espalhá-los por dias diferentes.",
+          "No verão, evite subidas longas ao meio-dia; com chuva, a calçada portuguesa fica escorregadia. Com mobilidade reduzida, carrinho de bebê ou pernas cansadas, prefira áreas planas como a Baixa, partes da Avenida da Liberdade, o Parque das Nações e a beira do rio."
+        ]
+      },
+      {
+        "id": "passagens-taxi-noite",
+        "title": "Passagens, táxi e volta à noite",
+        "paragraphs": [
+          "O cartão Navegante ocasional (€ 0,50) carrega passagens avulsas ou saldo de zapping, e cada viajante precisa do seu. Para vários trajetos, compare os bilhetes de 24 horas: Carris/Metro € 7,25, com o barco para Cacilhas € 10,35, com os trens da CP € 11,40. O pagamento por aproximação nas catracas do metrô custa € 1,92 por viagem e vale só para o metrô.",
+          "Táxi, Uber e Bolt resolvem trajetos pontuais: chegar com malas, voltar tarde ou pular uma ladeira. No aeroporto, use os pontos oficiais ou o aplicativo, não alguém oferecendo corrida dentro do terminal. O metrô não funciona a noite toda: se for sair no Bairro Alto, no Cais do Sodré ou em Santos, decida antes como vai voltar."
+        ],
+        "links": [
+          ["Cartão Navegante: qual escolher", "/pt-br/cartao-navegante-lisboa"],
+          ["Patinetes elétricos em Lisboa", "/pt-br/patinetes-eletricos-lisboa"]
+        ]
+      }
+    ],
+    "sources": [
+      ["Metro Lisboa: comprar passagens", "https://www.metrolisboa.pt/en/buy/"],
+      [
+        "Metro Lisboa: cartões bancários por aproximação",
+        "https://www.metrolisboa.pt/en/ride-on-metro-lisboa-with-contactless-payment-card/"
+      ],
+      [
+        "Carris: tarifas de 2026",
+        "https://www.carris.pt/en/discover/prices-table-2026/"
+      ],
+      [
+        "Carris: alterações de serviço",
+        "https://www.carris.pt/viaje/alteracoes-de-servico/"
+      ],
+      [
+        "Carris: percurso da linha 15E",
+        "https://www.carris.pt/en/travel/carreiras/15e/"
+      ],
+      ["CP: trens urbanos de Lisboa", "https://www.cp.pt/info/en/lisbon"],
+      [
+        "Aeroporto de Lisboa: transporte público",
+        "https://www.lisbonairport.pt/en/lis/access-parking/getting-to-and-from-the-airport/public-transportation?language=en"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-15"
+  },
+  {
+    "slug": "estacao-do-oriente-lisboa",
+    "category": "Como se locomover",
+    "title": "Estação do Oriente em Lisboa: trem, metrô, ônibus e o que ver",
+    "description": "Como funciona a Gare do Oriente, o grande terminal do leste de Lisboa, qual parte é obra de Santiago Calatrava e o que ver no Parque das Nações ao lado.",
+    "image": "/images/lisboa-originales/estacion-oriente-lisboa/estacion-oriente-lisboa-tren-cubierta-calatrava.jpg",
+    "imageAlt": "Trem sob a cobertura de vidro e aço da Gare do Oriente, em Lisboa",
+    "answer": "O Oriente é o grande terminal de transporte do leste de Lisboa: trens de longa distância, regionais e urbanos, a linha Vermelha do metrô e ônibus se encontram ao lado do Parque das Nações. Se você for ao Oceanário ou pegar um trem, provavelmente vai passar por ele. A cobertura de vidro e aço é da estação ferroviária de Santiago Calatrava, inaugurada em 19 de maio de 1998 para a Expo 98.",
+    "essentials": [
+      ["Trens", "Longa distância, regionais e urbanos"],
+      ["Metrô", "Linha Vermelha: Olaias, Alameda, aeroporto"],
+      ["Inauguração", "19 de maio de 1998, para a Expo 98"],
+      ["Estação ferroviária", "Santiago Calatrava"],
+      ["Estação do metrô", "Outra obra, de Sanchez Jorge"],
+      ["Ao lado", "Parque das Nações e Oceanário"]
+    ],
+    "sections": [
+      {
+        "id": "como-funciona",
+        "title": "Como o terminal é organizado",
+        "paragraphs": [
+          "A Gare do Oriente funciona em níveis. Os trens ficam no alto, sob a grande cobertura; o metrô fica embaixo; passarelas ligam o terminal de ônibus e a rua. Não pense num único saguão: cada transporte tem suas entradas e painéis, e trocar pode significar descer, atravessar e subir de novo.",
+          "Lá dentro, pense em três passos: encontre o seu transporte, encontre o nível dele e confirme a plataforma ou a baia. As placas comboios (trens), metro e autocarros (ônibus) ajudam mais do que a forma do prédio."
+        ]
+      },
+      {
+        "id": "arquitetura",
+        "title": "A cobertura de Calatrava, e o que não é dele",
+        "paragraphs": [
+          "A Infraestruturas de Portugal atribui a estação ferroviária a Santiago Calatrava, inaugurada em 19 de maio de 1998 para servir a exposição internacional. O elemento mais visível é a cobertura modular de vidro e aço sobre as plataformas de cima; vistos de baixo, os módulos se repetem como um bosque geométrico e filtram a luz sobre os trilhos.",
+          "A estação subterrânea do metrô não é de Calatrava. O Metro de Lisboa atribui a arquitetura a Sanchez Jorge, também de 1998, com um programa de arte ligado aos oceanos."
+        ]
+      },
+      {
+        "id": "conexoes",
+        "title": "Como usar sem perder tempo",
+        "paragraphs": [
+          "Plataformas, baias e horários mudam, então confira a passagem ou o planejador da operadora em vez de decorar uma lista. Para Sintra, Cascais e outros destinos, outra estação de Lisboa costuma ser mais direta.",
+          "A linha Vermelha liga o Oriente a Olaias, Alameda e ao aeroporto; de boa parte do centro você vai precisar de uma baldeação. Se chegar de táxi ou aplicativo, diga se precisa dos trens ou dos ônibus: o Oriente ocupa uma área maior do que o mapa sugere. Com trem para pegar, encontre a plataforma primeiro e olhe a cobertura depois."
+        ],
+        "links": [
+          [
+            "Metrô de Lisboa: passagens, linhas e horário",
+            "/pt-br/metro-de-lisboa"
+          ],
+          ["Como se locomover em Lisboa", "/pt-br/como-se-locomover-em-lisboa"]
+        ]
+      },
+      {
+        "id": "ao-redor",
+        "title": "O que ver ao redor da estação",
+        "paragraphs": [
+          "Você sai no Parque das Nações, um bairro plano e contemporâneo à beira do Tejo. O shopping Vasco da Gama fica em frente à estação; a orla e o Oceanário dão para ir a pé.",
+          "O Oceanário é a visita principal e pede mais tempo do que a estação. A região funciona bem com crianças, com chuva intermitente e como pausa das ladeiras do centro histórico. Vale a viagem se você já vai ao Parque das Nações ou gosta de arquitetura contemporânea; com poucas horas em Lisboa, fica longe do centro histórico para uma foto rápida."
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Infraestruturas de Portugal: estação do Oriente",
+        "https://www.infraestruturasdeportugal.pt/sites/default/files/pdfs/flipbook/RotasdosAzulejosLinhadoNorte/71/"
+      ],
+      [
+        "Metro de Lisboa: arte no Oriente",
+        "https://www.metrolisboa.pt/viver/arte-nas-estacoes-2__trashed/oriente/"
+      ],
+      [
+        "Metro de Lisboa: história da rede",
+        "https://www.metrolisboa.pt/institucional/conhecer/historia-do-metro/"
+      ],
+      [
+        "Oceanário de Lisboa: como chegar",
+        "https://oceanario.pt/planear-a-visita/como-chegar/"
+      ],
+      [
+        "CP: horários e planejador",
+        "https://www.cp.pt/passageiros/pt/como-viajar/horarios"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-21"
+  },
+  {
+    "slug": "como-pagar-em-portugal",
+    "category": "Dinheiro",
+    "title": "Como pagar em Portugal: cartão, dinheiro e caixa eletrônico",
+    "description": "Cartão ou dinheiro em Portugal: bandeiras aceitas, Multibanco e outros caixas eletrônicos, as duas tarifas que se confundem e pagar em euros ou reais.",
+    "image": "/images/lisboa-originales/esquina-baixa-pombalina-lisboa-01.webp",
+    "imageAlt": "Esquina de prédios da Baixa Pombalina, em Lisboa",
+    "answer": "Leve um cartão e um pouco de dinheiro em euros. Antes de pedir, confirme se o seu cartão é aceito: ter maquininha não significa que a loja aceite todas as bandeiras. Antes de sacar ou aceitar uma conversão de moeda, confira as tarifas. Nenhuma forma de pagar é livre de custos para todo cartão e todo banco.",
+    "essentials": [
+      ["Cartões", "As lojas podem escolher quais bandeiras aceitam"],
+      ["Dinheiro", "Um pouco para tascas, mercados e gorjetas"],
+      ["Caixas eletrônicos", "Multibanco é a rede nacional dos bancos"],
+      ["No caixa", "Leia a tarifa dele na tela antes de confirmar"],
+      ["Euros ou reais?", "Normalmente euros; compare os dois valores antes"],
+      ["Gorjeta", "Normalmente em dinheiro, nunca obrigatória"]
+    ],
+    "sections": [
+      {
+        "id": "quanto-dinheiro",
+        "title": "Quanto dinheiro levar",
+        "paragraphs": [
+          "Menos do que se pensa, mas não zero. Em Lisboa se paga com cartão quase sempre, e dá para passar dias sem tocar numa nota. O dinheiro ainda resolve situações específicas: tascas pequenas de bairro, mercados, um quiosque num mirante, gorjetas e lojas com valor mínimo para cartão.",
+          "Leve uma quantia pequena para os primeiros dias e reponha aos poucos, em vez de carregar todo o orçamento. Trocar tudo antes de viajar raramente compensa.",
+          "Este guia não recomenda nenhum banco nem fornecedor: as condições mudam com frequência e dependem do seu país e do seu contrato. Alguns dias antes de viajar, confira quanto os seus cartões cobram para pagar e para sacar no exterior, e os limites diários."
+        ]
+      },
+      {
+        "id": "onde-aceitam-cartao",
+        "title": "Onde o cartão funciona e onde não",
+        "paragraphs": [
+          "Segundo o Banco de Portugal, as lojas não são obrigadas a aceitar cartões e podem escolher as bandeiras e os tipos que aceitam. Se o seu é Visa ou Mastercard, procure esses logotipos ou pergunte antes de pedir: aceitar Multibanco não significa aceitar o seu cartão. Os cartões aceitos devem estar indicados.",
+          "Débito ou crédito faz pouca diferença no caixa da loja. Faz diferença no saque, que muitos bancos tratam como adiantamento no cartão de crédito, e em cauções: alguns hotéis e locadoras de carro preferem ou exigem cartão de crédito para bloquear uma garantia."
+        ]
+      },
+      {
+        "id": "caixas-eletronicos",
+        "title": "Caixas eletrônicos e as duas tarifas",
+        "paragraphs": [
+          "A maioria dos caixas eletrônicos em Portugal é do Multibanco, a rede interbancária nacional, com logotipo azul e verde. Nas áreas turísticas você também vai ver máquinas de operadores independentes; a tarifa delas é definida pelo operador, não pelo seu banco, e costuma ser menos favorável.",
+          "Um saque no exterior pode ter duas cobranças separadas: a tarifa do seu banco, que está no seu contrato e no aplicativo do banco, e a tarifa do operador da máquina, que deve aparecer na tela antes de você confirmar, quando ainda dá para cancelar. Com tarifa fixa por saque, poucos saques maiores custam menos do que muitos pequenos."
+        ]
+      },
+      {
+        "id": "euros-ou-reais",
+        "title": "Pagar em euros ou em reais?",
+        "paragraphs": [
+          "Se o seu cartão é em reais ou em outra moeda que não o euro, a maquininha ou o caixa eletrônico pode perguntar se você quer pagar em euros ou na sua moeda. Isso é a conversão dinâmica de moeda. Se escolher a sua moeda, valem a taxa e a margem da loja ou do operador; se escolher euros, a conversão fica com o seu banco ou a bandeira do cartão.",
+          "Nenhuma opção é automaticamente melhor em todos os casos, mas a margem da maquininha costuma ser menos favorável. Quando a tela mostrar dois valores, com e sem conversão, leve um segundo para comparar."
+        ]
+      },
+      {
+        "id": "aproximacao-e-cambio",
+        "title": "Aproximação, MB WAY e câmbio",
+        "paragraphs": [
+          "O pagamento por aproximação está em toda parte, com cartão, celular ou relógio; acima de certo valor, vão pedir a senha ou a autenticação no celular. O MB WAY, aplicativo de pagamentos da rede bancária portuguesa, é muito usado pelos moradores, mas foi feito para contas portuguesas: como visitante, você provavelmente não precisa dele.",
+          "Se precisar trocar dinheiro, as casas de câmbio em áreas muito turísticas e nos aeroportos são quase sempre as mais caras. Uma placa de “0% de comissão” pode esconder a margem na taxa de câmbio: pergunte quantos euros você vai receber no total antes de entregar qualquer valor."
+        ],
+        "links": [
+          [
+            "Como pagar o transporte: cartão Navegante",
+            "/pt-br/cartao-navegante-lisboa"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Banco de Portugal: aceitação de cartões no comércio",
+        "https://clientebancario.bportugal.pt/pt-pt/aceitacao-de-cartoes"
+      ],
+      [
+        "Banco de Portugal: portal do cliente bancário",
+        "https://clientebancario.bportugal.pt/"
+      ],
+      [
+        "Banco de Portugal: comparador de comissões",
+        "https://www.bportugal.pt/comparadorcomissoes"
+      ],
+      [
+        "Multibanco (SIBS): a rede de caixas eletrônicos de Portugal",
+        "https://www.multibanco.pt/"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-21"
+  },
+  {
+    "slug": "time-out-market-lisboa",
+    "category": "Comida e bebida",
+    "title": "Time Out Market Lisboa: como funciona e se vale a pena",
+    "description": "Guia independente do Time Out Market Lisboa: como funcionam as bancas e as mesas compartilhadas, quanto você pode gastar, o horário e quando vale ir.",
+    "image": "/images/lisboa-originales/time-out-market-lisboa/time-out-market-lisboa-interior-puestos-comida.jpg",
+    "imageAlt": "Interior do Time Out Market Lisboa, com bancas de comida e mesas compartilhadas",
+    "answer": "O Time Out Market Lisboa funciona muito bem para um grupo com gostos diferentes que quer comer no mesmo lugar, sem reserva, no Cais do Sodré. Funciona menos se você quer sossego, serviço de mesa ou a refeição mais barata possível. Ocupa parte do histórico Mercado da Ribeira e abre todos os dias das 10h à meia-noite.",
+    "essentials": [
+      ["Onde", "Mercado da Ribeira, em frente ao Cais do Sodré"],
+      ["Horário", "Todos os dias, 10h–0h; cada banca define o seu"],
+      [
+        "Como funciona",
+        "Peça em cada banca e sente-se em mesas compartilhadas"
+      ],
+      ["Reserva", "As mesas não podem ser reservadas"],
+      [
+        "Pagamento",
+        "Cartão de crédito ou débito, segundo as perguntas frequentes"
+      ],
+      ["Bom para", "Grupos com gostos diferentes e dias de chuva"]
+    ],
+    "sections": [
+      {
+        "id": "como-funciona",
+        "title": "O que é e como funciona",
+        "paragraphs": [
+          "O espaço de comida abriu em 2014 dentro do Mercado da Ribeira, um mercado inaugurado em 1882. Os dois dividem o mesmo teto: uma parte mantém o mercado tradicional e a outra foi pensada para comer. Aqui, “mercado” não quer dizer preço baixo nem vida de bairro.",
+          "Cada banca tem a sua fila, o seu pagamento e a sua cozinha. Você pede no balcão e procura lugar nas mesas compartilhadas, que não aceitam reserva. Em grupo, combinem um ponto de encontro e contem com os pratos ficando prontos em horários diferentes."
+        ]
+      },
+      {
+        "id": "bancas-e-precos",
+        "title": "Bancas, cardápios e quanto gastar",
+        "paragraphs": [
+          "A escolha é por banca. Exemplos do diretório oficial consultado em 15 de outubro de 2026: Marisqueira Azul (peixe e frutos do mar), Duro de Matar (comida mexicana, com tacos e quesadillas), Manteigaria Silva (tábuas de queijos e frios, um negócio diferente da pastelaria Manteigaria), Terra do Bacalhau (pastéis de bacalhau), Manteigaria (pastéis de nata) e Gelato Davvero (sorvete).",
+          "Não existe um preço único útil. Some o prato, a bebida e um acompanhamento ou sobremesa antes de entrar na fila: uma tábua para dividir, tacos e um prato de frutos do mar não são o mesmo orçamento. O mercado compete em variedade, localização e praticidade para grupos, não em ser a refeição mais barata de Lisboa. Com alergias ou dieta vegana ou sem glúten, pergunte na banca."
+        ],
+        "links": [
+          [
+            "Lista oficial de restaurantes",
+            "https://www.timeout.com/time-out-market-lisboa/restaurants"
+          ]
+        ]
+      },
+      {
+        "id": "quando-e-como-chegar",
+        "title": "Quando ir e como chegar",
+        "paragraphs": [
+          "O horário geral não significa que toda banca sirva o cardápio completo até a meia-noite. Os picos do almoço e do jantar são os mais cheios, principalmente no fim de semana; chegar um pouco antes ou depois facilita achar mesa.",
+          "O mercado fica na Avenida 24 de Julho, em frente ao terminal do Cais do Sodré, com metrô, trem, ônibus e barco; do Chiado dá para descer a pé. Se for pegar o trem para Cascais ou um barco, encaixe a refeição antes ou depois em vez de cruzar a cidade só pelo mercado."
+        ],
+        "links": [
+          ["Como se locomover em Lisboa", "/pt-br/como-se-locomover-em-lisboa"]
+        ]
+      },
+      {
+        "id": "vale-a-pena",
+        "title": "Vale a pena?",
+        "paragraphs": [
+          "Sim, se você valoriza variedade, está em grupo ou já está no Cais do Sodré. Não, se quer a comida mais barata, um ambiente local sem turistas ou um jantar tranquilo com serviço de mesa. Entrar para olhar os cardápios e o movimento leva poucos minutos, e você decide ali.",
+          "As alternativas estão perto: a parte tradicional do Mercado da Ribeira, no mesmo prédio, e restaurantes e tascas no Cais do Sodré, na Bica e em Santos, onde a refeição pode ser mais tranquila ou mais barata."
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Time Out Market Lisboa: informações oficiais",
+        "https://www.timeout.com/time-out-market-lisboa"
+      ],
+      [
+        "Time Out Market Lisboa: lista oficial de restaurantes",
+        "https://www.timeout.com/time-out-market-lisboa/restaurants"
+      ],
+      [
+        "Time Out Market Lisboa: reservas, pagamentos e perguntas frequentes",
+        "https://www.timeout.com/time-out-market-lisboa/faqs"
+      ],
+      [
+        "Câmara Municipal de Lisboa: Mercado da Ribeira",
+        "https://www.lisboa.pt/pontos-de-interesse/detalhe/mercado-da-ribeira"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-10-15"
+  },
+  {
+    "slug": "volta-devolucao-de-embalagens",
+    "category": "Dicas práticas",
+    "title": "Volta em Portugal: devolva garrafas e latas e receba 10 centavos",
+    "description": "O que significa o símbolo Volta, por que algumas bebidas têm um depósito de 10 centavos e como devolver garrafas e latas durante uma viagem a Lisboa.",
+    "image": "/images/volta-devolucion-envases-portugal.webp",
+    "imageAlt": "Logotipo da Volta e uma garrafa de plástico com o símbolo de depósito de Portugal",
+    "answer": "Se uma bebida em Portugal custa 10 centavos a mais por causa da embalagem, olhe o rótulo antes de jogar fora. O símbolo Volta significa que você pagou um depósito reembolsável: devolva a garrafa ou a lata num ponto de recolha do sistema e receba os 10 centavos de volta. Mantenha a embalagem inteira, vazia e com a tampa.",
+    "essentials": [
+      ["Depósito", "€ 0,10 por embalagem"],
+      ["Em vigor desde", "10 de abril de 2026"],
+      ["O quê", "Garrafas de plástico e latas com o símbolo Volta"],
+      ["Estado", "Vazia, sem amassar, rótulo legível, com tampa"],
+      ["Onde", "Máquinas, pontos manuais e quiosques"],
+      ["Reembolso", "Vale, dinheiro, crédito na loja ou doação"]
+    ],
+    "sections": [
+      {
+        "id": "o-que-e",
+        "title": "O que é a Volta",
+        "paragraphs": [
+          "Volta é a marca do sistema de depósito e reembolso de embalagens de bebidas de Portugal, em funcionamento desde 10 de abril de 2026. Cobre as garrafas de plástico e as latas incluídas no sistema: procure o símbolo Volta, não só o material.",
+          "O depósito é de € 0,10 por embalagem, devolvido quando você a entrega em bom estado; dez embalagens aceitas dão € 1. É um dinheiro que você pagou antes, não um desconto. Uma garrafa de vidro ou uma embalagem sem o símbolo não vira retornável só porque você a leva a uma máquina."
+        ]
+      },
+      {
+        "id": "como-devolver",
+        "title": "Como devolver uma garrafa ou uma lata",
+        "paragraphs": [
+          "Esvazie e mantenha inteira, sem amassar nem estragar o rótulo: o código de barras precisa estar legível e as garrafas precisam da tampa. Não precisa lavar.",
+          "Na máquina, coloque as embalagens uma a uma e siga as instruções. No fim, conclua a operação e pegue o comprovante ou escolha a forma de reembolso oferecida. Não vá embora depois da última lata sem ver como vai receber o dinheiro."
+        ]
+      },
+      {
+        "id": "onde-em-lisboa",
+        "title": "Onde devolver em Lisboa",
+        "paragraphs": [
+          "A rede junta máquinas, pontos de recolha manuais e quiosques. Muitos ficam em supermercados, mas nem toda loja tem um. Os pontos e quiosques Volta aceitam embalagens do sistema compradas em outro lugar; bares e restaurantes só são obrigados a receber as que venderam."
+        ],
+        "links": [
+          [
+            "Mapa oficial dos pontos de devolução da Volta",
+            "https://volta.com.pt/onde-devolver/"
+          ]
+        ]
+      },
+      {
+        "id": "receber-o-dinheiro",
+        "title": "Como receber o dinheiro",
+        "paragraphs": [
+          "Conforme o ponto, o reembolso pode ser um vale que vira dinheiro, crédito na loja, saldo no cartão de fidelidade ou doação. Em supermercados e hipermercados você pode pedir em dinheiro; não precisa gastar ali. Os vales das máquinas valem por um ano.",
+          "Numa estadia curta, devolva durante uma compra normal e antes do último dia: um saco de garrafas ao lado da mala não garante que você vai achar um ponto no caminho do aeroporto. Se a máquina recusar uma embalagem, confira o símbolo, a tampa e o código de barras, pergunte aos funcionários ou tente outro ponto. Embalagens fora do sistema vão para a reciclagem comum."
+        ],
+        "links": [["Como pagar em Portugal", "/pt-br/como-pagar-em-portugal"]]
+      }
+    ],
+    "sources": [
+      [
+        "DGAE: lançamento e funcionamento do sistema de depósito",
+        "https://dgeconomia.gov.pt/comunicacao/noticias/sistema-de-deposito-e-reembolso.aspx"
+      ],
+      [
+        "Volta: embalagens, devoluções e reembolsos",
+        "https://volta.com.pt/perguntas-frequentes/"
+      ],
+      [
+        "SDR Portugal: pontos de recolha e formas de reembolso",
+        "https://sdrportugal.pt/pontos-de-recolha/"
+      ],
+      [
+        "Volta: mapa dos pontos de devolução",
+        "https://volta.com.pt/onde-devolver/"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-18"
+  },
+  {
+    "slug": "bonde-28-lisboa",
+    "category": "Como se locomover",
+    "title": "Bonde 28 em Lisboa: percurso, paradas, preço e filas",
+    "description": "Guia prático do bonde 28 de Lisboa: percurso, paradas mais úteis na primeira visita, preços de 2026 e como conferir mudanças antes de entrar na fila.",
+    "image": "/images/tranvia-28.jpg",
+    "imageAlt": "Bonde amarelo de Lisboa numa rua estreita do centro histórico",
+    "answer": "O bonde 28, linha 28E da Carris, passa por vários dos bairros mais visitados de Lisboa: Graça, Alfama, Baixa, Chiado, Estrela e Campo de Ourique. É um transporte útil, mas costuma estar cheio. Use o trecho que poupa uma subida, embarque com o cartão carregado em vez de pagar € 3,30 a bordo e confira o percurso oficial no dia: obras e eventos mudam o trajeto com frequência.",
+    "essentials": [
+      ["Linha", "28E, da Carris"],
+      ["Percurso habitual", "Martim Moniz – Campo de Ourique (Prazeres)"],
+      ["Pagando a bordo", "€ 3,30"],
+      ["Viagem com zapping", "€ 1,72"],
+      ["Passagem Carris/Metro", "€ 1,90"],
+      ["Bilhete de 24 horas Carris/Metro", "€ 7,25"]
+    ],
+    "sections": [
+      {
+        "id": "percurso",
+        "title": "Por onde passa",
+        "paragraphs": [
+          "O percurso oficial inclui paradas e áreas como Martim Moniz, Graça, Voz do Operário, Portas do Sol, Miradouro de Santa Luzia, Sé, Baixa, Chiado, Praça Luís de Camões, Estrela e Campo de Ourique. Essa sequência explica por que o 28E atrai tantos visitantes.",
+          "Você não precisa fazer a linha inteira. Se o seu dia já passa por Alfama, Chiado ou Estrela, use o bonde só onde ele poupa uma subida ou liga duas visitas."
+        ],
+        "columns": ["Parada", "Por que descer aqui"],
+        "rows": [
+          ["Graça", "O bairro e os mirantes"],
+          [
+            "Portas do Sol / Santa Luzia",
+            "Um dos mirantes mais conhecidos de Alfama"
+          ],
+          ["Sé", "Começar ou terminar um passeio pela parte baixa de Alfama"],
+          ["Chiado / Praça Luís de Camões", "Chiado, Bairro Alto e Bica"],
+          ["Estrela", "A basílica e o jardim"],
+          ["Campo de Ourique (Prazeres)", "Ponta oeste do percurso habitual"]
+        ]
+      },
+      {
+        "id": "precos",
+        "title": "Quanto custa em 2026",
+        "paragraphs": [
+          "A Carris cobra € 3,30 para pagar a bordo do bonde em 2026. Com bilhete válido, a passagem Carris/Metro custa € 1,90, a viagem com zapping € 1,72 e o bilhete de 24 horas Carris/Metro € 7,25. Encoste o cartão no validador sempre que embarcar, também com o bilhete de 24 horas."
+        ],
+        "links": [
+          ["Cartão Navegante: qual escolher", "/pt-br/cartao-navegante-lisboa"]
+        ]
+      },
+      {
+        "id": "filas",
+        "title": "Como evitar esperas longas",
+        "paragraphs": [
+          "A procura muda com o horário, a época e os problemas no serviço. Em vez de procurar a hora perfeita, olhe a fila e decida: se o bonde chegar cheio ou a espera atrapalhar o plano, siga a pé ou pegue outra ligação da Carris ou do metrô e retome o 28E em outro trecho.",
+          "Cedo e no fim do dia costuma ser mais fácil do que no horário de pico dos passeios, mas não há garantia de lugar. Embarcar numa parada intermediária também não garante: o bonde pode chegar cheio."
+        ],
+        "links": [
+          [
+            "Graça: mirantes e um passeio sem subidas extras",
+            "/pt-br/graca-lisboa"
+          ]
+        ]
+      },
+      {
+        "id": "conferir-o-servico",
+        "title": "Confira o serviço oficial antes de ir",
+        "paragraphs": [
+          "Veja a página da linha 28E da Carris no dia; em outubro de 2026 ela mostrava o percurso Martim Moniz – Campo de Ourique (Prazeres) com avisos temporários. Uma obra ou um evento pode mudar o ponto final, dividir o serviço ou trocar parte do percurso por ônibus."
+        ],
+        "links": [
+          ["Como se locomover em Lisboa", "/pt-br/como-se-locomover-em-lisboa"]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Carris: linha 28E, percurso e horários",
+        "https://www.carris.pt/viaje/carreiras/28e/"
+      ],
+      [
+        "Carris: tarifas de 2026",
+        "https://www.carris.pt/en/discover/prices-table-2026/"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-21"
+  },
+  {
+    "slug": "graca-lisboa",
+    "category": "Bairros",
+    "title": "Graça em Lisboa: mirantes e um passeio sem subidas extras",
+    "description": "Um passeio curto pela Graça com o Miradouro da Graça e a Senhora do Monte, planejado para evitar subidas desnecessárias e terminar com vista sobre Lisboa.",
+    "image": "/images/miradouro-grupo-atardecer.jpg",
+    "imageAlt": "Pessoas olhando Lisboa de um mirante da Graça ao pôr do sol",
+    "answer": "A Graça fica num morro acima de Alfama e da Mouraria e tem dois dos mirantes mais conhecidos de Lisboa: o Miradouro da Graça, ao lado da igreja, e a Senhora do Monte, alguns minutos mais acima. Suba de transporte, caminhe entre os dois mirantes e desça a pé em direção à Mouraria ou a Alfama, em vez de subir duas vezes.",
+    "essentials": [
+      ["Mirantes", "Miradouro da Graça · Senhora do Monte"],
+      ["Para subir", "De transporte, para poupar as pernas"],
+      ["Melhor hora", "Senhora do Monte ao pôr do sol"],
+      ["Para descer", "A pé, em direção à Mouraria ou a Alfama"],
+      ["Sombra e bancos", "No Miradouro da Graça"],
+      ["Bonde 28", "Chega à Graça; não conte com lugar sentado"]
+    ],
+    "sections": [
+      {
+        "id": "miradouro-da-graca",
+        "title": "Miradouro da Graça",
+        "paragraphs": [
+          "A Graça mostra por que Lisboa se vive na vertical: ruas residenciais no alto de um morro, alguns dos mirantes mais conhecidos da cidade e caminhos naturais de descida para Alfama e a Mouraria.",
+          "O Miradouro da Graça fica ao lado da igreja e olha para a cidade e o Tejo. Tem sombra e lugar para sentar, então é uma parada fácil; não precisa de uma visita longa."
+        ]
+      },
+      {
+        "id": "senhora-do-monte",
+        "title": "Senhora do Monte",
+        "paragraphs": [
+          "Alguns minutos morro acima fica a Senhora do Monte, um dos pontos mais altos desta parte de Lisboa. De lá dá para reconhecer o castelo, a Baixa, o estuário do Tejo e boa parte do centro. É o meu mirante favorito em Lisboa; se puder, suba ao pôr do sol."
+        ]
+      },
+      {
+        "id": "percurso",
+        "title": "Um percurso simples, sem repetir ladeiras",
+        "paragraphs": [
+          "Suba de transporte até a Graça. Comece no Largo da Graça e na igreja, siga para o Miradouro da Graça e suba até a Senhora do Monte. Depois, desça a pé em direção à Mouraria ou a Alfama, em vez de voltar pelo mesmo caminho.",
+          "O bonde 28 chega à Graça e pode fazer parte do passeio, mas não monte a visita em torno de conseguir lugar. Se a fila estiver longa, use outro transporte e aproveite o bairro a pé."
+        ],
+        "links": [
+          ["Bonde 28: percurso, paradas e filas", "/pt-br/bonde-28-lisboa"],
+          ["Como se locomover em Lisboa", "/pt-br/como-se-locomover-em-lisboa"]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Visit Lisboa: Miradouro da Graça",
+        "https://www.visitlisboa.com/es/sitios/mirador-de-graca"
+      ],
+      [
+        "Visit Lisboa: Miradouro da Senhora do Monte",
+        "https://www.visitlisboa.com/pt-pt/locais/miradouro-da-senhora-do-monte"
+      ],
+      [
+        "Visit Lisboa: Igreja da Graça",
+        "https://www.visitlisboa.com/pt-pt/sobre-o-turismo-de-lisboa/associados/igreja-da-graca"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-21"
+  },
+  {
+    "slug": "aplicativos-para-lisboa",
+    "category": "Dicas práticas",
+    "title": "Aplicativos úteis para Lisboa: transporte, mapas e pagamentos",
+    "description": "Os poucos aplicativos que resolvem problemas reais em Lisboa: transporte de todas as operadoras, mapas offline para Alfama, corridas e reservas de mesa.",
+    "image": "/images/turista-tranvia-28.jpg",
+    "imageAlt": "Viajante olhando o celular numa rua de Lisboa enquanto passa um bonde",
+    "answer": "Quatro ou cinco aplicativos bastam. O Citymapper junta todas as operadoras de transporte de Lisboa num só trajeto, e o Google Maps continua funcionando em Alfama quando o sinal cai, se você baixar o mapa antes de sair. Bolt e Uber resolvem corridas pontuais e o TheFork reserva mesas. O Free Now deixou de operar em Portugal em 2023.",
+    "essentials": [
+      ["Trajetos", "Citymapper"],
+      ["Mapas", "Google Maps, com o mapa offline baixado"],
+      ["Corridas", "Bolt e Uber"],
+      ["Mesas", "TheFork"],
+      ["Ônibus e bondes em tempo real", "Aplicativo da Carris"],
+      ["Cartão de transporte", "Aplicativo navegante"]
+    ],
+    "sections": [
+      {
+        "id": "transporte",
+        "title": "Transporte: um aplicativo que junta todos",
+        "paragraphs": [
+          "O problema de Lisboa não é falta de transporte, e sim o número de operadoras: Metro, Carris para ônibus e bondes, CP e Fertagus para os trens, Transtejo e Soflusa para os barcos do rio, Metro Sul do Tejo do outro lado do rio. Saber qual você precisa é metade do trabalho.",
+          "O Citymapper resolve isso: junta as operadoras e mostra o trajeto completo. Se for instalar só um aplicativo, que seja esse. Para estadias mais longas, o aplicativo da Carris mostra ônibus e bondes em tempo real, e o aplicativo navegante permite carregar o cartão e ver o saldo sem procurar uma máquina."
+        ],
+        "links": [
+          ["Como se locomover em Lisboa", "/pt-br/como-se-locomover-em-lisboa"],
+          ["Cartão Navegante: qual escolher", "/pt-br/cartao-navegante-lisboa"]
+        ]
+      },
+      {
+        "id": "mapas",
+        "title": "Google Maps, com o mapa baixado",
+        "paragraphs": [
+          "Baixe o mapa offline antes da viagem. Em Alfama, na Mouraria e na Graça as ruas são estreitas, os prédios altos e o sinal cai justamente quando você se perde entre becos que não seguem lógica nenhuma. Com o mapa baixado, o GPS continua funcionando sem dados."
+        ]
+      },
+      {
+        "id": "corridas",
+        "title": "Bolt e Uber, e o que não funciona mais aqui",
+        "paragraphs": [
+          "Para trajetos pontuais, com malas, tarde da noite ou para pular uma subida, Bolt e Uber funcionam em Lisboa. Os preços costumam ser parecidos, então confira os dois antes de chamar. O Free Now deixou de operar em Portugal em 3 de abril de 2023, embora muitas listas de aplicativos ainda o recomendem.",
+          "Os táxis tradicionais também servem, principalmente no ponto oficial do aeroporto. O que se deve evitar é aceitar corrida de alguém que a oferece dentro do terminal. Bolt e Lime também alugam patinetes elétricos."
+        ],
+        "links": [
+          ["Patinetes elétricos em Lisboa", "/pt-br/patinetes-eletricos-lisboa"]
+        ]
+      },
+      {
+        "id": "comida-dinheiro-idioma",
+        "title": "Comida, dinheiro e idioma",
+        "paragraphs": [
+          "O TheFork é muito usado em Portugal para reservar mesa, principalmente onde chegar sem reserva significa esperar. Use para reservar, mais do que para caçar descontos. O Glovo serve se numa noite você preferir comer em casa.",
+          "Se você vem de fora da zona do euro, uma conta como Revolut ou Wise evita a margem de câmbio do seu banco. Quando a maquininha oferecer cobrar na sua moeda, compare com o valor em euros: a taxa da maquininha costuma ser pior.",
+          "Você não vai precisar de tradutor, mas o português de Portugal tem outro sotaque e algumas palavras diferentes do Brasil. Nas placas e nos aplicativos você vai ver comboio (trem), autocarro (ônibus), elétrico (bonde) e casa de banho (banheiro)."
+        ],
+        "links": [["Como pagar em Portugal", "/pt-br/como-pagar-em-portugal"]]
+      }
+    ],
+    "sources": [
+      ["Citymapper: Lisboa", "https://citymapper.com/lisboa"],
+      [
+        "Carris: alterações de serviço",
+        "https://www.carris.pt/viaje/alteracoes-de-servico/"
+      ],
+      ["Metro Lisboa: comprar passagens", "https://www.metrolisboa.pt/en/buy/"],
+      ["CP: trens urbanos de Lisboa", "https://www.cp.pt/info/en/lisbon"]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-21"
+  },
+  {
+    "slug": "patinetes-eletricos-lisboa",
+    "category": "Como se locomover",
+    "title": "Patinetes elétricos em Lisboa: preço, aplicativos e onde estacionar",
+    "description": "Como alugar um patinete elétrico em Lisboa, ver o preço antes de destravar, andar onde é permitido e encerrar a corrida sem deixar o taxímetro rodando.",
+    "image": "/images/reserva/img_1415.jpg",
+    "imageAlt": "Orla e teleférico no Parque das Nações, em Lisboa",
+    "answer": "Um patinete elétrico pode resolver um trajeto curto em Lisboa, mas não deixa as ladeiras confortáveis nem garante economia. Antes de destravar, confira três coisas no aplicativo: quanto custa, por onde você pode andar e onde pode encerrar a corrida. Não existe um preço único na cidade: Bolt e Lime combinam uma taxa de desbloqueio com tarifas por minuto que mudam conforme o local e o horário.",
+    "essentials": [
+      ["Em Portugal se diz", "Trotineta"],
+      ["Aplicativos", "Bolt e Lime, entre outros"],
+      ["Preço", "Desbloqueio mais minutos, mostrado no aplicativo"],
+      ["Calçadas", "São dos pedestres"],
+      ["Faixas de pedestres", "Desça e empurre o patinete"],
+      ["Para encerrar", "Estacione onde é permitido e espere a confirmação"]
+    ],
+    "sections": [
+      {
+        "id": "preco",
+        "title": "Veja o preço antes de destravar",
+        "paragraphs": [
+          "A Bolt explica que o custo junta o desbloqueio e os minutos, com valores que mudam conforme o local. A Lime também remete ao aplicativo para a tarifa do momento e avisa que ela varia por lugar, horário e plano. Não há aqui um preço por minuto em Lisboa porque as páginas oficiais não dão uma tarifa local única e verificável.",
+          "No pagamento avulso, some o desbloqueio e os minutos que você espera usar, na tarifa que o aplicativo mostra, mais qualquer taxa extra indicada antes de confirmar. Conte o tempo para achar o caminho e um lugar permitido para estacionar. Duas pessoas precisam de dois patinetes e duas corridas: compare o total com outras opções."
+        ]
+      },
+      {
+        "id": "aplicativos",
+        "title": "Escolher o aplicativo e preparar a corrida",
+        "paragraphs": [
+          "Veja no mapa da Bolt ou da Lime os veículos e as zonas disponíveis naquele momento; ter o aplicativo instalado não garante um patinete perto de você. Na Bolt, não confunda o aluguel de patinete com o pedido de carro.",
+          "Antes de começar, confira a bateria, o destino e onde é permitido estacionar, e garanta que o celular vai funcionar no fim da corrida. Planejar o trajeto depois de destravar é pagar enquanto decide para onde ir."
+        ],
+        "links": [
+          ["Aplicativos úteis para Lisboa", "/pt-br/aplicativos-para-lisboa"]
+        ]
+      },
+      {
+        "id": "regras",
+        "title": "Por onde andar e onde estacionar",
+        "paragraphs": [
+          "A campanha Liberdade Responsável, da Câmara de Lisboa, lembra que as calçadas são dos pedestres, que não é permitido levar passageiro e que os semáforos valem para você. Nas faixas de pedestres, desça e empurre o patinete. Deixe o celular de lado enquanto anda e use capacete.",
+          "Uma orla larga não significa que dá para andar por toda ela nem estacionar em qualquer lugar. Ao estacionar, deixe livres rampas, portas, faixas e passagens, e pense em quem anda com carrinho de bebê ou cadeira de rodas."
+        ]
+      },
+      {
+        "id": "encerrar",
+        "title": "Encerrar a corrida sem deixar o taxímetro rodando",
+        "paragraphs": [
+          "Estacione onde o aplicativo permitir e siga os passos para encerrar, incluindo uma foto se ele pedir. Espere a confirmação e confira o recibo: a Lime informa que a cobrança continua até a corrida terminar e o patinete ser travado. Se não conseguir encerrar, fale com o suporte pelo aplicativo e guarde provas do lugar, da hora e do erro.",
+          "Faz sentido para um trajeto concreto, com caminho permitido, piso razoável e lugar para estacionar perto da chegada. Faz menos sentido para explorar os becos de Alfama ou parar a cada poucos minutos para fotos. Ladeiras, paralelepípedos e trilhos de bonde pedem atenção: se o chão estiver molhado ou você não se sentir seguro, troque de transporte."
+        ],
+        "links": [
+          ["Como se locomover em Lisboa", "/pt-br/como-se-locomover-em-lisboa"]
+        ]
+      }
+    ],
+    "sources": [
+      ["Bolt: aluguel e uso de patinetes", "https://bolt.eu/en/scooters/"],
+      [
+        "Lime: custos e taxas da viagem",
+        "https://help.li.me/hc/pt/articles/115004914208-Custos-e-taxas-de-viagem"
+      ],
+      [
+        "Câmara Municipal de Lisboa: Liberdade Responsável",
+        "https://www.lisboa.pt/liberdade-responsavel"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-09-18"
+  },
+  {
+    "slug": "free-tours-em-lisboa",
+    "category": "Passeios",
+    "title": "Free tours em Lisboa em português: como funcionam e como escolher",
+    "description": "Free tours em português do Brasil em Lisboa: como funciona a gorjeta, como conferir o idioma de cada saída, o nível de caminhada e quando vale ter um guia.",
+    "image": "/images/lisboa-originales/rua-augusta-arco-lisboa.webp",
+    "imageAlt": "O arco da Rua Augusta e o centro de Lisboa",
+    "answer": "Há free tours em Lisboa em português do Brasil: o GuruWalk tem uma página com passeios pelo centro histórico, Alfama, os mirantes e outros temas. Você reserva sem pagar antes e dá uma gorjeta ao guia no fim. Para a primeira visita, um passeio pelo centro histórico ajuda a entender o resto; escolha Alfama se quer ladeiras e ruas antigas.",
+    "essentials": [
+      ["Idioma", "Confira se a saída que você reserva é em português"],
+      ["Reserva", "Sem pagamento antecipado"],
+      ["Pagamento do guia", "Gorjeta no fim do passeio"],
+      ["Escolha por", "Percurso · nível de caminhada · ponto de encontro"],
+      [
+        "Temas na página",
+        "Centro histórico, Alfama, mirantes, terremoto de 1755"
+      ],
+      ["Onde reservar", "GuruWalk"]
+    ],
+    "sections": [
+      {
+        "id": "o-que-ha",
+        "title": "O que há em português",
+        "paragraphs": [
+          "A página de free tours em Lisboa em português do Brasil do GuruWalk, consultada em 2 de dezembro de 2026, reunia passeios pelo centro histórico, por Alfama, pelos mirantes, por Chiado e Baixa e sobre o terremoto de 1755, entre outros. A lista muda com os guias e as datas: confira o que existe para o seu dia."
+        ]
+      },
+      {
+        "id": "como-se-paga",
+        "title": "Como se paga um free tour",
+        "paragraphs": [
+          "“Free” não quer dizer que o guia trabalha de graça. O modelo depende das gorjetas no fim do passeio. Decida quanto você pode contribuir de forma razoável e leia as condições de reserva antes de reservar. Não publicamos um valor de gorjeta obrigatório nem supostamente universal.",
+          "Reserve o número certo de lugares e cancele pelo fornecedor se os seus planos mudarem. Guarde a confirmação e as instruções do ponto de encontro offline. Chegar a uma praça qualquer não basta se vários guias se encontram ali."
+        ]
+      },
+      {
+        "id": "idioma",
+        "title": "O idioma da página e o idioma do passeio são coisas diferentes",
+        "paragraphs": [
+          "Uma página em português não garante que todas as saídas sejam em português. Antes de confirmar, veja o idioma da saída que você escolheu no GuruWalk."
+        ]
+      },
+      {
+        "id": "caminhada",
+        "title": "Nível de caminhada e preparação",
+        "paragraphs": [
+          "Alfama tem ladeiras, calçamento irregular e escadas. Leia as informações de acessibilidade de cada percurso se alguém tem mobilidade reduzida, vai com carrinho de bebê ou tem dificuldade de ficar muito tempo em pé. Ser um passeio a pé não quer dizer que o percurso é fácil.",
+          "Use sapatos adequados, leve água e confira a previsão do tempo. Deixe uma folga antes de qualquer visita com horário marcado depois do passeio. Veja como vai voltar do ponto final, em vez de supor que ele termina onde começou."
+        ]
+      },
+      {
+        "id": "guia-ou-sozinho",
+        "title": "Quando escolher um guia e quando ir por conta própria",
+        "paragraphs": [
+          "Um guia ajuda a ligar as ruas à história, principalmente no começo da viagem. Ir por conta própria é mais flexível se você quer parar com frequência, viaja com crianças cansadas ou prefere o seu ritmo.",
+          "O nosso roteiro de três dias é uma alternativa para planejar esses dias sozinho. Você também pode combinar um passeio guiado de introdução com visitas independentes depois, em vez de reservar vários passeios parecidos pelas mesmas ruas do centro."
+        ],
+        "links": [
+          ["Lisboa em 3 dias: roteiro por bairros", "/pt-br/lisboa-em-3-dias"]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "GuruWalk: free tours em Lisboa em português do Brasil",
+        "https://www.guruwalk.com/ft/pt-br/lisboa"
+      ]
+    ],
+    "reviewed": "2026-12-02",
+    "checked": "2026-12-02"
   }
 ]
