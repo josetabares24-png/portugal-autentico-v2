@@ -909,7 +909,7 @@ export const BOOKABLE_PRODUCTS: BookableProduct[] = [
   {
     id: 'zoo',
     name: 'Jardín Zoológico de Lisboa',
-    provider: 'tiqets',
+    provider: 'official',
     category: 'entradas',
     blurb: 'Un plan en Sete Rios para ir con niños. Si llevas Lisboa Card, tienes un 15 % de descuento solo en la taquilla del zoo.',
     kind: 'Entrada',
@@ -918,15 +918,15 @@ export const BOOKABLE_PRODUCTS: BookableProduct[] = [
     searchTerms: ['zoo', 'zoologico', 'ninos', 'familia', 'sete rios', 'animales'],
     hub: { render: 'native-card' },
     hubSection: 'imprescindibles',
-    terms: 'La entrada de Tiqets no admite cambios ni reembolso.',
+    terms: 'La taquilla oficial no admite cambios ni reembolso.',
     links: {
       activities: {
-        url: `https://www.tiqets.com/es/atracciones-lisboa-c76528/entradas-para-lisbon-zoo-fast-track-p1013647/?partner=${TIQETS_PARTNER_ID}&tq_campaign=web_hub_zoo`,
-        provider: 'tiqets',
-        campaign: 'web_hub_zoo',
+        url: 'https://bilhetes.zoo.pt/pt/event/4183',
+        provider: 'official',
+        campaign: '',
       },
     },
-    ctaLabel: 'Ver entradas al Zoo',
+    ctaLabel: 'Ver entradas oficiales del Zoo',
     officialPrice: {
       amount: '31 €',
       note: 'Adultos de 13 a 64 años. De 3 a 12, 19 €; a partir de 65, 22 €.',

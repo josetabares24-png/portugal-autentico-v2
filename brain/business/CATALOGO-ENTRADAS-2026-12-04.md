@@ -14,7 +14,7 @@ Importes oficiales publicados el día de revisión, no cotización del carrito n
 | --- | --- | --- |
 | Quinta da Regaleira | [20 €](https://www.regaleira.pt/pt/visitas) | [Oficial](https://regaleira.byblueticket.pt/) |
 | Museo Nacional de Carrozas | [15 €](https://www.mncoches.gov.pt/visita) | [Tiqets](https://www.tiqets.com/es/atracciones-lisboa-c76528/entradas-para-museo-nacional-de-las-carrozas-museu-dos-coches-entrada-p1031614/) |
-| Jardín Zoológico de Lisboa | [31 €](https://www.zoo.pt/pt/visitar/precos/) | [Tiqets](https://www.tiqets.com/es/atracciones-lisboa-c76528/entradas-para-lisbon-zoo-fast-track-p1013647/) |
+| Jardín Zoológico de Lisboa | [31 €](https://www.zoo.pt/pt/visitar/precos/) | [Oficial](https://bilhetes.zoo.pt/pt/event/4183) |
 | Estádio da Luz + Museo Benfica | [Desde 24 €](https://www.slbenfica.pt/pt-pt/loja/bilhetes/estadio-e-museu/precos) | [Tiqets](https://www.tiqets.com/es/atracciones-lisboa-c76528/entradas-para-estadio-da-luz-y-museo-del-benfica-entrada-oferta-bufanda-p1100928/) |
 | Palacio y Parque Biester | [16 €](https://www.biester.pt/visitas) | [Tiqets](https://www.tiqets.com/es/atracciones-sintra-c76496/entradas-para-biester-palace-and-park-p1049838/) |
 | Estádio José Alvalade + Museo Sporting | [24,90 €](https://sportingexperience.pt/pt/products) | [GetYourGuide](https://www.getyourguide.com/en-gb/lisbon-l42/sporting-clube-de-portugal-stadium-tour-t973449/) |
@@ -26,6 +26,8 @@ Importes oficiales publicados el día de revisión, no cotización del carrito n
 | Padrão dos Descobrimentos | [10 €](https://padraodosdescobrimentos.pt/bilheteira/) | [Oficial](https://padraodosdescobrimentos.bol.pt/) |
 | Convento do Carmo: ruinas y museo | [7 €](https://www.museuarqueologicodocarmo.pt/info.html) | [Oficial](https://www.museuarqueologicodocarmo.pt/info.html) |
 | Palacio Nacional de Queluz | [20 € en 2027](https://www.parquesdesintra.pt/pt/planear-a-visita/horarios-e-precos/) | [Tiqets](https://www.tiqets.com/es/atracciones-queluz-c76506/entradas-para-palacio-nacional-y-jardines-de-queluz-entrada-p975026/) |
+
+El Zoo conserva enlace oficial: la ficha individual de Tiqets p1013647 abre sin parámetros, pero con nuestro enlace de afiliación redirige al catálogo del recinto en vez de abrir el producto. No se afirma atribución en ese salto.
 
 Se usan las cuentas existentes de Tiqets y GetYourGuide, con campaña local separada por ficha y parámetros publicados para Tiqets. [GetYourGuide admite el parámetro partner_id en enlaces directos](https://partner.getyourguide.support/hc/en-us/articles/13830964721693-Trouble-with-unique-link-not-found-error); no se inventan enlaces cortos ni parámetros de campaña del portal. Consultar atribución, disponibilidad por fecha y comisión con los paneles de cada proveedor. El enlace público de cada ficha se ha contrastado; los bloqueos 403 del acceso automatizado GetYourGuide no equivalen a producto retirado ni prueban atribución. No se hizo ninguna reserva. El PR no presupone mejores ventas.
 
