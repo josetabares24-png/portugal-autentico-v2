@@ -120,3 +120,9 @@ El catálogo existente es en español. Las versiones PT-BR e inglés se document
 - **EN · National Palace of Queluz:** Rococo rooms and gardens on a separate outing from central Sintra. Choose between the palace and gardens or just the gardens.
 
 Créditos en [CREDITOS.md](../../public/images/commons/CREDITOS.md). Próximo paso: revisión explícita en la vista previa móvil y aprobación antes de publicar, más verificación de clic y reserva real cuando vuelvan los informes.
+
+## Comprobaciones antes de publicar
+
+El catálogo es monolingüe: `/comprar-entradas` responde en español; `/en/comprar-entradas` redirige y la ruta equivalente en PT-BR no existe. Las páginas de Pena traducidas son guías individuales, no equivalentes del catálogo. Se respetan las URL y el canonical y no se añaden hreflang sin equivalentes. Se actualiza la descripción al compartir y la fecha de esta ficha en el sitemap.
+
+La verificación de los destinos exactos arrojó 200 en taquillas y Tiqets, con parámetros de afiliación conservados. GetYourGuide devuelve protección anti-bots en la comprobación automatizada; se confirmaron los identificadores y las fichas públicas, no un checkout ni una reserva atribuida. La disponibilidad, el precio y las condiciones de la opción elegida se confirman con cada vendedor.

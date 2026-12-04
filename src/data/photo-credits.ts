@@ -184,7 +184,7 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     sourceUrl: 'https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_de_Monserrate.jpg',
   },
   '/images/commons/catalogo-entradas/story.webp': {
-    subject: 'Entrada al Lisboa Story Centre en la Praça do Comércio',
+    subject: 'Vista de la Praça do Comércio, donde está el Lisboa Story Centre',
     author: 'AntoineJoub',
     license: 'CC BY-SA 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',

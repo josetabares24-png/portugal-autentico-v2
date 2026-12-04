@@ -1082,7 +1082,7 @@ export const BOOKABLE_PRODUCTS: BookableProduct[] = [
     blurb: 'En la Praça do Comércio, un recorrido con audioguía para entender cómo creció Lisboa y qué cambió en 1755. Con Lisboa Card ya está incluido.',
     kind: 'Entrada',
     image: '/images/commons/catalogo-entradas/story.webp',
-    imageAlt: 'Entrada al Lisboa Story Centre en la Praça do Comércio',
+    imageAlt: 'Vista de la Praça do Comércio, donde está el Lisboa Story Centre',
     searchTerms: ['story centre', 'baixa', 'praca do comercio', 'terremoto', 'historia', 'lisboa card'],
     hub: { render: 'native-card' },
     hubSection: 'museos',
@@ -1225,7 +1225,7 @@ export const BOOKABLE_PRODUCTS: BookableProduct[] = [
     searchTerms: ['queluz', 'palacio', 'sintra', 'jardin', 'rococo', 'real'],
     hub: { render: 'native-card' },
     hubSection: 'sintra',
-    terms: 'La entrada de Tiqets no admite cambios ni reembolso.',
+    terms: 'No se puede cambiar la fecha. Revisa si la opción que elijas admite reembolso.',
     links: {
       activities: {
         url: `https://www.tiqets.com/es/atracciones-queluz-c76506/entradas-para-palacio-nacional-y-jardines-de-queluz-entrada-p975026/?partner=${TIQETS_PARTNER_ID}&tq_campaign=web_hub_queluz`,

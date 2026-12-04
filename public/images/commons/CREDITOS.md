@@ -196,7 +196,7 @@ Cada foto conserva su licencia de origen. Se redujeron y se convirtieron a WebP;
 ### catalogo-entradas/story.webp
 
 - Archivo: [Lisboa Story Centre, Praça do Comércio 78, 1100-148 Lisboa, Portugal.jpg](https://commons.wikimedia.org/wiki/File:Lisboa_Story_Centre%2C_Pra%C3%A7a_do_Com%C3%A9rcio_78%2C_1100-148_Lisboa%2C_Portugal.jpg)
-- Motivo: Entrada al Lisboa Story Centre en la Praça do Comércio
+- Motivo: Vista de la Praça do Comércio, donde está el Lisboa Story Centre
 - Autor: AntoineJoub
 - Licencia: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - WebP: 1000 × 667 px.
