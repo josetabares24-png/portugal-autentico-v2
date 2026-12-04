@@ -124,3 +124,119 @@ Datos en `src/data/photo-credits.ts`. Descargadas y comprobadas el 9/10/2026.
 - Licencia: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
 - Enlace: https://commons.wikimedia.org/wiki/File:Pres%C3%A9pio_da_Bas%C3%ADlica_da_Estrela_Cenas_populares_III.jpg
 - Miniatura estándar de 1920 px de Commons, reducida a 1280 px y convertida a WebP el 1/12/2026; sin otros cambios. Comprobada en Commons el 1/12/2026.
+
+## Ampliación de Comprar entradas (4 de diciembre de 2026)
+
+Cada foto conserva su licencia de origen. Se redujeron y se convirtieron a WebP; la tarjeta encuadra con `object-cover` en móvil y escritorio.
+
+### catalogo-entradas/regaleira.webp
+
+- Archivo: [Quinta da Regaleira - Palácio Exterior (1).jpg](https://commons.wikimedia.org/wiki/File:Quinta_da_Regaleira_-_Pal%C3%A1cio_Exterior_%281%29.jpg)
+- Motivo: Fachada del palacio de la Quinta da Regaleira
+- Autor: Hugo Ferreira
+- Licencia: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- WebP: 1000 × 750 px.
+
+### catalogo-entradas/carrozas.webp
+
+- Archivo: [Mail Coach (19th Century) (24730811748).jpg](https://commons.wikimedia.org/wiki/File:Mail_Coach_%2819th_Century%29_%2824730811748%29.jpg)
+- Motivo: Carruaje de correos expuesto en el Museo Nacional de Carrozas
+- Autor: Pedro Ribeiro Simões
+- Licencia: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- WebP: 1000 × 646 px.
+
+### catalogo-entradas/zoo.webp
+
+- Archivo: [Dolphin show in Lisbon Zoo 01.jpg](https://commons.wikimedia.org/wiki/File:Dolphin_show_in_Lisbon_Zoo_01.jpg)
+- Motivo: Delfines en el Jardín Zoológico de Lisboa
+- Autor: gcardinal
+- Licencia: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- WebP: 507 × 760 px.
+
+### catalogo-entradas/benfica.webp
+
+- Archivo: [Estadio da luz.jpg](https://commons.wikimedia.org/wiki/File:Estadio_da_luz.jpg)
+- Motivo: Vista aérea del Estádio da Luz, sede del Benfica
+- Autor: Gubi104
+- Licencia: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- WebP: 1000 × 750 px.
+
+### catalogo-entradas/biester.webp
+
+- Archivo: [Palácio Biester, Casa Biester, Sintra 03.jpg](https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_Biester%2C_Casa_Biester%2C_Sintra_03.jpg)
+- Motivo: Exterior del Palacio Biester entre árboles en Sintra
+- Autor: GualdimG
+- Licencia: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- WebP: 1000 × 750 px.
+
+### catalogo-entradas/sporting.webp
+
+- Archivo: [Estadio Jose Alvalade Pano 2025.jpg](https://commons.wikimedia.org/wiki/File:Estadio_Jose_Alvalade_Pano_2025.jpg)
+- Motivo: Vista panorámica del Estádio José Alvalade
+- Autor: Footballnerd2007
+- Licencia: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- WebP: 1000 × 427 px.
+
+### catalogo-entradas/maat.webp
+
+- Archivo: [MAAT facade and 25 de Abril Bridge, Lisbon, 2026 - IMG 3152.jpg](https://commons.wikimedia.org/wiki/File:MAAT_facade_and_25_de_Abril_Bridge%2C_Lisbon%2C_2026_-_IMG_3152.jpg)
+- Motivo: Fachada del MAAT frente al Tajo y el Puente 25 de Abril
+- Autor: Jppico
+- Licencia: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- WebP: 1000 × 563 px.
+
+### catalogo-entradas/monserrate.webp
+
+- Archivo: [Palácio de Monserrate.jpg](https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_de_Monserrate.jpg)
+- Motivo: Palacio de Monserrate visto desde su jardín
+- Autor: HenGomes
+- Licencia: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- WebP: 1000 × 750 px.
+
+### catalogo-entradas/story.webp
+
+- Archivo: [Lisboa Story Centre, Praça do Comércio 78, 1100-148 Lisboa, Portugal.jpg](https://commons.wikimedia.org/wiki/File:Lisboa_Story_Centre%2C_Pra%C3%A7a_do_Com%C3%A9rcio_78%2C_1100-148_Lisboa%2C_Portugal.jpg)
+- Motivo: Entrada al Lisboa Story Centre en la Praça do Comércio
+- Autor: AntoineJoub
+- Licencia: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- WebP: 1000 × 667 px.
+
+### catalogo-entradas/se.webp
+
+- Archivo: [West facade of Sé de Lisboa 02.jpg](https://commons.wikimedia.org/wiki/File:West_facade_of_S%C3%A9_de_Lisboa_02.jpg)
+- Motivo: Fachada occidental de la Catedral de Lisboa
+- Autor: Kent Wang
+- Licencia: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- WebP: 760 × 760 px.
+
+### catalogo-entradas/quake.webp
+
+- Archivo: [Quake Centro do Terramoto de Lisboa 03.jpg](https://commons.wikimedia.org/wiki/File:Quake_Centro_do_Terramoto_de_Lisboa_03.jpg)
+- Motivo: Exterior del centro Quake en Belém
+- Autor: GualdimG
+- Licencia: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- WebP: 1000 × 750 px.
+
+### catalogo-entradas/padrao.webp
+
+- Archivo: [Padrão dos Descobrimentos, Lisboa, Portugal.jpg](https://commons.wikimedia.org/wiki/File:Padr%C3%A3o_dos_Descobrimentos%2C_Lisboa%2C_Portugal.jpg)
+- Motivo: Figuras esculpidas en el Padrão dos Descobrimentos
+- Autor: Bolshakova Anna
+- Licencia: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- WebP: 1000 × 667 px.
+
+### catalogo-entradas/carmo.webp
+
+- Archivo: [Nave of Igreja do Convento do Carmo (Lisbon) 81.jpg](https://commons.wikimedia.org/wiki/File:Nave_of_Igreja_do_Convento_do_Carmo_%28Lisbon%29_81.jpg)
+- Motivo: Nave sin cubierta de la iglesia del Convento do Carmo
+- Autor: Kent Wang
+- Licencia: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- WebP: 1000 × 750 px.
+
+### catalogo-entradas/queluz.webp
+
+- Archivo: [Palácio Nacional de Queluz, em Sintra, Portugal.jpg](https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_Nacional_de_Queluz%2C_em_Sintra%2C_Portugal.jpg)
+- Motivo: Palacio Nacional de Queluz visto desde sus jardines
+- Autor: Hernandez Piras
+- Licencia: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- WebP: 1000 × 562 px.

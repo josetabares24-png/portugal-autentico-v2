@@ -127,9 +127,9 @@ export default function ComprarEntradasClient({ tiqetsProducts }: ComprarEntrada
               </h2>
             </div>
             <p className="max-w-2xl font-body text-sm leading-relaxed text-text-secondary md:text-base">
-              He dejado {HUB_PRODUCTS.length}, no cien: las que dejaría resueltas antes
-              de ir, por las colas o porque la entrada va con hora. Pagas en Tiqets o
-              GetYourGuide y ves el precio final antes de confirmar.
+              He reunido {HUB_PRODUCTS.length} entradas y planes para elegir sin dar vueltas.
+              Mira primero si te cubre la Lisboa Card y confirma el precio final con el vendedor
+              antes de pagar.
             </p>
           </div>
 
