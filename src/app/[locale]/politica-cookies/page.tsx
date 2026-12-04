@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 async function getLegalContent() {
   const content = `# Política de Cookies
 
-**Última actualización:** 25 de octubre de 2026
+**Última actualización:** 4 de diciembre de 2026
 
 ## 1. ¿Qué son las Cookies?
 
@@ -53,11 +53,11 @@ El sitio no tiene cuentas ni inicio de sesión, así que no usa cookies de sesi�
 - **Duración exacta:** la determina Google según su propia configuración para GA4; no fijamos nosotros esos plazos. Consulta la [política de privacidad de Google](https://policies.google.com/privacy) para el detalle actualizado.
 
 ### 2.4. Reservas de actividades (GetYourGuide y Tiqets)
-Algunas páginas incluyen módulos de reserva de GetYourGuide y Tiqets, con los que puedes consultar actividades y reservarlas. Para funcionar cargan scripts de esos proveedores que, además de mostrar la actividad, atribuyen la reserva a este sitio, que es de donde sale nuestra comisión.
+GetYourGuide proporciona un analizador de integraciones que, si autorizas su uso, se carga en todo el sitio público (español, inglés y portugués) para medir el rendimiento de las recomendaciones y enlaces de afiliación. Algunas páginas incluyen también módulos de reserva de GetYourGuide y Tiqets para consultar actividades. Los enlaces de afiliación pueden atribuir una reserva a este sitio, que es de donde sale nuestra comisión.
 
-**Requieren tu consentimiento explícito**, el mismo que pedimos en el aviso de cookies. Si no aceptas, el script no se carga en absoluto y los módulos de reserva no se muestran.
+**Requieren tu consentimiento explícito**, que pedimos en el aviso de cookies. El alcance global de GetYourGuide requiere una aceptación actualizada: no se activa con la aceptación anterior. Si no aceptas, no se cargan estos scripts desde este sitio ni se muestran los módulos; los enlaces directos disponibles siguen funcionando.
 
-- **Qué hace:** identificar que la visita llega desde este sitio para atribuir la reserva, y medir el rendimiento de cada módulo.
+- **Qué hace:** medir el rendimiento de las integraciones y enlaces de afiliación y ayudar a atribuir reservas al sitio.
 - **Proveedores:** GetYourGuide Deutschland GmbH y Tiqets International B.V.
 - **Duración exacta:** la determina cada proveedor; no fijamos nosotros esos plazos. Consulta la [política de privacidad de GetYourGuide](https://www.getyourguide.com/privacy_policy) y la [política de privacidad de Tiqets](https://www.tiqets.com/es/privacy-policy/) para el detalle actualizado.
 
@@ -78,7 +78,7 @@ Algunas guías e itinerarios incluyen un mapa de Google Maps incrustado directam
 ## 3. Servicios de Terceros que Pueden Establecer Cookies
 
 - **Google Analytics:** análisis de tráfico web, solo si aceptas las cookies analíticas.
-- **GetYourGuide y Tiqets:** módulos de reserva de actividades, solo si aceptas las cookies (ver punto 2.4).
+- **GetYourGuide:** analizador de integraciones en toda la web pública y módulos en algunas páginas, solo con aceptación actualizada. **Tiqets:** módulos de reserva, solo con consentimiento (ver punto 2.4).
 - **Stay22:** enlaces de alojamiento; su script solo se carga si aceptas las cookies (ver punto 2.5).
 - **Google Maps:** mapas incrustados en guías e itinerarios (ver punto 2.6).
 - **Vercel:** alojamiento y ejecución del sitio web; puede usar cookies técnicas propias de su infraestructura.
@@ -88,7 +88,7 @@ Estos terceros tienen sus propias políticas de privacidad y cookies, que no con
 ## 4. Gestión de Cookies
 
 ### 4.1. Aviso de cookies
-Al acceder por primera vez a nuestro sitio web, te mostramos un aviso donde puedes aceptar o rechazar las cookies analíticas. Puedes cambiar tu elección en cualquier momento desde el propio aviso ("Cambiar", visible tras rechazar) o borrando los datos de navegación de tu navegador para este sitio.
+Al acceder por primera vez a nuestro sitio web, te mostramos un aviso donde puedes aceptar o rechazar las cookies opcionales de analítica y medición de afiliación. Si aceptaste antes de ampliar el uso de GetYourGuide, te pedimos confirmar el nuevo alcance. Puedes cambiar tu elección en cualquier momento mediante «Preferencias de cookies» en el pie de página. Al retirar una aceptación del alcance global, la página se recarga para detener el script de terceros.
 
 ### 4.2. Configuración del navegador
 También puedes gestionar las cookies desde tu navegador:
@@ -110,7 +110,7 @@ Configuración > Privacidad, búsqueda y servicios > Cookies y datos del sitio
 Si rechazas las cookies:
 - El sitio web seguirá funcionando correctamente y podrás leer todo el contenido.
 - No se activará Google Analytics, así que no analizaremos el uso agregado del sitio.
-- No se cargarán los módulos de reserva de GetYourGuide o Tiqets, así que no podrás ver algunos módulos incrustados desde aquí (ver 2.4). Cuando exista enlace directo, podrás abrir igualmente la reserva en el sitio del proveedor.
+- No se cargará el analizador de GetYourGuide ni los módulos de reserva de GetYourGuide o Tiqets, así que no podrás ver algunos módulos incrustados desde aquí (ver 2.4). Cuando exista enlace directo, podrás abrir igualmente la reserva en el sitio del proveedor.
 - No se cargará el script de Stay22. Los enlaces de alojamiento siguen funcionando (ver 2.5).
 - Los mapas de Google incrustados en guías e itinerarios seguirán cargándose igual (ver 2.6), porque no dependen de esta elección.
 
