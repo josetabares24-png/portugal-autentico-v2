@@ -1060,3 +1060,11 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **Sitemap:** de 111 URL en producción (105 en español y 6 en inglés) a 147 (105 en español, 26 en inglés y 16 en portugués).
 - **Medición:** D0 de E-026, E-027, E-028 y E-029 = día del despliegue en producción. Primera lectura: indexación a 2–3 semanas.
 
+## D-086 — Reportaje «Belém antes de 1940»: reescritura en Preview, 4/12/2026
+
+**José** pide auditar y superar el borrador de ChatGPT/Pongo con autorización para mejorar la rama de prueba, **sin** merge, publicación, contacto con terceros ni borrado de contenido.
+
+- Reescrito en `preview/belem-antes-de-1940` (PR #148): titular «Enfrente de los Pastéis de Belém había un barrio», historia humana con fuentes primarias, grabados de 1882 como portada, mapa local 1909/hoy con derribos calculados, cinco paradas, ubicación del lector, comparaciones honestas y metadatos correctos (canonical propio, OG, BlogPosting). Detalle, correcciones a la investigación y método: [BELEM-ANTES-DE-1940-PREVIEW](content/2026-12-04-BELEM-ANTES-DE-1940-PREVIEW.md).
+- Única excepción global: `Permissions-Policy` con `geolocation=(self)` solo en `/blog/belem-antes-de-1940` (next.config). El resto de la web conserva `geolocation=()`.
+- Se mantiene `noindex`, fuera de catálogo y sitemap. Aprobación visual y editorial pendiente (L-003). Si se aprueba: indexar, catálogo, sitemap y enlaces desde la guía de Belém y artículos relacionados; medir impresiones/consultas a 28 días y uso del mapa (`belem_map`).
+

@@ -263,6 +263,17 @@ const nextConfig = {
           },
         ],
       },
+      {
+        // Única excepción: el mapa de «Belém antes de 1940» puede pedir la
+        // ubicación al lector, solo en esta página y solo para dibujar el punto.
+        source: '/blog/belem-antes-de-1940',
+        headers: [
+          {
+            key: 'Permissions-Policy',
+            value: 'camera=(), microphone=(), geolocation=(self)',
+          },
+        ],
+      },
     ];
   },
 };

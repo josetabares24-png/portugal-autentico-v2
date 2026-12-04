@@ -1,3 +1,7 @@
+## 4 diciembre 2026 — «Belém antes de 1940» reescrito en Preview (D-086)
+
+Auditoría completa del borrador de la PR #148: fuentes primarias contrastadas (con tres correcciones a la investigación de Pongo), nuevo titular y entrada, grabados de 1882 de dominio público como portada, mapa local 1909/hoy con lo derribado calculado y ubicación del lector, y SEO técnico corregido (el canonical apuntaba a la portada). Sigue en `noindex`, sin merge. Pendiente: aprobación de José, acuarela de Roque Gameiro (Wikimedia limitó las descargas), licencia CC0 del plano y prueba en iPhone. Ver [nota](content/2026-12-04-BELEM-ANTES-DE-1940-PREVIEW.md).
+
 ## 2 diciembre 2026 (noche, 3) — Publicación aprobada (D-085)
 
 José aprueba publicar («Hazlo»). Se abre PR con todo lo de idiomas: diseño actual en `/en` y `/pt-br`, selector con banderas (Portugal para el portugués), ventas por idioma y las tandas (inglés 25 guías + portada, portugués 15 guías + portada). Sitemap de 111 a 147 URL. D0 de E-026–E-029 = despliegue en producción.
