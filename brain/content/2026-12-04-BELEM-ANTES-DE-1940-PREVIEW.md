@@ -1,6 +1,6 @@
 # Belém antes de 1940 — auditoría y reescritura, 2026-12-04
 
-**Estado:** aprobado por José y listo para publicar en `preview/belem-antes-de-1940` (PR #148): indexable, en el catálogo, en el sitemap y con enlaces internos. Falta su confirmación para el merge. Decisiones: [D-086](../06-DECISIONS.md), D-087 y D-088.
+**Estado:** PUBLICADO el 4/12/2026 (PR #148 fusionada; José: «Publica»). Indexable, en el catálogo, en el sitemap y enlazado desde la guía de Belém y Pastéis. Decisiones: [D-086](../06-DECISIONS.md), D-087 y D-088. Medición: E-030.
 
 **Aprobado por José (4/12, D-088):** publicación preparada en la rama (indexable, catálogo, sitemap, enlaces desde la guía de Belém y Pastéis); falta su confirmación para fusionar. Medición: E-030.
 

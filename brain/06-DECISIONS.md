@@ -1087,4 +1087,5 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - Se mantienen los nombres de los vecinos de 1939: José no pidió quitarlos.
 - Medición: [E-030](05-EXPERIMENTS.md).
 - Smokes: sitemap 67/67, migración SEO 1.985/0, técnico 1.620/0, títulos 19/19, Grok 45/0 y cronología del blog correctos. Ya fallaban antes de este cambio, y siguen igual: `smoke:blog` (invariante «v2 con hero», que tampoco cumplen sinchi ni otros 11 artículos), `smoke:editorial-navigation` (comprobaciones de la navegación y la portada anteriores al rediseño Grok) y `smoke:editorial-template` (falta `.snapshots/editorial-phase2-base.json`).
+- **Publicado (4/12/2026):** José: «Publica». Se fusiona la PR #148 con main. D0 de E-030.
 

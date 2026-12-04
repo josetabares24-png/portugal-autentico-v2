@@ -1,3 +1,7 @@
+## 4 diciembre 2026 (noche) — «Belém antes de 1940» publicado (D-088, E-030)
+
+José: «Publica». PR #148 fusionada. /blog/belem-antes-de-1940 queda indexable, en el blog y en el sitemap (148 URL), enlazada desde la guía de Belém y desde Pastéis. Revisar la indexación hacia el 25/12 y las impresiones a 28 días (1/1/2027).
+
 ## 4 diciembre 2026 (tarde, 2) — Belém aprobado; publicación lista, falta el merge (D-088)
 
 José da el visto bueno a la versión 3 («Me gusta»). En la PR #148 queda todo listo para publicar: el reportaje es indexable, está en el catálogo y en el sitemap (148 URL) y lo enlazan la guía de Belém y el artículo de los Pastéis. Medición en E-030. No se fusiona hasta que José lo confirme.
