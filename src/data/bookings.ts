@@ -1172,12 +1172,12 @@ export const BOOKABLE_PRODUCTS: BookableProduct[] = [
     terms: 'BOL es el canal de venta en línea autorizado por el monumento.',
     links: {
       activities: {
-        url: 'https://padraodosdescobrimentos.bol.pt/',
+        url: 'https://padraodosdescobrimentos.pt/bilheteira/',
         provider: 'official',
         campaign: '',
       },
     },
-    ctaLabel: 'Ver entradas oficiales del Padrão',
+    ctaLabel: 'Consultar taquilla del Padrão',
     officialPrice: {
       amount: '10 €',
       note: 'Incluido con Lisboa Card. La guía indica una excepción de 13 a 15 años; confirma ese caso en taquilla.',

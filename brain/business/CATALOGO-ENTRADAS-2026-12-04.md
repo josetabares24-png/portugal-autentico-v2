@@ -23,7 +23,7 @@ Importes oficiales publicados el día de revisión, no cotización del carrito n
 | Lisboa Story Centre | [8 €](https://www.lisboastorycentre.pt/es/content/lista-de-precios-lisboa-story-centre) | [Tiqets](https://www.tiqets.com/es/atracciones-lisboa-c76528/entradas-para-lisboa-story-centre-audioguia-p974841/) |
 | Catedral de Lisboa (Sé) | [7 €](https://www.sedelisboa.pt/bilheteira/) | [Oficial](https://www.sedelisboa.pt/bilheteira/) |
 | Quake: el terremoto de Lisboa | [23,50–29,50 €](https://lisbonquake.com/planeie-a-sua-visita/perguntas-frequentes) | [Oficial](https://lisbonquake.com/) |
-| Padrão dos Descobrimentos | [10 €](https://padraodosdescobrimentos.pt/bilheteira/) | [Oficial](https://padraodosdescobrimentos.bol.pt/) |
+| Padrão dos Descobrimentos | [10 €](https://padraodosdescobrimentos.pt/bilheteira/) | [Información de taquilla oficial](https://padraodosdescobrimentos.pt/bilheteira/) |
 | Convento do Carmo: ruinas y museo | [7 €](https://www.museuarqueologicodocarmo.pt/info.html) | [Oficial](https://www.museuarqueologicodocarmo.pt/info.html) |
 | Palacio Nacional de Queluz | [20 € en 2027](https://www.parquesdesintra.pt/pt/planear-a-visita/horarios-e-precos/) | [Tiqets](https://www.tiqets.com/es/atracciones-queluz-c76506/entradas-para-palacio-nacional-y-jardines-de-queluz-entrada-p975026/) |
 
