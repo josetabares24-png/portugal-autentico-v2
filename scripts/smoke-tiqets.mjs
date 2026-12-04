@@ -60,17 +60,18 @@ for (const anchor of ['imprescindibles', 'belem', 'sintra', 'museos', 'experienc
 
 // Cada producto del catálogo tiene sección, y cada enlace de Tiqets del
 // catálogo lleva la cuenta de partner y su propia campaña.
-const hubBlocks = bookings.split(/\n  \{\n/).filter((block) => /hub: \{\n\s+render:/.test(block));
+const hubBlocks = bookings.split(/\n  \{\n/).filter((block) => /hub: \{\s*render:/.test(block));
 assert.ok(hubBlocks.length >= 16, `el catálogo debería tener al menos 16 productos (tiene ${hubBlocks.length})`);
+assert.match(bookings, /const TIQETS_PARTNER_ID = 'estaba_en_lisboa-189233'/, 'identificador de partner incorrecto');
 for (const block of hubBlocks) {
   const id = block.match(/id: '([^']+)'/)?.[1] ?? '¿?';
   assert.match(block, /hubSection: '/, `${id}: falta hubSection`);
-  for (const url of block.match(/https:\/\/www\.tiqets\.com\/[^']+/g) ?? []) {
-    assert.match(url, /partner=estaba_en_lisboa-189233/, `${id}: enlace de Tiqets sin partner`);
+  for (const url of block.match(/https:\/\/www\.tiqets\.com\/[^'`\s]+/g) ?? []) {
+    assert.match(url, /partner=(?:estaba_en_lisboa-189233|\$\{TIQETS_PARTNER_ID\})/, `${id}: enlace de Tiqets sin partner`);
     assert.match(url, /tq_campaign=[a-z0-9_-]+/, `${id}: enlace de Tiqets sin tq_campaign`);
   }
 }
-assert.match(bookingCard, /rel="sponsored noopener noreferrer"/, 'el botón de compra debe llevar rel=sponsored');
+assert.match(bookingCard, /rel=\{link\.provider === 'official' \? 'noopener noreferrer' : 'sponsored noopener noreferrer'\}/, 'solo los enlaces afiliados deben llevar rel=sponsored');
 assert.match(
   bookingCard,
   /const ctaLabel = isUnavailable[\s\S]*: product\.ctaLabel/,
@@ -78,7 +79,7 @@ assert.match(
 );
 for (const label of [
   'Comprar entrada al Oceanário',
-  'Comprar entrada al Castelo',
+  'Ver entradas oficiales del Castelo',
   'Comprar entrada a Pena',
   'Comprar Lisboa Card',
   'Reservar paseo por el Tajo',

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   // (`smoke:titles`) que vigila justo eso.
   title: 'Comprar entradas en Lisboa: precios y reservas',
   description:
-    'Compra entradas para el Oceanário, Castelo de São Jorge, Palacio da Pena y Lisboa Card. Compara qué reservar antes, precios y disponibilidad.',
+    'Compara entradas para monumentos, museos, palacios y estadios de Lisboa y Sintra. Consulta qué reservar antes y cuándo conviene la Lisboa Card.',
   keywords: [
     'comprar entradas lisboa',
     'entradas monumentos lisboa',
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Comprar entradas en Lisboa: precios y reservas',
     description:
-      'Diez reservas útiles, con criterio local, precio y disponibilidad en el proveedor antes de pagar.',
+      'Entradas de Lisboa y Sintra, con precios de referencia y consejos para elegir qué reservar.',
     url: 'https://estabaenlisboa.com/comprar-entradas',
     siteName: 'Estaba en Lisboa',
     locale: 'es_ES',
