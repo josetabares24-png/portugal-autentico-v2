@@ -5,7 +5,7 @@ import { PhotoAttribution } from '@/components/ui/PhotoAttribution';
 import { GetYourGuideWidget } from '@/components/afiliados/GetYourGuideWidget';
 import { TiqetsWidget } from '@/components/afiliados/TiqetsWidget';
 import { BookingCard } from '@/components/afiliados/BookingCard';
-import { useCookieConsent } from '@/lib/consent';
+import { useCookieConsent, useGetYourGuideConsent } from '@/lib/consent';
 import { resolveBookingLink, type BookableProduct } from '@/data/bookings';
 import type { TiqetsProductSnapshot } from '@/types/tiqets-live';
 
@@ -38,6 +38,7 @@ export function BookingProductRenderer({
   tiqetsProduct,
 }: BookingProductRendererProps) {
   const consent = useCookieConsent();
+  const gygConsent = useGetYourGuideConsent();
   const { hub } = product;
   if (!hub) return null;
 
@@ -54,7 +55,7 @@ export function BookingProductRenderer({
        * (D-042) y un enlace no necesita cookies. El widget queda sólo para
        * productos que no tienen otra forma de reservarse.
        */
-      if (!consent || resolveBookingLink(product, 'activities')) {
+      if (!consent || (hub.provider === 'getyourguide' && !gygConsent) || resolveBookingLink(product, 'activities')) {
         return (
           <SinConsentimiento
             product={product}

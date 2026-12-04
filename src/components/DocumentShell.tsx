@@ -1,5 +1,6 @@
 import { Abril_Fatface, Heebo, Caveat } from 'next/font/google';
 import RootDocument from './RootDocument';
+import GetYourGuideScript from '@/components/afiliados/GetYourGuideScript';
 import '@/app/grok-redesign.css';
 const grokDisplay = Abril_Fatface({ subsets: ["latin"], weight: "400", variable: "--grok-display", display: "swap" });
 const grokBody = Heebo({ subsets: ["latin"], variable: "--grok-body", display: "swap" });
@@ -16,6 +17,7 @@ export default function DocumentShell({ children, language = 'es', schema }: {
   return (
     <RootDocument language={language} schema={schema} bodyClassName={`${grokDisplay.variable} ${grokBody.variable} ${grokScript.variable} brand-es`}>
       {children}
+      <GetYourGuideScript />
     </RootDocument>
   );
 }

@@ -2,10 +2,9 @@
 
 import { Settings2 } from 'lucide-react';
 import AffiliateDisclosure from '@/components/AffiliateDisclosure';
-import GetYourGuideScript from '@/components/afiliados/GetYourGuideScript';
 import { GetYourGuideWidget } from '@/components/afiliados/GetYourGuideWidget';
 import type { TravelerGuideGetYourGuideSection } from '@/data/traveler-guide-preview';
-import { useCookieConsent } from '@/lib/consent';
+import { useGetYourGuideConsent } from '@/lib/consent';
 
 export default function TravelerGuideGetYourGuide({
   section,
@@ -14,7 +13,7 @@ export default function TravelerGuideGetYourGuide({
   section: TravelerGuideGetYourGuideSection;
   variant?: 'band' | 'article';
 }) {
-  const hasConsent = useCookieConsent();
+  const hasConsent = useGetYourGuideConsent();
   const isArticle = variant === 'article';
 
   const openCookiePreferences = () => {
@@ -45,7 +44,6 @@ export default function TravelerGuideGetYourGuide({
 
         {hasConsent ? (
           <>
-            <GetYourGuideScript />
             <GetYourGuideWidget
               tourIds={section.tourIds}
               numberOfItems={section.numberOfItems}
