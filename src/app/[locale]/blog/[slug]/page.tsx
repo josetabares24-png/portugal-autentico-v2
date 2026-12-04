@@ -1172,8 +1172,8 @@ const articles: Record<string, Article> = {
     imageAlt: 'Rua Augusta con el Arco al fondo, el tramo central del paseo de las luces de Navidad en la Baixa',
     categoria: 'Planificación',
     fecha: '9 Oct 2026',
-    fechaActualizacion: 'Actualizado el 1 de diciembre de 2026',
-    dateModified: '2026-12-01',
+    fechaActualizacion: 'Verificado el 4 de diciembre de 2026',
+    dateModified: '2026-12-04',
     minutos: 9,
     links: [
       { href: '/blog/festivales-eventos-lisboa-2026', label: 'Festivales y eventos en Lisboa 2026' },
@@ -1197,8 +1197,8 @@ const articles: Record<string, Article> = {
       { label: 'ADBP: Rossio Christmas Market 2026 (fechas, horarios y tren de Navidad)', href: 'https://www.adbaixapombalina.pt/rossio-christmas-market.html' },
       { label: 'NiT (9/10/2026): fechas anunciadas del mercado del Rossio 2026', href: 'https://www.nit.pt/fora-de-casa/na-cidade/ja-sabemos-quando-o-comboio-regressa-ao-mercado-de-natal-do-rossio' },
       { label: 'Visit Lisboa: Wonderland Lisboa 2026 (27 de noviembre al 3 de enero)', href: 'https://www.visitlisboa.com/pt-pt/eventos/wonderland-lisboa_' },
-      { label: 'TVI: horarios de Wonderland Lisboa 2025', href: 'https://tvi.iol.pt/wonderland-lisboa/horarios/quais-os-horarios-do-wonderland-lisboa-saiba-tudo-aqui' },
-            { label: 'Visit Lisboa: Mercado de Natal do Campo Pequeno 2025', href: 'https://www.visitlisboa.com/pt-pt/eventos/mercado-de-natal-campo-pequeno' },
+      { label: 'Blueticket: horarios de Wonderland Lisboa 2026', href: 'https://wonderland.bymeoblueticket.pt/pt/tour/148/wonderland-lisboa' },
+            { label: 'Campo Pequeno: Mercado de Natal de Avenidas Novas 2026', href: 'https://www.sagrescampopequeno.pt/pt/mercado-de-natal-avenidas-novas-2026' },
       { label: 'Município de Óbidos: Óbidos Vila Natal 2026/27', href: 'https://agenda.obidos.pt/evento/obidos-vila-natal/' },
       { label: 'Óbidos Vila Natal: horarios y precios 2026', href: 'https://obidosvilanatal.pt/horarios-e-precos/' },
       { label: 'Rodoviária do Oeste: Rápida Verde (PDF)', href: 'https://rodoviariadooeste.pt/wp-content/uploads/rapida_linha_verde.pdf' },
@@ -1207,7 +1207,7 @@ const articles: Record<string, Article> = {
       { label: 'Oceanário de Lisboa: horario y días especiales', href: 'https://oceanario.pt/planear-visita/' },
       { label: 'Metro de Lisboa: Nochebuena y Nochevieja 2025', href: 'https://www.metrolisboa.pt/institucional/2025/12/22/metro-de-lisboa-funciona-ate-as-01h00-na-noite-de-natal-e-na-passagem-de-ano/' },
       { label: 'Metro de Lisboa: cierres de estaciones en Nochevieja 2025', href: 'https://www.metrolisboa.pt/institucional/2025/12/30/metro-de-lisboa-funciona-ate-as-01h00-na-passagem-de-ano/' },
-      { label: 'Visit Lisboa: Nochevieja 2025/26 en el Terreiro do Paço', href: 'https://www.visitlisboa.com/pt-pt/eventos/new-year-s-eve-lisboa-1' },
+      { label: 'Visit Lisboa: Nochevieja 2026/27 en el Terreiro do Paço', href: 'https://www.visitlisboa.com/pt-pt/eventos/new-year-s-eve-lisboa-1' },
       { label: 'Câmara Municipal de Lisboa: «Lisboa entra em 2026»', href: 'https://informacao.lisboa.pt/noticias/detalhe/lisboa-entra-em-2026' },
       { label: 'IPMA: normal climatológica 1991-2020, Lisboa (PDF)', href: 'https://www.ipma.pt/bin/file.data/climate-normal/cn_91-20_LISBOA_GEOFISICO.pdf' },
       { label: 'Confeitaria Nacional: historia del bolo-rei', href: 'https://confeitarianacional.com/sobre-nos/' },
@@ -1219,7 +1219,7 @@ const articles: Record<string, Article> = {
         'Luces: la Câmara fijó la inauguración para el domingo 29 de noviembre en la Praça do Comércio. Visit Lisboa las da hasta el 6 de enero.',
         'Wonderland Lisboa: del 27 de noviembre de 2026 al 3 de enero de 2027, según Visit Lisboa, con entrada libre al recinto.',
         'El 25 de diciembre y el 1 de enero cierran el Castelo de São Jorge, los Jerónimos y la Torre de Belém. El Oceanário abre, con horario especial.',
-        'Nochevieja: el programa de 2026 aún no está publicado. En 2025 fue una fiesta gratuita en la Praça do Comércio, con fuegos sobre el Tajo a medianoche.',
+        'Nochevieja: la celebración del 31 está anunciada en la Praça do Comércio. Todavía no damos por cerrados el programa detallado ni los horarios de transporte.',
         'Diciembre: unos 15 °C de máxima, 9 °C de mínima y una media de 10 días de lluvia.',
       ] },
 
@@ -1241,10 +1241,10 @@ const articles: Record<string, Article> = {
       { tipo: 'tabla', texto: 'Fechas de 2025 y de 2026.', columnas: ['Mercado', 'Dónde', '2025', '2026'], filas: [
         ['Rossio Christmas Market', 'Praça Dom Pedro IV (Rossio)', 'Del 14 de noviembre al 21 de diciembre. Gratis', 'Del 15 de noviembre al 21 de diciembre. Gratis'],
         ['Wonderland Lisboa', 'Parque Eduardo VII', 'Del 28 de noviembre al 4 de enero. Entrada libre al recinto', 'Del 27 de noviembre al 3 de enero de 2027. Entrada libre al recinto'],
-        ['Mercado de Natal do Campo Pequeno', 'Campo Pequeno', 'Del 28 de noviembre al 1 de diciembre y del 5 al 8 de diciembre', 'Sin anunciar'],
+        ['Mercado de Natal do Campo Pequeno', 'Campo Pequeno', 'Del 28 de noviembre al 1 de diciembre y del 5 al 8 de diciembre', '28 nov–1 dic, 5–8 dic y 11–13 dic. Entrada: 2 €'],
       ] },
       { tipo: 'parrafo', texto: 'El del Rossio es mi favorito y el más céntrico: casetas de madera con artesanía y comida, la Casa de Papá Noel y un tren eléctrico gratuito que recorre la Baixa. Lo organiza la Associação de Dinamização da Baixa Pombalina. En 2026, según la ADBP, el tren funciona de 15:00 a 22:00, y hasta las 23:00 los viernes, sábados y vísperas de festivo, entre el 15 de noviembre y el 21 de diciembre.' },
-      { tipo: 'parrafo', texto: 'El de Campo Pequeno solo se monta dos fines de semana largos.' },
+      { tipo: 'parrafo', texto: 'Campo Pequeno abre del 5 al 8 y del 11 al 13 de diciembre, de 11:00 a 21:00. El segundo bloque pendiente se centra en vino, queso y otros productos de la mesa navideña.' },
       { tipo: 'parrafo', texto: 'En los mercados, lo clásico es la ginjinha, las castañas asadas, el vino caliente y el bolo-rei. Hay que probarlos, aunque a mí personalmente no me encantan.' },
       { tipo: 'enlace', texto: 'Para los mercados que abren todo el año, tienes la guía de mercados.', href: '/blog/mejores-mercados-lisboa', label: 'Mercados de Lisboa' },
       { tipo: 'enlace', texto: 'Rabanadas, filhós, bolo-rei y lo que se cena el 24.', href: '/blog/dulces-navidad-portugal', label: 'Dulces de Navidad en Portugal' },
@@ -1252,7 +1252,7 @@ const articles: Record<string, Article> = {
       { tipo: 'subtitulo', texto: 'Wonderland Lisboa' },
       { tipo: 'parrafo', texto: 'Es otro de mis planes de diciembre. Visit Lisboa lo presenta como el mayor mercado de Navidad del país: noria, pista de hielo, puestos de artesanía y comida en el Parque Eduardo VII. Entrar al recinto es gratis; la noria y otras atracciones se pagan aparte.' },
       { tipo: 'parrafo', texto: 'Según Visit Lisboa, la edición de 2026 va del 27 de noviembre de 2026 al 3 de enero de 2027, con el tema «The Roots of Christmas». En 2025 fue del 28 de noviembre al 4 de enero.' },
-      { tipo: 'parrafo', texto: 'Los horarios de 2026 no los he visto publicados por la organización. Con el de 2025, entre semana abría por la tarde, a las 16:00 (a las 15:00 desde el 15 de diciembre), y cerraba a las 22:00 de lunes a jueves; los viernes, más tarde. Los sábados abría de 10:00 a 23:00 y los domingos de 10:00 a 22:00. Si quieres ir por la mañana, tiene que ser en fin de semana o festivo.' },
+      { tipo: 'parrafo', texto: 'La taquilla de Wonderland publica horario especial de 10:00 a 16:00 el 24 y el 31 de diciembre. Consulta el día concreto antes de salir: la entrada al recinto es libre y las atracciones se pagan por separado.' },
       { tipo: 'enlace', texto: 'Si vas con niños, tienes más planes en la guía de Lisboa con niños.', href: '/blog/lisboa-con-ninos', label: 'Lisboa con niños' },
 
       { tipo: 'subtitulo', texto: 'Excursión: Óbidos Vila Natal' },
@@ -1276,7 +1276,7 @@ const articles: Record<string, Article> = {
         ['Castelo de São Jorge', 'Cerrado', 'Cerrado', 'Cerrado', 'Cerrado'],
         ['Jerónimos y Torre de Belém', 'En 2025, cerrados', 'Cerrados', 'En 2025, cerrados', 'Cerrados'],
         ['Oceanário (2026)', '10:00-19:00 (última entrada 18:00)', '11:00-20:00 (última entrada 19:00)', '10:00-19:00 (última entrada 18:00)', '11:00-20:00 (última entrada 19:00)'],
-        ['Wonderland (2025)', '10:00-16:00', '16:00-22:00', '10:00-16:00', '16:00-22:00'],
+        ['Wonderland (2026)', '10:00-16:00', '16:00-00:00', '10:00-16:00', '16:00-00:00'],
         ['Óbidos Vila Natal (2026)', '10:00-17:00', 'Cerrado', '10:00-17:00', 'Cerrado'],
         ['Metro (2025)', 'Hasta la 01:00', 'Desde las 6:30', 'Hasta la 01:00', 'Desde las 6:30'],
       ] },
@@ -1286,7 +1286,7 @@ const articles: Record<string, Article> = {
       { tipo: 'enlace', texto: 'Esos días el metro es lo más fiable para moverte.', href: '/blog/metro-lisboa-guia', label: 'Metro de Lisboa' },
 
       { tipo: 'subtitulo', texto: 'Nochevieja en la Praça do Comércio' },
-      { tipo: 'parrafo', texto: 'La fiesta pública es en la Praça do Comércio (Terreiro do Paço) y es gratuita. El programa de 2026 aún no está publicado ni en la Câmara ni en Visit Lisboa. En 2025 la música empezó a las 21:30, a las 23:55 hubo un espectáculo con drones, a medianoche fuegos artificiales sobre el Tajo y la fiesta siguió hasta la 01:00. La Câmara calcula que fueron unas 135.000 personas.' },
+      { tipo: 'parrafo', texto: 'La fiesta pública es en la Praça do Comércio (Terreiro do Paço) y es gratuita. La Câmara y Visit Lisboa ya anuncian la celebración del 31; el cartel detallado y los horarios de transporte quedan por comprobar. En 2025 la música empezó a las 21:30, a las 23:55 hubo un espectáculo con drones, a medianoche fuegos artificiales sobre el Tajo y la fiesta siguió hasta la 01:00. La Câmara calcula que fueron unas 135.000 personas.' },
       { tipo: 'parrafo', texto: 'Metro en 2025: funcionó hasta la 01:00, pero la estación Terreiro do Paço cerró a las 17:00 del día 31, y en Restauradores se cerró a las 22:00 el acceso a la estación de tren. Cuenta con llegar andando desde Baixa-Chiado o Rossio y queda con los tuyos en un punto fijo.' },
       { tipo: 'enlace', texto: 'Otros sitios para ver los fuegos, trenes de madrugada y la norma del alcohol, en la guía de Nochevieja.', href: '/blog/nochevieja-lisboa', label: 'Nochevieja en Lisboa 2026' },
       { tipo: 'enlace', texto: 'Si después quieres seguir la noche, aquí tienes las zonas de copas.', href: '/blog/vida-nocturna-lisboa', label: 'Vida nocturna en Lisboa' },
@@ -1450,8 +1450,8 @@ const articles: Record<string, Article> = {
     imageAlt: "Lisboa iluminada de noche vista desde lo alto, con el Tajo al fondo",
     categoria: "Planificación",
     fecha: "9 Oct 2026",
-    fechaActualizacion: "Verificado el 25 de octubre de 2026",
-    dateModified: "2026-10-25",
+    fechaActualizacion: "Verificado el 4 de diciembre de 2026",
+    dateModified: "2026-12-04",
     minutos: 9,
     links: [
       { href: "/blog/lisboa-en-navidad", label: "Lisboa en Navidad 2026" },
@@ -1464,7 +1464,7 @@ const articles: Record<string, Article> = {
     fuentes: [
       { label: "Câmara Municipal de Lisboa: «Lisboa entra em 2026» (programa, asistencia, dispositivo)", href: "https://informacao.lisboa.pt/noticias/detalhe/lisboa-entra-em-2026" },
       { label: "Câmara Municipal de Lisboa: seguridad y movilidad en la Nochevieja 2025-2026", href: "https://informacao.lisboa.pt/noticias/detalhe/lisboa-reforca-seguranca-e-mobilidade-na-passagem-de-ano" },
-      { label: "Visit Lisboa: New Year's Eve Lisboa 25/26", href: "https://www.visitlisboa.com/pt-pt/eventos/new-year-s-eve-lisboa-1" },
+      { label: "Visit Lisboa: Nochevieja 2026/27", href: "https://www.visitlisboa.com/pt-pt/eventos/new-year-s-eve-lisboa-1" },
       { label: "Metro de Lisboa: horario y cierres de estaciones en Nochevieja 2025", href: "https://www.metrolisboa.pt/institucional/2025/12/30/metro-de-lisboa-funciona-ate-as-01h00-na-passagem-de-ano/" },
       { label: "CP: refuerzo de los trenes urbanos en Nochevieja 2025", href: "https://news.cision.com/pt/cp---comboios-de-portugal/r/cp-reforca-oferta-de-comboios-urbanos-na-passagem-de-ano,c639026235480000000" },
       { label: "CP: trenes especiales de la Línea de Cascais, 1 de enero de 2026 (PDF)", href: "https://www.cp.pt/info/documents/d/cp/cascais" },
@@ -1481,9 +1481,9 @@ const articles: Record<string, Article> = {
       { label: "IPMA: normal climatológica 1991-2020, Lisboa (PDF)", href: "https://www.ipma.pt/bin/file.data/climate-normal/cn_91-20_LISBOA_GEOFISICO.pdf" },
     ],
     contenido: [
-      { tipo: "parrafo", texto: "La Nochevieja en Lisboa se celebra en la calle: la Câmara organiza una fiesta gratuita en la Praça do Comércio, con fuegos artificiales sobre el Tajo a medianoche. El programa y los horarios de transporte de 2026 aún no se han publicado, así que te doy los de 2025 como referencia, junto con la norma del alcohol que entró en vigor este año." },
+      { tipo: "parrafo", texto: "La Nochevieja en Lisboa se celebra en la calle: la Câmara organiza una fiesta gratuita en la Praça do Comércio, con fuegos artificiales sobre el Tajo a medianoche. La edición del 31 de diciembre de 2026 ya está anunciada. El programa detallado y los horarios de transporte siguen por comprobar; te doy los de 2025 como referencia, junto con la norma del alcohol que entró en vigor este año." },
       { tipo: 'lista', items: [
-        "La fiesta grande es gratis, en la Praça do Comércio (Terreiro do Paço). El programa de 2026 aún no está publicado.",
+        "La fiesta grande es gratis, en la Praça do Comércio (Terreiro do Paço). El cartel y los horarios detallados quedan por confirmar.",
         "En 2025 hubo música desde las 21:30, drones a las 23:55, fuegos sobre el Tajo a medianoche y fiesta hasta la 01:00.",
         "Metro en 2025: hasta la 01:00, como cualquier noche, pero la estación Terreiro do Paço cerró a las 17:00. CP puso trenes especiales de madrugada a Sintra y a Cascais.",
         "Llega pronto: en 2025 el recinto abrió a las 19:30, con registro en las seis entradas, y no se podía entrar con botellas de vidrio.",
@@ -1493,7 +1493,7 @@ const articles: Record<string, Article> = {
 
       { tipo: "subtitulo", texto: "La fiesta de la Praça do Comércio" },
       { tipo: "parrafo", texto: "Yo pasé un fin de año en la Praça do Comércio y es de las noches que más recuerdo de Lisboa. Los fuegos sobre el río son preciosos, y me acuerdo sobre todo de la energía de la música en directo y de la gente contenta." },
-      { tipo: "parrafo", texto: "La fiesta la organiza la Câmara Municipal de Lisboa en la gran plaza junto al Tajo, y la entrada es libre. El programa de 2026 no está publicado todavía. Así fue la de 2025, según la Câmara y Visit Lisboa, que reunió a unas 135.000 personas:" },
+      { tipo: "parrafo", texto: "La fiesta la organiza la Câmara Municipal de Lisboa en la gran plaza junto al Tajo, y la entrada es libre. Visit Lisboa confirma la celebración el 31 de diciembre; aún no damos por confirmado el detalle de la programación. Así fue la de 2025, según la Câmara y Visit Lisboa, que reunió a unas 135.000 personas:" },
       { tipo: 'tabla', texto: "Programa de la Nochevieja 2025 («Viva 2026!»), como referencia.", columnas: ["Hora", "Qué hubo"], filas: [
         ["19:30", "Apertura del recinto al público"],
         ["21:30", "DJ Mojo y MC Márcio Jesus"],
@@ -1521,6 +1521,10 @@ const articles: Record<string, Article> = {
       { tipo: "subseccion", texto: "Miradores de Lisboa" },
       { tipo: "parrafo", texto: "Desde los miradores altos se ve la ciudad entera, pero ninguno es un sitio oficial para los fuegos y no he podido comprobar cuánto se ve desde cada uno. Si eliges uno, que mire al río y a la Baixa, y ve con margen: suelen ser pequeños." },
       { tipo: "enlace", texto: "Para elegir mirador según la zona.", href: "/blog/mejores-miradores-lisboa", label: "Miradores de Lisboa" },
+
+      { tipo: "subseccion", texto: "Si prefieres verlos desde el río" },
+      { tipo: "parrafo", texto: "No necesitas pagar un crucero para ver los fuegos. Si prefieres el barco, Lisboat anuncia una salida el 31 a las 22:30 desde el muelle de Ribeira das Naus, a 85 € por persona. Confirma plazas y condiciones antes de organizar la noche: el operador indica que no es accesible para personas con movilidad reducida." },
+      { tipo: "enlace", texto: "Fecha, embarque y condiciones en la página del operador.", href: "https://www.lisboat.com/en/tickets/new-years-eve-on-the-tagus/", label: "Consultar crucero de Nochevieja de Lisboat" },
 
       { tipo: "subtitulo", texto: "Cómo moverte esa noche" },
       { tipo: "parrafo", texto: "Todo lo que sigue es de la Nochevieja 2025. Los planes de 2026 se publican a finales de diciembre." },
@@ -1790,6 +1794,7 @@ const articles: Record<string, Article> = {
 
       { tipo: 'subtitulo', texto: 'Dónde comprar la entrada' },
       { tipo: 'parrafo', texto: 'La web de la Regaleira es muy clara: su taquilla online oficial, regaleira.byblueticket.pt, es la única plataforma autorizada para vender entradas, y no se hace responsable de los problemas con entradas compradas en otros canales. En su portada avisa además de que llegan muchos visitantes con entradas compradas en otras webs.' },
+      { tipo: 'enlace', texto: 'Elige día y hora en la taquilla oficial de la quinta.', href: 'https://regaleira.byblueticket.pt/', label: 'Ver entradas oficiales de Regaleira' },
       { tipo: 'lista', items: [
         'Web oficial: puedes cambiar la fecha o la hora con al menos 48 horas de antelación. No hay devoluciones, salvo si la quinta cierra sin estar previsto.',
         'Hay webs que revenden la entrada con audioguía y con cancelación gratis hasta 24 horas antes. Tiqets, por ejemplo, la vende así. Aun así, con el aviso de la propia Regaleira, yo la compraría en la web oficial.',

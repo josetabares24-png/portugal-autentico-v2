@@ -332,7 +332,7 @@ export function ArticleBody({
             {hasContextualBooking && index === contextualIndex && contextualBooking && (
               <ArticleBookingBlock
                 {...contextualBooking}
-                ctaLabel={contextualBooking.partner === 'guruwalk' ? contextualBooking.ctaLabel : 'Ver disponibilidad y reservar'}
+                ctaLabel={(contextualBooking.partner === 'guruwalk' || contextualBooking.preserveContextualCta) ? contextualBooking.ctaLabel : 'Ver disponibilidad y reservar'}
                 slot="body"
                 disclosure="full"
               />

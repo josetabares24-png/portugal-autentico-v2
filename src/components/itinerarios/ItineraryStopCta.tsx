@@ -1,5 +1,6 @@
 'use client';
 
+
 import Icon from '@/components/Icon';
 import { trackAffiliateClick } from '@/lib/affiliate-analytics';
 import type { BookableProduct, BookingLinkResolved } from '@/data/bookings';
@@ -34,10 +35,10 @@ export function ItineraryStopCta({ product, link, itinerarySlug, stopTitle }: It
     <a
       href={link.url}
       target="_blank"
-      rel="sponsored noopener noreferrer"
+      rel={link.provider === 'official' ? 'noopener noreferrer' : 'sponsored noopener noreferrer'}
       className="btn-primary"
       onClick={() =>
-        trackAffiliateClick({
+        link.provider !== 'official' && trackAffiliateClick({
           /*
            * El proveedor lo dice el ENLACE, no el producto.
            *

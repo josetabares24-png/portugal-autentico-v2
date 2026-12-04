@@ -13,7 +13,7 @@ export type EditionBookingOption = {
   facts: readonly (readonly [string, string])[];
   note?: string;
   href: string | null;
-  partner: 'guruwalk' | 'tiqets';
+  partner: 'guruwalk' | 'tiqets' | 'official';
   campaign: string;
   placement: string;
   content: string;

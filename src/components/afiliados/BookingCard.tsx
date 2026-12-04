@@ -89,7 +89,7 @@ export function BookingCard({
   const baseLink = resolveBookingLink(product, placement);
   if (!baseLink) return null;
 
-  const link = tiqetsProduct?.bookingUrl
+  const link = baseLink.provider === 'tiqets' && tiqetsProduct?.bookingUrl
     ? { ...baseLink, url: tiqetsProduct.bookingUrl }
     : baseLink;
   const isUnavailable = tiqetsProduct?.saleStatus === 'unavailable';
@@ -107,7 +107,7 @@ export function BookingCard({
     ? 'Consultar otras fechas'
     : product.ctaLabel;
 
-  const providerName = link.provider === 'tiqets' ? 'Tiqets' : 'GetYourGuide';
+  const providerName = link.provider === 'official' ? 'la taquilla oficial' : link.provider === 'tiqets' ? 'Tiqets' : 'GetYourGuide';
   const decisionGuide = placementLabel.startsWith('comprar-entradas')
     ? TICKET_DECISION_GUIDES[product.id]
     : undefined;
@@ -269,7 +269,7 @@ export function BookingCard({
                 </span>
               )}
               {tiqetsProduct?.smartphoneTicket ? (
-                <span className="text-[11px] font-semibold text-text-secondary">Entrada móvil</span>
+                <span className="text-[11px] font-semibold text-text-secondary">{product.id === 'lisboa-card' ? 'Bono móvil: recoge la tarjeta física' : 'Entrada móvil'}</span>
               ) : null}
             </div>
           ) : null}
@@ -282,6 +282,7 @@ export function BookingCard({
             </p>
           ) : null}
 
+          {product.id === 'lisboa-card' ? <p className="mb-3 text-xs text-text-secondary">Cambia el bono por la tarjeta física en un punto de recogida.</p> : null}
           {product.terms ? (
             <p className="-mt-1 mb-3 font-body text-[11px] leading-snug text-text-secondary">
               {product.terms}
@@ -291,10 +292,10 @@ export function BookingCard({
           <a
             href={link.url}
             target="_blank"
-            rel="sponsored noopener noreferrer"
+            rel={link.provider === 'official' ? 'noopener noreferrer' : 'sponsored noopener noreferrer'}
             className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-md bg-terracotta px-4 py-2 text-center font-body text-sm font-bold leading-snug text-white transition-colors hover:bg-primary-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta"
             onClick={() =>
-              trackAffiliateClick({
+              link.provider !== 'official' && trackAffiliateClick({
                 affiliate_partner: link.provider,
                 affiliate_campaign: link.campaign,
                 affiliate_content: product.id,

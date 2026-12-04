@@ -1,5 +1,6 @@
 'use client';
 
+
 import Link from 'next/link';
 import Icon from '@/components/Icon';
 import {
@@ -109,10 +110,10 @@ export function BookingCta({ activitySlug, placement = 'activities' }: BookingCt
         <a
           href={link.url}
           target="_blank"
-          rel="sponsored noopener noreferrer"
+          rel={link.provider === 'official' ? 'noopener noreferrer' : 'sponsored noopener noreferrer'}
           className="btn-primary w-full px-7 py-3.5 text-base sm:w-auto"
           onClick={() =>
-            trackClick({
+            link.provider !== 'official' && trackClick({
               affiliate_partner: link.provider,
               affiliate_campaign: link.campaign,
               affiliate_content: `activity-${activitySlug}`,
@@ -132,13 +133,14 @@ export function BookingCta({ activitySlug, placement = 'activities' }: BookingCt
         >
           {product.ctaLabel}
           <span aria-hidden="true"> ↗</span>
-          <span className="sr-only"> (enlace de afiliado, se abre en una pestaña nueva)</span>
+          <span className="sr-only"> ({link.provider === 'official' ? 'taquilla oficial' : 'enlace de afiliado'}, se abre en una pestaña nueva)</span>
         </a>
 
         {/* Precios y horarios no se copian: los pone el proveedor y cambian
             por temporada. Una segunda copia se desactualiza sola.
             Aviso de afiliado junto al botón (25/10/2026), con el mismo texto
             que los bloques de reserva de los artículos. */}
+        {link.provider === 'official' ? <p className="mt-4 text-sm text-text-secondary">La entrada sencilla se compra en la taquilla oficial. Consulta los descuentos antes de elegir.</p> : (
         <p className="mt-4 text-sm leading-relaxed text-text-secondary">
           Reservas en {link.provider === 'tiqets' ? 'Tiqets' : 'GetYourGuide'}. Si lo haces desde
           aquí, me llevo una pequeña comisión y a ti te cuesta lo mismo. Precios y horarios,
@@ -155,6 +157,7 @@ export function BookingCta({ activitySlug, placement = 'activities' }: BookingCt
           </Link>
           .
         </p>
+        )}
       </div>
     </div>
   );

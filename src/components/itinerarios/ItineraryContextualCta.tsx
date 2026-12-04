@@ -1,5 +1,6 @@
 'use client';
 
+
 import { useEffect, useRef } from 'react';
 import Icon from '@/components/Icon';
 import { trackAffiliateClick } from '@/lib/affiliate-analytics';
@@ -22,6 +23,7 @@ const STATUS_LABELS: Record<ItineraryBookingAdvice['status'], string> = {
 const PROVIDER_LABELS: Record<BookingProvider, string> = {
   getyourguide: 'GetYourGuide',
   tiqets: 'Tiqets',
+  official: 'Taquilla oficial',
 };
 
 interface ItineraryContextualCtaProps {
@@ -117,11 +119,11 @@ export function ItineraryContextualCta({
           <a
             href={link.url}
             target="_blank"
-            rel="sponsored noopener noreferrer"
+            rel={link.provider === 'official' ? 'noopener noreferrer' : 'sponsored noopener noreferrer'}
             className="btn-primary"
             onClick={() => {
               trackEvent('itinerary_cta_click', analyticsParams);
-              trackAffiliateClick({
+              link.provider !== 'official' && trackAffiliateClick({
                 affiliate_partner: link.provider,
                 affiliate_campaign: link.campaign,
                 affiliate_content: product.id,
@@ -147,7 +149,7 @@ export function ItineraryContextualCta({
               aria-hidden="true"
               className="flex-shrink-0"
             />
-            <span className="sr-only"> (enlace de afiliado, se abre en una pestaña nueva)</span>
+            <span className="sr-only"> ({link.provider === 'official' ? 'taquilla oficial' : 'enlace de afiliado'}, se abre en una pestaña nueva)</span>
           </a>
         </div>
       )}
