@@ -1,0 +1,171 @@
+/* Reportaje «Belém antes de 1940». Solo para esta página: usa los colores y
+   las tipografías del sistema visual de la web (grok-redesign.css). */
+
+.page {
+  --ink: #123641;
+  --muted: #52676e;
+  background: #fbfcfb;
+  color: var(--ink);
+  font-family: var(--eel-interface-font);
+}
+
+/* ---------- Cabecera ---------- */
+.header {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 3vw, 2.5rem) 1rem clamp(1.25rem, 3vw, 2rem);
+}
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  font-size: .8rem;
+  color: #4b6268;
+  margin-bottom: clamp(1.25rem, 3vw, 2.25rem);
+}
+.breadcrumb a { color: inherit; text-decoration: none; }
+.breadcrumb a:hover { color: var(--eel-sea-dark); text-decoration: underline; }
+.kicker {
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--eel-sea-dark);
+  margin: 0 0 .9rem;
+}
+.title {
+  font-family: var(--eel-display-font);
+  font-weight: 400;
+  font-size: clamp(2.35rem, 6.4vw, 4.4rem);
+  line-height: 1.04;
+  letter-spacing: -.015em;
+  color: var(--eel-deep);
+  max-width: 17ch;
+  margin: 0;
+}
+.dek {
+  font-size: clamp(1.08rem, 2vw, 1.32rem);
+  line-height: 1.55;
+  color: var(--muted);
+  max-width: 42rem;
+  margin: 1.1rem 0 0;
+}
+.byline {
+  margin-top: 1.4rem;
+  padding-top: .9rem;
+  border-top: 1px solid var(--eel-line);
+  font-size: .8rem;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem 1rem;
+}
+.byline strong { color: var(--eel-deep); font-weight: 700; }
+
+/* ---------- Lámina de portada ---------- */
+.plate {
+  max-width: 900px;
+  margin: 0 auto clamp(2rem, 4vw, 3rem);
+  padding: 0 1rem;
+}
+.plate img { display: block; width: 100%; height: auto; background: #ece6d9; }
+.caption {
+  margin-top: .6rem;
+  font-size: .82rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.caption strong { color: var(--ink); font-weight: 600; }
+
+/* ---------- Texto ---------- */
+.body {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+.body p {
+  font-size: 1.125rem;
+  line-height: 1.75;
+  margin: 0 0 1.3rem;
+  color: var(--ink);
+}
+.body a { color: var(--eel-sea-dark); text-decoration: underline; text-underline-offset: 3px; }
+.body h2 {
+  font-family: var(--eel-display-font);
+  font-weight: 400;
+  font-size: clamp(1.75rem, 3.4vw, 2.3rem);
+  line-height: 1.12;
+  color: var(--eel-deep);
+  margin: 3.2rem 0 1.1rem;
+}
+.lead { font-size: 1.24rem !important; line-height: 1.7 !important; }
+.lead::first-letter {
+  float: left;
+  font-family: var(--eel-display-font);
+  font-size: 4.1em;
+  line-height: .82;
+  margin: .32rem .55rem 0 0;
+  color: var(--eel-sea-dark);
+}
+.money { white-space: nowrap; }
+
+.figure { margin: 2.2rem 0; }
+.figure img { display: block; width: 100%; height: auto; }
+.figureWide { margin: 2.6rem auto; max-width: 900px; padding: 0 1rem; }
+.figureWide img { display: block; width: 100%; height: auto; }
+
+.quote {
+  margin: 2.6rem 0;
+  padding: .2rem 0 .2rem 1.25rem;
+  border-left: 4px solid var(--eel-yellow);
+}
+.quote p {
+  font-family: var(--eel-display-font);
+  font-size: clamp(1.45rem, 3vw, 1.9rem) !important;
+  line-height: 1.3 !important;
+  color: var(--eel-deep) !important;
+  margin: 0 0 .6rem !important;
+}
+.quote cite { font-style: normal; font-size: .85rem; color: var(--muted); }
+
+/* Paseo: dónde mirar hoy. */
+.walk { list-style: none; counter-reset: walk; padding: 0; margin: 1.4rem 0 .5rem; }
+.walk li {
+  counter-increment: walk;
+  position: relative;
+  padding: 0 0 1.15rem 2.75rem;
+  font-size: 1.06rem;
+  line-height: 1.65;
+  color: var(--ink);
+}
+.walk li::before {
+  content: counter(walk);
+  position: absolute;
+  left: 0;
+  top: .1rem;
+  display: grid;
+  place-items: center;
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: 50%;
+  background: var(--eel-sea);
+  color: #fff;
+  font-size: .85rem;
+  font-weight: 800;
+}
+.walk strong { color: var(--eel-deep); }
+
+.ending { margin-top: 3rem; padding-top: 1.6rem; border-top: 1px solid var(--eel-line); }
+/* Fuentes y créditos, recogidos y juntos. */
+.ending :global(.article-sources) { margin-bottom: .75rem; }
+.credits { margin-top: 0; }
+.body .credits p { margin: .6rem 0 0; font-size: .9rem; line-height: 1.55; color: var(--muted); }
+.credits ul { padding-top: .6rem; }
+.credits li { font-size: .88rem; }
+.credits strong { color: var(--ink); font-weight: 600; }
+
+@media (max-width: 480px) {
+  .body p { font-size: 1.06rem; }
+  .lead { font-size: 1.14rem !important; }
+  .walk li { font-size: 1rem; }
+}

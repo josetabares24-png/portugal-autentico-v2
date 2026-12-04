@@ -1060,3 +1060,32 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **Sitemap:** de 111 URL en producción (105 en español y 6 en inglés) a 147 (105 en español, 26 en inglés y 16 en portugués).
 - **Medición:** D0 de E-026, E-027, E-028 y E-029 = día del despliegue en producción. Primera lectura: indexación a 2–3 semanas.
 
+## D-086 — Reportaje «Belém antes de 1940»: reescritura en Preview, 4/12/2026
+
+**José** pide auditar y superar el borrador de ChatGPT/Pongo con autorización para mejorar la rama de prueba, **sin** merge, publicación, contacto con terceros ni borrado de contenido.
+
+- Reescrito en `preview/belem-antes-de-1940` (PR #148): titular «Enfrente de los Pastéis de Belém había un barrio», historia humana con fuentes primarias, grabados de 1882 como portada, mapa local 1909/hoy con derribos calculados, cinco paradas, ubicación del lector, comparaciones honestas y metadatos correctos (canonical propio, OG, BlogPosting). Detalle, correcciones a la investigación y método: [BELEM-ANTES-DE-1940-PREVIEW](content/2026-12-04-BELEM-ANTES-DE-1940-PREVIEW.md).
+- Única excepción global: `Permissions-Policy` con `geolocation=(self)` solo en `/blog/belem-antes-de-1940` (next.config). El resto de la web conserva `geolocation=()`.
+- Se mantiene `noindex`, fuera de catálogo y sitemap. Aprobación visual y editorial pendiente (L-003). Si se aprueba: indexar, catálogo, sitemap y enlaces desde la guía de Belém y artículos relacionados; medir impresiones/consultas a 28 días y uso del mapa (`belem_map`).
+
+
+## D-087 — Belém: sin mapa, créditos recogidos y texto humanizado; autoprompt de blog, 4/12/2026
+
+**José** (sobre la Preview de D-086): «están muy visibles los créditos, me gustaría una estética mejor u ocultos como hemos hecho antes, y el mapa creo que es innecesario. Haz autoprompt, humaniza y mejora mi blog».
+
+- **Mapa fuera.** Se retiran `BelemHistoryMap`, `map-data.ts`, las capas 1909/hoy, `derribos-1939.png` y el recorte del plano. Se revierte la excepción de `Permissions-Policy`: la web entera vuelve a `geolocation=()`. Lo útil del mapa queda en texto: sección «Dónde mirar la próxima vez», cinco puntos a pie desde la pastelería. Si algún día se quiere recuperar, está en el commit `f462df1`.
+- **Créditos.** Fuera de los pies de foto. Cada pie es una frase («El mercado de Belém visto desde el río, en un grabado de 1882…»). Autor, licencia, fuente y digitalización van en el desplegable «Créditos de las imágenes», con el mismo estilo que «Datos verificados», como ya se hacía en /comprar-entradas y con `PhotoAttribution`. Nada se borra: se recoge. Cumple CC BY y CC BY-SA (crédito en la misma página).
+- **Texto.** Reescrito según el nuevo [BLOG-HUMANO-AUTOPROMPT](prompts/BLOG-HUMANO-AUTOPROMPT.md): la frase real de José abre el paseo, frases más cortas, atribuciones ligeras, fuera la cronología (repetía el texto). Se quitan tres afirmaciones que no estaban atadas a una fuente (el CCB «en el lugar» del Palácio da Praia, «sin el mercado mucha gente dejó de ir» y la fecha de la acuarela de Gameiro). Cuerpo de 2.207 a 1.544 palabras (−30 %).
+- **Autoprompt reutilizable** para humanizar cualquier artículo del blog: `brain/prompts/BLOG-HUMANO-AUTOPROMPT.md`. No se ha aplicado a otros artículos: cada uno es un cambio de contenido que pasa por Preview y aprobación (L-003).
+- Sigue en `noindex`, sin merge.
+
+## D-088 — «Belém antes de 1940» aprobado; publicación preparada sin fusionar, 4/12/2026
+
+**José**, sobre la versión 3 de la Preview (D-087): «Me gusta». Se toma como aprobación editorial y visual (L-003). La autorización inicial excluía fusionar y publicar, y «me gusta» no levanta esa restricción, así que la publicación queda preparada en la misma rama y el merge espera su confirmación explícita.
+
+- En la rama: `index, follow`, entrada en `blogPosts` (Cultura, 4 Dic 2026, portada con el grabado de 1882), sitemap de 147 a 148 URL, un bloque de enlace en la guía de Belém (después de la sección de los Pastéis) y otro en la lista de lecturas de pasteles-de-belem. Sin cambios en las tarjetas «Relacionadas» ni en la selección de la portada del blog.
+- Se mantienen los nombres de los vecinos de 1939: José no pidió quitarlos.
+- Medición: [E-030](05-EXPERIMENTS.md).
+- Smokes: sitemap 67/67, migración SEO 1.985/0, técnico 1.620/0, títulos 19/19, Grok 45/0 y cronología del blog correctos. Ya fallaban antes de este cambio, y siguen igual: `smoke:blog` (invariante «v2 con hero», que tampoco cumplen sinchi ni otros 11 artículos), `smoke:editorial-navigation` (comprobaciones de la navegación y la portada anteriores al rediseño Grok) y `smoke:editorial-template` (falta `.snapshots/editorial-phase2-base.json`).
+- **Publicado (4/12/2026):** José: «Publica». Se fusiona la PR #148 con main. D0 de E-030.
+

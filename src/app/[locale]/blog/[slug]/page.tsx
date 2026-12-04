@@ -3748,6 +3748,7 @@ const articles: Record<string, Article> = {
     links: [
       { href: "/blog/monasterio-jeronimos-entradas", label: "Monasterio de los Jerónimos: entradas y horarios" },
       { href: "/blog/belem-barrio-guia", label: "Qué ver en Belém" },
+      { href: "/blog/belem-antes-de-1940", label: "Enfrente de los Pastéis de Belém había un barrio" },
     ],
     fuentes: [
       { label: "Pastéis de Belém — horarios y la pastelería original", href: "https://pasteisdebelem.pt/" },
@@ -5391,6 +5392,7 @@ const articles: Record<string, Article> = {
       { tipo: "subtitulo", texto: "Pastéis de Belém — La Fila que Vale la Pena" },
       { tipo: "parrafo", texto: "La Pastéis de Belém lleva abierta desde 1837. Ocupa el mismo edificio desde entonces, un laberinto de salas azulejadas que conectan entre sí, con el olor de la crema de huevo y el hojaldre recién horneado impregnando hasta la acera. La receta original la guardan en secreto tres personas en el mundo: se llama la Receita Secreta." },
       { tipo: "parrafo", texto: "No hay discusión posible sobre si vale la pena la cola (que a veces llega a los 40 minutos): vale. Come el pastel caliente, recién salido del horno, espolvoreado con canela y azúcar glass. Es objetivamente diferente a cualquier otro pastel de nata de la ciudad, aunque los defensores de la Manteigaria en Chiado lo discuten apasionadamente." },
+      { tipo: "enlace", texto: "Al salir, mira al otro lado de la Rua de Belém: donde hoy hay un aparcamiento y césped hubo un barrio con su mercado hasta 1939.", href: "/blog/belem-antes-de-1940", label: "Enfrente de los Pastéis de Belém había un barrio" },
       { tipo: "subtitulo", texto: "El Padrão dos Descobrimentos y los Museos de Belém" },
       { tipo: "parrafo", texto: "El Padrão dos Descobrimentos es la escultura monumental construida en 1960 para conmemorar el 500 aniversario de la muerte del Infante Dom Henrique. Una proa de barco de piedra con 33 figuras de los grandes navegantes, cartógrafos y poetas de los descubrimientos: Vasco de Gama, Pedro Álvares Cabral, Fernando Magalhães, Luís de Camões... La vista desde arriba (hay ascensor) es espléndida." },
       { tipo: "parrafo", texto: "En los alrededores hay tres museos que merecen visita según tus intereses: el Museu de Marinha (embarcaciones y objetos de navegación originales de los siglos XV-XVI), el Museu dos Coches (la colección de carruajes reales más importante del mundo) y el MAAT (arte contemporáneo, arquitectura y tecnología, con un edificio que es ya una obra de arte sobre el Tajo)." },

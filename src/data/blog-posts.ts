@@ -14,6 +14,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'belem-antes-de-1940',
+    titulo: 'Enfrente de los Pastéis de Belém había un barrio',
+    excerpt: 'En 1939 tiraron un mercado, varias calles y decenas de tiendas para levantar la Exposición del Mundo Portugués. Quién vivía allí, qué se perdió y qué queda hoy.',
+    categoria: 'Cultura',
+    fecha: '4 Dic 2026',
+    dateModified: '2026-12-04',
+    autor: 'José Tabares',
+    imagen: '/images/belem-1909/mercado-1882-exterior.webp',
+  },
+  {
     id: 'pesebres-lisboa',
     titulo: 'Pesebres en Lisboa: la Basílica da Estrela, la Sé y el Museu de Arte Antiga',
     excerpt: 'El pesebre de Machado de Castro en la Estrela, con 500 piezas de corcho y terracota, el que firmó en 1766 en la Sé y la sala del nacimiento portugués del MNAA. Se ven todo el año.',
