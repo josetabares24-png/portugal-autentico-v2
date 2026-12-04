@@ -5,7 +5,6 @@ import { ArticleSources } from '@/components/blog/ArticleSources';
 import { ArticleRelated } from '@/components/blog/ArticleRelated';
 import { ArticleFooter } from '@/components/blog/ArticleFooter';
 import { blogPosts } from '@/data/blog-posts';
-import BelemHistoryMap from './BelemHistoryMap';
 import s from './belem.module.css';
 
 /*
@@ -13,6 +12,8 @@ import s from './belem.module.css';
  * del sitemap y de los enlaces internos hasta que José lo apruebe (L-003).
  * Cada dato se ha contrastado en la fuente enlazada; lo que no se pudo
  * comprobar no aparece (ver brain/content/2026-12-04-BELEM-ANTES-DE-1940-PREVIEW.md).
+ * Texto según brain/prompts/BLOG-HUMANO-AUTOPROMPT.md. Créditos de imágenes
+ * recogidos en el desplegable del final, no en los pies.
  */
 
 const SITE = 'https://estabaenlisboa.com';
@@ -20,25 +21,83 @@ const PATH = '/blog/belem-antes-de-1940';
 const TITLE = 'Belém antes de 1940: el barrio derribado para la Exposición';
 const H1 = 'Enfrente de los Pastéis de Belém había un barrio';
 const DESCRIPTION =
-  'Frente a los Pastéis de Belém había un mercado, calles y decenas de comercios. Qué se derribó en 1939 y cómo encontrarlo hoy con el plano de 1909.';
+  'Frente a los Pastéis de Belém había un mercado, calles y decenas de comercios. Qué se derribó en 1939, a quién le tocó y qué queda hoy.';
 const PUBLISHED = '2026-12-04';
 const OG = '/images/belem-1909/og-belem-antes-de-1940.jpg';
 
 const OCCIDENTE = 'https://hemerotecadigital.cm-lisboa.pt/obras/ocidente/1882/N130/N130_master/N130.pdf';
 const CATALOGUE = 'https://padraodosdescobrimentos.pt/wp-content/uploads/2020/01/FOLHA-DE-SALA-PT.pdf';
 const FONSECA = 'https://repositorio.ulusiada.pt/bitstream/11067/276/1/mia_maria_fonseca_dissertacao.pdf';
+const FILM = 'https://www.cinemateca.pt/Cinemateca-Digital/Ficha.aspx?obraid=2950&type=Video';
 
 const sources = [
   { label: 'O Occidente, n.º 130, 1 de agosto de 1882: el nuevo mercado de Belém (crónica y grabados)', href: `${OCCIDENTE}#page=3` },
-  { label: 'Padrão dos Descobrimentos: «Belém: Demolir para Encenar», hoja de sala de la exposición (2020)', href: CATALOGUE },
+  { label: 'Padrão dos Descobrimentos: «Belém: Demolir para Encenar», hoja de sala de la exposición, comisario Pedro Rito Nobre (2020)', href: CATALOGUE },
+  { label: 'Maria Margarida Fonseca, «O Espaço Público como lugar de permanências múltiplas: Exposição do Mundo Português», Universidade Lusíada (cita a Marina Tavares Dias, Lisboa Desaparecida, 1996)', href: FONSECA },
   { label: 'Padrão dos Descobrimentos: el monumento efímero de 1940 y el de piedra de 1960', href: 'https://padraodosdescobrimentos.pt/padrao-dos-descobrimentos/' },
-  { label: 'Maria Margarida Fonseca, «O Espaço Público como lugar de permanências múltiplas: Exposição do Mundo Português», Universidade Lusíada', href: FONSECA },
   { label: 'Neoépica: seguimiento arqueológico de la Rua Vieira Portuense, 2013', href: 'https://www.neoepica.pt/index.php/projetos/ano2013/item/791-rua-vieira-portuense-lisboa' },
   { label: 'Toponimia de Lisboa (Câmara Municipal): el Chão Salgado y la fuente de 1848', href: 'https://toponimialisboa.wordpress.com/2017/07/page/2/' },
   { label: 'O Comércio da Ajuda, 4 de enero de 1936: Écos de Belém y su director', href: 'https://hemerotecadigital.cm-lisboa.pt/Periodicos/OComerciodaAjuda/N110/N110_master/OComerciodaAjuda_A5_N110_04Jan1936.pdf' },
-  { label: 'Cinemateca Portuguesa: «A Exposição do Mundo Português», F. Carneiro Mendes, 1940', href: 'https://www.cinemateca.pt/Cinemateca-Digital/Ficha.aspx?obraid=2950&type=Video' },
-  { label: 'Câmara Municipal de Lisboa: cartografía histórica de Silva Pinto (1904–1911), servicio de teselas', href: 'https://tiles.arcgis.com/tiles/1dSrzEWVQn5kHHyK/arcgis/rest/services/CartografiaHistoricaSilvaPinto1911/MapServer' },
-  { label: 'OpenStreetMap: derechos y licencia ODbL', href: 'https://www.openstreetmap.org/copyright' },
+  { label: 'Câmara Municipal de Lisboa: cartografía histórica de Silva Pinto (1904–1911)', href: 'https://tiles.arcgis.com/tiles/1dSrzEWVQn5kHHyK/arcgis/rest/services/CartografiaHistoricaSilvaPinto1911/MapServer' },
+  { label: 'Cinemateca Portuguesa: «A Exposição do Mundo Português», F. Carneiro Mendes, 1940', href: FILM },
+];
+
+/* Autor, licencia y origen de cada imagen. Se muestran recogidos al final. */
+const imageCredits = [
+  {
+    subject: 'El mercado desde el río y su interior, 1882',
+    credit: (
+      <>
+        Dibujos del natural de Macedo y Christino, grabados por Alberto, en{' '}
+        <a href={`${OCCIDENTE}#page=4`} target="_blank" rel="noopener noreferrer">O Occidente</a>, n.º 130, 1 de agosto de
+        1882. Dominio público. Digitalización: Hemeroteca Municipal de Lisboa.
+      </>
+    ),
+  },
+  {
+    subject: 'La Exposición de noche, 1940',
+    credit: (
+      <>
+        Gazeta dos Caminhos de Ferro, 1940, autor desconocido. Dominio público,{' '}
+        <a href="https://commons.wikimedia.org/wiki/File:Exposicao_do_Mundo_Portugues_-_GazetaCF_1268_1940.jpg" target="_blank" rel="noopener noreferrer">
+          Wikimedia Commons
+        </a>
+        .
+      </>
+    ),
+  },
+  {
+    subject: 'La fuente de los delfines en el Largo do Mastro, 2023',
+    credit: (
+      <>
+        GualdimG,{' '}
+        <a href="https://commons.wikimedia.org/wiki/File:Chafariz_do_Largo_do_Mastro,_Arroios,_Lisboa_02.jpg" target="_blank" rel="noopener noreferrer">
+          Wikimedia Commons
+        </a>
+        ,{' '}
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer license">CC BY-SA 4.0</a>.
+        Reducida y convertida a WebP.
+      </>
+    ),
+  },
+  {
+    subject: 'Rua Vieira Portuense, 2017',
+    credit: (
+      <>
+        Dguendel,{' '}
+        <a
+          href="https://commons.wikimedia.org/wiki/File:Lisbon_(Bel%C3%A9m),_a_row_of_houses_on_the_street_Rua_Vieira_Portuense.JPG"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Wikimedia Commons
+        </a>
+        ,{' '}
+        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer license">CC BY 4.0</a>.
+        Reducida y convertida a WebP.
+      </>
+    ),
+  },
 ];
 
 export const metadata: Metadata = {
@@ -112,15 +171,15 @@ export default function BelemAntesDe1940() {
         <p className={s.kicker}>Historia de Belém</p>
         <h1 className={s.title}>{H1}</h1>
         <p className={s.dek}>
-          En 1939, para la Exposición del Mundo Portugués, se derribaron un mercado, calles enteras y decenas de comercios
-          delante de los Jerónimos. Con el plano municipal de 1909 puedes encontrar dónde estaban.
+          En 1939 tiraron un mercado, varias calles y decenas de tiendas para levantar la Exposición del Mundo Portugués.
+          Quién vivía allí, qué se perdió y qué queda hoy.
         </p>
         <p className={s.byline}>
           <span>
             Por <strong>José Tabares</strong>
           </span>
           <time dateTime={PUBLISHED}>4 de diciembre de 2026</time>
-          <span>9 min de lectura</span>
+          <span>7 min de lectura</span>
         </p>
       </header>
 
@@ -133,40 +192,33 @@ export default function BelemAntesDe1940() {
           priority
           sizes="(max-width: 900px) 100vw, 868px"
         />
-        <figcaption className={s.caption}>
-          <strong>El mercado de Belém visto desde el Tajo, en 1882.</strong> Hoy el agua más cercana queda a unos 190 metros.
-          <span className={s.credit}>
-            Dibujo del natural de Macedo y Christino, grabado por Alberto. <a href={`${OCCIDENTE}#page=4`}>O Occidente, 1 de agosto de 1882</a>.
-            Dominio público. Digitalización: Hemeroteca Municipal de Lisboa.
-          </span>
-        </figcaption>
+        <figcaption className={s.caption}>El mercado de Belém visto desde el río, en un grabado de 1882. Hoy el agua queda a unos 190 metros.</figcaption>
       </figure>
 
       <div className={s.body}>
         <p className={s.lead}>
           A principios de 1939, en Belém nadie preguntaba por las maravillas que prometía la Exposición del Mundo
-          Portugués. Lo que querían saber era si la piqueta pararía antes de llegar a su puerta. Llamaban tanto al
-          despacho de Cottinelli Telmo, el arquitecto jefe, que su secretario tenía la respuesta preparada: «¿El edificio
-          está de este lado de los Pastéis de Belém o del otro? Si está de este lado, se queda».
+          Portugués. La gente quería saber si la piqueta iba a llegar hasta su puerta. Llamaban tanto al despacho de
+          Cottinelli Telmo, el arquitecto jefe, que su secretario tenía la respuesta preparada: «¿El edificio está de este
+          lado de los Pastéis de Belém o del otro? Si está de este lado, se queda».
         </p>
         <p>
-          Sal hoy de los Pastéis con la caja en la mano y mira al otro lado de la Rua de Belém. El aparcamiento y el césped
-          que tienes delante son el hueco que dejó aquella obra. Allí estaban la Rua da Cadeia, la Rua Paulo da Gama,
-          varias travesías y, al fondo, el mercado del barrio.
+          Yo no me voy de Belém sin comerme unos pastéis de nata. Si tú tampoco, haz una cosa al salir: con la caja en la
+          mano, mira al otro lado de la Rua de Belém. El aparcamiento y el césped que ves son el hueco que dejó aquella
+          obra. Ahí estaban la Rua da Cadeia, la Rua Paulo da Gama, varias travesías y, al fondo, el mercado del barrio.
         </p>
 
         <h2>Un mercado a la orilla del Tajo</h2>
         <p>
-          El mercado se inauguró el 29 de junio de 1882, cuando Belém todavía era un municipio propio y no un barrio de
-          Lisboa. Para levantarlo se expropiaron tres casas y se aprovechó el solar de la antigua cárcel. Hasta entonces,
-          según contó <em>O Occidente</em> aquel verano, por la mañana se juntaban en un pequeño largo junto al muelle
-          hombres y mujeres con verduras, fruta y aves, «y a esto se le llamaba pomposamente <em>a praça</em>».
+          El mercado abrió el 29 de junio de 1882, cuando Belém todavía era un municipio propio. Lo levantaron en el solar
+          de la antigua cárcel, y para hacerle sitio expropiaron tres casas. Hasta entonces, contó <em>O Occidente</em>{' '}
+          aquel verano, por la mañana se juntaban en un pequeño largo junto al muelle hombres y mujeres con verdura, fruta
+          y aves, «y a esto se le llamaba pomposamente <em>a praça</em>».
         </p>
         <p>
-          La crónica describe un edificio sobrio, construido sobre la orilla del río: cuarenta puestos que se abrían hacia
-          dentro y hacia fuera, dos naves cubiertas, una para el pescado y otra para la fruta y la verdura, y unos
-          tejadillos de zinc sostenidos por 106 columnas de hierro. Tenía su propio muelle hacia el Tajo y un depósito de agua salada, en
-          un tanque de hierro, para lavar el pescado.
+          El edificio era sencillo y estaba plantado sobre la orilla: cuarenta puestos, una nave para el pescado y otra
+          para la fruta y la verdura, y tejadillos de zinc sobre 106 columnas de hierro. Tenía su propio muelle y un
+          tanque de hierro con agua salada para lavar el pescado.
         </p>
       </div>
 
@@ -178,81 +230,77 @@ export default function BelemAntesDe1940() {
           height={596}
           sizes="(max-width: 900px) 100vw, 868px"
         />
-        <figcaption className={s.caption}>
-          <strong>El interior en 1882:</strong> los puestos de fruta y verdura bajo los tejadillos de hierro.
-          <span className={s.credit}>
-            Macedo y Christino, grabado por Alberto. <a href={`${OCCIDENTE}#page=4`}>O Occidente, 1 de agosto de 1882</a>. Dominio público.
-          </span>
-        </figcaption>
+        <figcaption className={s.caption}>Dentro, en 1882: puestos de fruta y verdura bajo los tejadillos de hierro.</figcaption>
       </figure>
 
       <div className={s.body}>
         <p>
-          El río no se quedó mucho tiempo junto a sus muros. A finales del siglo XIX, el aterro de Belém le ganó terreno al
-          Tajo, y en el plano municipal de 1909 entre el mercado y el agua ya hay una carretera, la vía del tren y una
-          dársena con la misma forma que la actual Doca de Belém.
+          El río no le duró mucho. A finales del siglo XIX el aterro de Belém le ganó terreno al Tajo, y en el plano
+          municipal de 1909 entre el mercado y el agua ya pasan una carretera y el tren. También aparece ya una dársena con
+          la misma forma que la Doca de Belém de hoy.
         </p>
 
         <h2>Lo que había delante del monasterio</h2>
         <p>
-          En 1876, Ramalho Ortigão escribió que Belém tenía «enteramente el carácter de un barrio urbano». En 1939 lo
-          seguía teniendo: casas de varias épocas, tiendas, servicios, asociaciones, los edificios con soportales de la
-          Rua Vieira Portuense y, en un largo junto al monasterio, una fuente con delfines. Tenía hasta periódico propio,{' '}
-          <em>Écos de Belém</em>, que dirigía João Bastos Nunes.
+          El régimen presentó la zona como un terreno libre para la gran fiesta de los centenarios. Cerca del río, en parte
+          lo era: el aterro había dejado explanadas sin construir. Pero junto al monasterio vivía gente.
         </p>
         <p>
-          El régimen presentó la zona como un terreno vacío, listo para la gran fiesta de los centenarios. En parte lo era:
-          al sur quedaban explanadas sin construir desde el aterro. El núcleo antiguo, en cambio, tenía casas, tiendas y gente, y según la exposición «Belém:
-          Demolir para Encenar», que el Padrão dos Descobrimentos dedicó al tema en 2020 con el historiador Pedro Rito
-          Nobre como comisario, la mitad del barrio desapareció en una operación de la que quedan pocos papeles.
+          En 1876, Ramalho Ortigão escribió que Belém tenía «enteramente el carácter de un barrio urbano». En 1939 lo
+          seguía teniendo: tiendas, asociaciones, los soportales de la Rua Vieira Portuense, una fuente con delfines en un
+          largo junto a los Jerónimos y hasta un periódico propio, <em>Écos de Belém</em>. Según la exposición que el
+          Padrão dos Descobrimentos dedicó a esta historia en 2020, la mitad del barrio desapareció. De cómo se hizo quedan
+          pocos papeles.
         </p>
 
         <h2>El «ciclón centenario»</h2>
         <p>
-          Las obras empezaron el 15 de febrero de 1939 y los desalojos, ese mismo mes. A finales de 1938 ya se decía que
-          caería toda la zona sur de la Rua de Belém, donde los vecinos contaban más de 70 comercios. A principios de 1939
-          la lista estaba cerrada: las casas al oeste del Largo Frei Heitor Pinto, las últimas manzanas del lado sur de la
-          Rua de Belém, dos tercios de la Rua Vieira Portuense, toda la Rua Paulo da Gama y las travesías da Cadeia, do
-          Mendes, do Chafariz da Bola y da Refinação do Açúcar.
+          A finales de 1938 ya corría la voz de que caería todo el lado sur de la Rua de Belém, donde los vecinos contaban
+          más de setenta comercios. A principios de 1939 la lista estaba cerrada: las casas al oeste del Largo Frei Heitor
+          Pinto, las últimas manzanas del lado sur de la Rua de Belém, dos tercios de la Rua Vieira Portuense, toda la Rua
+          Paulo da Gama y cuatro travesías. Las obras empezaron el 15 de febrero, y los desalojos, ese mismo mes.
         </p>
         <p>
-          El 10 de marzo, <em>Écos de Belém</em> recibía a los primeros comerciantes que volvían de negociar con la Câmara:
+          El 10 de marzo, <em>Écos de Belém</em> recibió a los primeros comerciantes que volvían de hablar con la Câmara:
           «Los establecimientos van a cerrar, los edificios serán derribados y las indemnizaciones, como se sospechaba,
           irrisorias».
         </p>
         <p>
-          Hay casos con nombre. El número 13 de la Travessa do Chafariz da Bola recibió el aviso con catorce días de
-          margen. Su dueño, Julian Prado Rodriguez, preguntó a la Câmara cuánto le iban a pagar. El 2 de agosto, con la
-          casa ya derribada, seguía esperando respuesta; el 21 cobró <span className={s.money}>7.941$36</span>, así se
-          escribían los escudos, sin derecho a reclamar. El 6 de abril, a Graça Rabaça Loureiro le comunicaron que su
+          Algunos casos tienen nombre. Julian Prado Rodriguez, dueño del número 13 de la Travessa do Chafariz da Bola,
+          recibió el aviso con catorce días de margen. Preguntó a la Câmara cuánto le iban a pagar. El 2 de agosto, con la
+          casa ya en el suelo, seguía sin respuesta. El 21 cobró <span className={s.money}>7.941$36</span> (así se
+          escribían los escudos), sin derecho a reclamar. A Graça Rabaça Loureiro le dijeron el 6 de abril que su
           zapatería, A Favorita de Belém, también caería, y que tenía poco tiempo para aceptar los{' '}
           <span className={s.money}>13.200$00</span> que le ofrecían.
         </p>
         <p>
-          En las casas que aún esperaban, al final del día se contaban los derribos: «solo faltan tres para que lleguen
+          En las casas que seguían en pie, al final del día se contaban los derribos: «solo faltan tres para que lleguen
           aquí». Cottinelli llegaba de madrugada, se iba hacia las ocho de la noche y colgaba en las vallas carteles como
-          «A bien de la Nación, déjenos trabajar». Hubo quien hizo caja, como el vidriero, el sastre que cosía uniformes o
-          los restaurantes llenos de obreros. Pero en la primavera de 1939 <em>Écos de Belém</em> escribía que «la pacata,
-          soleada, sosegada, provinciana Belém» había muerto. Los vecinos le pusieron nombre a lo que pasaba: el «ciclón
+          «A bien de la Nación, déjenos trabajar». A algunos les fue bien: el vidriero, el sastre que hacía los uniformes,
+          los restaurantes llenos de obreros. Pero en la primavera de 1939 <em>Écos de Belém</em> daba por muerta a «la
+          pacata, soleada, sosegada, provinciana Belém». Los vecinos le pusieron nombre a lo que estaba pasando: el «ciclón
           centenario».
         </p>
         <p>
-          Estos testimonios los reunió la historiadora Marina Tavares Dias en <em>Lisboa Desaparecida</em> (1996), y los
-          recoge Maria Fonseca en su <a href={FONSECA}>tesis sobre la Exposición</a>.
+          Casi todo esto lo sabemos por los testimonios que reunió la historiadora Marina Tavares Dias en{' '}
+          <em>Lisboa Desaparecida</em> (1996), y que Maria Fonseca recoge en su <a href={FONSECA}>tesis sobre la Exposición</a>.
         </p>
 
         <h2>Una ciudad de yeso</h2>
         <p>
-          La Exposición abrió el 23 de junio de 1940 y cerró el 2 de diciembre, 163 días después. Ocupaba 442.000 metros
-          cuadrados y se levantó en unos once meses, con estructuras de hierro y madera recubiertas de estuco, yeso y
-          papel. El comisario general, Augusto de Castro, la llamó «una ciudad de ilusiones». Solo una pieza estaba pensada
-          para durar: la Praça do Império, diseñada por Cottinelli. El Padrão dos Descobrimentos que hoy ves junto al río
-          es de 1960; el de 1940 era de hierro, cemento y estafe, una mezcla de yeso y estopa.
+          La Exposición abrió el 23 de junio de 1940 y cerró el 2 de diciembre. Ocupó 442.000 metros cuadrados y se
+          construyó en once meses, con madera, estuco, yeso y papel. Su comisario general, Augusto de Castro, escribió que
+          no era «más que una ciudad de ilusiones».
         </p>
         <p>
-          En el barrio comercial e industrial de la Exposición se llegó a prever la reconstrucción de la «Casa de Belém», una casa antiquísima de la Rua de Belém que acababan de derribar. Y el mercado se rehízo dentro
-          del recinto, transformado. <em>Écos de Belém</em> pidió que volviera a su sitio. No volvió: su derribo ya estaba
-          previsto para 1941.
+          Solo una pieza estaba pensada para durar: la Praça do Império, de Cottinelli. Hasta el Padrão dos Descobrimentos
+          era provisional. El de 1940 era de hierro, cemento y estafe, una mezcla de yeso y estopa; el de piedra que ves hoy
+          junto al río es de 1960.
+        </p>
+        <p>
+          El mercado se rehízo dentro del recinto, transformado, y en la zona comercial se llegó a pensar en reconstruir la
+          «Casa de Belém», una casa antiquísima de la Rua de Belém que acababan de tirar. <em>Écos de Belém</em> pidió que
+          el mercado volviera a su sitio. No volvió: su derribo ya estaba previsto para 1941.
         </p>
       </div>
 
@@ -264,13 +312,7 @@ export default function BelemAntesDe1940() {
           height={537}
           sizes="(max-width: 900px) 100vw, 868px"
         />
-        <figcaption className={s.caption}>
-          <strong>La Exposición iluminada, en 1940.</strong>
-          <span className={s.credit}>
-            Fotografía publicada en la Gazeta dos Caminhos de Ferro, 1940. Autor desconocido. Dominio público,{' '}
-            <a href="https://commons.wikimedia.org/wiki/File:Exposicao_do_Mundo_Portugues_-_GazetaCF_1268_1940.jpg">Wikimedia Commons</a>.
-          </span>
-        </figcaption>
+        <figcaption className={s.caption}>La Exposición de noche, en 1940.</figcaption>
       </figure>
 
       <div className={s.body}>
@@ -279,21 +321,21 @@ export default function BelemAntesDe1940() {
           <cite>Écos de Belém, 10 de julio de 1940</cite>
         </blockquote>
         <p>
-          Cuando se apagaron, en la Rua de Belém quedaban pocos vecinos y, sin el mercado, mucha gente dejó de ir. Durante décadas, el espacio fue sobre todo un hueco. El Palácio da Praia, que había servido de sede a la
-          Exposición, se derribó en 1962; en su lugar está hoy el Centro Cultural de Belém.
+          Pocos. Los pabellones se fueron quedando vacíos y el centro de Belém no volvió a ser el barrio de antes. El
+          Palácio da Praia, que había sido la sede del comisariado, se derribó en 1962. Según la exposición del Padrão, el
+          vacío duró décadas, hasta que el Centro Cultural de Belém despertó la zona.
         </p>
 
         <h2>La fuente que se fue a Arroios</h2>
         <p>
-          No todo acabó en escombros. En 1848 la Câmara construyó una plaza en el Chão Salgado, el solar donde en 1759
-          arrasaron el palacio del duque de Aveiro y salaron la tierra tras el atentado contra el rey José I, y colocó allí
-          una fuente nueva, obra del arquitecto Malaquias Ferreira Leal y del escultor Alexandre Gomes. Es el Chafariz dos
-          Golfinhos, la fuente de los delfines. En 1940 la retiraron por la Exposición, y siete años después la instalaron
-          en el Largo do Mastro, en Arroios, a más de seis kilómetros.
+          No todo acabó en escombros. En 1759, tras el atentado contra el rey José I, arrasaron el palacio del duque de
+          Aveiro y salaron la tierra. Es el Chão Salgado. En 1848 la Câmara hizo allí una plaza y le puso una fuente nueva,
+          del arquitecto Malaquias Ferreira Leal y el escultor Alexandre Gomes: el Chafariz dos Golfinhos, la fuente de los
+          delfines.
         </p>
         <p>
-          Allí sigue. En Belém queda una pista del lugar: en el Beco do Chão Salgado, entre los números 116 y 124 de la Rua
-          de Belém, la columna que se levantó en 1759 sobre el palacio arrasado.
+          En 1940 la quitaron por la Exposición. Siete años después la montaron en el Largo do Mastro, en Arroios, a más de
+          seis kilómetros, y allí sigue.
         </p>
         <figure className={s.figure}>
           <Image
@@ -303,119 +345,97 @@ export default function BelemAntesDe1940() {
             height={1280}
             sizes="(max-width: 700px) 100vw, 648px"
           />
-          <figcaption className={s.caption}>
-            <strong>La fuente de los delfines, hoy en el Largo do Mastro (Arroios).</strong>
-            <span className={s.credit}>
-              Foto: GualdimG, 2023,{' '}
-              <a href="https://commons.wikimedia.org/wiki/File:Chafariz_do_Largo_do_Mastro,_Arroios,_Lisboa_02.jpg">Wikimedia Commons</a>,{' '}
-              <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Reducida y convertida a WebP.
-            </span>
-          </figcaption>
+          <figcaption className={s.caption}>La fuente de los delfines, hoy en el Largo do Mastro.</figcaption>
         </figure>
 
-        <p>
-          Yo no me voy de Belém sin comerme unos pastéis de nata, así que el paseo empieza en la puerta de la pastelería.
-          Son cinco paradas en unos veinte minutos.
-        </p>
+        <h2>Dónde mirar la próxima vez</h2>
+        <p>Todo queda a pocos minutos a pie de la pastelería.</p>
+        <ol className={s.walk}>
+          <li>
+            <strong>El hueco.</strong> Enfrente de los Pastéis, al otro lado de la Rua de Belém. El aparcamiento y el césped
+            ocupan las manzanas que se derribaron.
+          </li>
+          <li>
+            <strong>El mercado.</strong> Baja por la Travessa da Praça hasta la Rua Vieira Portuense. Estaba más o menos
+            donde hoy está el parque infantil del Jardim Vasco da Gama. En 2013, unas obras en ese cruce sacaron a la luz
+            más de 16 metros de sus cimientos. Hoy no se ven.
+          </li>
+          <li>
+            <strong>Las casas que se salvaron.</strong> En la Rua Vieira Portuense, la manzana del lado norte, al este del
+            antiguo mercado, sigue en pie.
+          </li>
+          <li>
+            <strong>La columna del Chão Salgado.</strong> De vuelta en la Rua de Belém, entre los números 116 y 124, entra en
+            el Beco do Chão Salgado. Ahí sigue la columna que se levantó en 1759 sobre el palacio arrasado.
+          </li>
+          <li>
+            <strong>La Praça do Império.</strong> Entre el monasterio y el río. Es lo único de la Exposición que se hizo para
+            quedarse.
+          </li>
+        </ol>
       </div>
 
-      <BelemHistoryMap />
+      <figure className={s.figureWide}>
+        <Image
+          src="/images/belem-1909/vieira-portuense-2017-1280.webp"
+          alt="Fachadas de dos y tres plantas en el lado norte de la Rua Vieira Portuense, con terrazas y un naranjo en primer plano"
+          width={1280}
+          height={853}
+          sizes="(max-width: 900px) 100vw, 868px"
+        />
+        <figcaption className={s.caption}>Las casas del lado norte de la Rua Vieira Portuense, las que se salvaron.</figcaption>
+      </figure>
 
-      <section className={s.pair} aria-labelledby="casas-que-quedan">
-        <div className={s.body} style={{ padding: 0 }}>
-          <h2 id="casas-que-quedan">Las casas que se salvaron</h2>
-          <p>
-            La manzana del lado norte de la Rua Vieira Portuense, al este del antiguo mercado, sigue en pie. En el plano de
-            1909 es el bloque largo de arriba; en 2017 se veía así desde el jardín. Un plano y una foto con encuadres
-            distintos no se pueden superponer, pero bastan para reconocer la manzana.
-          </p>
-        </div>
-        <div className={s.pairGrid}>
-          <figure className={s.pairItem}>
-            <Image
-              src="/images/belem-1909/vieira-portuense-plano-1909.webp"
-              alt="Detalle del plano de 1909: arriba, la manzana larga del lado norte de la Rua Vieira Portuense; a la izquierda, el mercado; abajo, terreno abierto"
-              width={960}
-              height={640}
-              sizes="(max-width: 720px) 100vw, 504px"
-            />
-            <span className={s.badge}>1909 · plano</span>
-            <figcaption className={s.caption}>Plano municipal de 1909, Câmara Municipal de Lisboa.</figcaption>
-          </figure>
-          <figure className={s.pairItem}>
-            <Image
-              src="/images/belem-1909/vieira-portuense-2017-1280.webp"
-              alt="Fachadas de dos y tres plantas en el lado norte de la Rua Vieira Portuense, con terrazas y un naranjo en primer plano"
-              width={1280}
-              height={853}
-              sizes="(max-width: 720px) 100vw, 504px"
-            />
-            <span className={s.badge}>2017 · fotografía</span>
-            <figcaption className={s.caption}>
-              Foto: Dguendel,{' '}
-              <a href="https://commons.wikimedia.org/wiki/File:Lisbon_(Bel%C3%A9m),_a_row_of_houses_on_the_street_Rua_Vieira_Portuense.JPG">Wikimedia Commons</a>,{' '}
-              <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Reducida y convertida a WebP.
-            </figcaption>
-          </figure>
-        </div>
-        <p className={s.pairNote}>
-          Roque Gameiro pintó esta calle hacia 1910–1920 en su serie <em>Lisboa Velha</em>:{' '}
+      <div className={s.body}>
+        <p>
+          Para el resto de la visita, los monumentos y las entradas, tienes la{' '}
+          <Link href="/blog/belem-barrio-guia">guía de Belém</Link>.
+        </p>
+
+        <h2>Lo que no sabemos</h2>
+        <p>
+          No sabemos adónde fue cada familia. Las fuentes hablan de desalojos rápidos y de indemnizaciones bajas y pagadas
+          tarde, pero no dicen dónde acabó cada vecino. Tampoco hemos podido fijar el día en que cerró el mercado.
+        </p>
+        <p>
+          Si quieres ver el barrio antes del derribo, la <a href={CATALOGUE}>hoja de sala de la exposición del Padrão</a>{' '}
+          tiene fotos de Eduardo Portugal y del estudio Horácio Novais, entre ellas la{' '}
+          <a href={`${CATALOGUE}#page=6`}>Travessa da Praça en 1939, con el mercado al fondo</a>. No las reproducimos
+          porque tienen derechos reservados. Roque Gameiro pintó la Rua Vieira Portuense en su serie{' '}
+          <em>Lisboa Velha</em>, y{' '}
           <a href="https://commons.wikimedia.org/wiki/File:Roque_Gameiro_(Lisboa_Velha,_n.%C2%BA_12)_Rua_do_Vieira_Portuense_(Bel%C3%A9m).png">
             la acuarela está en Wikimedia Commons
           </a>
-          , en dominio público.
+          . Y la Cinemateca Portuguesa guarda <a href={FILM}>una película en color de la Exposición</a>, muda, de diez
+          minutos.
         </p>
-      </section>
 
-      <div className={s.body}>
-        <h2>Cronología</h2>
-        <dl className={s.timeline}>
-          <dt>1759</dt>
-          <dd>Arrasan el palacio del duque de Aveiro y salan la tierra: el Chão Salgado.</dd>
-          <dt>1848</dt>
-          <dd>La fuente de los delfines se instala en la nueva plaza del Chão Salgado.</dd>
-          <dt>1880</dt>
-          <dd>Primera piedra del mercado, el 21 de julio, en el solar de la antigua cárcel.</dd>
-          <dt>1882</dt>
-          <dd>Abre el mercado, el 29 de junio, a la orilla del Tajo.</dd>
-          <dt>1909</dt>
-          <dd>El plano municipal ya muestra el aterro y la dársena entre el mercado y el río.</dd>
-          <dt>1939</dt>
-          <dd>Empiezan las obras y los desalojos, el 15 de febrero.</dd>
-          <dt>1940</dt>
-          <dd>La Exposición abre el 23 de junio y cierra el 2 de diciembre. Retiran la fuente.</dd>
-          <dt>1947</dt>
-          <dd>La fuente se instala en el Largo do Mastro, en Arroios.</dd>
-          <dt>1960</dt>
-          <dd>El Padrão dos Descobrimentos se reconstruye en piedra.</dd>
-          <dt>1962</dt>
-          <dd>Derriban el Palácio da Praia, donde hoy está el Centro Cultural de Belém.</dd>
-          <dt>2013</dt>
-          <dd>Unas obras en la Rua Vieira Portuense sacan a la luz más de 16 metros de cimientos del mercado.</dd>
-        </dl>
-
-        <div className={s.unknown}>
-          <h2>Lo que no sabemos</h2>
-          <p>
-            No sabemos adónde fue cada familia. Las fuentes que hemos consultado hablan de desalojos rápidos y de
-            indemnizaciones bajas, pagadas tarde, pero no enlazan cada casa con un domicilio nuevo. Tampoco hemos podido
-            fijar el día en que cerró el mercado ni el punto exacto desde el que se tomaron las fotos de 1939.
-          </p>
-          <p>
-            Las fotografías del barrio antes del derribo, de Eduardo Portugal y del estudio Horácio Novais, tienen derechos
-            reservados y no las reproducimos. Puedes verlas en la <a href={CATALOGUE}>hoja de sala de la exposición del Padrão</a>,
-            entre ellas la <a href={`${CATALOGUE}#page=6`}>Travessa da Praça en 1939, con el mercado al fondo</a>. Y si quieres ver la Exposición en
-            movimiento, la Cinemateca Portuguesa conserva{' '}
-            <a href="https://www.cinemateca.pt/Cinemateca-Digital/Ficha.aspx?obraid=2950&type=Video">una película en color de 1940</a>,
-            muda, de diez minutos.
-          </p>
-          <p>
-            Para el resto de la visita, los monumentos y las entradas, tienes la <Link href="/blog/belem-barrio-guia">guía de Belém</Link>.
-          </p>
-        </div>
-
-        <div className="article-compact-ending">
-          <ArticleFooter authorName="José Tabares" beforeAuthor={<ArticleSources sources={sources} verifiedDate={PUBLISHED} />} />
+        <div className={`article-compact-ending ${s.ending}`}>
+          <ArticleFooter
+            authorName="José Tabares"
+            beforeAuthor={
+              <>
+                <ArticleSources sources={sources} verifiedDate={PUBLISHED} />
+                <details className={`article-sources article-sources-compact article-reading ${s.credits}`}>
+                  <summary>
+                    <span>Créditos de las imágenes</span>
+                    <span className="article-sources-icon" aria-hidden="true">+</span>
+                  </summary>
+                  <p>
+                    Los grabados de 1882 y la foto de 1940 son de dominio público. Las fotos actuales son de Wikimedia
+                    Commons, con licencia Creative Commons.
+                  </p>
+                  <ul>
+                    {imageCredits.map((item) => (
+                      <li key={item.subject}>
+                        <strong>{item.subject}.</strong> {item.credit}
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              </>
+            }
+          />
         </div>
       </div>
 

@@ -2,6 +2,8 @@
 
 **Estado:** PREVIEW en `preview/belem-antes-de-1940` (PR #148). `noindex, follow`, fuera del catálogo, del sitemap y de los enlaces internos. Sin merge ni publicación: pendiente de aprobación visual y editorial de José (L-003). Decisión: [D-086](../06-DECISIONS.md).
 
+**Versión 3 (4/12, tarde, [D-087](../06-DECISIONS.md)):** a petición de José, sin mapa, créditos plegados al final y texto humanizado con [BLOG-HUMANO-AUTOPROMPT](../prompts/BLOG-HUMANO-AUTOPROMPT.md). Lo de abajo sobre el mapa queda como registro del método; el mapa ya no está en la página (se puede recuperar del commit `f462df1`).
+
 Origen: borrador de ChatGPT (`b44753b`) a partir de la investigación de Pongo (Notion privado, no se enlaza en el repo). José pidió auditarlo desde cero como director editorial, diseñador, historiador, SEO y desarrollador.
 
 ## Qué estaba mal en el borrador (HECHO)
@@ -43,7 +45,7 @@ Origen: borrador de ChatGPT (`b44753b`) a partir de la investigación de Pongo (
 - Acuarela de Roque Gameiro (dominio público): Wikimedia devolvió 429 durante toda la sesión. Queda enlazada; añadirla en otra sesión.
 - Comparaciones: **deslizador solo en el mapa**, donde la correspondencia geométrica es real. La foto de 2017 y el plano de 1909 van en paralelo, etiquetados como encuadres distintos. Ninguna imagen manipulada.
 
-## Mapa (método, para repetirlo)
+## Mapa (RETIRADO en v3; método, por si se repite)
 
 - Mismo rectángulo (N 38.6982, S 38.6950, O −9.2063, E −9.2010) a zoom 19 en Web Mercator: 1976 × 1529 px, versiones 988 y 1976 en WebP (~80–250 KB por capa). Plano: servicio de teselas «CartografiaHistoricaSilvaPinto1911» de la CML (EPSG:3857, hasta z19). Hoy: teselas OSM descargadas una vez (≈130, con User-Agent identificado) y servidas en local con atribución ODbL. Overpass no fue accesible desde el entorno.
 - Alineación comprobada superponiendo capas: monasterio, vías y dársena coinciden; margen estimado 10–15 m.
@@ -65,9 +67,18 @@ typecheck, lint (0 errores) y build correctos. 320/390/430/768/1440 px: sin desp
 - HIPÓTESIS: volumen de búsqueda bajo; valor en diferenciación, enlaces, redes (grabado de 1882 + «enfrente de los Pastéis») y en uso in situ. Sin afiliación.
 - **Pendiente antes de publicar:** confirmar la licencia CC0 del plano en dados.cm-lisboa.pt (bloqueado desde aquí); revisar los términos de OSM para teselas en local si la página recibe mucho tráfico; probar en un iPhone real; fecha y byline.
 
+## Versión 3: qué cambió y por qué
+
+- **Mapa fuera.** José lo vio innecesario. El texto ya contaba dónde estaba todo, y el mapa añadía peso (cinco capas, JS, permiso de ubicación) para un uso que no hemos medido. Lo útil queda en «Dónde mirar la próxima vez»: el hueco frente a los Pastéis, el mercado bajo el parque infantil del Jardim Vasco da Gama (más o menos), las casas que se salvaron, la columna del Chão Salgado y la Praça do Império. Fuera también el recorte del plano de 1909 y la etiqueta «1909 · plano». Se mantiene la foto de 2017 de las casas que quedan.
+- **Créditos.** Pies de una frase con el año. El crédito completo va en el desplegable «Créditos de las imágenes», con el estilo de «Datos verificados». Cerrado por defecto.
+- **Texto.** La frase de José («Yo no me voy de Belém sin comerme unos pastéis de nata») pasa al segundo párrafo y abre el paseo. Fuera la cronología, el nombre del comisario en el cuerpo (sigue en Fuentes) y la lista de travesías (ahora «cuatro travesías»). Quitadas por no tener fuente directa: «en su lugar está hoy el Centro Cultural de Belém», «sin el mercado mucha gente dejó de ir» y la fecha de la acuarela de Gameiro. Corregido: la Exposición se hizo «en 11 meses» con «estuque, madeira, gesso e papel» (Fonseca); Augusto de Castro: «no es más que una ciudad de ilusiones» (hoja de sala del Padrão). Nuevo, con fuente: el vacío «durou décadas» hasta que el CCB «despertou Belém» (hoja de sala).
+- **Medida:** cuerpo de 2.207 a 1.544 palabras; 7 min de lectura. Lint editorial sin avisos. 320–1440 px sin desbordes, CLS 0, sin errores de consola. Capturas en `docs/qa/2026-12-04-belem/v3-*`.
+
 ## Aprendizajes
 
 1. Leer la fuente primaria entera cambia el relato: la crónica de 1882 y la tesis de Fonseca dieron la entrada, los nombres y la orilla del río que no estaban en el borrador.
 2. Las investigaciones de terceros (y la de Pongo) mezclan medios: un pie de grabado mal transcrito y un periódico confundido con otro. Contrastar cada cita antes de publicarla.
 3. Para mapas históricos: superponer capas a la misma proyección y extraer la diferencia es más honesto que dibujar a mano, y sirve como evidencia.
 4. Una cabecera de seguridad global puede romper una función sin que se vea en capturas: probar la interacción real, no solo el aspecto.
+5. Un interactivo tiene que ganarse el sitio. Si el texto ya responde «dónde estaba», el mapa es peso. Preguntar antes de construirlo, no después.
+6. Créditos: completos, pero recogidos. El lector ve una frase. Quien quiere comprobar abre el desplegable.

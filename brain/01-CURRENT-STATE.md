@@ -1,3 +1,7 @@
+## 4 diciembre 2026 (tarde) — Belém sin mapa, créditos plegados y texto más humano (D-087)
+
+José pide créditos menos visibles, quitar el mapa y humanizar. En la Preview de la PR #148: mapa y excepción de geolocalización retirados, créditos en un desplegable «Créditos de las imágenes» junto a las fuentes, pies de foto de una frase, texto un 30 % más corto y una sección en texto con cinco sitios donde mirar. Nuevo autoprompt reutilizable para humanizar artículos: `brain/prompts/BLOG-HUMANO-AUTOPROMPT.md`. Sigue en `noindex`, sin merge.
+
 ## 4 diciembre 2026 — «Belém antes de 1940» reescrito en Preview (D-086)
 
 Auditoría completa del borrador de la PR #148: fuentes primarias contrastadas (con tres correcciones a la investigación de Pongo), nuevo titular y entrada, grabados de 1882 de dominio público como portada, mapa local 1909/hoy con lo derribado calculado y ubicación del lector, y SEO técnico corregido (el canonical apuntaba a la portada). Sigue en `noindex`, sin merge. Pendiente: aprobación de José, acuarela de Roque Gameiro (Wikimedia limitó las descargas), licencia CC0 del plano y prueba en iPhone. Ver [nota](content/2026-12-04-BELEM-ANTES-DE-1940-PREVIEW.md).

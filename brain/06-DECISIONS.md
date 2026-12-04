@@ -1068,3 +1068,13 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - Única excepción global: `Permissions-Policy` con `geolocation=(self)` solo en `/blog/belem-antes-de-1940` (next.config). El resto de la web conserva `geolocation=()`.
 - Se mantiene `noindex`, fuera de catálogo y sitemap. Aprobación visual y editorial pendiente (L-003). Si se aprueba: indexar, catálogo, sitemap y enlaces desde la guía de Belém y artículos relacionados; medir impresiones/consultas a 28 días y uso del mapa (`belem_map`).
 
+
+## D-087 — Belém: sin mapa, créditos recogidos y texto humanizado; autoprompt de blog, 4/12/2026
+
+**José** (sobre la Preview de D-086): «están muy visibles los créditos, me gustaría una estética mejor u ocultos como hemos hecho antes, y el mapa creo que es innecesario. Haz autoprompt, humaniza y mejora mi blog».
+
+- **Mapa fuera.** Se retiran `BelemHistoryMap`, `map-data.ts`, las capas 1909/hoy, `derribos-1939.png` y el recorte del plano. Se revierte la excepción de `Permissions-Policy`: la web entera vuelve a `geolocation=()`. Lo útil del mapa queda en texto: sección «Dónde mirar la próxima vez», cinco puntos a pie desde la pastelería. Si algún día se quiere recuperar, está en el commit `f462df1`.
+- **Créditos.** Fuera de los pies de foto. Cada pie es una frase («El mercado de Belém visto desde el río, en un grabado de 1882…»). Autor, licencia, fuente y digitalización van en el desplegable «Créditos de las imágenes», con el mismo estilo que «Datos verificados», como ya se hacía en /comprar-entradas y con `PhotoAttribution`. Nada se borra: se recoge. Cumple CC BY y CC BY-SA (crédito en la misma página).
+- **Texto.** Reescrito según el nuevo [BLOG-HUMANO-AUTOPROMPT](prompts/BLOG-HUMANO-AUTOPROMPT.md): la frase real de José abre el paseo, frases más cortas, atribuciones ligeras, fuera la cronología (repetía el texto). Se quitan tres afirmaciones que no estaban atadas a una fuente (el CCB «en el lugar» del Palácio da Praia, «sin el mercado mucha gente dejó de ir» y la fecha de la acuarela de Gameiro). Cuerpo de 2.207 a 1.544 palabras (−30 %).
+- **Autoprompt reutilizable** para humanizar cualquier artículo del blog: `brain/prompts/BLOG-HUMANO-AUTOPROMPT.md`. No se ha aplicado a otros artículos: cada uno es un cambio de contenido que pasa por Preview y aprobación (L-003).
+- Sigue en `noindex`, sin merge.
