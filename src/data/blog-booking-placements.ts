@@ -62,6 +62,7 @@ export interface BlogBookingPlacement {
   position?: BookingBlockPosition;
   /** Una o dos frases con el porqué, en la voz del artículo. */
   intro: string;
+  ctaLabel?: string;
 }
 
 export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
@@ -93,6 +94,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
   // Tiqets), que el artículo explica en «Pena y Regaleira el mismo día».
   'quinta-da-regaleira-entradas': [
     {
+      ctaLabel: 'Ver horarios del Palacio da Pena',
       offer: { type: 'product', productId: 'pena-tiqets' },
       beforeHeading: 'como-ir-desde-lisboa',
       intro:
@@ -125,13 +127,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
       intro:
         'Si quieres volver a pie después de los fuegos, aquí ves qué alojamiento queda libre en la Baixa, el Chiado y Alfama para tus fechas.',
     },
-    {
-      offer: { type: 'product', productId: 'nochevieja-velero' },
-      // Es otra forma de ver los fuegos: al cerrar «Otros sitios para verlos».
-      beforeHeading: 'como-moverte-esa-noche',
-      intro:
-        'Si prefieres ver los fuegos desde el río, hay salidas en velero esa noche. Mira en la ficha el precio, la hora y el punto de salida y qué incluye, que cambian de un año a otro.',
-    },
+    // Sin salida fechada verificada de Bloo t438806: no se ofrece esta reserva.
   ],
   // lisboa-en-enero · artículo nuevo (25/10/2026), sin datos aún. Va sin
   // `beforeHeading`: con la política final (D-045/D-067) se pinta al final.
@@ -323,7 +319,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'product', productId: 'castelo-sao-jorge' },
       beforeHeading: 'como-llegar-a-alfama',
-      intro: 'Si decides entrar en el castillo, llevar la entrada comprada te ahorra la cola de la puerta.',
+      intro: 'Si decides entrar en el castillo, aquí tienes la taquilla oficial.',
     },
   ],
   'parque-das-nacoes-lisboa-que-ver': [

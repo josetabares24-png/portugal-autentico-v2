@@ -19,8 +19,9 @@ export interface ArticleBookingBlockProps {
   kind: string;
   name: string;
   ctaLabel: string;
+  preserveContextualCta?: boolean;
   url: string;
-  partner: 'getyourguide' | 'tiqets' | 'guruwalk' | 'stay22';
+  partner: 'getyourguide' | 'tiqets' | 'guruwalk' | 'stay22' | 'official';
   campaign: string;
   /** `blog-<slug>-<producto>`: identifica artículo y oferta en la medición. */
   contentId: string;
@@ -47,6 +48,7 @@ const PARTNER_LABEL: Record<ArticleBookingBlockProps['partner'], string> = {
   tiqets: 'Tiqets',
   guruwalk: 'GuruWalk',
   stay22: 'Stay22',
+  official: 'taquilla oficial',
 };
 
 export function ArticleBookingBlock({
@@ -105,7 +107,7 @@ export function ArticleBookingBlock({
                 >
                   {option.label}
                   <span aria-hidden="true"> ↗</span>
-                  <span className="sr-only"> (enlace de afiliado, se abre en una pestaña nueva)</span>
+                  <span className="sr-only"> ({partner === 'official' ? 'taquilla oficial' : 'enlace de afiliado'}, se abre en una pestaña nueva)</span>
                 </a>
               </li>
             ))}
@@ -114,10 +116,10 @@ export function ArticleBookingBlock({
           <a
             href={url}
             target="_blank"
-            rel="sponsored noopener noreferrer"
+            rel={partner === 'official' ? 'noopener noreferrer' : 'sponsored noopener noreferrer'}
             className="article-booking-button btn-primary w-full px-6 py-3 text-base sm:w-auto"
             onClick={() =>
-              trackAffiliateClick({
+              partner !== 'official' && trackAffiliateClick({
                 affiliate_partner: partner,
                 affiliate_campaign: campaign,
                 affiliate_content: contentId,
@@ -134,10 +136,10 @@ export function ArticleBookingBlock({
           >
             {ctaLabel.replace(/^Comprar\b/, 'Ver')}
             <span aria-hidden="true"> ↗</span>
-            <span className="sr-only"> (enlace de afiliado, se abre en una pestaña nueva)</span>
+            <span className="sr-only"> ({partner === 'official' ? 'taquilla oficial' : 'enlace de afiliado'}, se abre en una pestaña nueva)</span>
           </a>
         )}
-        {partner === 'stay22' ? (
+        {partner === 'official' ? <p className="article-booking-disclosure">Entrada sencilla en la taquilla oficial.</p> : partner === 'stay22' ? (
           <p className="article-booking-disclosure">
             Cada botón abre la búsqueda de alojamiento en ese barrio en Booking u otra web de
             reservas, a través de Stay22. Si reservas desde aquí, me llevo una pequeña comisión

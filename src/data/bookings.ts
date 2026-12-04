@@ -19,7 +19,7 @@
  *    global.
  */
 
-export type BookingProvider = 'getyourguide' | 'tiqets';
+export type BookingProvider = 'getyourguide' | 'tiqets' | 'official';
 
 /** Las tres secciones de `/comprar-entradas`, en orden de aparición. */
 export type BookingCategory = 'entradas' | 'experiencias' | 'excursiones';
@@ -281,10 +281,10 @@ export const BOOKABLE_PRODUCTS: BookableProduct[] = [
   {
     id: 'castelo-sao-jorge',
     name: 'Castelo de São Jorge',
-    provider: 'tiqets',
+    provider: 'official',
     category: 'entradas',
     blurb:
-      'Murallas, jardines y vistas sobre el centro. Comprar antes evita la taquilla; comprueba las condiciones de acceso de tu billete.',
+      'Murallas, jardines y vistas sobre el centro. Si solo quieres visitar el castillo, elige la entrada sencilla en la taquilla oficial.',
     kind: 'Entrada',
     image: '/images/actividades/castelo-sao-jorge-lisboa.webp',
     imageAlt: 'Murallas y torres del Castelo de São Jorge sobre Lisboa',
@@ -293,33 +293,14 @@ export const BOOKABLE_PRODUCTS: BookableProduct[] = [
       render: 'native-card',
     },
     hubSection: 'imprescindibles',
-    // Ficha p1106063 comprobada el 25/10/2026: entrada + audioguía (en
-    // inglés), proveedor Planaltos e Enseadas Lda, cancelación gratis hasta
-    // 24 h antes. La venta oficial del castillo sigue siendo BOL.
-    terms: 'Cancelación gratis hasta 24 horas antes.',
-    links: {
-      article: {
-        // Hasta el 25/10/2026 era gyg.me/xsuIYU11 (y gyg.me/C9HzQNsh en la ficha) (GetYourGuide). Con nuestro
-        // partner_id ese enlace abría una búsqueda genérica (`/s?…&et=…`) y no
-        // la ficha; con otro partner_id sí abría la ficha. Se pasa a Tiqets,
-        // que vende la entrada con audioguía y abre su ficha con nuestro partner.
-        url: 'https://www.tiqets.com/es/atracciones-lisboa-c76528/entradas-para-castillo-de-sao-jorge-entrada-audioguia-p1106063/?partner=estaba_en_lisboa-189233&tq_campaign=web_articulo_castelo-sao-jorge',
-        provider: 'tiqets',
-        campaign: 'web_articulo_castelo-sao-jorge',
-      },
-      activities: {
-        url: 'https://www.tiqets.com/es/atracciones-lisboa-c76528/entradas-para-castillo-de-sao-jorge-entrada-audioguia-p1106063/?partner=estaba_en_lisboa-189233&tq_campaign=web_actividades_castelo-sao-jorge',
-        provider: 'tiqets',
-        campaign: 'web_actividades_castelo-sao-jorge',
-      },
-    },
+    links: { activities: { url: 'https://www.boltickets.pt/Comprar/Bilhetes/169191-visita_castelo_de_sao_jorge-castelo_de_sao_jorge/', provider: 'official', campaign: '' } },
     activitySlug: 'castelo-sao-jorge',
-    ctaLabel: 'Comprar entrada al Castelo',
+    ctaLabel: 'Ver entradas oficiales del Castelo',
     officialPrice: {
       amount: '17 €',
       note: 'Adultos. De 13 a 25 años, 8,50 €; mayores de 65, 14 €; menores de 12, gratis.',
       sourceUrl: 'https://castelodesaojorge.pt/en/plan-your-visit/choose-your-ticket',
-      verified: '2026-10-10',
+      verified: '2026-12-04',
     },
   },
   {
@@ -674,7 +655,7 @@ export const BOOKABLE_PRODUCTS: BookableProduct[] = [
         campaign: 'web_actividades_crucero-tajo',
       },
     },
-    activitySlug: 'crucero-atardecer-tajo',
+    // La ficha de atardecer no vende un crucero genérico.
     ctaLabel: 'Reservar paseo por el Tajo',
   },
   {

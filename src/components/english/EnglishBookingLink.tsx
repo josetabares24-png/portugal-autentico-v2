@@ -22,7 +22,7 @@ export default function EnglishBookingLink({
   children,
 }: {
   href: string | null;
-  partner: "guruwalk" | "tiqets";
+  partner: "guruwalk" | "tiqets" | "official";
   campaign: string;
   placement?: string;
   content?: string;
@@ -40,10 +40,10 @@ export default function EnglishBookingLink({
     <a
       href={href}
       target="_blank"
-      rel="sponsored noopener noreferrer"
+      rel={partner === "official" ? "noopener noreferrer" : "sponsored noopener noreferrer"}
       className={className ?? `inline-flex min-h-12 items-center gap-2 font-body text-sm font-bold leading-snug transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 ${variantStyles[variant]}`}
       onClick={() =>
-        trackAffiliateClick({
+        partner !== 'official' && trackAffiliateClick({
           affiliate_partner: partner,
           affiliate_campaign: campaign,
           affiliate_content: content,
@@ -58,7 +58,7 @@ export default function EnglishBookingLink({
     >
       {children}
       <span aria-hidden="true">↗</span>
-      <span className="sr-only"> ({newTabText})</span>
+      <span className="sr-only"> ({partner === 'official' ? 'BOL' : newTabText})</span>
     </a>
   );
 }

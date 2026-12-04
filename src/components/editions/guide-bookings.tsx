@@ -1,3 +1,4 @@
+import { findProductById, resolveBookingLink } from '@/data/bookings';
 import type { ReactNode } from 'react';
 import EditionBooking, { type EditionBookingOption } from '@/components/editions/EditionBooking';
 import englishTours from '@/data/english-walking-tours.json';
@@ -230,17 +231,17 @@ const PORTUGUESE: Record<string, () => EditionBookingOption[]> = {
       label: 'Ingresso · Castelo de São Jorge',
       title: 'Ingressos para o Castelo de São Jorge',
       facts: [
-        ['Inclui', 'Entrada no castelo e audioguia. Confira os idiomas do audioguia na página.'],
-        ['Cancelamento', 'Grátis até 24 horas antes da visita; também dá para remarcar até 24 horas antes.'],
+        ['Inclui', 'Entrada simples no castelo.'],
+        ['Adultos', '17 € na bilheteira oficial.'],
       ],
-      note: 'Escolha a data no Tiqets para ver o preço final. A página do Tiqets está em português de Portugal.',
-      href: localizedTiqetsUrl('castelo-sao-jorge', 'pt', 'web_ptbr_3-dias_castelo'),
-      partner: 'tiqets',
-      campaign: 'web_ptbr_3-dias_castelo',
+      note: 'Confira os descontos e as condições na bilheteira oficial.',
+      href: resolveBookingLink(findProductById('castelo-sao-jorge')!, 'activities')?.url ?? null,
+      partner: 'official',
+      campaign: '',
       placement: '3-dias-castelo',
       content: 'castelo-portuguese',
-      cta: 'Ver datas do castelo no Tiqets',
-      disclosure: portugueseDisclosure('Tiqets'),
+      cta: 'Ver ingressos oficiais do Castelo',
+      disclosure: 'Bilheteira oficial BOL. Sem link de afiliado.',
     },
   ],
 };

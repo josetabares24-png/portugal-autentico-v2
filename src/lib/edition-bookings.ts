@@ -28,11 +28,6 @@ const TIQETS_PATHS = {
     en: '/en/lisbon-attractions-c76528/tickets-for-lisbon-card-p974847/',
     pt: '/pt/atracoes-lisboa-c76528/bilhetes-para-lisboa-card-51-atracoes-e-transportes-publicos-p974847/',
   },
-  'castelo-sao-jorge': {
-    product: 'p1106063',
-    en: '/en/lisbon-attractions-c76528/tickets-for-castelo-de-sao-jorge-entry-audio-guide-p1106063/',
-    pt: '/pt/atracoes-lisboa-c76528/bilhetes-para-castelo-de-sao-jorge-entrada-audioguia-p1106063/',
-  },
 } as const;
 
 export type LocalizedTiqetsProduct = keyof typeof TIQETS_PATHS;
