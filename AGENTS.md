@@ -24,7 +24,10 @@ Si una propuesta contradice una decisión LOCKED, señala el conflicto y argumen
 - Producto y crecimiento antes que actividad.
 - Datos reales antes que intuición cuando existan.
 - No rediseñar por estética.
-- Cambios visuales importantes requieren aprobación explícita antes de merge.
+- Ningún cambio de diseño, estética, tipografía, colores, distribución de elementos o identidad visual de Estaba en Lisboa, por pequeño que sea, se implementa sin aprobación explícita previa de José. Presentar primero la propuesta sin modificar el sitio ni su código.
+- Toda propuesta visual debe incluir una comparación antes/después, tanto en móvil como en ordenador: misma página, estado y tamaño de pantalla por pareja. La aprobación estratégica, editorial o comercial no equivale a aprobación visual. Ver L-003.
+- Antes de editar, revisar las ramas/PR activos y coordinar el alcance con Claude. No modificar su rama, duplicar su solución ni continuar sobre un solapamiento sin acordar quién lo resuelve.
+- La medición, automatización y el análisis comercial se pueden preparar fuera de producción. No fusionar ni desplegar nuevos cambios que afecten a producción sin autorización explícita. Los productos comerciales nuevos quedan pendientes hasta que datos reales justifiquen la propuesta y José apruebe cada incorporación. Ver L-009.
 - Voz humana: si José no lo diría hablando con alguien, no se publica así.
 - En emails comerciales, aplicar L-008: leer el hilo completo (enviados y recibidos), eliminar repetición de información ya comunicada, responder únicamente a la necesidad nueva y confirmar el siguiente paso. No enviar sin autorización.
 - Fotografía real antes que IA cuando se representa una realidad.

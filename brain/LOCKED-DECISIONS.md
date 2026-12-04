@@ -28,9 +28,13 @@ Evitar slogans abstractos, copy corporativo, clichés turísticos y lenguaje rec
 **Estado:** LOCKED  
 **Fecha:** 2026-09-23
 
-Los cambios visuales importantes de la web deben mostrarse y recibir aprobación explícita antes de fusionarse a producción.
+Ningún cambio en diseño, estética, tipografía, colores, distribución de elementos o identidad visual de Estaba en Lisboa se implementa sin aprobación explícita previa de José, sea cual sea su tamaño. Se puede investigar y preparar una propuesta o maqueta separada; no se modifica el código del sitio para implementar la propuesta antes del visto bueno.
 
-Aprobación estratégica no equivale a aprobación visual.
+Toda propuesta visual incluye cuatro vistas: antes y después en móvil, y antes y después en ordenador. Usar la misma página, estado y dimensiones dentro de cada pareja; indicar el punto de partida y distinguir maqueta de implementación.
+
+Aprobación estratégica, comercial o editorial no equivale a aprobación visual. La aprobación para implementar tampoco autoriza publicar o fusionar a producción: deben constar los permisos correspondientes.
+
+**Actualización:** 2026-12-04, instrucción explícita de José.
 
 ## L-004 — Evidencia antes de causalidad
 **Estado:** LOCKED  
@@ -93,3 +97,11 @@ Antes de redactar o enviar respuestas desde Estaba en Lisboa, recuperar el histo
 - No enviar correos sin autorización. No almacenar contenido de emails privados, contactos personales ni contratos en el repositorio público.
 
 Aprendizaje: los borradores comerciales del 2026-11-11 repetían datos y argumentos que el destinatario ya había recibido; se corrigió el procedimiento antes del envío.
+
+## L-009 — Coordinación, medición y altas comerciales
+**Estado:** LOCKED  
+**Fecha:** 2026-12-04
+
+- Revisar ramas y PR activos antes de editar. Coordinar con Claude quién lleva cada parte y trabajar en ramas separadas. No modificar su rama ni duplicar implementaciones. Si no se puede acordar un solapamiento, dejarlo pendiente y continuar solo lo independiente.
+- La medición, automatización y el análisis comercial pueden prepararse fuera de producción. No fusionar ni desplegar cambios que afecten a producción sin autorización explícita de José.
+- Ningún producto comercial nuevo se incorpora hasta que haya datos reales que justifiquen la propuesta y José apruebe la incorporación. Documentar demanda e intención de compra, calidad editorial y, cuando haya datos, reservas realizadas y comisión neta. Los clics o las proyecciones no prueban ventas.
