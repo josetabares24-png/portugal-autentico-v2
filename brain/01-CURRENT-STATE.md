@@ -1,3 +1,7 @@
+## 4 diciembre 2026 (tarde, 2) — Belém aprobado; publicación lista, falta el merge (D-088)
+
+José da el visto bueno a la versión 3 («Me gusta»). En la PR #148 queda todo listo para publicar: el reportaje es indexable, está en el catálogo y en el sitemap (148 URL) y lo enlazan la guía de Belém y el artículo de los Pastéis. Medición en E-030. No se fusiona hasta que José lo confirme.
+
 ## 4 diciembre 2026 (tarde) — Belém sin mapa, créditos plegados y texto más humano (D-087)
 
 José pide créditos menos visibles, quitar el mapa y humanizar. En la Preview de la PR #148: mapa y excepción de geolocalización retirados, créditos en un desplegable «Créditos de las imágenes» junto a las fuentes, pies de foto de una frase, texto un 30 % más corto y una sección en texto con cinco sitios donde mirar. Nuevo autoprompt reutilizable para humanizar artículos: `brain/prompts/BLOG-HUMANO-AUTOPROMPT.md`. Sigue en `noindex`, sin merge.

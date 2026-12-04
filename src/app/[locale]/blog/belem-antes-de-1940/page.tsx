@@ -8,9 +8,9 @@ import { blogPosts } from '@/data/blog-posts';
 import s from './belem.module.css';
 
 /*
- * Reportaje «Belém antes de 1940». PREVIEW: noindex y fuera del catálogo,
- * del sitemap y de los enlaces internos hasta que José lo apruebe (L-003).
- * Cada dato se ha contrastado en la fuente enlazada; lo que no se pudo
+ * Reportaje «Belém antes de 1940». Aprobado por José el 4/12/2026 (D-088):
+ * indexable, en el catálogo, en el sitemap y enlazado desde la guía de Belém
+ * y el artículo de los Pastéis. Cada dato se ha contrastado en la fuente enlazada; lo que no se pudo
  * comprobar no aparece (ver brain/content/2026-12-04-BELEM-ANTES-DE-1940-PREVIEW.md).
  * Texto según brain/prompts/BLOG-HUMANO-AUTOPROMPT.md. Créditos de imágenes
  * recogidos en el desplegable del final, no en los pies.
@@ -103,7 +103,6 @@ const imageCredits = [
 export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
-  robots: { index: false, follow: true },
   alternates: { canonical: SITE + PATH },
   authors: [{ name: 'José Tabares', url: `${SITE}/sobre-nosotros` }],
   openGraph: {

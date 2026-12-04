@@ -1078,3 +1078,13 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **Texto.** Reescrito según el nuevo [BLOG-HUMANO-AUTOPROMPT](prompts/BLOG-HUMANO-AUTOPROMPT.md): la frase real de José abre el paseo, frases más cortas, atribuciones ligeras, fuera la cronología (repetía el texto). Se quitan tres afirmaciones que no estaban atadas a una fuente (el CCB «en el lugar» del Palácio da Praia, «sin el mercado mucha gente dejó de ir» y la fecha de la acuarela de Gameiro). Cuerpo de 2.207 a 1.544 palabras (−30 %).
 - **Autoprompt reutilizable** para humanizar cualquier artículo del blog: `brain/prompts/BLOG-HUMANO-AUTOPROMPT.md`. No se ha aplicado a otros artículos: cada uno es un cambio de contenido que pasa por Preview y aprobación (L-003).
 - Sigue en `noindex`, sin merge.
+
+## D-088 — «Belém antes de 1940» aprobado; publicación preparada sin fusionar, 4/12/2026
+
+**José**, sobre la versión 3 de la Preview (D-087): «Me gusta». Se toma como aprobación editorial y visual (L-003). La autorización inicial excluía fusionar y publicar, y «me gusta» no levanta esa restricción, así que la publicación queda preparada en la misma rama y el merge espera su confirmación explícita.
+
+- En la rama: `index, follow`, entrada en `blogPosts` (Cultura, 4 Dic 2026, portada con el grabado de 1882), sitemap de 147 a 148 URL, un bloque de enlace en la guía de Belém (después de la sección de los Pastéis) y otro en la lista de lecturas de pasteles-de-belem. Sin cambios en las tarjetas «Relacionadas» ni en la selección de la portada del blog.
+- Se mantienen los nombres de los vecinos de 1939: José no pidió quitarlos.
+- Medición: [E-030](05-EXPERIMENTS.md).
+- Smokes: sitemap 67/67, migración SEO 1.985/0, técnico 1.620/0, títulos 19/19, Grok 45/0 y cronología del blog correctos. Ya fallaban antes de este cambio, y siguen igual: `smoke:blog` (invariante «v2 con hero», que tampoco cumplen sinchi ni otros 11 artículos), `smoke:editorial-navigation` (comprobaciones de la navegación y la portada anteriores al rediseño Grok) y `smoke:editorial-template` (falta `.snapshots/editorial-phase2-base.json`).
+
