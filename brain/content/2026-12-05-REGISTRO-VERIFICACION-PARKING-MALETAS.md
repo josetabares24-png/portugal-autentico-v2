@@ -34,16 +34,20 @@ Estado: `noindex, nofollow`, fuera del sitemap, `notFound()` en producción. No 
 |---|---|---|---|
 | Estaciones con taquillas | Rossio, Cais do Sodré, Oriente, Sete Rios y Santa Apolónia (Portugal Luggage) | CP + portugalluggage.com/sobre, /lisboa y /preços | Oficial |
 | Medidas Portugal Luggage | Las que publica en «sobre» | portugalluggage.com/sobre | Oficial |
+| Precios Portugal Luggage | Primera hora al cerrar (2 / 2,50 / 4 €) y suplemento al abrir: 2.ª–3.ª h +2 / +2,50 / +4; 4.ª–6.ª h +4 / +5 / +8; 7.ª–24.ª h +7,50 / +9 / +12,50; cada día después de 24 h +9,50 / +11,50 / +16,50 € (pequeña / mediana / X-Grande). Totales en el artículo: 24 h = 9,50 / 11,50 / 16,50 € | Tabla 2026 en portugalluggage.com/preços (imagen; captura de José, 5/12/2026, 23:21) | Oficial |
+| Plazo en las taquillas de tren | CP: «Período máximo de utilização: 24 horas»; la tabla de Portugal Luggage tiene precio por día después de 24 h. El artículo dice las dos cosas y manda llamar antes | cp.pt luggage-storage + tabla de Portugal Luggage | Oficial, contradictorio |
 | Taquillas del aeropuerto (ANA) | Medidas, precios por tamaño, suplementos no acumulables, plazo máximo y pago según reglamento 2026 | aeroportolisboa.pt (cacifos), reglamento LIS 2026 (PDF), deliberación final de abril de 2026 (PDF) | Oficial |
 | City Lockers | Metro de Rossio (6:30–1:00), Praça da Figueira (24 h), Martim Moniz, Santa Apolónia (8:00–21:00), ascensor da Bica, Chiado, Rua da Conceição y Santos; local con personal en Baixa-Chiado; tarifa oficial; plazo máximo 7 días; tarjeta, monedas o billetes | citylockers.pt (tres fichas) + tarifa en PDF | Oficial |
-| Comparativa «dos maletas de cabina, 8 h, cerca de Rossio» | Solo con precios oficiales de City Lockers y ANA; las apps quedan fuera porque su precio cambia con la fecha | Tarifas oficiales anteriores | Oficial |
+| Comparativa «dos maletas de cabina, 8 h, cerca de Rossio» | City Lockers grande 9 € o dos pequeñas 12 €; estación de tren grande 16,50 € o dos pequeñas 19 €; aeropuerto dos S 24 € o una L 26,40 €. Las apps quedan fuera porque su precio cambia con la fecha | Tarifas oficiales de City Lockers, Portugal Luggage y ANA | Oficial |
 | Servicios de recogida | Descritos sin marca recomendada ni enlace comercial | LUGGit, Stasher, Bounce, LuggageHero, solo como contexto | Comercial, no definitivo |
 
 Regla aplicada: ninguna web de un competidor se usa como fuente definitiva del precio de otro operador. Stasher, LuggageHero y LUGGit quedan como contexto y para detectar contradicciones.
 
 ## 2. Contradicciones con la auditoría anterior
 
-1. «Portugal Luggage no publica precios»: falso. Publica una tabla 2026 en portugalluggage.com/preços, pero es una imagen; WebFetch dio error de servidor y curl un 403, así que los importes no se han podido leer.
+1. «Portugal Luggage no publica precios»: falso. Publica una tabla 2026 en portugalluggage.com/preços, como imagen. La sesión no pudo leerla (error de servidor y 403); José mandó la captura el 5/12 a las 23:21.
+7. Los precios de las taquillas de tren que daban Stasher y LUGGit (3 a 5 € por 24 horas) estaban mal: según la tabla oficial, 24 horas cuestan 9,50, 11,50 o 16,50 €. Para dos maletas de cabina durante 8 horas, la estación de tren no es la más barata: City Lockers sale casi a la mitad.
+8. Lectura de la tabla de Portugal Luggage: se entiende que los suplementos no se suman (se paga el del tramo en el que acabas). Lo apoya que la tarifa por día después de 24 h coincide exactamente con el total de 24 h (2 + 7,50 = 9,50; 2,50 + 9 = 11,50; 4 + 12,50 = 16,50). Confirmar con Portugal Luggage.
 2. Santa Apolónia sí tiene taquillas de Portugal Luggage (antes figuraba como «por comprobar»).
 3. City Lockers no está en Cais do Sodré, Oriente ni Sete Rios, como decían Stasher y LuggageHero. Ninguna de sus ubicaciones oficiales está en esas tres estaciones.
 4. El plazo máximo de 7 días de City Lockers ya está confirmado por la fuente oficial (antes venía de terceros).
@@ -61,10 +65,9 @@ Regla aplicada: ninguna web de un competidor se usa como fuente definitiva del p
 - Minutos a pie de Campo Grande y Universidade al metro.
 - Navidad 2026: revisar hacia el 15–18/12 y actualizar el aviso.
 - Telpark Oriente: confirmar en la entrada los 7 €/día, si son 24 horas y la altura de 1,90 m.
-- Portugal Luggage: importes de la tabla 2026 y medios de pago (¿solo monedas?).
+- Portugal Luggage: medios de pago (la tabla no los dice), si los suplementos se suman y si se puede pasar de 24 horas pese al límite de CP.
 - CP: horario de apertura y cierre de las cinco estaciones (no lo publica en una página).
 - Precio de la taquilla Surf del aeropuerto.
-- Fila de la estación de tren en la comparativa de maletas: hoy da 3–5 € según Stasher y LUGGit porque la tabla oficial es una imagen. Sustituir por el precio de la taquilla grande en cuanto José mande la captura.
 - Si las taquillas del aeropuerto suelen estar llenas a mediodía.
 - Minutos a pie de cada taquilla al andén o a la salida del metro.
 - Frase personal de José: una por artículo. Aparcar solo tiene «Yo me muevo en metro con la Navegante»; maletas no tiene ninguna.
@@ -80,7 +83,7 @@ Regla aplicada: ninguna web de un competidor se usa como fuente definitiva del p
 
 **ANA (aeropuerto):** ¿Hay que pagar el suplemento cada vez que se abre la taquilla o una sola vez? ¿Qué pasa con las maletas si se superan las 72 horas?
 
-**Portugal Luggage:** precios 2026 por tamaño y franja; medios de pago; horario de cada estación; qué hacer si se pierde el código.
+**Portugal Luggage:** ¿Los suplementos de la tabla se suman o se paga solo el del último tramo? ¿Cómo se paga (monedas, tarjeta)? ¿Se puede pasar de 24 horas aunque CP diga que es el máximo?
 
 **City Lockers:** ¿Cambia el precio por días a partir de 24 horas? ¿Aceptan tarjeta en todas las ubicaciones? ¿Qué pasa al pasar los 7 días?
 

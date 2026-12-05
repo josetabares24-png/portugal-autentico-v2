@@ -1,6 +1,6 @@
 ## 5 diciembre 2026 (noche) — Borradores: verificación con los operadores y pendientes fuera de la página (D-094)
 
-Datos de City Lockers, Portugal Luggage y ANA tomados de sus fuentes oficiales; nueva sección de Belém en aparcar y comparativa de un caso igual en maletas (dos maletas de cabina, 8 horas, solo precios oficiales). La caja de pendientes ya no se ve en la vista previa: todo está en el [registro interno](content/2026-12-05-REGISTRO-VERIFICACION-PARKING-MALETAS.md). Para el 9,5 falta lo de José: fotos, llamada a EMEL, captura de precios de Portugal Luggage y una frase suya por artículo. Sigue `noindex`, sin merge.
+Datos de City Lockers, Portugal Luggage y ANA tomados de sus fuentes oficiales; nueva sección de Belém en aparcar y comparativa de un caso igual en maletas (dos maletas de cabina, 8 horas, solo precios oficiales). La caja de pendientes ya no se ve en la vista previa: todo está en el [registro interno](content/2026-12-05-REGISTRO-VERIFICACION-PARKING-MALETAS.md). Precios oficiales de Portugal Luggage ya incluidos con la captura de José (la estación de tren no es la opción más barata). Para el 9,5 falta: fotos, llamada a EMEL y una frase suya por artículo. Sigue `noindex`, sin merge.
 
 ## 5 diciembre 2026 (noche) — Borradores: fotos únicas y Oriente para varios días (D-093)
 
