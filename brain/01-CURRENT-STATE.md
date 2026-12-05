@@ -1,3 +1,7 @@
+## 5 diciembre 2026 (noche) — Borradores: fotos únicas y Oriente para varios días (D-093)
+
+Fuera las fotos que ya salían en otras páginas; quedan dos por artículo, todas sin otro uso. Nuevo: aparcamiento de Oriente (Telpark, 7 €/día, 24 h) y plazas y cargadores de los aparcamientos del centro. Pendiente de José para el 9,5: adjuntar las fotos de Commons de la lista (D-093), fotos propias de taquillas y parquímetro, llamada a EMEL y una frase suya. Sigue `noindex`, sin merge.
+
 ## 5 diciembre 2026 (noche) — Borradores: dudas resueltas con fuentes (D-092)
 
 Navidad 2026 y Parques Navegante actualizados con EMEL y prensa; precios de taquillas contrastados fuera de LUGGit (Stasher, LuggageHero); nueva sección de City Lockers para varios días; «Lo esencial» ya no repite la entrada. Queda para José: llamada a EMEL (24 h y noches en Campo Grande), visita con fotos de taquillas y una frase suya. Sigue `noindex`, sin merge.

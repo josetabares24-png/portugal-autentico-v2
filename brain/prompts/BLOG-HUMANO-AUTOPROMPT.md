@@ -42,6 +42,7 @@ Eres el editor de José. El artículo tiene que sonar a alguien que vive en Lisb
 
 - Foto real o documento de archivo. Nunca IA para representar una realidad.
 - Antes de buscar fuera, mira `public/images/lisboa-originales/` (fotos de José). Después, Commons con la licencia comprobada en su ficha.
+- Fotos únicas (D-093): antes de usar una foto del repositorio, cuenta cuántas páginas la usan (`grep -rl <archivo> src`). Si ya sale en otra, no se repite salvo que José lo pida.
 - Matrículas legibles o caras en primer plano de desconocidos: se difuminan en una copia con otro nombre; el original no se toca. Se anota en `pendiente` y en `brain/`.
 - Pie de foto: una frase que diga qué ves y por qué importa, con el año si es de archivo. Sin autor ni licencia.
 - Autor, licencia, fuente y digitalización van en el desplegable «Créditos de las imágenes» al final, junto a Fuentes (mismo estilo que el desplegable de Fuentes, o `PhotoAttribution` en las plantillas que ya lo usan). Los créditos nunca se borran, solo se recogen. Las licencias CC BY y CC BY-SA quedan cumplidas con el crédito en la misma página.

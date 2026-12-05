@@ -31,8 +31,8 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       subtitulo: 'Junto al metro, en el centro o en la calle, con las tarifas de EMEL de 2026 y lo que cambia si vienes desde España.',
       seoTitle: 'Dónde aparcar en Lisboa: parkings baratos y tarifas 2026',
       metaDescription: 'Aparcamientos de EMEL junto al metro desde 2,60 € al día, los del centro por 13 a 25 €, la calle con las tarifas de 2026 y los barrios cerrados al coche.',
-      imagen: '/images/lisboa-originales/alfama-rua-da-adica-lisboa.jpg',
-      imageAlt: 'Rua da Adiça, en Alfama: escalones, adoquines y una barandilla en mitad de la calle, por donde no pasa un coche',
+      imagen: '/images/lisboa-originales/baixa-coches-senal-aparcamiento.webp',
+      imageAlt: 'Una calle de la Baixa con coches circulando y, a la izquierda, el cartel azul de un aparcamiento',
       categoria: 'Transporte',
       fecha: '5 Dic 2026',
       fechaActualizacion: VERIFICADO,
@@ -52,6 +52,7 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
         { label: 'EMEL: aparcamiento Calçada do Combro', href: 'https://www.emel.pt/pt/parques/calcada-do-combro/' },
         { label: 'EMEL: aparcamiento Chão do Loureiro', href: 'https://www.emel.pt/pt/parques/chao-do-loureiro/' },
         { label: 'EMEL: aparcamiento Campo das Cebolas', href: 'https://www.emel.pt/pt/parques/campo-das-cebolas/' },
+        { label: 'Telpark: aparcamiento de la estación de Oriente (plazas, horario, precio, altura máxima)', href: 'https://www.telpark.com/en/cities/lisbon/estacao-ferroviaria-gare-oriente-car-park' },
         { label: 'EMEL: Parques Navegante', href: 'https://www.emel.pt/pt/onde-estacionar/parques/parques-navegante/' },
         { label: 'EMEL: barrios históricos de acceso restringido', href: 'https://www.emel.pt/pt/onde-estacionar/zonas-de-acesso-condicionado/bairros-historicos/' },
         { label: 'Reglamento de aparcamiento de Lisboa, Boletín Municipal de 30/12/2020 (ZAAC y autorizaciones, PDF)', href: 'https://www.emel.pt/fotos/legislacao/bm_5%C2%BAsupl_regulamento_emel_e_anexos_30_12_2020_5860625706018458d6913f.pdf' },
@@ -73,24 +74,27 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       contenido: [
         { tipo: 'parrafo', texto: 'Un martes entero en el aparcamiento de Campo Grande, junto al metro, cuesta 2,60 €. En el de Campo das Cebolas, al pie de Alfama, 25 €. Lo más barato, con diferencia, es dejar el coche lejos del centro y no volver a cogerlo hasta que te vayas. Pagar más compensa si llegas con niños, con mucho equipaje o de noche. Lo que peor sale es buscar sitio en la calle del centro: es caro y tiene límite de horas. Y a Alfama, el Castelo, el Bairro Alto y la Bica no se puede entrar sin autorización.' },
 
-        { tipo: 'subtitulo', texto: 'Junto al metro, por 2,60 € al día' },
-        { tipo: 'parrafo', texto: 'EMEL, la empresa municipal de aparcamiento, tiene dos aparcamientos al aire libre en la zona universitaria: Campo Grande, frente al edificio Caleidoscópio, y Universidade, en la mediana de la avenida Professor Gama Pinto. La primera hora cuesta 1,10 €. A las cuatro horas llegas a 2,60 € y ya no pagas más en todo el día.' },
+        { tipo: 'subtitulo', texto: 'Junto al metro, desde 2,60 € al día' },
+        { tipo: 'parrafo', texto: 'EMEL, la empresa municipal de aparcamiento, tiene dos aparcamientos al aire libre en la zona universitaria: Campo Grande, con 196 plazas frente al edificio Caleidoscópio, y Universidade, en la mediana de la avenida Professor Gama Pinto. La primera hora cuesta 1,10 €. A las cuatro horas llegas a 2,60 € y ya no pagas más en todo el día.' },
         { tipo: 'tabla', texto: 'Aparcamientos de EMEL junto al metro', columnas: ['Aparcamiento', 'Metro', 'Cuándo se paga', 'Máximo diario'], filas: [
           ['Campo Grande', 'Campo Grande (líneas Amarilla y Verde)', 'De lunes a viernes, de 7:00 a 24:00. Sábado y domingo, gratis', '2,60 €'],
           ['Universidade', 'Cidade Universitária (línea Amarilla)', 'De lunes a viernes, de 7:00 a 24:00, y el sábado de 8:00 a 14:00. Domingo, gratis', '2,60 €'],
         ] },
         { tipo: 'parrafo', texto: 'Yo me muevo en metro con la Navegante. Desde Campo Grande, la línea Verde va directa a Rossio, Baixa-Chiado y Cais do Sodré, sin transbordos.' },
         { tipo: 'aviso', texto: 'EMEL no aclara si en estos dos aparcamientos, que son al aire libre, se puede dejar el coche varias noches seguidas. Lee el cartel de la entrada antes de irte.' },
+        { tipo: 'parrafo', texto: 'Para varios días seguidos hay otra opción junto al metro que sí abre día y noche: el aparcamiento cubierto de la estación de Oriente, que gestiona Telpark. Según su web, la primera hora cuesta 1,40 € y el día, como máximo, 7 €. Tiene 750 plazas y una altura máxima de 1,90 m, así que una furgoneta alta o una autocaravana no cabe. Se paga en efectivo o con Via Verde.' },
+        { tipo: 'parrafo', texto: 'Desde Oriente, la línea Roja va directa al aeropuerto, y al centro se llega con un cambio a la Verde en Alameda.' },
         { tipo: 'enlace', texto: 'Las cuatro líneas, los horarios y cómo hacer transbordo.', href: '/blog/metro-lisboa-guia', label: 'Guía del Metro de Lisboa' },
 
         { tipo: 'subtitulo', texto: 'En el centro, abiertos día y noche' },
         { tipo: 'parrafo', texto: 'Si prefieres el coche cerca, EMEL tiene tres aparcamientos cubiertos en el centro histórico, y no cierran nunca.' },
-        { tipo: 'tabla', texto: 'Aparcamientos de EMEL en el centro', columnas: ['Aparcamiento', 'Para ir a', '1 hora', 'Máximo diario'], filas: [
-          ['Calçada do Combro', 'Bairro Alto, Chiado y Bica', '1,45 €', '13,05 €'],
-          ['Chão do Loureiro', 'Baixa, Mouraria y el Castelo', '1,45 €', '20 €'],
-          ['Campo das Cebolas', 'Alfama, la Sé y la Baixa junto al río', '1,50 €', '25 €'],
+        { tipo: 'tabla', texto: 'Aparcamientos de EMEL en el centro', columnas: ['Aparcamiento', 'Para ir a', 'Plazas', '1 hora', 'Máximo diario'], filas: [
+          ['Calçada do Combro', 'Bairro Alto, Chiado y Bica', '240', '1,45 €', '13,05 €'],
+          ['Chão do Loureiro', 'Baixa, Mouraria y el Castelo', '192', '1,45 €', '20 €'],
+          ['Campo das Cebolas', 'Alfama, la Sé y la Baixa junto al río', '205', '1,50 €', '25 €'],
         ] },
         { tipo: 'parrafo', texto: 'Dos de ellos te ahorran cuestas. El edificio de Chão do Loureiro, donde está el aparcamiento, tiene también un supermercado y un ascensor público y gratuito que sube a la Costa do Castelo. Y desde Campo das Cebolas sale el ascensor de la Sé, también gratis, que te deja junto a la catedral.' },
+        { tipo: 'parrafo', texto: 'Los tres tienen plazas con cargador para coche eléctrico (6 en Calçada do Combro, 8 en Chão do Loureiro y 10 en Campo das Cebolas). EMEL no publica la altura máxima de ninguno: si vas en furgoneta, pregúntalo antes.' },
 
         { tipo: 'subtitulo', texto: 'Cuánto cuesta dejarlo 24, 48 o 72 horas' },
         { tipo: 'parrafo', texto: 'EMEL publica un máximo diario y no dice si ese día son 24 horas seguidas o de medianoche a medianoche. La diferencia se nota: si entras a las seis de la tarde y sales a las diez del día siguiente, son 16 horas, pero dos días del calendario. Antes de dejarlo varios días, pregúntalo en la caja o llama a EMEL (211 163 060, de lunes a viernes de 8:00 a 20:00 y los sábados de 9:00 a 15:00).' },
@@ -99,6 +103,7 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
           ['Chão do Loureiro', '20 €', '40 €', '60 €'],
           ['Calçada do Combro', '13,05 €', '26,10 €', '39,15 €'],
           ['Campo Grande, de lunes a viernes', '2,60 €', '5,20 €', '7,80 €'],
+          ['Oriente (Telpark), cualquier día', '7 €', '14 €', '21 €'],
         ] },
         { tipo: 'parrafo', texto: 'En tres días laborables, Campo Grande sale unos 67 € más barato que Campo das Cebolas. Con eso pagas de sobra el metro de dos personas: con la Navegante y saldo zapping, cada viaje cuesta 1,72 €.' },
         { tipo: 'enlace', texto: 'Qué tarjeta comprar y cuándo compensa el billete de 24 horas.', href: '/blog/tarjeta-navegante-lisboa', label: 'Tarjeta Navegante en Lisboa' },
@@ -137,7 +142,7 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
         { tipo: 'subtitulo', texto: 'Si vienes en coche desde España' },
         { tipo: 'lista', items: [
           'Los dos puentes sobre el Tajo, el 25 de Abril y el Vasco da Gama, solo cobran peaje en dirección a Lisboa.',
-          'Entrando por el Vasco da Gama llegas al lado de Oriente, que tiene metro (línea Roja) y aparcamientos privados. Compara el precio de varios días antes de entrar.',
+          'Entrando por el Vasco da Gama llegas al lado de Oriente, cuyo aparcamiento cubierto cobra como máximo 7 € al día y abre las 24 horas. Si vas en autocaravana, no cabe: la altura máxima es 1,90 m.',
           'Si alquilas coche para recorrer Portugal, recógelo el día que salgas de Lisboa. Dentro de la ciudad no lo vas a necesitar.',
           'Pregunta al alojamiento si tiene garaje, cuánto cobra y si tu coche cabe por la entrada.',
         ] },
@@ -147,30 +152,17 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       ],
     },
     fotos: {
-      'junto-al-metro-por-2-60-al-dia': {
-        src: '/images/lisboa-originales/estacion-olaias-lisboa/estacion-olaias-lisboa-hero-techo-colores.jpg',
-        alt: 'Vestíbulo de la estación de metro de Olaias: máquinas de billetes y torniquetes bajo un techo de vidrio de colores',
-      },
-      'en-el-centro-abiertos-dia-y-noche': {
-        src: '/images/lisboa-originales/baixa-coches-senal-aparcamiento.webp',
-        alt: 'Una calle de la Baixa con coches circulando y, a la izquierda, el cartel azul de un aparcamiento',
-      },
-      'aparcar-en-la-calle': {
-        src: '/images/barrio-calle-residencial.jpg',
-        alt: 'Una calle de Lisboa con coches aparcados en fila a la derecha y dos personas caminando por la calzada',
-        position: '50% 62%',
-      },
-      'barrios-donde-no-se-entra-en-coche': {
-        src: '/images/funicular-bica-turistas.jpg',
-        alt: 'La calle empinada y estrecha del ascensor da Bica, con el funicular amarillo y gente de pie junto a él',
-        position: '50% 45%',
+      'si-vienes-en-coche-desde-espana': {
+        src: '/images/reserva/img_1424.jpg',
+        alt: 'El Parque das Nações y el Tajo desde el teleférico, con el puente Vasco da Gama al fondo, a la derecha',
+        position: '100% 50%',
       },
     },
     essentials: {
       type: 'transport',
       sourceBlocks: [],
       rows: [
-        { label: 'Junto al metro', value: 'Campo Grande o Universidade: 2,60 € al día como máximo entre semana. El fin de semana, Campo Grande es gratis.' },
+        { label: 'Junto al metro', value: 'Campo Grande o Universidade: 2,60 € al día entre semana. Para varios días, Oriente (Telpark): 7 € al día, abierto 24 horas.' },
         { label: 'En el centro', value: 'Calçada do Combro, Chão do Loureiro y Campo das Cebolas: abiertos día y noche, de 13,05 a 25 € al día.' },
         { label: 'En la calle', value: 'De 0,85 a 2,10 € la hora según el color de la zona, con 2 o 4 horas como máximo.' },
         { label: 'Cómo pagar', value: 'Parquímetro o app: ePark, Telpark, EasyPark, Via Verde Estacionar o paySimplex.' },
@@ -187,9 +179,9 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       'Minutos a pie de Campo Grande y Universidade a su estación de metro.',
       'Navidad 2026: a 5/12 solo se anunció la noche del 29/11 en los Parques Navegante. En 2025 la campaña de diciembre se anunció el día 18: revisar a mediados de mes y actualizar el aviso.',
       'Colégio Militar: la ficha de EMEL estaba en mantenimiento el 5/12; no se usa su tarifa hasta poder comprobarla.',
-      'Aparcamientos privados de Oriente y del centro: precios por varios días comprobados (sin enlace de afiliado hasta que José lo apruebe).',
-      'Fotos: Alfama, Olaias y la Baixa son tuyas (lisboa-originales); en la de la Baixa se han difuminado las dos matrículas en una copia. La calle con coches aparcados (barrio-calle-residencial.jpg) y la Bica (funicular-bica-turistas.jpg) parecen tuyas (copias de IMG_5893 e IMG_4587 de la carpeta reserva), pero no está escrito en ningún sitio: confírmalo antes de publicar.',
-      'Fotos que faltan: un aparcamiento de EMEL por dentro o su entrada, un parquímetro y uno de los puentes del Tajo para «Si vienes en coche desde España». En Commons hay candidatas (lista en la nota del borrador), pero desde aquí no se pueden descargar: hay que adjuntarlas.',
+      'Telpark Oriente: 7 €/día y 1,90 m de altura según su web (consultada el 5/12). Confirmar en la entrada y si el máximo diario es por 24 horas. Sin enlace de afiliado hasta que José lo apruebe.',
+      'Fotos: solo las que no salen en otras páginas del sitio. Portada: la Baixa (tuya, matrículas difuminadas en una copia). «Si vienes en coche desde España»: Parque das Nações desde el teleférico (reserva/img_1424.jpg, sin usar en ninguna página; parece tuya, confírmalo).',
+      'Fotos que faltan (Commons, hay que adjuntarlas): «Parking Calçada do Combro.jpg» (Panek, 2025), «Lisbon, the Largo Chão do Loureiro.JPG» (Dguendel, 2017, con el ascensor del Castelo), «Bollard and traffic signal to control vehicle access into central city in Lisbon, Portugal (55066887567).jpg» (bolardo de acceso), «Lisbon Lisboa Metro Campo Grande Exterior.jpg» (Jcornelius, 2007). Y tuya: un parquímetro con la tarifa nueva.',
     ],
   },
 
@@ -300,17 +292,9 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       ],
     },
     fotos: {
-      'taquillas-en-las-estaciones-de-tren': {
-        src: '/images/lisboa-originales/estacion-oriente-lisboa/estacion-oriente-lisboa-tren-cubierta-calatrava.jpg',
-        alt: 'Andenes de la estación de Oriente de noche, bajo la cubierta de Calatrava, con un tren de cercanías parado',
-      },
       'taquillas-del-aeropuerto': {
         src: '/images/commons/aeropuerto-lisboa-terminal-1-wikimedia.webp',
         alt: 'Fachada de la Terminal 1 del aeropuerto de Lisboa al atardecer, con viajeros cruzando con maletas de ruedas',
-      },
-      'si-tu-vuelo-sale-por-la-noche': {
-        src: '/images/lisboa-originales/estacion-olaias-lisboa/estacion-olaias-lisboa-anden-columnas.jpg',
-        alt: 'Andén de la estación de Olaias, en la línea Roja, la que llega al aeropuerto',
       },
     },
     essentials: {
@@ -333,7 +317,7 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       'Taquillas del aeropuerto: foto de la zona y de la tabla de precios, y si suelen estar llenas a mediodía.',
       'Minutos a pie desde cada taquilla al andén o a la salida del metro.',
       'LUGGit: no poner enlace de afiliado, descuento ni código hasta que la colaboración esté confirmada por escrito. Si se confirma, un único bloque en «Servicios que recogen y entregan las maletas», con el aviso de afiliado.',
-      'Fotos: portada (andenes de Rossio, 2012) y aeropuerto (Terminal 1, 2014) son de Wikimedia Commons; Oriente y Olaias son tuyas. Faltan fotos propias de las taquillas y de sus tablas de precios, y una de Cais do Sodré (en Commons hay candidatas; hay que adjuntarlas).',
+      'Fotos: solo las que no salen en otras páginas: portada (andenes de Rossio, 2012) y Terminal 1 (2014), de Commons. Faltan (Commons, hay que adjuntarlas): «Lisboa metro Aeroporto.jpg» (Andrzej Otrębski, 2022) para «Si tu vuelo sale por la noche», «Cais do Sodré train station 02.jpg» (Simon Burchell, 2023) para las taquillas de estación y «Parking na Praça da Figueira, Lisboa.jpg» para City Lockers. Y tuyas: las taquillas y sus tablas de precios.',
     ],
   },
 };
