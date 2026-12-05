@@ -1144,3 +1144,15 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **Aparcamientos del centro.** Plazas (240, 192, 205) y cargadores (6, 8, 10) de las fichas de EMEL; la altura máxima no la publica EMEL.
 - **Nota honesta.** Sin fotos propias de taquillas y parquímetros, sin la llamada a EMEL y sin una frase de José, los dos artículos rondan el 8. El 9,5 depende de esas tres cosas y de las fotos de Commons de la lista.
 - Validación: 390/1440 sin desbordes ni errores, todas las fotos cargan, axe sin violaciones, lint editorial sin avisos, técnico 1.620/0, sitemap 67/67, títulos 19/19, migración SEO 1.985/0. Sigue `noindex`, sin merge.
+
+## D-094 — Borradores: verificación con los operadores, Belém, comparativa de maletas y pendientes fuera de la página, 5/12/2026 (noche)
+
+**José:** misión editorial (redactada con ChatGPT) para llevar los dos borradores al 9,5 sin inventar datos, sin LUGGit y sin publicar; luego «Continua».
+
+- **Pendientes fuera de la vista previa.** La caja «Pendiente antes de publicar» de `/borradores/[slug]` y el campo `pendiente` de `editorial-drafts.ts` se retiran: José pidió que lo pendiente no se vea como nota de trabajo. Todo pasa al [registro interno](content/2026-12-05-REGISTRO-VERIFICACION-PARKING-MALETAS.md) (datos verificados con fuente, contradicciones, preguntas a EMEL/ANA/Portugal Luggage/City Lockers/Telpark/CP, fotos y SEO). No es un cambio de diseño del sitio: afecta solo a la página de borradores, que no existe en producción.
+- **Aparcar.** Nueva H2 «Para visitar Belém» (aparcamiento EMEL de la Rua de Belém y zona roja de la Torre); Oriente en «Junto al metro» y en la tabla de 24/48/72 h; párrafo de aire libre frente a cubierto; regla de 4 horas de las ZAAC; autocaravanas en «Si vienes en coche desde España». La tabla de días dice abiertamente que no sabemos si el máximo de EMEL cubre 24 horas.
+- **Maletas.** Fuentes oficiales de City Lockers (tres fichas y tarifa en PDF, plazo de 7 días), Portugal Luggage (Santa Apolónia incluida) y ANA (deliberación de abril de 2026: suplemento único, no acumulable). Nueva tabla «Cuánto cuesta guardar dos maletas de cabina 8 horas», solo con precios oficiales; tren frente a metro en Rossio; teléfono si se pierde el código; pago y plazo en el aeropuerto.
+- **Contradicciones con la auditoría anterior:** Portugal Luggage sí publica precios (imagen sin leer); Santa Apolónia sí tiene taquillas; City Lockers no está en Cais do Sodré, Oriente ni Sete Rios (Stasher y LuggageHero se equivocaban).
+- **No se hace:** calculadora (extrapolaría sin la regla de 24 horas), mapa (D-087), precios de apps en la comparativa (cambian con la fecha), nada comercial de LUGGit.
+- **Nota honesta.** Rigor y utilidad suben; la nota global sigue por debajo de 9,5 mientras falten las fotos propias o de Commons, la llamada a EMEL, la tabla de Portugal Luggage y una frase de José por artículo.
+- Validación: typecheck y eslint OK; 390/1440 sin desbordes ni errores; axe sin violaciones; lint editorial sin avisos; técnico 1.620/0; sitemap 67/67 (sin borradores); títulos 19/19; migración SEO 1.985/0; cronología OK; `noindex, nofollow`. Sin merge.

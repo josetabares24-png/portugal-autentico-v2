@@ -2,7 +2,8 @@
 
 **Estado:** Preview en `editorial/borradores-parking-maletas-20261205`, `noindex, nofollow`, fuera del sitemap, sin merge. Decisión: [D-089](../06-DECISIONS.md). Medición prevista: E-031 (se activa al publicar).
 **URL de revisión:** `/borradores/donde-aparcar-en-lisboa` y `/borradores/donde-dejar-maletas-lisboa`. URL propuesta al publicar: `/blog/<slug>`.
-**Datos:** `src/data/editorial-drafts.ts` (mismo tipo `Article` que el blog). Publicar = mover cada objeto a `articles` en `/blog/[slug]`, añadirlo a `blogPosts`, quitar `pendiente` y revisar fecha.
+**Datos:** `src/data/editorial-drafts.ts` (mismo tipo `Article` que el blog). Publicar = mover cada objeto a `articles` en `/blog/[slug]`, añadirlo a `blogPosts` y revisar fecha (el campo `pendiente` ya no existe desde D-094).
+**Pendientes, datos verificados y preguntas a operadores:** [registro de verificación](2026-12-05-REGISTRO-VERIFICACION-PARKING-MALETAS.md).
 
 ## Versión 2 (5/12, noche, D-090): humanizado y con fotos propias
 

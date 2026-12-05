@@ -1,3 +1,7 @@
+## 5 diciembre 2026 (noche) — Borradores: verificación con los operadores y pendientes fuera de la página (D-094)
+
+Datos de City Lockers, Portugal Luggage y ANA tomados de sus fuentes oficiales; nueva sección de Belém en aparcar y comparativa de un caso igual en maletas (dos maletas de cabina, 8 horas, solo precios oficiales). La caja de pendientes ya no se ve en la vista previa: todo está en el [registro interno](content/2026-12-05-REGISTRO-VERIFICACION-PARKING-MALETAS.md). Para el 9,5 falta lo de José: fotos, llamada a EMEL, captura de precios de Portugal Luggage y una frase suya por artículo. Sigue `noindex`, sin merge.
+
 ## 5 diciembre 2026 (noche) — Borradores: fotos únicas y Oriente para varios días (D-093)
 
 Fuera las fotos que ya salían en otras páginas; quedan dos por artículo, todas sin otro uso. Nuevo: aparcamiento de Oriente (Telpark, 7 €/día, 24 h) y plazas y cargadores de los aparcamientos del centro. Pendiente de José para el 9,5: adjuntar las fotos de Commons de la lista (D-093), fotos propias de taquillas y parquímetro, llamada a EMEL y una frase suya. Sigue `noindex`, sin merge.

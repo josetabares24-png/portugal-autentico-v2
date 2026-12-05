@@ -15,7 +15,8 @@ import { EDITORIAL_DRAFTS } from '@/data/editorial-drafts';
  * Vista previa de borradores con la misma plantilla que /blog/[slug]: cabecera,
  * «Lo esencial», cuerpo, índice, relacionadas, fuentes y autor. Solo se sirve
  * fuera de producción, con noindex/nofollow y fuera del sitemap. La caja de
- * aviso de arriba y la de pendientes de abajo no forman parte del artículo.
+ * aviso de arriba no forma parte del artículo. Lo pendiente de comprobar está en
+ * brain/content/2026-12-05-REGISTRO-VERIFICACION-PARKING-MALETAS.md, no aquí.
  */
 
 const SITE_URL = 'https://estabaenlisboa.com';
@@ -45,7 +46,7 @@ export default async function EditorialDraft({ params }: Props) {
   const draft = getDraft(slug);
   if (process.env.VERCEL_ENV === 'production' || !draft) notFound();
 
-  const { article, essentials, pendiente } = draft;
+  const { article, essentials } = draft;
   const headings = article.contenido
     .filter((block) => block.tipo === 'subtitulo' && block.texto)
     .map((block) => ({ title: block.texto as string, id: slugify(block.texto as string) }));
@@ -115,12 +116,6 @@ export default async function EditorialDraft({ params }: Props) {
           />
         </div>
 
-        <aside className="max-w-2xl mx-auto mt-10 rounded-md border border-slate-300 bg-slate-50 p-5 text-sm leading-relaxed text-slate-800" data-draft-checks>
-          <h2 className="mb-2 font-semibold">Pendiente antes de publicar (no forma parte del artículo)</h2>
-          <ul className="list-disc space-y-1 pl-5">
-            {pendiente.map((item) => <li key={item}>{item}</li>)}
-          </ul>
-        </aside>
       </div>
     </main>
   );

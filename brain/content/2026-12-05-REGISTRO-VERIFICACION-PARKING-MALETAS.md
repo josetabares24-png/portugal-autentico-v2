@@ -1,0 +1,128 @@
+# Registro de verificación: «Dónde aparcar en Lisboa» y «Dónde dejar las maletas en Lisboa»
+
+Documento interno (D-094). Sustituye la caja «Pendiente antes de publicar» que se veía en la vista previa: lo pendiente vive aquí, no en la página. Rama `editorial/borradores-parking-maletas-20261205`, PR #153 (borrador). Fuentes consultadas el 5/12/2026 salvo que se indique otra fecha.
+
+Estado: `noindex, nofollow`, fuera del sitemap, `notFound()` en producción. No hay colaboración activa con LUGGit: ni enlace de afiliado, ni código, ni frase de asociación.
+
+## 1. Datos verificados
+
+### Aparcar
+
+| Dato | Valor en el borrador | Fuente | Nivel |
+|---|---|---|---|
+| Campo Grande (EMEL) | 196 plazas al aire libre, máximo 2,60 €/día | emel.pt/pt/parques/campo-grande | Oficial |
+| Universidade (EMEL) | Mediana de la av. Professor Gama Pinto, máximo 2,60 €/día | emel.pt/pt/parques/universidade | Oficial |
+| Calçada do Combro (EMEL) | 1,45 € la hora, 13,05 € el día, 24 h, 6 cargadores | emel.pt/pt/parques/calcada-do-combro | Oficial |
+| Chão do Loureiro (EMEL) | 1,45 € la hora, 20 € el día, 24 h, 8 cargadores, ascensor a la Costa do Castelo | emel.pt + Time Out Lisboa + Visit Lisboa | Oficial + prensa |
+| Campo das Cebolas (EMEL) | 1,50 € la hora, 25 € el día, 24 h, 10 cargadores, ascensor de la Sé | emel.pt + Lisboa para Pessoas | Oficial + prensa |
+| Telpark Oriente | 1,40 € la primera hora, máximo 7 €/día, 750 plazas, 24 h, 1,90 m | telpark.com (ficha de la estación de Oriente) | Web del operador |
+| Belém (EMEL) | 76 plazas, de 8:00 a 2:00, 1 € cada una de las dos primeras horas, 3,80 € por 3 h, 5,60 € por 4 h | emel.pt/pt/parques/belem | Oficial |
+| Torre de Belém | Zona roja desde enero de 2025, L–V 9–19 y S 9–13, máximo 2 h | Noticia de EMEL, 20/1/2025 | Oficial |
+| Tarifas de la calle | Verde 0,85 €, amarilla 1,25 €, roja 1,70 €, marrón 2,10 € (antes 0,80/1,20/1,60/2,00), en vigor desde el 4/8/2026 de forma gradual | EMEL tarifários + Renascença/Lusa 22/7/2026 + SAPO 24 | Oficial + prensa |
+| Billete diario | 2,15 € (verde) y 3,15 € (amarilla), L–V 9–19, solo donde hay señal | EMEL tarifários | Oficial |
+| Medios de pago | Parquímetro en efectivo o MB Way; apps ePark, Via Verde Estacionar, Telpark, EasyPark, paySimplex | EMEL tarifários | Oficial |
+| Multa | De 30 a 150 € (art. 71 del Código da Estrada) | RFM | Prensa |
+| Bloqueo | 117 € (30 de multa + 87 de tasa) según una reclamación de junio de 2026 | Portal da Queixa | Testimonio, presentado como tal |
+| ZAAC | Barrios históricos con acceso restringido; regla de 4 horas para no residentes autorizados según el reglamento | EMEL barrios históricos + Reglamento BM 30/12/2020 | Oficial |
+| Navidad | 2025: parques y lanzaderas gratis anunciados el 18/12. 2026: a 5/12 solo la noche del 29/11 en los siete Parques Navegante | EMEL dic. 2025, DN 18/12/2025, Echo Boomer 28/11/2026 | Oficial + prensa |
+| Puentes del Tajo | Solo cobran de sur a norte | Postal do Algarve con datos del ACP | Prensa |
+| Metro | 1,72 € el viaje con zapping; billete de 24 h de metro y autobús | Carris/Metro (ya enlazado desde el artículo de transporte) | Oficial |
+
+### Maletas
+
+| Dato | Valor en el borrador | Fuente | Nivel |
+|---|---|---|---|
+| Estaciones con taquillas | Rossio, Cais do Sodré, Oriente, Sete Rios y Santa Apolónia (Portugal Luggage) | CP + portugalluggage.com/sobre, /lisboa y /preços | Oficial |
+| Medidas Portugal Luggage | Las que publica en «sobre» | portugalluggage.com/sobre | Oficial |
+| Taquillas del aeropuerto (ANA) | Medidas, precios por tamaño, suplementos no acumulables, plazo máximo y pago según reglamento 2026 | aeroportolisboa.pt (cacifos), reglamento LIS 2026 (PDF), deliberación final de abril de 2026 (PDF) | Oficial |
+| City Lockers | Metro de Rossio, Praça da Figueira y Santa Apolónia; tarifa oficial; plazo máximo 7 días; pago y horario por ubicación | citylockers.pt (tres fichas) + tarifa en PDF | Oficial |
+| Comparativa «dos maletas de cabina, 8 h, cerca de Rossio» | Solo con precios oficiales de City Lockers y ANA; las apps quedan fuera porque su precio cambia con la fecha | Tarifas oficiales anteriores | Oficial |
+| Servicios de recogida | Descritos sin marca recomendada ni enlace comercial | LUGGit, Stasher, Bounce, LuggageHero, solo como contexto | Comercial, no definitivo |
+
+Regla aplicada: ninguna web de un competidor se usa como fuente definitiva del precio de otro operador. Stasher, LuggageHero y LUGGit quedan como contexto y para detectar contradicciones.
+
+## 2. Contradicciones con la auditoría anterior
+
+1. «Portugal Luggage no publica precios»: falso. Publica una tabla 2026 en portugalluggage.com/preços, pero es una imagen; WebFetch dio error de servidor y curl un 403, así que los importes no se han podido leer.
+2. Santa Apolónia sí tiene taquillas de Portugal Luggage (antes figuraba como «por comprobar»).
+3. City Lockers no está en Cais do Sodré, Oriente ni Sete Rios, como decían Stasher y LuggageHero. Sus fichas oficiales solo listan el metro de Rossio, Praça da Figueira y Santa Apolónia.
+4. El plazo máximo de 7 días de City Lockers ya está confirmado por la fuente oficial (antes venía de terceros).
+5. Los suplementos de ANA no se suman: la deliberación habla de un único pago adicional para abrir, y las cifras de LUGGit coinciden. La tabla de totales no cambia.
+
+## 3. Pendiente de confirmar (llamada o visita)
+
+- EMEL: si el máximo diario es por 24 horas o por día del calendario. Mientras tanto, la tabla de 24/48/72 h lo dice abiertamente y no hay calculadora.
+- EMEL: si se puede dejar el coche varias noches en Campo Grande y Universidade.
+- EMEL: altura máxima y si aceptan tarjeta extranjera en la caja de Calçada do Combro, Chão do Loureiro y Campo das Cebolas.
+- EMEL: horario y estado de los ascensores del Castelo y de la Sé.
+- EMEL: ficha de Colégio Militar (en mantenimiento el 5/12; no se usa).
+- Minutos a pie de Campo Grande y Universidade al metro.
+- Navidad 2026: revisar hacia el 15–18/12 y actualizar el aviso.
+- Telpark Oriente: confirmar en la entrada los 7 €/día, si son 24 horas y la altura de 1,90 m.
+- Portugal Luggage: importes de la tabla 2026 y medios de pago (¿solo monedas?).
+- CP: horario de apertura y cierre de las cinco estaciones (no lo publica en una página).
+- Precio de la taquilla de la tienda Surf del aeropuerto.
+- Si las taquillas del aeropuerto suelen estar llenas a mediodía.
+- Minutos a pie de cada taquilla al andén o a la salida del metro.
+- Frase personal de José: una por artículo. Aparcar solo tiene «Yo me muevo en metro con la Navegante»; maletas no tiene ninguna.
+
+## 4. Preguntas para los operadores
+
+**EMEL (211 163 060):**
+1. En los aparcamientos de pago diario, ¿el máximo cubre 24 horas seguidas desde la entrada o va de medianoche a medianoche?
+2. ¿Se puede dejar el coche varias noches seguidas en Campo Grande y Universidade? ¿Qué se cobra fuera del horario?
+3. ¿Qué altura máxima tienen Calçada do Combro, Chão do Loureiro y Campo das Cebolas?
+4. ¿Las cajas aceptan tarjetas extranjeras (Visa/Mastercard de bancos españoles)?
+5. ¿Habrá aparcamiento gratis o lanzaderas en Navidad 2026? ¿Qué fechas?
+
+**ANA (aeropuerto):** ¿Hay que pagar el suplemento cada vez que se abre la taquilla o una sola vez? ¿Qué pasa con las maletas si se superan las 72 horas?
+
+**Portugal Luggage:** precios 2026 por tamaño y franja; medios de pago; horario de cada estación; qué hacer si se pierde el código.
+
+**City Lockers:** ¿Cambia el precio por días a partir de 24 horas? ¿Aceptan tarjeta en todas las ubicaciones? ¿Qué pasa al pasar los 7 días?
+
+**Telpark:** ¿El máximo de 7 € es por 24 horas o por día del calendario? ¿La altura de 1,90 m es la misma en todas las entradas?
+
+**CP:** horario de apertura de las estaciones de Rossio, Cais do Sodré, Oriente, Sete Rios y Santa Apolónia.
+
+## 5. Fotos
+
+En uso (todas sin otro uso en el sitio, comprobado con grep en `src/` y `public/`):
+- Aparcar, portada: la Baixa (foto de José, copia con las matrículas difuminadas).
+- Aparcar, «Si vienes en coche desde España»: Parque das Nações desde el teleférico (`/images/reserva/img_1424.jpg`). Pendiente: que José confirme que es suya.
+- Maletas, portada: andenes de Rossio (Commons, 2012).
+- Maletas, «Taquillas del aeropuerto»: Terminal 1 (Commons, 2014).
+
+Lista de fotos para José:
+- Un parquímetro de cada color con la tarifa nueva y una señal de «Bilhete Diário».
+- La entrada de Campo Grande, con el cartel de horario.
+- La entrada de Chão do Loureiro y el ascensor del Castelo.
+- Las taquillas de Portugal Luggage en Rossio y Cais do Sodré, con la tabla de precios.
+- Las taquillas de City Lockers del metro de Rossio y su pantalla de pago.
+- La zona de taquillas del aeropuerto y su tabla de precios.
+
+Candidatas de Commons (hay que adjuntarlas; la shell no llega a Wikimedia):
+- «Parking Calçada do Combro.jpg» (Panek, 2025).
+- «Lisbon, the Largo Chão do Loureiro.JPG» (Dguendel, 2017).
+- «Bollard and traffic signal to control vehicle access into central city in Lisbon, Portugal (55066887567).jpg».
+- «Lisbon Lisboa Metro Campo Grande Exterior.jpg» (Jcornelius, 2007).
+- «Lisboa metro Aeroporto.jpg» (Andrzej Otrębski, 2022).
+- «Cais do Sodré train station 02.jpg» (Simon Burchell, 2023).
+- «Parking na Praça da Figueira, Lisboa.jpg».
+
+Sin imágenes generadas por IA.
+
+## 6. SEO (sin métricas inventadas)
+
+No hay acceso a Search Console ni a Trends: no hay volúmenes ni dificultades. La demanda observada está en la nota [BORRADORES-PARKING-MALETAS](2026-12-05-BORRADORES-PARKING-MALETAS.md). Qué cubre ahora cada borrador frente a esas búsquedas:
+- Aparcar: «barato», «gratis», «centro», «en la calle», «aparcar en Belém» (nueva H2), «telpark» (Oriente), coche desde España, 24/48/72 h.
+- Maletas: «aeropuerto», «Rossio», «Oriente», «taquillas», comparación de un caso igual.
+- Sin cubrir: «parking Marquês de Pombal». No se añade sin datos del operador.
+- Meta descriptions: 157 y 146 caracteres. Títulos sin cambios.
+
+## 7. Decisiones
+
+- **Calculadora:** no se hace. Sin saber si el máximo diario es de 24 horas, extrapolaría. Revisar cuando EMEL responda.
+- **Mapa interactivo:** no, por D-087.
+- **Comparativa de maletas:** solo con precios oficiales. Las apps se describen, pero sin precio, porque cambia con la fecha.
+- **LUGGit:** sin enlace, código ni asociación. Si se confirma por escrito, un único bloque en «Servicios que recogen y entregan las maletas», con aviso de afiliado.
