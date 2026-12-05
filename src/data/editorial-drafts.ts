@@ -145,9 +145,23 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       ],
     },
     fotos: {
+      'junto-al-metro-por-2-60-al-dia': {
+        src: '/images/lisboa-originales/estacion-olaias-lisboa/estacion-olaias-lisboa-hero-techo-colores.jpg',
+        alt: 'Vestíbulo de la estación de metro de Olaias: máquinas de billetes y torniquetes bajo un techo de vidrio de colores',
+      },
       'en-el-centro-abiertos-dia-y-noche': {
         src: '/images/lisboa-originales/baixa-coches-senal-aparcamiento.webp',
         alt: 'Una calle de la Baixa con coches circulando y, a la izquierda, el cartel azul de un aparcamiento',
+      },
+      'aparcar-en-la-calle': {
+        src: '/images/barrio-calle-residencial.jpg',
+        alt: 'Una calle de Lisboa con coches aparcados en fila a la derecha y dos personas caminando por la calzada',
+        position: '50% 62%',
+      },
+      'barrios-donde-no-se-entra-en-coche': {
+        src: '/images/funicular-bica-turistas.jpg',
+        alt: 'La calle empinada y estrecha del ascensor da Bica, con el funicular amarillo y gente de pie junto a él',
+        position: '50% 45%',
       },
     },
     essentials: {
@@ -172,7 +186,8 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       'Confirmar si la Câmara repite en diciembre de 2026 la campaña de aparcamiento gratis de Navidad; si no, quitar el aviso.',
       'Colégio Militar: la ficha de EMEL estaba en mantenimiento el 5/12; no se usa su tarifa hasta poder comprobarla.',
       'Aparcamientos privados de Oriente y del centro: precios por varios días comprobados (sin enlace de afiliado hasta que José lo apruebe).',
-      'Fotos: portada y foto de la Baixa son tuyas (lisboa-originales). En la de la Baixa se han difuminado las dos matrículas; el original sigue sin tocar. Falta una foto de un aparcamiento de EMEL por dentro o de su entrada.',
+      'Fotos: Alfama, Olaias y la Baixa son tuyas (lisboa-originales); en la de la Baixa se han difuminado las dos matrículas en una copia. La calle con coches aparcados (barrio-calle-residencial.jpg) y la Bica (funicular-bica-turistas.jpg) parecen tuyas (copias de IMG_5893 e IMG_4587 de la carpeta reserva), pero no está escrito en ningún sitio: confírmalo antes de publicar.',
+      'Fotos que faltan: un aparcamiento de EMEL por dentro o su entrada, un parquímetro y uno de los puentes del Tajo para «Si vienes en coche desde España». En Commons hay candidatas (lista en la nota del borrador), pero desde aquí no se pueden descargar: hay que adjuntarlas.',
     ],
   },
 
@@ -253,7 +268,7 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
         { tipo: 'parrafo', texto: 'En las S y M, 72 horas cuestan más del doble que 48. Y si abres la taquilla antes de tiempo para sacar algo, el alquiler se acaba y vuelves a pagar desde cero.' },
         { tipo: 'parrafo', texto: 'Se paga con tarjeta, Apple Pay o Google Pay. No se puede dejar comida que se estropee ni objetos de valor, y ANA no responde de robos ni daños. Pasadas las 72 horas, cobra 25,20 € más por día.' },
         { tipo: 'parrafo', texto: 'Si tu vuelo sale de la Terminal 2, recoge las maletas en la Terminal 1 y coge el autobús gratuito entre terminales, que pasa cada 12 minutos.' },
-        { tipo: 'subseccion', texto: 'Si tu vuelo sale por la noche' },
+        { tipo: 'subtitulo', texto: 'Si tu vuelo sale por la noche' },
         { tipo: 'parrafo', texto: 'Lo más sencillo es ir en metro al aeropuerto al dejar el alojamiento, guardar las maletas y volver al centro a pasar el día. Son dos viajes más, a 1,72 € cada uno con zapping, y por la noche no tienes que pasar a recogerlas. Si tu alojamiento queda lejos de la línea Roja, puede compensar dejarlas en la estación de tren más cercana y recogerlas de camino, antes de que cierre.' },
         { tipo: 'enlace', texto: 'Metro, taxi o Uber entre el aeropuerto y el centro, con los transbordos.', href: '/blog/aeropuerto-lisboa-al-centro', label: 'Del aeropuerto de Lisboa al centro' },
 
@@ -287,6 +302,10 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
         src: '/images/commons/aeropuerto-lisboa-terminal-1-wikimedia.webp',
         alt: 'Fachada de la Terminal 1 del aeropuerto de Lisboa al atardecer, con viajeros cruzando con maletas de ruedas',
       },
+      'si-tu-vuelo-sale-por-la-noche': {
+        src: '/images/lisboa-originales/estacion-olaias-lisboa/estacion-olaias-lisboa-anden-columnas.jpg',
+        alt: 'Andén de la estación de Olaias, en la línea Roja, la que llega al aeropuerto',
+      },
     },
     essentials: {
       type: 'practical',
@@ -308,7 +327,7 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       'Taquillas del aeropuerto: foto de la zona y de la tabla de precios, y si suelen estar llenas a mediodía.',
       'Minutos a pie desde cada taquilla al andén o a la salida del metro.',
       'LUGGit: no poner enlace de afiliado, descuento ni código hasta que la colaboración esté confirmada por escrito. Si se confirma, un único bloque en «Servicios que recogen y entregan las maletas», con el aviso de afiliado.',
-      'Fotos: portada (andenes de Rossio, 2012) y aeropuerto (Terminal 1, 2014) son de Wikimedia Commons; la de Oriente es tuya. Faltan fotos propias de las taquillas y de sus tablas de precios.',
+      'Fotos: portada (andenes de Rossio, 2012) y aeropuerto (Terminal 1, 2014) son de Wikimedia Commons; Oriente y Olaias son tuyas. Faltan fotos propias de las taquillas y de sus tablas de precios, y una de Cais do Sodré (en Commons hay candidatas; hay que adjuntarlas).',
     ],
   },
 };

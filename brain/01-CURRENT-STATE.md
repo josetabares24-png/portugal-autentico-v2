@@ -1,3 +1,7 @@
+## 5 diciembre 2026 (noche) — Borradores: auditoría de fotos (D-091)
+
+Aparcar pasa a 5 fotos y maletas a 4, todas reales y casi todas de José; «Si tu vuelo sale por la noche» sube a H2. Pendiente de José: confirmar la procedencia de dos fotos de `public/images` y, si quiere, adjuntar candidatas de Commons (puente Vasco da Gama, Cais do Sodré, Campo das Cebolas). Sigue `noindex`, sin merge.
+
 ## 5 diciembre 2026 (noche) — Borradores de aparcar y maletas, versión humanizada (D-090)
 
 José: «Mejóralo realmente según nuestro GitHub, estética, repositorios GitHub humanos, dale toque real». Reescritos con BLOG-HUMANO-AUTOPROMPT y los patrones de blader/humanizer (Wikipedia: Signs of AI writing). Fotos propias de `lisboa-originales` (Alfama de portada en aparcar, la Baixa con las matrículas difuminadas en una copia, Oriente en maletas). Sin cambios de plantilla ni de diseño. Aparcar 1.698 → 1.493 palabras; maletas 1.412 → 1.316. Sigue `noindex`, fuera del sitemap, sin merge. Falta una frase real de José para cada artículo (pedida en `pendiente`).

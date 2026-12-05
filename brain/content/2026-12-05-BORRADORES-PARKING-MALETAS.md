@@ -11,6 +11,20 @@
 - Fotos de José: Rua da Adiça (portada de aparcar), Baixa con cartel de aparcamiento (matrículas difuminadas en copia), Oriente de noche (maletas).
 - Pendiente de José: una frase suya en primera persona para cada artículo, si la tiene; si no, se publican sin ella.
 
+## Versión 3 (5/12, noche, D-091): auditoría de fotos
+
+José: «Hazle auditoría, yo creo que faltan más fotos». En el blog publicado solo cinco artículos llevan fotos dentro del texto (mediana 2, máximo 4); «Belém antes de 1940» lleva 5. Objetivo: una foto real en cada sección donde enseña algo, ninguna de adorno.
+
+- **Aparcar (5 fotos):** portada Alfama (Rua da Adiça); «Junto al metro» → vestíbulo de Olaias con máquinas y torniquetes; «En el centro» → Baixa con cartel de aparcamiento; «Aparcar en la calle» → calle con coches aparcados (`barrio-calle-residencial.jpg`); «Barrios donde no se entra en coche» → calle del ascensor da Bica.
+- **Maletas (4 fotos):** portada Rossio (Commons); estaciones → Oriente; aeropuerto → T1 (Commons); «Si tu vuelo sale por la noche» pasa de subsección a sección (H2) para poder llevar foto: andén de Olaias, línea Roja.
+- **Sin foto a propósito:** tablas de precios (24/48/72 h, «según tu plan»), «Dónde se puede aparcar gratis», «Consignas en tiendas y hoteles», «Servicios que recogen…», «Antes de cerrar la taquilla». No hay foto real que enseñe algo ahí; una de relleno iría contra MENTE-LISBOA §6.
+- **Procedencia:** Alfama, Olaias, Oriente y Baixa están en `lisboa-originales` (fotos de José, D-027). `barrio-calle-residencial.jpg` y `funicular-bica-turistas.jpg` son copias con nombre de `reserva/img_5893.jpg` e `img_4587.jpg` (nombres de iPhone) y ya salen publicadas en 3 y 8 páginas, pero no hay nota que diga que son de José: pendiente de confirmar. Las fotos de Unsplash y Pexels de `public/images` son rectángulos negros (vaciadas): no sirven.
+- **Candidatas de Commons para lo que falta** (vistas solo en el buscador; licencia por comprobar en la ficha antes de usar; desde la sesión no se pueden descargar, José tiene que adjuntarlas):
+  - Puente Vasco da Gama: «Vasco da Gama Bridge aerial view.jpg» (Till Niermann, 2010) o «Ponte Vasco Da Gama, Lisbon, Portugal.jpg» (joeri-c, Flickr, 2011).
+  - Cais do Sodré: «Cais do Sodré train station 02.jpg», vestíbulo de la estación (Simon Burchell, 2023).
+  - Campo das Cebolas: «Campo das Cebolas 01.jpg».
+  - Parquímetro de EMEL: no hay foto útil en Commons (solo el logotipo). Tiene que ser propia.
+
 ## Qué había en el borrador de partida (commit `66bccc3`)
 
 - Página propia con estilos genéricos (slate/teal/amber, `rounded-xl`), no la plantilla del blog: no se podía juzgar cómo quedaría publicado.

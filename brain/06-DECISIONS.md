@@ -1112,3 +1112,13 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **Sin cambios de plantilla.** El autoprompt pide pie de foto de una frase, pero `ArticleFigure` y la portada del blog no tienen pie; añadirlo cambia la plantilla de todo el blog y necesita aprobación visual (L-003). Queda propuesto, no hecho.
 - **Medida.** Aparcar 1.698 → 1.493 palabras (−12 %), maletas 1.412 → 1.316 (−7 %). Bajan menos que el 15–30 % del autoprompt porque buena parte son tablas de datos que no se tocan. `lint-editorial-natural` sin avisos; axe A/AA sin violaciones; 390 y 1440 px sin desbordes; smokes técnico 1.620/0, sitemap 67/67, títulos 19/19, migración SEO 1.985/0. Capturas antes/después en `docs/qa/2026-12-05-borradores/v2-*`.
 - Sigue `noindex, nofollow`, fuera del sitemap, sin merge.
+
+## D-091 — Borradores de aparcar y maletas: una foto real por sección que la necesite, 5/12/2026 (noche)
+
+**José:** «Hazle auditoría ahora, yo creo que faltan más fotos».
+
+- **Criterio.** Foto en cada sección donde enseña algo que el texto no puede (cómo es el metro, qué es una calle de pago, por qué no entra un coche en la Bica); ninguna en tablas, listas de comprobación ni secciones sin lugar físico. Primero fotos de José; después Commons con licencia comprobada.
+- **Resultado.** Aparcar pasa de 2 a 5 fotos y maletas de 3 a 4 (ver la [nota](content/2026-12-05-BORRADORES-PARKING-MALETAS.md)). Más que cualquier artículo publicado del blog (máximo 4) y en línea con Belém (5).
+- **Cambio de estructura.** En maletas, «Si tu vuelo sale por la noche» sube de H3 a H2: las fotos de sección solo se enganchan a H2 y es la situación más buscada. No es un cambio de plantilla.
+- **Pendiente de José:** confirmar que `barrio-calle-residencial.jpg` y `funicular-bica-turistas.jpg` son suyas; adjuntar, si quiere, las candidatas de Commons de la nota (puente Vasco da Gama, Cais do Sodré, Campo das Cebolas); una foto propia de un parquímetro y de las taquillas.
+- Validación: 390 y 1440 px sin desbordes y con todas las fotos cargadas; axe A/AA sin violaciones; técnico 1.620/0, sitemap 67/67, títulos 19/19, migración SEO 1.985/0. Sigue `noindex`, fuera del sitemap, sin merge.
