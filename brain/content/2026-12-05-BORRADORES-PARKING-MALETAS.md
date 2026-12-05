@@ -78,3 +78,7 @@ Están en `pendiente` de cada borrador (se ven en la Preview). Las que más valo
 10. **Costumbres gastronómicas / Lisboa sin cuestas** — el couvert ya está explicado en una guía y el estado de los elevadores en otra. Mejorar lo existente antes que abrir URL nuevas.
 
 Detectado aparte: «parking lisboa aeropuerto» sale segundo en el autocompletado en español (posible público extremeño y andaluz que vuela desde Lisboa). HIPÓTESIS, a comprobar en GSC antes de escribir nada.
+
+## Fotos (5/12, tarde)
+
+José pide fotos. En esta sesión no se pudo traer ninguna de Wikimedia Commons: el entorno bloquea commons.wikimedia.org y upload.wikimedia.org (403 desde la shell y desde WebFetch), y Vercel rechaza crear un Sandbox (403 «no permission»). Para fotos de Commons hace falta el entorno «portugal-autentico-v2» que se usó para Belém y Navidad, o que José adjunte los archivos. Candidatas encontradas por búsqueda (sin poder verlas ni confirmar licencia en su ficha): Rossio de noche, «Lisboa - Estação do Rossio (8226898473).jpg» (IngolfBLN, vía Flickr); «Rossio Station interior.jpg» (Murgatroyd49, solo 850 px); «Aeroporto Lisboa - panoramio.jpg» (CC BY 3.0, 2014); «LIS T1.jpg»; «Campo das Cebolas 01.jpg». No hay en Commons fotos útiles de taquillas, tablas de precios ni parquímetros de EMEL: para eso, fotos propias (lista en `pendiente`).
