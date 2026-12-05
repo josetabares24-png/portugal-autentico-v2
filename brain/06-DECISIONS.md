@@ -1089,3 +1089,13 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - Smokes: sitemap 67/67, migración SEO 1.985/0, técnico 1.620/0, títulos 19/19, Grok 45/0 y cronología del blog correctos. Ya fallaban antes de este cambio, y siguen igual: `smoke:blog` (invariante «v2 con hero», que tampoco cumplen sinchi ni otros 11 artículos), `smoke:editorial-navigation` (comprobaciones de la navegación y la portada anteriores al rediseño Grok) y `smoke:editorial-template` (falta `.snapshots/editorial-phase2-base.json`).
 - **Publicado (4/12/2026):** José: «Publica». Se fusiona la PR #148 con main. D0 de E-030.
 
+
+## D-089 — Borradores de aparcar y maletas: plantilla del blog, datos oficiales y orden de próximos artículos, 5/12/2026
+
+**José** pide mejorar los borradores de `editorial/borradores-parking-maletas-20261205`, investigar SEO por su cuenta, revisar el orden de diez temas propuestos por ChatGPT y no publicar: sin merge, fuera del sitemap y con noindex hasta su aprobación.
+
+- **Plantilla.** `/borradores/[slug]` deja su maquetación propia y usa los componentes del blog. No es un cambio de diseño: es la plantilla existente (L-003); José puede juzgar el artículo tal como quedaría publicado. Los datos pasan a `src/data/editorial-drafts.ts` con el tipo `Article`. `canonical` a la URL del borrador (antes, la portada).
+- **Contenido.** Reescritos con fuentes oficiales (EMEL, ANA, CP, Portugal Luggage) y reglas de BLOG-HUMANO. Se quitan los datos que no se pueden comprobar hoy (Colégio Militar). Los precios de taquillas de CP y City Lockers se dan como no oficiales.
+- **Sin comercial.** LUGGit, como ejemplo neutral y sin enlace de afiliado ni código (L-009, colaboración sin confirmar).
+- **Orden recomendado de los siguientes:** coche desde España → mejorar Tranvía 28 → aparcar en Belém (sección) → qué reservar antes de ir (guía de calendario, sin duplicar `/comprar-entradas`) → escala en el aeropuerto → crucero → puentes 2027 (temporada) → lunes (bloque) → Cristo Rei se mejora en `/actividades/cristo-rei`, no artículo nuevo → couvert y cuestas, mejorar lo existente. Evidencia: [nota](content/2026-12-05-BORRADORES-PARKING-MALETAS.md).
+- **Pendiente de José:** revisión de la Preview, comprobaciones presenciales (lista en cada borrador) y si quiere un mapa de aparcamientos: no se añadió porque en D-087 retiró el mapa de Belém por innecesario.
