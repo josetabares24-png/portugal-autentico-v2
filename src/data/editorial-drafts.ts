@@ -1,4 +1,4 @@
-import type { Article } from '@/components/blog/article-types';
+import type { Article, SectionPhoto } from '@/components/blog/article-types';
 import type { EditorialPilot } from '@/data/editorial-pilot';
 
 /**
@@ -13,6 +13,8 @@ import type { EditorialPilot } from '@/data/editorial-pilot';
 export type EditorialDraft = {
   article: Article;
   essentials: EditorialPilot;
+  /** Fotos dentro del texto, por id del subtítulo (mismo formato que `sectionPhotos` del blog). */
+  fotos?: Record<string, SectionPhoto>;
   pendiente: string[];
 };
 
@@ -181,7 +183,8 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       subtitulo: 'Qué abre de noche, cuánto tiempo puedes dejarlas y qué cabe en cada taquilla.',
       seoTitle: 'Dónde dejar las maletas en Lisboa: estaciones y aeropuerto',
       metaDescription: 'Taquillas en Rossio, Cais do Sodré, Oriente y Sete Rios (máximo 24 horas), las del aeropuerto, abiertas día y noche desde 3,60 €, y qué hacer si vuelas tarde.',
-      imagen: '',
+      imagen: '/images/commons/rossio-andenes-ingolfbln-wikimedia.webp',
+      imageAlt: 'Andenes de la estación de Rossio, en Lisboa, con un tren de la línea de Sintra y viajeros caminando por el andén',
       categoria: 'Transporte',
       fecha: '5 Dic 2026',
       fechaActualizacion: VERIFICADO,
@@ -277,6 +280,12 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
         { tipo: 'aviso', texto: 'Datos de CP, ANA y Portugal Luggage consultados el 5 de diciembre de 2026. Los precios de las taquillas de tren y de City Lockers no son oficiales.' },
       ],
     },
+    fotos: {
+      'taquillas-del-aeropuerto': {
+        src: '/images/commons/aeropuerto-lisboa-terminal-1-wikimedia.webp',
+        alt: 'Fachada de la Terminal 1 del aeropuerto de Lisboa al atardecer, con viajeros cruzando con maletas de ruedas',
+      },
+    },
     essentials: {
       type: 'practical',
       sourceBlocks: [],
@@ -296,7 +305,7 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       'Taquillas del aeropuerto: foto de la zona y de la tabla de precios, y si suelen estar llenas a mediodía.',
       'Minutos a pie desde cada taquilla al andén o a la salida del metro.',
       'LUGGit: no poner enlace de afiliado, descuento ni código hasta que la colaboración esté confirmada por escrito. Si se confirma, un único bloque en «Servicios que recogen y entregan las maletas», con el aviso de afiliado.',
-      'Fotos propias para portada y secciones: no hay en el repositorio ninguna foto real de taquillas o consignas de Lisboa.',
+      'Fotos: la portada (andenes de Rossio, 2012) y la del aeropuerto (Terminal 1, 2014) son de Wikimedia Commons. Faltan fotos propias de las taquillas y de sus tablas de precios, que no existen en Commons.',
     ],
   },
 };

@@ -85,7 +85,8 @@ export default async function EditorialDraft({ params }: Props) {
       <ArticleHero
         article={article}
         authorName={AUTHOR_NAME}
-        heroImage={null}
+        heroImage={article.imagen || null}
+        heroImageAlt={article.imageAlt}
         isEditorialV2
         editorialPilot
       />
@@ -96,7 +97,7 @@ export default async function EditorialDraft({ params }: Props) {
             article={article}
             faqs={[]}
             isEditorialV2
-            photos={{}}
+            photos={draft.fotos ?? {}}
             seoDescription={article.metaDescription ?? article.descripcion}
             takeaways={[]}
             editorial={essentials}

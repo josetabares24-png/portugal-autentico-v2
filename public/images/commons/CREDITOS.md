@@ -240,3 +240,21 @@ Cada foto conserva su licencia de origen. Se redujeron y se convirtieron a WebP;
 - Autor: Hernandez Piras
 - Licencia: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - WebP: 1000 × 562 px.
+
+## rossio-andenes-ingolfbln-wikimedia.webp
+
+- Archivo original: Lisboa - Estação do Rossio (8226898473).jpg (versión de 1280 px)
+- Qué muestra (según su ficha): Estação do Rossio, Lisboa, 28 de noviembre de 2012
+- Autor: IngolfBLN (Flickr, transferida por jcornelius)
+- Licencia: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- Enlace: https://commons.wikimedia.org/wiki/File:Lisboa_-_Esta%C3%A7%C3%A3o_do_Rossio_(8226898473).jpg
+- Uso: portada del borrador «Dónde dejar las maletas en Lisboa». Convertida a WebP, sin otros cambios. Archivo aportado por José el 5/12/2026; licencia comprobada en la ficha de Commons.
+
+## aeropuerto-lisboa-terminal-1-wikimedia.webp
+
+- Archivo original: Aeroporto Lisboa - panoramio.jpg (versión de 1280 px)
+- Qué muestra (según su ficha): Lisbon Airport, Portugal, 29 de agosto de 2014
+- Autor: Mister No (Panoramio)
+- Licencia: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+- Enlace: https://commons.wikimedia.org/wiki/File:Aeroporto_Lisboa_-_panoramio.jpg
+- Uso: sección «Taquillas del aeropuerto» del borrador «Dónde dejar las maletas en Lisboa». Convertida a WebP, sin otros cambios. Archivo aportado por José el 5/12/2026; licencia comprobada en la ficha de Commons.

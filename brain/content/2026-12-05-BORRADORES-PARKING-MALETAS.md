@@ -81,4 +81,15 @@ Detectado aparte: «parking lisboa aeropuerto» sale segundo en el autocompletad
 
 ## Fotos (5/12, tarde)
 
+**Actualización:** José adjuntó tres archivos de Commons. Licencias comprobadas en sus fichas. Colocadas en el borrador de maletas:
+
+- Portada: «Lisboa - Estação do Rossio (8226898473).jpg», IngolfBLN, CC BY-SA 2.0, 2012 → `public/images/commons/rossio-andenes-ingolfbln-wikimedia.webp`.
+- Sección «Taquillas del aeropuerto»: «Aeroporto Lisboa - panoramio.jpg», Mister No, CC BY 3.0, 2014 → `public/images/commons/aeropuerto-lisboa-terminal-1-wikimedia.webp`.
+- No usada: «Rossio Station interior.jpg» (Murgatroyd49, CC BY-SA 4.0). Repite los andenes de Rossio de la portada y solo mide 850 px.
+
+Créditos en `src/data/photo-credits.ts` (se añadieron los tipos de licencia «CC BY-SA 2.0» y «CC BY 3.0») y en `public/images/commons/CREDITOS.md`. El borrador de parking sigue sin fotos. Siguen faltando fotos propias de taquillas, tablas de precios, parquímetros y aparcamientos.
+
+Nota histórica de la búsqueda:
+
+
 José pide fotos. En esta sesión no se pudo traer ninguna de Wikimedia Commons: el entorno bloquea commons.wikimedia.org y upload.wikimedia.org (403 desde la shell y desde WebFetch), y Vercel rechaza crear un Sandbox (403 «no permission»). Para fotos de Commons hace falta el entorno «portugal-autentico-v2» que se usó para Belém y Navidad, o que José adjunte los archivos. Candidatas encontradas por búsqueda (sin poder verlas ni confirmar licencia en su ficha): Rossio de noche, «Lisboa - Estação do Rossio (8226898473).jpg» (IngolfBLN, vía Flickr); «Rossio Station interior.jpg» (Murgatroyd49, solo 850 px); «Aeroporto Lisboa - panoramio.jpg» (CC BY 3.0, 2014); «LIS T1.jpg»; «Campo das Cebolas 01.jpg». No hay en Commons fotos útiles de taquillas, tablas de precios ni parquímetros de EMEL: para eso, fotos propias (lista en `pendiente`).

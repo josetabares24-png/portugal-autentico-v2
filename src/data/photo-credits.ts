@@ -12,7 +12,7 @@ export interface PhotoCredit {
   /** Lo que muestra la foto, comprobado en su ficha de Wikimedia Commons. */
   subject: string;
   author: string;
-  license: 'CC BY 2.0' | 'CC BY 4.0' | 'CC BY-SA 3.0' | 'CC BY-SA 4.0' | 'CC0' | 'Dominio público';
+  license: 'CC BY 2.0' | 'CC BY 3.0' | 'CC BY 4.0' | 'CC BY-SA 2.0' | 'CC BY-SA 3.0' | 'CC BY-SA 4.0' | 'CC0' | 'Dominio público';
   licenseUrl?: string;
   /** Ficha del archivo original en Wikimedia Commons. */
   sourceUrl: string;
@@ -24,6 +24,21 @@ export interface PhotoCredit {
 }
 
 export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
+  '/images/commons/rossio-andenes-ingolfbln-wikimedia.webp': {
+    subject: 'Andenes de la estación de Rossio, Lisboa, con un tren de la línea de Sintra (2012)',
+    author: 'IngolfBLN',
+    license: 'CC BY-SA 2.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/',
+    sourceUrl:
+      'https://commons.wikimedia.org/wiki/File:Lisboa_-_Esta%C3%A7%C3%A3o_do_Rossio_(8226898473).jpg',
+  },
+  '/images/commons/aeropuerto-lisboa-terminal-1-wikimedia.webp': {
+    subject: 'Entrada de la Terminal 1 del aeropuerto de Lisboa (2014)',
+    author: 'Mister No',
+    license: 'CC BY 3.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by/3.0/',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:Aeroporto_Lisboa_-_panoramio.jpg',
+  },
   '/images/commons/castelo-mouros-wikimedia.webp': {
     subject: 'Muralla del Castelo dos Mouros, Sintra',
     author: 'Diego Delso',
