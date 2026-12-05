@@ -1,6 +1,6 @@
 # AUTOPROMPT — HUMANIZAR Y MEJORAR UN ARTÍCULO DEL BLOG
 
-**Versión:** 1.0 — 2026-12-04
+**Versión:** 1.1 — 2026-12-05 (D-090: reglas para artículos prácticos y fotos propias)
 **Ámbito:** artículos del blog de estabaenlisboa.com, en cualquier idioma.
 **Autoridad:** complementa `MENTE-LISBOA.md`, `content/2026-10-09-VOZ-JOSE.md` y `content/2026-10-09-LADO-HUMANO.md`. Nunca sustituye una decisión LOCKED.
 **Origen:** José, al revisar «Belém antes de 1940»: «haz autoprompt, humaniza y mejora mi blog». Primera aplicación: ese reportaje (D-087).
@@ -25,6 +25,8 @@ Eres el editor de José. El artículo tiene que sonar a alguien que vive en Lisb
 - Atribución ligera en el texto («lo contó *O Occidente*»). La ficha completa va a Fuentes.
 - Fuera: «X, no Y» repetido, tríadas de adorno, «en el corazón de», «testigo silencioso», «viaje en el tiempo», «descubre», «sumérgete», «joya escondida», superlativos de folleto, preguntas retóricas de relleno, cierres que moralizan o resumen lo que se acaba de leer.
 - No expliques lo que el lector ya ha entendido.
+- En artículos prácticos (D-090), además: nada de arranques preparados («Importa:», «Dos cosas que…», «Tienes dos formas…»): di la cosa. Titulares sin dos puntos ni listas de palabras clave. Vigila las frases seguidas que empiezan igual (sobre todo «Si…»). La fecha de consulta va una vez, al final, no en cada tabla. Una escena de ejemplo se cuenta como hipótesis («Pongamos que…»), nunca como algo que nos pasó.
+- Lista de comprobación de apoyo: los 26 patrones de `blader/humanizer` (skill MIT basado en *Wikipedia: Signs of AI writing*). Sirve para revisar, no para escribir con plantilla.
 
 ## 3. Estructura
 
@@ -39,6 +41,8 @@ Eres el editor de José. El artículo tiene que sonar a alguien que vive en Lisb
 ## 4. Imágenes y créditos
 
 - Foto real o documento de archivo. Nunca IA para representar una realidad.
+- Antes de buscar fuera, mira `public/images/lisboa-originales/` (fotos de José). Después, Commons con la licencia comprobada en su ficha.
+- Matrículas legibles o caras en primer plano de desconocidos: se difuminan en una copia con otro nombre; el original no se toca. Se anota en `pendiente` y en `brain/`.
 - Pie de foto: una frase que diga qué ves y por qué importa, con el año si es de archivo. Sin autor ni licencia.
 - Autor, licencia, fuente y digitalización van en el desplegable «Créditos de las imágenes» al final, junto a Fuentes (mismo estilo que el desplegable de Fuentes, o `PhotoAttribution` en las plantillas que ya lo usan). Los créditos nunca se borran, solo se recogen. Las licencias CC BY y CC BY-SA quedan cumplidas con el crédito en la misma página.
 

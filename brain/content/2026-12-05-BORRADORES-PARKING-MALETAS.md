@@ -4,6 +4,13 @@
 **URL de revisión:** `/borradores/donde-aparcar-en-lisboa` y `/borradores/donde-dejar-maletas-lisboa`. URL propuesta al publicar: `/blog/<slug>`.
 **Datos:** `src/data/editorial-drafts.ts` (mismo tipo `Article` que el blog). Publicar = mover cada objeto a `articles` en `/blog/[slug]`, añadirlo a `blogPosts`, quitar `pendiente` y revisar fecha.
 
+## Versión 2 (5/12, noche, D-090): humanizado y con fotos propias
+
+- Texto reescrito con BLOG-HUMANO-AUTOPROMPT 1.1 y los patrones de `blader/humanizer`. Detalle en [D-090](../06-DECISIONS.md).
+- H1: «Dónde aparcar en Lisboa sin dejarte 25 € al día» y «Dónde dejar las maletas en Lisboa».
+- Fotos de José: Rua da Adiça (portada de aparcar), Baixa con cartel de aparcamiento (matrículas difuminadas en copia), Oriente de noche (maletas).
+- Pendiente de José: una frase suya en primera persona para cada artículo, si la tiene; si no, se publican sin ella.
+
 ## Qué había en el borrador de partida (commit `66bccc3`)
 
 - Página propia con estilos genéricos (slate/teal/amber, `rounded-xl`), no la plantilla del blog: no se podía juzgar cómo quedaría publicado.

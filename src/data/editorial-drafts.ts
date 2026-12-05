@@ -9,6 +9,9 @@ import type { EditorialPilot } from '@/data/editorial-pilot';
  *
  * `pendiente` es lo que hay que comprobar en persona antes de publicar. No se
  * muestra en el artículo, solo en la caja de revisión del borrador.
+ *
+ * Voz: BLOG-HUMANO-AUTOPROMPT. La única frase en primera persona es una que
+ * José dio (VOZ-JOSE, 9/10/2026): «Yo me muevo en metro con la Navegante».
  */
 export type EditorialDraft = {
   article: Article;
@@ -23,17 +26,18 @@ const VERIFICADO = 'Verificado el 5 de diciembre de 2026';
 export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
   'donde-aparcar-en-lisboa': {
     article: {
-      titulo: 'Dónde aparcar en Lisboa: parkings baratos junto al metro, zonas EMEL y precios',
-      descripcion: 'Dónde dejar el coche en Lisboa: aparcamientos municipales junto al metro desde 2,60 € al día, aparcamientos del centro abiertos 24 horas, cuánto cuesta la calle con las tarifas de EMEL de 2026 y en qué barrios no se puede entrar.',
-      subtitulo: 'Con los precios que publica EMEL, la empresa municipal, y lo que cambia si vienes desde España.',
+      titulo: 'Dónde aparcar en Lisboa sin dejarte 25 € al día',
+      descripcion: 'Dónde dejar el coche en Lisboa: aparcamientos municipales junto al metro por 2,60 € al día, los del centro abiertos día y noche, lo que cuesta la calle con las tarifas de EMEL de 2026 y los barrios donde no se entra en coche.',
+      subtitulo: 'Junto al metro, en el centro o en la calle, con las tarifas de EMEL de 2026 y lo que cambia si vienes desde España.',
       seoTitle: 'Dónde aparcar en Lisboa: parkings baratos y tarifas 2026',
       metaDescription: 'Aparcamientos de EMEL junto al metro desde 2,60 € al día, los del centro por 13 a 25 €, la calle con las tarifas de 2026 y los barrios cerrados al coche.',
-      imagen: '',
+      imagen: '/images/lisboa-originales/alfama-rua-da-adica-lisboa.jpg',
+      imageAlt: 'Rua da Adiça, en Alfama: escalones, adoquines y una barandilla en mitad de la calle, por donde no pasa un coche',
       categoria: 'Transporte',
       fecha: '5 Dic 2026',
       fechaActualizacion: VERIFICADO,
       dateModified: '2026-12-05',
-      minutos: 9,
+      minutos: 7,
       links: [
         { href: '/blog/metro-lisboa-guia', label: 'Guía del Metro de Lisboa' },
         { href: '/blog/tarjeta-navegante-lisboa', label: 'Tarjeta Navegante en Lisboa' },
@@ -65,98 +69,93 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
         { label: 'Postal do Algarve, con datos del ACP: los puentes del Tajo solo cobran de sur a norte', href: 'https://postal.pt/auto/esta-e-a-portagem-mais-cara-de-portugal-e-o-preco-para-os-veiculos-de-classe-1-e-ligeiramente-superior-a-2e/' },
       ],
       contenido: [
-        { tipo: 'parrafo', texto: 'Si vienes a Lisboa en coche, lo más barato es dejarlo en un aparcamiento municipal junto al metro y no volver a tocarlo hasta que te vayas. Campo Grande y Universidade, en el norte de la ciudad, cobran como máximo 2,60 € al día de lunes a viernes. Si prefieres tener el coche cerca del alojamiento, los aparcamientos de EMEL en el centro abren las 24 horas y cuestan entre 13,05 y 25 € al día. Y a Alfama, el Castelo, el Bairro Alto y la Bica no puedes entrar en coche sin autorización.' },
+        { tipo: 'parrafo', texto: 'Un martes entero en el aparcamiento de Campo Grande, junto al metro, cuesta 2,60 €. En el de Campo das Cebolas, al pie de Alfama, 25 €. Lo más barato, con diferencia, es dejar el coche lejos del centro y no volver a cogerlo hasta que te vayas. Pagar más compensa si llegas con niños, con mucho equipaje o de noche. Lo que peor sale es buscar sitio en la calle del centro: es caro y tiene límite de horas. Y a Alfama, el Castelo, el Bairro Alto y la Bica no se puede entrar sin autorización.' },
 
-        { tipo: 'subtitulo', texto: 'Aparcamientos junto al metro: la opción más barata' },
-        { tipo: 'parrafo', texto: 'EMEL, la empresa municipal de aparcamiento, tiene dos aparcamientos al aire libre en la zona universitaria con un máximo de 2,60 € al día: Campo Grande, frente al edificio Caleidoscópio, y Universidade, en la mediana de la avenida Professor Gama Pinto. Desde los dos vas al centro en metro.' },
-        { tipo: 'tabla', texto: 'Aparcamientos de EMEL junto al metro. Tarifas publicadas por EMEL, consultadas el 5 de diciembre de 2026.', columnas: ['Aparcamiento', 'Metro', 'Cuándo se paga', 'Máximo diario'], filas: [
+        { tipo: 'subtitulo', texto: 'Junto al metro, por 2,60 € al día' },
+        { tipo: 'parrafo', texto: 'EMEL, la empresa municipal de aparcamiento, tiene dos aparcamientos al aire libre en la zona universitaria: Campo Grande, frente al edificio Caleidoscópio, y Universidade, en la mediana de la avenida Professor Gama Pinto. La primera hora cuesta 1,10 €. A las cuatro horas llegas a 2,60 € y ya no pagas más en todo el día.' },
+        { tipo: 'tabla', texto: 'Aparcamientos de EMEL junto al metro', columnas: ['Aparcamiento', 'Metro', 'Cuándo se paga', 'Máximo diario'], filas: [
           ['Campo Grande', 'Campo Grande (líneas Amarilla y Verde)', 'De lunes a viernes, de 7:00 a 24:00. Sábado y domingo, gratis', '2,60 €'],
           ['Universidade', 'Cidade Universitária (línea Amarilla)', 'De lunes a viernes, de 7:00 a 24:00, y el sábado de 8:00 a 14:00. Domingo, gratis', '2,60 €'],
         ] },
-        { tipo: 'parrafo', texto: 'La primera hora cuesta 1,10 € y a las cuatro horas ya has llegado a los 2,60 €. A partir de ahí, el resto del día no pagas más.' },
-        { tipo: 'aviso', texto: 'Son aparcamientos de superficie y EMEL no aclara en su web si se puede dejar el coche varias noches seguidas. Antes de irte, lee la señalización de la entrada.' },
+        { tipo: 'parrafo', texto: 'Yo me muevo en metro con la Navegante. Desde Campo Grande, la línea Verde va directa a Rossio, Baixa-Chiado y Cais do Sodré, sin transbordos.' },
+        { tipo: 'aviso', texto: 'EMEL no aclara si en estos dos aparcamientos, que son al aire libre, se puede dejar el coche varias noches seguidas. Lee el cartel de la entrada antes de irte.' },
         { tipo: 'enlace', texto: 'Las cuatro líneas, los horarios y cómo hacer transbordo.', href: '/blog/metro-lisboa-guia', label: 'Guía del Metro de Lisboa' },
 
-        { tipo: 'subtitulo', texto: 'Aparcamientos en el centro, abiertos las 24 horas' },
-        { tipo: 'parrafo', texto: 'Si llegas con niños, con mucho equipaje o con alguien que camina con dificultad, compensa pagar más y tener el coche cerca. EMEL tiene tres aparcamientos cubiertos en el centro histórico, abiertos día y noche todos los días.' },
-        { tipo: 'tabla', texto: 'Aparcamientos de EMEL en el centro. Tarifas publicadas por EMEL, consultadas el 5 de diciembre de 2026.', columnas: ['Aparcamiento', 'Para ir a', '1 hora', 'Máximo diario'], filas: [
+        { tipo: 'subtitulo', texto: 'En el centro, abiertos día y noche' },
+        { tipo: 'parrafo', texto: 'Si prefieres el coche cerca, EMEL tiene tres aparcamientos cubiertos en el centro histórico, y no cierran nunca.' },
+        { tipo: 'tabla', texto: 'Aparcamientos de EMEL en el centro', columnas: ['Aparcamiento', 'Para ir a', '1 hora', 'Máximo diario'], filas: [
           ['Calçada do Combro', 'Bairro Alto, Chiado y Bica', '1,45 €', '13,05 €'],
           ['Chão do Loureiro', 'Baixa, Mouraria y el Castelo', '1,45 €', '20 €'],
           ['Campo das Cebolas', 'Alfama, la Sé y la Baixa junto al río', '1,50 €', '25 €'],
         ] },
-        { tipo: 'parrafo', texto: 'Dos de ellos te ahorran cuestas. En el edificio de Chão do Loureiro, el del aparcamiento y el supermercado, hay un ascensor público y gratuito que sube a la Costa do Castelo. Desde Campo das Cebolas, otro ascensor gratuito, el de la Sé, te deja junto a la catedral.' },
+        { tipo: 'parrafo', texto: 'Dos de ellos te ahorran cuestas. El edificio de Chão do Loureiro, donde está el aparcamiento, tiene también un supermercado y un ascensor público y gratuito que sube a la Costa do Castelo. Y desde Campo das Cebolas sale el ascensor de la Sé, también gratis, que te deja junto a la catedral.' },
 
-        { tipo: 'subtitulo', texto: 'Cuánto cuesta dejar el coche 24, 48 o 72 horas' },
-        { tipo: 'parrafo', texto: 'EMEL publica un máximo diario, no una tarifa por 24 horas seguidas, y no explica si el día cuenta desde que entras o de medianoche a medianoche. Importa: si entras a las seis de la tarde y sales al día siguiente a las diez, son 16 horas, pero tocan dos días del calendario. Si vas a dejar el coche varios días, pregúntalo antes en el aparcamiento o en el teléfono de EMEL (211 163 060, de lunes a viernes de 8:00 a 20:00 y sábados de 9:00 a 15:00).' },
-        { tipo: 'tabla', texto: 'Estimación con el máximo diario publicado, si cada máximo cubre 24 horas. Si EMEL lo cuenta por día del calendario, puede salir un día más.', columnas: ['Aparcamiento', '24 horas', '48 horas', '72 horas'], filas: [
+        { tipo: 'subtitulo', texto: 'Cuánto cuesta dejarlo 24, 48 o 72 horas' },
+        { tipo: 'parrafo', texto: 'EMEL publica un máximo diario y no dice si ese día son 24 horas seguidas o de medianoche a medianoche. La diferencia se nota: si entras a las seis de la tarde y sales a las diez del día siguiente, son 16 horas, pero dos días del calendario. Antes de dejarlo varios días, pregúntalo en la caja o llama a EMEL (211 163 060, de lunes a viernes de 8:00 a 20:00 y los sábados de 9:00 a 15:00).' },
+        { tipo: 'tabla', texto: 'Estimación con el máximo diario publicado, suponiendo que cubre 24 horas. Si EMEL lo cuenta por día del calendario, puede salir un día más.', columnas: ['Aparcamiento', '24 horas', '48 horas', '72 horas'], filas: [
           ['Campo das Cebolas', '25 €', '50 €', '75 €'],
           ['Chão do Loureiro', '20 €', '40 €', '60 €'],
           ['Calçada do Combro', '13,05 €', '26,10 €', '39,15 €'],
           ['Campo Grande, de lunes a viernes', '2,60 €', '5,20 €', '7,80 €'],
         ] },
-        { tipo: 'parrafo', texto: 'En tres días entre semana, entre Campo das Cebolas y Campo Grande hay unos 67 € de diferencia. Con eso pagas de sobra el metro de dos personas: con la tarjeta Navegante y saldo zapping, cada viaje cuesta 1,72 €.' },
+        { tipo: 'parrafo', texto: 'En tres días laborables, Campo Grande sale unos 67 € más barato que Campo das Cebolas. Con eso pagas de sobra el metro de dos personas: con la Navegante y saldo zapping, cada viaje cuesta 1,72 €.' },
         { tipo: 'enlace', texto: 'Qué tarjeta comprar y cuándo compensa el billete de 24 horas.', href: '/blog/tarjeta-navegante-lisboa', label: 'Tarjeta Navegante en Lisboa' },
 
-        { tipo: 'subtitulo', texto: 'Aparcar en la calle: colores, precios y límites' },
-        { tipo: 'parrafo', texto: 'En la calle, el color de la zona marca el precio por hora y el tiempo máximo que puedes quedarte. En julio de 2026 la Câmara aprobó la primera subida en unos 15 años y EMEL la aplica desde el 4 de agosto poco a poco, así que algún parquímetro o app puede mostrar todavía la tarifa antigua.' },
+        { tipo: 'subtitulo', texto: 'Aparcar en la calle' },
+        { tipo: 'parrafo', texto: 'El color de la zona marca cuánto pagas por hora y cuánto tiempo puedes quedarte. En julio de 2026 la Câmara aprobó la primera subida en unos 15 años, y EMEL la va aplicando desde el 4 de agosto: todavía puedes encontrar algún parquímetro con la tarifa antigua.' },
         { tipo: 'tabla', texto: 'Tarifas de EMEL en la calle desde agosto de 2026', columnas: ['Zona', 'Precio por hora', 'Antes', 'Tiempo máximo'], filas: [
           ['Verde', '0,85 €', '0,80 €', '4 horas'],
           ['Amarilla', '1,25 €', '1,20 €', '4 horas'],
           ['Roja', '1,70 €', '1,60 €', '2 horas'],
           ['Marrón', '2,10 €', '2,00 €', '2 horas'],
         ] },
-        { tipo: 'parrafo', texto: 'Las zonas roja y marrón son las del centro y las de más demanda: la Baixa, el Chiado, Cais do Sodré, el Príncipe Real, la Avenida da Liberdade, las Avenidas Novas o la Almirante Reis. En Campo de Ourique, Arroios, Estrela o Parque das Nações la tarifa es más baja.' },
-        { tipo: 'parrafo', texto: 'En algunas calles hay billete diario: 2,15 € en zona verde y 3,15 € en zona amarilla, válido de lunes a viernes de 9:00 a 19:00. Solo vale donde lo indica una señal vertical, y como no existe en las zonas roja y marrón, en el centro no lo vas a encontrar.' },
-        { tipo: 'parrafo', texto: 'El horario de pago cambia de una calle a otra y lo indica el parquímetro. Lee también la señal: hay plazas que, fuera de ese horario, quedan para residentes.' },
+        { tipo: 'parrafo', texto: 'Roja y marrón son las zonas del centro con más demanda: la Baixa, el Chiado, Cais do Sodré, el Príncipe Real, la Avenida da Liberdade, las Avenidas Novas o la Almirante Reis. En Campo de Ourique, Arroios, Estrela o el Parque das Nações la hora sale más barata.' },
+        { tipo: 'parrafo', texto: 'Algunas calles de zona verde y amarilla tienen billete diario: 2,15 € y 3,15 €, de lunes a viernes de 9:00 a 19:00, y solo donde lo indica una señal. En roja y marrón no existe.' },
+        { tipo: 'parrafo', texto: 'El horario de pago cambia de una calle a otra y viene en el parquímetro. Mira también la señal: hay plazas que, fuera de ese horario, son solo para residentes.' },
         { tipo: 'subseccion', texto: 'Cómo pagar' },
-        { tipo: 'parrafo', texto: 'En el parquímetro, en efectivo o con MB Way, o con una app: ePark, la de EMEL, Via Verde Estacionar, Telpark, EasyPark o paySimplex. Si ya usas Telpark o EasyPark en España, te sirven aquí. Revisa la matrícula antes de confirmar: en 2026 hay conductores que pagaron con un número equivocado y les bloquearon la rueda igualmente.' },
+        { tipo: 'parrafo', texto: 'En el parquímetro, en efectivo o con MB Way, o con una app: ePark, que es la de EMEL, Via Verde Estacionar, Telpark, EasyPark o paySimplex. Telpark y EasyPark son las mismas que se usan en España, así que si ya tienes una, te sirve aquí. Revisa la matrícula antes de confirmar: en 2026 hay conductores que pagaron con un número mal puesto y les bloquearon la rueda igual.' },
         { tipo: 'subseccion', texto: 'Qué pasa si no pagas' },
-        { tipo: 'parrafo', texto: 'Aparcar sin pagar o pasarte del tiempo se multa con entre 30 y 150 €. Si además te bloquean la rueda, para liberarla pagas la multa y la tasa de bloqueo: varios conductores cuentan en el Portal da Queixa que en 2026 pagaron 117 € (30 € de multa y 87 € de tasa). Un parquímetro averiado no te da permiso para aparcar gratis: paga con la app o busca otra máquina.' },
+        { tipo: 'parrafo', texto: 'La multa por no pagar o por pasarte de tiempo va de 30 a 150 €. Si además te bloquean la rueda, pagas la multa y la tasa del bloqueo: en el Portal da Queixa, varios conductores cuentan que en 2026 les costó 117 € (30 de multa y 87 de tasa). Un parquímetro roto tampoco te deja aparcar gratis: paga con la app o busca otra máquina.' },
 
         { tipo: 'subtitulo', texto: 'Dónde se puede aparcar gratis' },
-        { tipo: 'parrafo', texto: 'En el centro, entre semana y en horario de pago, no cuentes con encontrar sitio gratis. Fuera de las zonas de EMEL no se paga, pero quedan lejos y EMEL sigue ampliando el mapa. Antes de dejar el coche, míralo en la web de EMEL o en ePark: que no veas un parquímetro no significa que sea gratis.' },
+        { tipo: 'parrafo', texto: 'En el centro, entre semana y en horario de pago, no cuentes con ello. Fuera de las zonas de EMEL no se paga, pero quedan lejos y EMEL sigue ampliando el mapa. Que no veas un parquímetro no quiere decir que sea gratis: compruébalo en ePark o en la web de EMEL.' },
         { tipo: 'lista', items: [
-          'Campo Grande, el fin de semana: no se paga ni el sábado ni el domingo.',
-          'Universidade, el domingo y el sábado a partir de las 14:00.',
-          'Parques Navegante (Ameixoeira, Avenida de Pádua, Colégio Militar y Condes de Carnide): gratis de 7:30 a 21:00, pero solo con un pase de transporte registrado en el aparcamiento.',
+          'Campo Grande, el sábado y el domingo.',
+          'Universidade, el domingo y el sábado desde las 14:00.',
+          'Los Parques Navegante (Ameixoeira, Avenida de Pádua, Colégio Militar y Condes de Carnide) son gratis de 7:30 a 21:00, pero no para quien viene de visita: hace falta un pase mensual registrado en cada aparcamiento, y la Navegante ocasional, con zapping o con el billete de 24 horas, no lo lleva.',
         ] },
-        { tipo: 'parrafo', texto: 'Los Parques Navegante son para quien vive aquí y tiene pase mensual: hay que registrarse en cada aparcamiento con la tarjeta Navegante y el pase cargado. La Navegante ocasional que compran los turistas, con zapping o con el billete de 24 horas, no lleva pase, así que no te sirve.' },
         { tipo: 'aviso', texto: 'En la Navidad de 2025, la Câmara dejó gratis Campo Grande, Universidade, Alcântara y Avenida de Pádua algunos fines de semana de diciembre, con lanzadera o transporte gratis hasta la Baixa. Si viajas en diciembre, mira si este año lo repite.' },
 
-        { tipo: 'subtitulo', texto: 'Barrios donde no puedes entrar en coche' },
-        { tipo: 'parrafo', texto: 'Alfama, el Castelo, el Bairro Alto y Santa Catarina con la Bica son zonas de acceso restringido. Las entradas tienen bolardos que EMEL controla a distancia las 24 horas, y solo pasan residentes, comercios y vehículos autorizados. Si el GPS te manda por ahí, busca otra ruta.' },
-        { tipo: 'parrafo', texto: 'Si tu alojamiento está dentro de una de estas zonas, pregúntale antes de llegar cómo hacerlo con las maletas. El reglamento permite autorizar entradas puntuales, pero se tramitan con EMEL y no se improvisan delante del bolardo.' },
-        { tipo: 'parrafo', texto: 'Aparte de esto, la Baixa y la Avenida da Liberdade son zona de bajas emisiones: los días laborables, de 7:00 a 21:00, no pueden circular coches matriculados antes del año 2000. En una zona más amplia alrededor, el límite es 1996.' },
+        { tipo: 'subtitulo', texto: 'Barrios donde no se entra en coche' },
+        { tipo: 'parrafo', texto: 'Alfama, el Castelo, el Bairro Alto y Santa Catarina con la Bica tienen el acceso restringido. En las entradas hay bolardos que EMEL controla a distancia las 24 horas, y solo pasan residentes, comercios y vehículos autorizados. Si el GPS te mete por ahí, busca otra ruta.' },
+        { tipo: 'parrafo', texto: 'Si duermes dentro de una de estas zonas, escribe al alojamiento antes de llegar y pregúntale cómo hacerlo con las maletas. El reglamento permite autorizar entradas puntuales, pero se tramitan antes con EMEL: delante del bolardo ya es tarde. Los aparcamientos más cercanos son Campo das Cebolas para Alfama, Chão do Loureiro para el Castelo y Calçada do Combro para el Bairro Alto y la Bica. El último tramo, a pie.' },
+        { tipo: 'parrafo', texto: 'La Baixa y la Avenida da Liberdade son, además, zona de bajas emisiones: los días laborables, de 7:00 a 21:00, no pueden circular coches matriculados antes del año 2000. En una zona más amplia alrededor, el límite es 1996.' },
         { tipo: 'enlace', texto: 'Cómo es Alfama y cómo recorrerla a pie.', href: '/blog/alfama-historia-guia', label: 'Alfama: historia y qué ver' },
 
         { tipo: 'subtitulo', texto: 'Si vienes en coche desde España' },
         { tipo: 'lista', items: [
-          'Tus apps de aparcamiento te sirven: EMEL acepta pagos con Telpark y EasyPark.',
           'Los dos puentes sobre el Tajo, el 25 de Abril y el Vasco da Gama, solo cobran peaje en dirección a Lisboa.',
-          'Si cruzas por el Vasco da Gama, llegas junto a Oriente, que tiene metro (línea Roja). Allí hay aparcamientos privados: compara el precio por varios días antes de entrar.',
-          'Si alquilas coche para recorrer Portugal, recógelo el día que salgas de Lisboa: dentro de la ciudad no lo vas a necesitar.',
+          'Entrando por el Vasco da Gama llegas al lado de Oriente, que tiene metro (línea Roja) y aparcamientos privados. Compara el precio de varios días antes de entrar.',
+          'Si alquilas coche para recorrer Portugal, recógelo el día que salgas de Lisboa. Dentro de la ciudad no lo vas a necesitar.',
           'Pregunta al alojamiento si tiene garaje, cuánto cobra y si tu coche cabe por la entrada.',
         ] },
         { tipo: 'enlace', texto: 'Tren, autobús o coche: cuándo compensa cada uno fuera de Lisboa.', href: '/blog/como-moverse-por-portugal', label: 'Cómo moverse por Portugal' },
-
-        { tipo: 'subtitulo', texto: 'Qué elegir según tu viaje' },
-        { tipo: 'lista', items: [
-          'Pasas el día en Lisboa y duermes fuera: Campo Grande o Universidade, y metro.',
-          'Te quedas tres días o más y no vas a usar el coche: Campo Grande o Universidade si son días laborables; si no, compara con los precios por varios días de los aparcamientos privados.',
-          'Llegas de noche, con niños o con mucho equipaje: un aparcamiento de EMEL en el centro o el garaje del alojamiento.',
-          'Duermes en Alfama, el Castelo, el Bairro Alto o la Bica: Campo das Cebolas, Chão do Loureiro o Calçada do Combro, y el último tramo a pie.',
-        ] },
         { tipo: 'enlace', texto: 'Si todavía no has reservado, elige la zona pensando también en el coche.', href: '/blog/donde-alojarse-en-lisboa', label: 'Dónde alojarse en Lisboa' },
-        { tipo: 'enlace', texto: 'Suma el aparcamiento al resto de gastos del viaje.', href: '/calculadora-presupuesto-lisboa', label: 'Calculadora de presupuesto' },
         { tipo: 'nota', texto: 'Tarifas y horarios de EMEL consultados el 5 de diciembre de 2026. Las tarifas nuevas se están aplicando poco a poco: si el parquímetro marca otra cosa, vale lo que marque.' },
       ],
+    },
+    fotos: {
+      'en-el-centro-abiertos-dia-y-noche': {
+        src: '/images/lisboa-originales/baixa-coches-senal-aparcamiento.webp',
+        alt: 'Una calle de la Baixa con coches circulando y, a la izquierda, el cartel azul de un aparcamiento',
+      },
     },
     essentials: {
       type: 'transport',
       sourceBlocks: [],
       rows: [
-        { label: 'Lo más barato', value: 'Campo Grande o Universidade (EMEL), junto al metro: 2,60 € al día como máximo entre semana.' },
-        { label: 'En el centro', value: 'Calçada do Combro, Chão do Loureiro y Campo das Cebolas: abiertos 24 horas, de 13,05 a 25 € al día.' },
+        { label: 'Lo más barato', value: 'Campo Grande o Universidade, junto al metro: 2,60 € al día como máximo entre semana.' },
+        { label: 'En el centro', value: 'Calçada do Combro, Chão do Loureiro y Campo das Cebolas: abiertos día y noche, de 13,05 a 25 € al día.' },
         { label: 'En la calle', value: 'De 0,85 a 2,10 € la hora según el color de la zona, con 2 o 4 horas como máximo.' },
         { label: 'Cómo pagar', value: 'Parquímetro o app: ePark, Telpark, EasyPark, Via Verde Estacionar o paySimplex.' },
         { label: 'Sin coche', value: 'Alfama, Castelo, Bairro Alto y Bica: solo residentes y vehículos autorizados.' },
@@ -164,23 +163,24 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       ],
     },
     pendiente: [
+      'Toque personal: si has aparcado alguna vez en Lisboa (o te han bloqueado la rueda, o has visto los bolardos de Alfama), dime una frase tuya y la pongo. Hoy la única frase en primera persona es «Yo me muevo en metro con la Navegante».',
       'Fotografiar un parquímetro de cada color con la tarifa nueva y una señal de «Bilhete Diário».',
       'Preguntar a EMEL (211 163 060 o en caja) si el máximo diario se cuenta por 24 horas o por día del calendario, y si se puede dejar el coche varias noches en Campo Grande y Universidade.',
       'Altura máxima de entrada (gálibo) y medios de pago de Calçada do Combro, Chão do Loureiro y Campo das Cebolas; comprobar si aceptan tarjetas extranjeras en la caja.',
       'Horario y estado de los ascensores del Castelo (Chão do Loureiro) y de la Sé (Campo das Cebolas); fotos del acceso desde cada aparcamiento.',
       'Minutos a pie de Campo Grande y Universidade a su estación de metro.',
-      'Confirmar si la Câmara repite en diciembre de 2026 la campaña de aparcamiento gratis de Navidad; si no, quitar la nota.',
+      'Confirmar si la Câmara repite en diciembre de 2026 la campaña de aparcamiento gratis de Navidad; si no, quitar el aviso.',
       'Colégio Militar: la ficha de EMEL estaba en mantenimiento el 5/12; no se usa su tarifa hasta poder comprobarla.',
       'Aparcamientos privados de Oriente y del centro: precios por varios días comprobados (sin enlace de afiliado hasta que José lo apruebe).',
-      'Fotos propias para portada y secciones: no hay ninguna foto real de aparcamientos de Lisboa en el repositorio.',
+      'Fotos: portada y foto de la Baixa son tuyas (lisboa-originales). En la de la Baixa se han difuminado las dos matrículas; el original sigue sin tocar. Falta una foto de un aparcamiento de EMEL por dentro o de su entrada.',
     ],
   },
 
   'donde-dejar-maletas-lisboa': {
     article: {
-      titulo: 'Dónde dejar las maletas en Lisboa: estaciones, aeropuerto y consignas',
+      titulo: 'Dónde dejar las maletas en Lisboa',
       descripcion: 'Dónde guardar el equipaje en Lisboa antes del check-in o después del check-out: taquillas de tren en Rossio, Cais do Sodré, Oriente y Sete Rios, las del aeropuerto con sus precios, consignas en tiendas y servicios que recogen las maletas.',
-      subtitulo: 'Qué abre de noche, cuánto tiempo puedes dejarlas y qué cabe en cada taquilla.',
+      subtitulo: 'Taquillas de tren, del aeropuerto y consignas: qué abre de noche, cuánto tiempo puedes dejarlas y qué cabe en cada una.',
       seoTitle: 'Dónde dejar las maletas en Lisboa: estaciones y aeropuerto',
       metaDescription: 'Taquillas en Rossio, Cais do Sodré, Oriente y Sete Rios (máximo 24 horas), las del aeropuerto, abiertas día y noche desde 3,60 €, y qué hacer si vuelas tarde.',
       imagen: '/images/commons/rossio-andenes-ingolfbln-wikimedia.webp',
@@ -189,7 +189,7 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       fecha: '5 Dic 2026',
       fechaActualizacion: VERIFICADO,
       dateModified: '2026-12-05',
-      minutos: 7,
+      minutos: 6,
       links: [
         { href: '/blog/aeropuerto-lisboa-al-centro', label: 'Del aeropuerto de Lisboa al centro' },
         { href: '/blog/estacion-oriente-lisboa', label: 'Estación de Oriente' },
@@ -211,9 +211,9 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
         { label: 'LisbonLisboaPortugal: la terminal de autobuses de Sete Rios', href: 'https://lisbonlisboaportugal.com/lisbon-transport/Sete-Rois-Bus-Station.html' },
       ],
       contenido: [
-        { tipo: 'parrafo', texto: 'Para dejar las maletas en Lisboa tienes tres tipos de sitio. Las taquillas de las estaciones de tren de Rossio, Cais do Sodré, Oriente y Sete Rios, que solo abren mientras abre la estación y guardan como máximo 24 horas. Las del aeropuerto, abiertas día y noche, desde 3,60 € las tres primeras horas. Y las consignas en tiendas y hoteles que se reservan por app. Antes de pagar nada, pregunta en el alojamiento si te las guarda.' },
+        { tipo: 'parrafo', texto: 'Pongamos que dejas el alojamiento a las once y tu vuelo sale a las nueve de la noche. Para esas horas, lo más cómodo suele ser el aeropuerto: las taquillas están fuera de la Terminal 1, abren día y noche y las tres primeras horas cuestan desde 3,60 €. Las de las estaciones de tren (Rossio, Cais do Sodré, Oriente y Sete Rios) cierran cuando cierra la estación y guardan como máximo 24 horas. Antes de pagar nada, pregunta en el alojamiento si te las guarda.' },
 
-        { tipo: 'subtitulo', texto: 'Qué opción te conviene' },
+        { tipo: 'subtitulo', texto: 'Dónde dejarlas según tu plan' },
         { tipo: 'tabla', texto: 'Dónde dejar las maletas según tu plan', columnas: ['Tu plan', 'Dónde', 'Por qué'], filas: [
           ['Llegas por la mañana y entras al alojamiento por la tarde', 'En el alojamiento o en la estación más cercana', 'No cruzas la ciudad dos veces con las maletas'],
           ['Último día y vuelo por la noche', 'Taquillas del aeropuerto', 'Abren las 24 horas y es donde vas a terminar el día'],
@@ -225,62 +225,64 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
         ] },
 
         { tipo: 'subtitulo', texto: 'Taquillas en las estaciones de tren' },
-        { tipo: 'parrafo', texto: 'CP, la compañía de trenes, tiene taquillas automáticas en cuatro estaciones de Lisboa: Rossio, Cais do Sodré, Oriente y Sete Rios, y otra en Cascais. Las gestiona Portugal Luggage. Puedes dejar la maleta como máximo 24 horas, y solo abren mientras está abierta la estación, así que no sirven para recogerlas de madrugada.' },
+        { tipo: 'parrafo', texto: 'CP tiene taquillas automáticas en cuatro estaciones de Lisboa (Rossio, Cais do Sodré, Oriente y Sete Rios) y en la de Cascais. Las lleva una empresa, Portugal Luggage. Guardan como máximo 24 horas y solo abren mientras está abierta la estación: de madrugada no puedes sacar nada.' },
         { tipo: 'tabla', texto: 'Dónde están las taquillas dentro de cada estación, según Portugal Luggage', columnas: ['Estación', 'Dónde están', 'Te viene bien si…'], filas: [
           ['Rossio', 'En la planta de los andenes, junto a las taquillas de billetes y al lado del hostel', 'Vas a Sintra o te mueves por la Baixa y el Chiado'],
           ['Cais do Sodré', 'En el pasillo que sale a la calle por el lado del río', 'Vas a Belém o Cascais, o cruzas en barco a Cacilhas'],
           ['Oriente', 'En una sala de consigna en la planta -1, junto a la comisaría de la PSP', 'Llegas o te vas en tren de largo recorrido o en autobús, o vas al aeropuerto'],
           ['Sete Rios', 'Cerca de la taquilla de billetes y en la planta -1, junto al Lidl', 'Viajas con Rede Expressos, cuya terminal está al lado'],
         ] },
-        { tipo: 'parrafo', texto: 'Portugal Luggage no publica precios en su web, y los que circulan por internet no coinciden: entre 3 y 9 € al día, según quién lo cuente y el tamaño. Pagas lo que marque la máquina.' },
+        { tipo: 'parrafo', texto: 'Portugal Luggage no publica precios, y los que circulan por internet van de 3 a 9 € al día, según quién lo cuente y el tamaño. Vale lo que marque la máquina.' },
         { tipo: 'subseccion', texto: 'Qué cabe en cada tamaño' },
         { tipo: 'tabla', texto: 'Medidas interiores de las taquillas de Lisboa publicadas por Portugal Luggage (ancho × alto × fondo)', columnas: ['Tamaño', 'Medidas', 'Qué cabe, por medidas'], filas: [
           ['Pequeña', '34 × 43,3 × 79,8 cm', 'Una maleta de cabina de 55 × 40 × 20 cm, tumbada hacia el fondo'],
           ['Mediana', '34 × 58,8 × 79,8 cm', 'Una maleta grande de facturar de unos 75 cm, tumbada y justa'],
           ['Grande', '51,2 × 89,7 × 79,8 cm', 'Dos maletas de cabina, una al lado de la otra'],
         ] },
-        { tipo: 'parrafo', texto: 'Las ruedas y las asas también ocupan: si tu maleta va justa en las medidas, cuenta con la talla siguiente.' },
-        { tipo: 'aviso', texto: 'Portugal Luggage también menciona una taquilla en Santa Apolónia, pero CP no incluye esa estación en su lista. Si llegas allí, no cuentes con ella sin comprobarlo.' },
+        { tipo: 'parrafo', texto: 'Las ruedas y las asas también ocupan: con una maleta que va justa, coge la talla siguiente.' },
+        { tipo: 'aviso', texto: 'Portugal Luggage también menciona una taquilla en Santa Apolónia, pero CP no incluye esa estación en su lista. No cuentes con ella sin comprobarlo.' },
 
         { tipo: 'subtitulo', texto: 'Taquillas del aeropuerto' },
-        { tipo: 'parrafo', texto: 'Están fuera del edificio de la Terminal 1, en la planta de Salidas, antes del control de seguridad. Hay 234, abren las 24 horas y puedes dejar la maleta hasta 72 horas. Al cerrar pagas el mínimo de tres horas, y lo que pase de ahí lo pagas al recogerla.' },
+        { tipo: 'parrafo', texto: 'Están fuera del edificio de la Terminal 1, en la planta de Salidas, antes del control de seguridad. Son 234, abren las 24 horas y aguantan hasta 72 horas. Al cerrar pagas el mínimo de tres horas, y el resto, al recoger.' },
         { tipo: 'tabla', texto: 'Lo que pagas en total por taquilla: el mínimo de 3 horas más el suplemento que publica ANA', columnas: ['Tamaño (cm)', 'Hasta 3 h', 'Hasta 24 h', 'Hasta 48 h', 'Hasta 72 h'], filas: [
           ['S · 36 × 48 × 88', '3,60 €', '12 €', '18 €', '46,80 €'],
           ['M · 36 × 65 × 88', '6 €', '16,80 €', '25,20 €', '51,60 €'],
           ['L · 36 × 99 × 88', '9,60 €', '26,40 €', '40,80 €', '67,20 €'],
           ['XL · 72 × 99 × 88', '14,40 €', '38,40 €', '55,20 €', '81,60 €'],
         ] },
-        { tipo: 'parrafo', texto: 'Dos cosas que no se ven en la tabla. En las taquillas S y M, guardar la maleta 72 horas cuesta más del doble que guardarla 48. Y si abres la taquilla antes de tiempo para sacar algo, el alquiler se termina y vuelves a pagar desde el principio.' },
-        { tipo: 'parrafo', texto: 'Se paga con tarjeta, Apple Pay o Google Pay. No se puede dejar comida perecedera ni objetos de valor, y ANA no responde de robos ni daños. Pasadas las 72 horas se cobra un suplemento de 25,20 € al día.' },
-        { tipo: 'parrafo', texto: 'Si tu vuelo sale de la Terminal 2, las taquillas te quedan en la Terminal 1: recoge las maletas y coge el autobús gratuito entre terminales, que pasa cada 12 minutos.' },
+        { tipo: 'parrafo', texto: 'En las S y M, 72 horas cuestan más del doble que 48. Y si abres la taquilla antes de tiempo para sacar algo, el alquiler se acaba y vuelves a pagar desde cero.' },
+        { tipo: 'parrafo', texto: 'Se paga con tarjeta, Apple Pay o Google Pay. No se puede dejar comida que se estropee ni objetos de valor, y ANA no responde de robos ni daños. Pasadas las 72 horas, cobra 25,20 € más por día.' },
+        { tipo: 'parrafo', texto: 'Si tu vuelo sale de la Terminal 2, recoge las maletas en la Terminal 1 y coge el autobús gratuito entre terminales, que pasa cada 12 minutos.' },
         { tipo: 'subseccion', texto: 'Si tu vuelo sale por la noche' },
-        { tipo: 'parrafo', texto: 'Tienes dos formas de hacerlo. La primera: al dejar el alojamiento, vas en metro al aeropuerto, guardas las maletas y vuelves al centro. Son dos viajes de metro más, 1,72 € cada uno con zapping, y por la noche ya no tienes que pasar a recogerlas. La segunda: si tu alojamiento queda lejos de la línea Roja, déjalas en la estación de tren más cercana y recógelas de camino al aeropuerto antes de que cierre.' },
+        { tipo: 'parrafo', texto: 'Lo más sencillo es ir en metro al aeropuerto al dejar el alojamiento, guardar las maletas y volver al centro a pasar el día. Son dos viajes más, a 1,72 € cada uno con zapping, y por la noche no tienes que pasar a recogerlas. Si tu alojamiento queda lejos de la línea Roja, puede compensar dejarlas en la estación de tren más cercana y recogerlas de camino, antes de que cierre.' },
         { tipo: 'enlace', texto: 'Metro, taxi o Uber entre el aeropuerto y el centro, con los transbordos.', href: '/blog/aeropuerto-lisboa-al-centro', label: 'Del aeropuerto de Lisboa al centro' },
 
         { tipo: 'subtitulo', texto: 'Otras taquillas cerca de Rossio' },
-        { tipo: 'parrafo', texto: 'En la estación de metro de Rossio y en el aparcamiento subterráneo de la Praça da Figueira (planta -1, abierto las 24 horas) hay taquillas de City Lockers que no hace falta reservar. Los precios que se publican vienen de webs de consigna: según la comparativa de LUGGit de noviembre de 2026, la pequeña cuesta 6 € hasta 12 horas y 7,50 € hasta 24, la mediana 9 € y la grande 11,50 € al día.' },
-        { tipo: 'parrafo', texto: 'Las del metro tienen una ventaja si después vas al aeropuerto: estás en una estación de la línea Verde, y de ahí al aeropuerto solo hay un cambio, a la Roja en Alameda.' },
+        { tipo: 'parrafo', texto: 'En la estación de metro de Rossio y en el aparcamiento subterráneo de la Praça da Figueira (planta -1, abierto las 24 horas) hay taquillas de City Lockers que no hace falta reservar. Sus precios solo los publican webs de consigna: según la comparativa de LUGGit de noviembre de 2026, la pequeña cuesta 6 € hasta 12 horas y 7,50 € hasta 24; la mediana, 9 €, y la grande, 11,50 € al día.' },
+        { tipo: 'parrafo', texto: 'Las del metro están en la línea Verde. Para ir después al aeropuerto hay un solo cambio, a la Roja en Alameda.' },
 
         { tipo: 'subtitulo', texto: 'Consignas en tiendas y hoteles' },
-        { tipo: 'parrafo', texto: 'Stasher, Bounce, Radical Storage, Nannybag o LuggageHero tienen cientos de puntos en Lisboa: tiendas, cafés y hoteles que te guardan la maleta si reservas por la app. Anuncian precios desde 1,49 o 1,95 € por maleta y día, pero alguna suma una tarifa por maleta al reservar. Antes de elegir, mira tres cosas: el precio final por todas tus maletas, a qué hora cierra ese punto y las opiniones más recientes.' },
+        { tipo: 'parrafo', texto: 'Stasher, Bounce, Radical Storage, Nannybag o LuggageHero tienen cientos de puntos en Lisboa: tiendas, cafés y hoteles que te guardan la maleta si reservas por la app. Anuncian desde 1,49 o 1,95 € por maleta y día, pero alguna añade una tarifa al reservar. Compara el precio final por todas tus maletas, la hora a la que cierra el punto y las opiniones recientes.' },
 
         { tipo: 'subtitulo', texto: 'Servicios que recogen y entregan las maletas' },
-        { tipo: 'parrafo', texto: 'La otra forma es que alguien recoja las maletas donde estés y te las lleve después al aeropuerto, a otro alojamiento o a la terminal de cruceros. En Lisboa lo hace, por ejemplo, LUGGit: un conductor se las lleva precintadas y las sigues en la app. Anuncia precios desde 2 € por maleta, pero el total depende del recorrido, de las horas y de cuántas lleves, así que míralo antes de pagar. Incluye un seguro de 500 € por maleta.' },
-        { tipo: 'parrafo', texto: 'Compensa sobre todo cuando tu última parada no es donde dejaste las maletas: un vuelo de noche después de pasar el día en Belém, o un cambio de hotel a media estancia.' },
+        { tipo: 'parrafo', texto: 'También puedes hacer que alguien recoja las maletas donde estés y las lleve al aeropuerto, a otro alojamiento o a la terminal de cruceros. En Lisboa lo hace, por ejemplo, LUGGit: un conductor se las lleva precintadas y las sigues en la app. Anuncia precios desde 2 € por maleta, pero el total depende del recorrido, de las horas y de cuántas lleves. Incluye un seguro de 500 € por maleta.' },
+        { tipo: 'parrafo', texto: 'Compensa sobre todo cuando no acabas el día donde dejaste las maletas: un vuelo de noche después de pasar el día en Belém, o un cambio de hotel a mitad del viaje.' },
 
         { tipo: 'subtitulo', texto: 'Antes de cerrar la taquilla' },
         { tipo: 'lista', items: [
           'Saca el pasaporte o el DNI, la medicación y el cargador del móvil.',
           'Haz una foto del número de taquilla y del código o el recibo.',
           'Si vas a volver tarde a una estación, mira a qué hora cierra.',
-          'En el aeropuerto, no abras la taquilla para sacar algo: el alquiler se termina.',
         ] },
-        { tipo: 'enlace', texto: 'Si el día de Sintra coincide con el de las maletas, sales de Rossio.', href: '/blog/sintra-desde-lisboa', label: 'Sintra desde Lisboa' },
-        { tipo: 'enlace', texto: 'Cómo orientarte en una estación con metro, trenes y autobuses.', href: '/blog/estacion-oriente-lisboa', label: 'Estación de Oriente' },
-        { tipo: 'aviso', texto: 'Datos de CP, ANA y Portugal Luggage consultados el 5 de diciembre de 2026. Los precios de las taquillas de tren y de City Lockers no son oficiales.' },
+        { tipo: 'enlace', texto: 'El tren a Sintra sale de Rossio, que tiene taquillas en la planta de los andenes.', href: '/blog/sintra-desde-lisboa', label: 'Sintra desde Lisboa' },
+        { tipo: 'nota', texto: 'Datos de CP, ANA y Portugal Luggage consultados el 5 de diciembre de 2026.' },
       ],
     },
     fotos: {
+      'taquillas-en-las-estaciones-de-tren': {
+        src: '/images/lisboa-originales/estacion-oriente-lisboa/estacion-oriente-lisboa-tren-cubierta-calatrava.jpg',
+        alt: 'Andenes de la estación de Oriente de noche, bajo la cubierta de Calatrava, con un tren de cercanías parado',
+      },
       'taquillas-del-aeropuerto': {
         src: '/images/commons/aeropuerto-lisboa-terminal-1-wikimedia.webp',
         alt: 'Fachada de la Terminal 1 del aeropuerto de Lisboa al atardecer, con viajeros cruzando con maletas de ruedas',
@@ -298,6 +300,7 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       ],
     },
     pendiente: [
+      'Toque personal: si alguna vez has dejado maletas en Lisboa, o sabes qué hacen los alojamientos que conoces, dime una frase tuya y la pongo. Hoy el artículo no tiene ninguna frase en primera persona.',
       'Fotografiar la tabla de precios de Portugal Luggage en Rossio, Cais do Sodré, Oriente y Sete Rios, y anotar los medios de pago (¿solo monedas?).',
       'Horario de apertura y cierre de cada una de esas cuatro estaciones.',
       'Comprobar si hay taquillas en Santa Apolónia y en la terminal de autobuses de Sete Rios (Rede Expressos).',
@@ -305,7 +308,7 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       'Taquillas del aeropuerto: foto de la zona y de la tabla de precios, y si suelen estar llenas a mediodía.',
       'Minutos a pie desde cada taquilla al andén o a la salida del metro.',
       'LUGGit: no poner enlace de afiliado, descuento ni código hasta que la colaboración esté confirmada por escrito. Si se confirma, un único bloque en «Servicios que recogen y entregan las maletas», con el aviso de afiliado.',
-      'Fotos: la portada (andenes de Rossio, 2012) y la del aeropuerto (Terminal 1, 2014) son de Wikimedia Commons. Faltan fotos propias de las taquillas y de sus tablas de precios, que no existen en Commons.',
+      'Fotos: portada (andenes de Rossio, 2012) y aeropuerto (Terminal 1, 2014) son de Wikimedia Commons; la de Oriente es tuya. Faltan fotos propias de las taquillas y de sus tablas de precios.',
     ],
   },
 };
