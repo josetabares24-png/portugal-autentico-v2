@@ -11,6 +11,10 @@
 - Fotos de José: Rua da Adiça (portada de aparcar), Baixa con cartel de aparcamiento (matrículas difuminadas en copia), Oriente de noche (maletas).
 - Pendiente de José: una frase suya en primera persona para cada artículo, si la tiene; si no, se publican sin ella.
 
+## Versión 4 (5/12, noche, D-092): dudas resueltas con fuentes
+
+Navidad 2026, siete Parques Navegante, precios de taquillas contrastados (Stasher, LuggageHero además de LUGGit), sección de City Lockers para varios días y «Lo esencial» sin repetir la entrada. Detalle y lo que sigue sin resolver en [D-092](../06-DECISIONS.md).
+
 ## Versión 3 (5/12, noche, D-091): auditoría de fotos
 
 José: «Hazle auditoría, yo creo que faltan más fotos». En el blog publicado solo cinco artículos llevan fotos dentro del texto (mediana 2, máximo 4); «Belém antes de 1940» lleva 5. Objetivo: una foto real en cada sección donde enseña algo, ninguna de adorno.

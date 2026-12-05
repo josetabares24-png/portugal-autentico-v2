@@ -1,3 +1,7 @@
+## 5 diciembre 2026 (noche) — Borradores: dudas resueltas con fuentes (D-092)
+
+Navidad 2026 y Parques Navegante actualizados con EMEL y prensa; precios de taquillas contrastados fuera de LUGGit (Stasher, LuggageHero); nueva sección de City Lockers para varios días; «Lo esencial» ya no repite la entrada. Queda para José: llamada a EMEL (24 h y noches en Campo Grande), visita con fotos de taquillas y una frase suya. Sigue `noindex`, sin merge.
+
 ## 5 diciembre 2026 (noche) — Borradores: auditoría de fotos (D-091)
 
 Aparcar pasa a 5 fotos y maletas a 4, todas reales y casi todas de José; «Si tu vuelo sale por la noche» sube a H2. Pendiente de José: confirmar la procedencia de dos fotos de `public/images` y, si quiere, adjuntar candidatas de Commons (puente Vasco da Gama, Cais do Sodré, Campo das Cebolas). Sigue `noindex`, sin merge.
