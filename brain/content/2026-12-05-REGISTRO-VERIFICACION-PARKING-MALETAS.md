@@ -35,7 +35,7 @@ Estado: `noindex, nofollow`, fuera del sitemap, `notFound()` en producción. No 
 | Estaciones con taquillas | Rossio, Cais do Sodré, Oriente, Sete Rios y Santa Apolónia (Portugal Luggage) | CP + portugalluggage.com/sobre, /lisboa y /preços | Oficial |
 | Medidas Portugal Luggage | Las que publica en «sobre» | portugalluggage.com/sobre | Oficial |
 | Taquillas del aeropuerto (ANA) | Medidas, precios por tamaño, suplementos no acumulables, plazo máximo y pago según reglamento 2026 | aeroportolisboa.pt (cacifos), reglamento LIS 2026 (PDF), deliberación final de abril de 2026 (PDF) | Oficial |
-| City Lockers | Metro de Rossio, Praça da Figueira y Santa Apolónia; tarifa oficial; plazo máximo 7 días; pago y horario por ubicación | citylockers.pt (tres fichas) + tarifa en PDF | Oficial |
+| City Lockers | Metro de Rossio (6:30–1:00), Praça da Figueira (24 h), Martim Moniz, Santa Apolónia (8:00–21:00), ascensor da Bica, Chiado, Rua da Conceição y Santos; local con personal en Baixa-Chiado; tarifa oficial; plazo máximo 7 días; tarjeta, monedas o billetes | citylockers.pt (tres fichas) + tarifa en PDF | Oficial |
 | Comparativa «dos maletas de cabina, 8 h, cerca de Rossio» | Solo con precios oficiales de City Lockers y ANA; las apps quedan fuera porque su precio cambia con la fecha | Tarifas oficiales anteriores | Oficial |
 | Servicios de recogida | Descritos sin marca recomendada ni enlace comercial | LUGGit, Stasher, Bounce, LuggageHero, solo como contexto | Comercial, no definitivo |
 
@@ -45,9 +45,11 @@ Regla aplicada: ninguna web de un competidor se usa como fuente definitiva del p
 
 1. «Portugal Luggage no publica precios»: falso. Publica una tabla 2026 en portugalluggage.com/preços, pero es una imagen; WebFetch dio error de servidor y curl un 403, así que los importes no se han podido leer.
 2. Santa Apolónia sí tiene taquillas de Portugal Luggage (antes figuraba como «por comprobar»).
-3. City Lockers no está en Cais do Sodré, Oriente ni Sete Rios, como decían Stasher y LuggageHero. Sus fichas oficiales solo listan el metro de Rossio, Praça da Figueira y Santa Apolónia.
+3. City Lockers no está en Cais do Sodré, Oriente ni Sete Rios, como decían Stasher y LuggageHero. Ninguna de sus ubicaciones oficiales está en esas tres estaciones.
 4. El plazo máximo de 7 días de City Lockers ya está confirmado por la fuente oficial (antes venía de terceros).
 5. Los suplementos de ANA no se suman: la deliberación habla de un único pago adicional para abrir, y las cifras de LUGGit coinciden. La tabla de totales no cambia.
+
+6. Corregido en la revisión final: «Lo esencial» de maletas decía que solo las taquillas del aeropuerto abren de noche, pero las de City Lockers en la Praça da Figueira también abren las 24 horas. Y el medio de pago de las taquillas de tren ya no se atribuye a LUGGit en «Lo esencial».
 
 ## 3. Pendiente de confirmar (llamada o visita)
 
@@ -61,7 +63,8 @@ Regla aplicada: ninguna web de un competidor se usa como fuente definitiva del p
 - Telpark Oriente: confirmar en la entrada los 7 €/día, si son 24 horas y la altura de 1,90 m.
 - Portugal Luggage: importes de la tabla 2026 y medios de pago (¿solo monedas?).
 - CP: horario de apertura y cierre de las cinco estaciones (no lo publica en una página).
-- Precio de la taquilla de la tienda Surf del aeropuerto.
+- Precio de la taquilla Surf del aeropuerto.
+- Fila de la estación de tren en la comparativa de maletas: hoy da 3–5 € según Stasher y LUGGit porque la tabla oficial es una imagen. Sustituir por el precio de la taquilla grande en cuanto José mande la captura.
 - Si las taquillas del aeropuerto suelen estar llenas a mediodía.
 - Minutos a pie de cada taquilla al andén o a la salida del metro.
 - Frase personal de José: una por artículo. Aparcar solo tiene «Yo me muevo en metro con la Navegante»; maletas no tiene ninguna.

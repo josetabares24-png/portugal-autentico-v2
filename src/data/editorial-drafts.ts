@@ -322,9 +322,9 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       type: 'practical',
       sourceBlocks: [],
       rows: [
-        { label: 'Abiertas de noche', value: 'Solo las del aeropuerto, en Salidas de la Terminal 1. Las de tren cierran con la estación.' },
+        { label: 'Abiertas de noche', value: 'Las del aeropuerto, en Salidas de la Terminal 1, y las de City Lockers en el aparcamiento de la Praça da Figueira. Las de tren cierran con la estación.' },
         { label: 'Más de 24 horas', value: 'Aeropuerto, hasta 72 horas; City Lockers, hasta 7 días.' },
-        { label: 'Cómo pagar', value: 'City Lockers: tarjeta, monedas o billetes. Aeropuerto: tarjeta o móvil. Tren: monedas, según LUGGit.' },
+        { label: 'Cómo pagar', value: 'City Lockers: tarjeta, monedas o billetes. Aeropuerto: tarjeta o móvil. Tren: Portugal Luggage no lo publica; lleva monedas por si acaso.' },
         { label: 'Si vuelas desde la T2', value: 'Las taquillas están en la Terminal 1; el autobús entre terminales es gratis y pasa cada 12 minutos.' },
         { label: 'No las dejes', value: 'Con el pasaporte o el DNI, la medicación o el cargador dentro.' },
       ],
