@@ -1,3 +1,7 @@
+## 6 diciembre 2026 — Borradores: revisión de ChatGPT integrada y lectura de turista (D-095)
+
+Se quedan las correcciones de ChatGPT que confirman las fuentes (multa y bloqueo oficiales, extras del aeropuerto, una M para dos maletas de cabina, vuelo de noche). Telpark Oriente vuelve a 7 € al día, que es lo que publica su ficha: los 9,90 € no tenían fuente. Vuelven las respuestas concretas que ChatGPT había cambiado por «confirma»: recomendación según el plan, tabla de 1 a 3 días, cargadores, lo más barato para las maletas y precios de las apps. Sigue `noindex`, sin merge.
+
 ## 5 diciembre 2026 (noche) — Borradores: verificación con los operadores y pendientes fuera de la página (D-094)
 
 Datos de City Lockers, Portugal Luggage y ANA tomados de sus fuentes oficiales; nueva sección de Belém en aparcar y comparativa de un caso igual en maletas (dos maletas de cabina, 8 horas, solo precios oficiales). La caja de pendientes ya no se ve en la vista previa: todo está en el [registro interno](content/2026-12-05-REGISTRO-VERIFICACION-PARKING-MALETAS.md). Precios oficiales de Portugal Luggage ya incluidos con la captura de José (la estación de tren no es la opción más barata). Para el 9,5 falta: fotos, llamada a EMEL y una frase suya por artículo. Sigue `noindex`, sin merge.

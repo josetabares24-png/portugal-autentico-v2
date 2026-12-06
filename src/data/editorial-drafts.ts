@@ -52,7 +52,7 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
         { label: 'EMEL: aparcamiento Calçada do Combro', href: 'https://www.emel.pt/pt/parques/calcada-do-combro/' },
         { label: 'EMEL: aparcamiento Chão do Loureiro', href: 'https://www.emel.pt/pt/parques/chao-do-loureiro/' },
         { label: 'EMEL: aparcamiento Campo das Cebolas', href: 'https://www.emel.pt/pt/parques/campo-das-cebolas/' },
-        { label: 'Telpark: aparcamiento de la estación de Oriente (plazas, horario, precio, altura máxima)', href: 'https://www.telpark.com/es/ciudades/lisboa/parking-estacao-ferroviaria-gare-oriente/' },
+        { label: 'Telpark: aparcamiento de la estación de Oriente (plazas, horario, precio, altura máxima y pago)', href: 'https://www.telpark.com/en/cities/lisbon/estacao-ferroviaria-gare-oriente-car-park' },
         { label: 'EMEL: aparcamiento de Belém (horario, plazas y tarifas)', href: 'https://www.emel.pt/pt/parques/belem/' },
         { label: 'EMEL (enero de 2025): zona roja junto a la Torre de Belém', href: 'https://www.emel.pt/pt/noticias/alteracao-tarifario-junto-a-torre-de-belem-20012025/' },
         { label: 'EMEL: Parques Navegante', href: 'https://www.emel.pt/pt/onde-estacionar/parques/parques-navegante/' },
@@ -74,7 +74,7 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
         { label: 'Postal do Algarve, con datos del ACP: los puentes del Tajo solo cobran de sur a norte', href: 'https://postal.pt/auto/esta-e-a-portagem-mais-cara-de-portugal-e-o-preco-para-os-veiculos-de-classe-1-e-ligeiramente-superior-a-2e/' },
       ],
       contenido: [
-        { tipo: 'parrafo', texto: 'Si vienes a Lisboa en coche, Campo Grande y Universidade tienen un máximo diario de 2,60 € y están cerca del metro. En el centro, Calçada do Combro, Chão do Loureiro y Campo das Cebolas abren las 24 horas. Si llegas con niños, mucho equipaje o de noche, compara el garaje de tu alojamiento con estos aparcamientos. Para dejar el coche varios días, confirma las condiciones de estancia antes de entrar.' },
+        { tipo: 'parrafo', texto: 'Depende de cuánto tiempo vayas a dejar el coche. Para varios días, lo más barato que abre día y noche es el aparcamiento cubierto de la estación de Oriente: 7 € al día como máximo, con el metro al lado. Para un día entre semana, Campo Grande: 2,60 €, y la línea Verde te deja en la Baixa sin transbordos. Si quieres el coche cerca del alojamiento, los tres aparcamientos de EMEL del centro abren día y noche y cuestan de 13,05 a 25 € al día. Lo que peor sale es la calle del centro: cara y con 2 horas como máximo.' },
 
         { tipo: 'subtitulo', texto: 'Dónde aparcar barato cerca del metro' },
         { tipo: 'parrafo', texto: 'EMEL, la empresa municipal de aparcamiento, tiene dos aparcamientos al aire libre en la zona universitaria: Campo Grande, con 196 plazas frente al edificio Caleidoscópio, y Universidade, en la mediana de la avenida Professor Gama Pinto. La primera hora cuesta 1,10 €. A las cuatro horas alcanzas el máximo diario publicado: 2,60 €.' },
@@ -84,8 +84,9 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
         ] },
         { tipo: 'parrafo', texto: 'Yo me muevo en metro con la Navegante. Desde Campo Grande, la línea Verde va directa a Rossio, Baixa-Chiado y Cais do Sodré, sin transbordos.' },
         { tipo: 'aviso', texto: 'EMEL no aclara si en estos dos aparcamientos, que son al aire libre, se puede dejar el coche varias noches seguidas. Lee el cartel de la entrada antes de irte.' },
-        { tipo: 'parrafo', texto: 'Otra opción junto al metro es el aparcamiento cubierto de la estación de Oriente, de Telpark, abierto las 24 horas. La tarifa que figura en sus fichas oficiales indexadas es de 1,55 € la primera hora y 9,90 € de máximo diario. Tiene 750 plazas. Consulta la tarifa y la altura permitida en la ficha o con el operador (+351 925 003 158) antes de reservar varios días.' },
+        { tipo: 'parrafo', texto: 'Para varios días, la mejor opción junto al metro es el aparcamiento cubierto de la estación de Oriente, que gestiona Telpark y abre las 24 horas. Según su ficha, la primera hora cuesta 1,40 € y el día, como máximo, 7 €. Tiene 750 plazas y una altura máxima de 1,90 m, así que una furgoneta alta o una autocaravana no cabe. La ficha solo menciona pago en efectivo o con Via Verde: lleva efectivo. Teléfono: 925 003 158.' },
         { tipo: 'parrafo', texto: 'Desde Oriente, la línea Roja va directa al aeropuerto, y al centro se llega con un cambio a la Verde en Alameda.' },
+        { tipo: 'parrafo', texto: 'Campo Grande y Universidade son al aire libre y solo cobran en su horario. Los cubiertos, como el de Oriente o los del centro, abren día y noche y cobran por día.' },
         { tipo: 'enlace', texto: 'Las cuatro líneas, los horarios y cómo hacer transbordo.', href: '/blog/metro-lisboa-guia', label: 'Guía del Metro de Lisboa' },
 
         { tipo: 'subtitulo', texto: 'En el centro, abiertos día y noche' },
@@ -96,21 +97,21 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
           ['Campo das Cebolas', 'Alfama, la Sé y la Baixa junto al río', '205', '1,50 €', '25 €'],
         ] },
         { tipo: 'parrafo', texto: 'Dos de ellos te ahorran cuestas. El edificio de Chão do Loureiro, donde está el aparcamiento, tiene también un supermercado y un ascensor público y gratuito que sube a la Costa do Castelo. Y desde Campo das Cebolas sale el ascensor de la Sé, también gratis, que te deja junto a la catedral.' },
-        { tipo: 'parrafo', texto: 'Si necesitas cargar un coche eléctrico o vas en un vehículo alto, comprueba los cargadores disponibles y la altura de entrada con EMEL antes de ir.' },
+        { tipo: 'parrafo', texto: 'Los tres tienen plazas con cargador para coche eléctrico: 6 en Calçada do Combro, 8 en Chão do Loureiro y 10 en Campo das Cebolas. EMEL no publica la altura máxima de ninguno: si vas en furgoneta, pregúntalo antes en el 211 163 060.' },
 
         { tipo: 'subtitulo', texto: 'Para visitar Belém' },
         { tipo: 'parrafo', texto: 'EMEL tiene un aparcamiento al aire libre en la Rua de Belém, delante de los Pastéis de Belém: 76 plazas, abierto de 8:00 a 2:00. Las dos primeras horas cuestan 1 € cada una; después sube rápido: 3,80 € por tres horas, 5,60 € por cuatro y hasta 30,80 € al día. Sirve para una mañana, no para dejar el coche todo el día.' },
         { tipo: 'parrafo', texto: 'Junto a la Torre de Belém la calle es zona roja desde enero de 2025: se paga de lunes a viernes de 9:00 a 19:00 y los sábados de 9:00 a 13:00, con dos horas como máximo. Si ya tienes el coche aparcado en otra parte, no lo muevas: el tren de la línea de Cascais sale de Cais do Sodré y para en Belém.' },
 
         { tipo: 'subtitulo', texto: 'Dónde aparcar en Lisboa varios días' },
-        { tipo: 'parrafo', texto: 'EMEL publica un máximo diario, pero no especifica si se calcula por 24 horas seguidas o por día natural. Si llegas por la tarde y sales al día siguiente, esa diferencia importa. Pide el importe total para tus fechas y confirma si puedes entrar y salir durante la estancia. Telpark también publica un máximo diario, no un presupuesto cerrado para varios días.' },
-        { tipo: 'tabla', texto: 'Opciones para dejar el coche varios días: máximos diarios publicados, no precios de reserva', columnas: ['Aparcamiento', 'Máximo diario', 'Qué confirmar'], filas: [
-          ['Calçada do Combro', '13,05 €', 'Estancia completa y acceso'],
-          ['Chão do Loureiro', '20 €', 'Estancia completa y acceso'],
-          ['Campo das Cebolas', '25 €', 'Estancia completa y acceso'],
-          ['Oriente (Telpark)', '9,90 €', 'Precio final y entradas y salidas'],
+        { tipo: 'parrafo', texto: 'EMEL y Telpark publican un máximo diario, pero no dicen si ese día son 24 horas seguidas o va de medianoche a medianoche. Si entras a las seis de la tarde y sales a las diez del día siguiente, son 16 horas, pero dos fechas. La tabla supone 24 horas seguidas; si cuentan por fecha, puede salirte un día más. Para salir de dudas, pregúntalo en la caja al entrar o llama a EMEL (211 163 060, de lunes a viernes de 8:00 a 20:00 y los sábados de 9:00 a 15:00).' },
+        { tipo: 'tabla', texto: 'Lo que cuesta dejar el coche varios días, con el máximo diario publicado y suponiendo que cubre 24 horas', columnas: ['Aparcamiento', '1 día', '2 días', '3 días'], filas: [
+          ['Oriente (Telpark)', '7 €', '14 €', '21 €'],
+          ['Calçada do Combro', '13,05 €', '26,10 €', '39,15 €'],
+          ['Chão do Loureiro', '20 €', '40 €', '60 €'],
+          ['Campo das Cebolas', '25 €', '50 €', '75 €'],
         ] },
-        { tipo: 'parrafo', texto: 'Para comparar con un parking del centro, suma el transporte de todos los viajeros. Con zapping, dos viajes de metro cuestan 3,44 € por persona (6,88 € para dos). El billete de 24 horas de Carris y Metro cuesta 7,25 € por persona. Si viajas con niños, comprueba sus tarifas y las condiciones de transporte antes de calcular el total.' },
+        { tipo: 'parrafo', texto: 'En tres días, Oriente sale por 21 € y Campo das Cebolas por 75 €. Con los 54 € de diferencia, dos personas pagan de sobra el metro: con zapping cada viaje cuesta 1,72 €, y el billete de 24 horas de metro y autobús, 7,25 € por persona. Campo Grande sería aún más barato (2,60 € el día laborable), pero EMEL no aclara si se puede dejar el coche de noche.' },
         { tipo: 'enlace', texto: 'Qué tarjeta comprar y cuándo compensa el billete de 24 horas.', href: '/blog/tarjeta-navegante-lisboa', label: 'Tarjeta Navegante en Lisboa' },
 
         { tipo: 'subtitulo', texto: 'Aparcar en la calle' },
@@ -147,8 +148,8 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
         { tipo: 'subtitulo', texto: 'Si vienes en coche desde España' },
         { tipo: 'lista', items: [
           'Los dos puentes sobre el Tajo, el 25 de Abril y el Vasco da Gama, solo cobran peaje en dirección a Lisboa.',
-          'Entrando por el Vasco da Gama llegas al lado de Oriente, cuyo aparcamiento cubierto abre las 24 horas. Confirma la tarifa de tu estancia antes de entrar.',
-          'Si viajas en autocaravana: el reglamento de EMEL la excluye de las plazas de pago de la calle (artículo 7) y debes comprobar las dimensiones admitidas antes de elegir un aparcamiento cubierto.',
+          'Entrando por el Vasco da Gama llegas al lado de Oriente, cuyo aparcamiento cubierto abre las 24 horas y cobra como máximo 7 € al día.',
+          'Si viajas en autocaravana: el reglamento de EMEL la excluye de las plazas de pago de la calle (artículo 7) y en el aparcamiento de Oriente no cabe, porque la altura máxima es de 1,90 m.',
           'Si alquilas coche para recorrer Portugal, recógelo el día que salgas de Lisboa. Dentro de la ciudad no lo vas a necesitar.',
           'Pregunta al alojamiento si tiene garaje, cuánto cobra y si tu coche cabe por la entrada.',
         ] },
@@ -168,7 +169,7 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       type: 'transport',
       sourceBlocks: [],
       rows: [
-        { label: 'Junto al metro', value: 'Campo Grande y Universidade: máximo diario de 2,60 €. Oriente (Telpark): 9,90 € de máximo diario, abierto 24 horas. Confirma estancias largas.' },
+        { label: 'Junto al metro', value: 'Campo Grande y Universidade: 2,60 € al día entre semana. Para varios días, Oriente (Telpark): 7 € al día como máximo, abierto 24 horas.' },
         { label: 'En el centro', value: 'Calçada do Combro, Chão do Loureiro y Campo das Cebolas: abiertos día y noche, con máximos diarios de 13,05 a 25 €.' },
         { label: 'En la calle', value: 'De 0,85 a 2,10 € la hora según el color de la zona, con 2 o 4 horas como máximo.' },
         { label: 'Cómo pagar', value: 'Parquímetro o app: ePark, Telpark, EasyPark, Via Verde Estacionar o paySimplex.' },
@@ -299,10 +300,10 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
           ['Aeropuerto, Terminal 1', 'Dos S', '24 €'],
           ['Aeropuerto, Terminal 1', 'Una L', '26,40 €'],
         ] },
-        { tipo: 'parrafo', texto: 'Según estas tarifas, una grande de City Lockers cuesta 9 € durante ocho horas. Los importes de tren son cálculos a partir de la tabla del operador; comprueba el importe en la máquina. En las consignas privadas por maleta, compara el precio final para las dos piezas antes de reservar.' },
+        { tipo: 'parrafo', texto: 'La más barata es una grande de City Lockers: 9 €, casi la mitad que en la estación de tren o que una M del aeropuerto. Los importes del tren salen de la tabla de Portugal Luggage; si la máquina marca otra cosa, vale lo que marque.' },
 
         { tipo: 'subtitulo', texto: 'Consignas en tiendas y hoteles' },
-        { tipo: 'parrafo', texto: 'Stasher, Bounce, Radical Storage, Nannybag y LuggageHero ofrecen consignas en establecimientos asociados. El precio depende del lugar, el equipaje y las condiciones de reserva. Compara el importe final para todas tus maletas, la hora de cierre y las condiciones de cancelación.' },
+        { tipo: 'parrafo', texto: 'Stasher, Bounce, Radical Storage, Nannybag y LuggageHero te guardan las maletas en tiendas, cafés y hoteles si reservas por la app. Cobran por maleta: en su web, Stasher anuncia desde 1,49 € por maleta y día, y Bounce, cerca de Rossio, 3,50 €. Para dos maletas, eso es de 3 a 7 € el día. Compara el precio final, la hora a la que cierra el punto y las condiciones de cancelación.' },
 
         { tipo: 'subtitulo', texto: 'Servicios que recogen y entregan las maletas' },
         { tipo: 'parrafo', texto: 'Servicios como LUGGit recogen el equipaje en una dirección y lo entregan en otra. Solicita un presupuesto para tu recorrido y comprueba la cobertura y las condiciones de entrega antes de reservar.' },
@@ -328,6 +329,7 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       type: 'practical',
       sourceBlocks: [],
       rows: [
+        { label: 'Lo más barato', value: 'Para unas horas, una grande de City Lockers: 9 € hasta 12 horas, y caben dos maletas de cabina.' },
         { label: 'Abiertas de noche', value: 'Las del aeropuerto, en Salidas de la Terminal 1, y las de City Lockers en el aparcamiento de la Praça da Figueira. Las de tren cierran con la estación.' },
         { label: 'Más de 24 horas', value: 'Aeropuerto, hasta 72 horas; City Lockers, hasta 7 días.' },
         { label: 'Cómo pagar', value: 'City Lockers: tarjeta, monedas o billetes. Aeropuerto: tarjeta o móvil. Tren: Portugal Luggage no lo publica; lleva monedas por si acaso.' },

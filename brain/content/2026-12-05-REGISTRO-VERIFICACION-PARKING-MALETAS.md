@@ -15,7 +15,7 @@ Estado: `noindex, nofollow`, fuera del sitemap, `notFound()` en producción. No 
 | Calçada do Combro (EMEL) | 1,45 € la hora, 13,05 € el día, 24 h, 6 cargadores | emel.pt/pt/parques/calcada-do-combro | Oficial |
 | Chão do Loureiro (EMEL) | 1,45 € la hora, 20 € el día, 24 h, 8 cargadores, ascensor a la Costa do Castelo | emel.pt + Time Out Lisboa + Visit Lisboa | Oficial + prensa |
 | Campo das Cebolas (EMEL) | 1,50 € la hora, 25 € el día, 24 h, 10 cargadores, ascensor de la Sé | emel.pt + Lisboa para Pessoas | Oficial + prensa |
-| Telpark Oriente | 1,40 € la primera hora, máximo 7 €/día, 750 plazas, 24 h, 1,90 m | telpark.com (ficha de la estación de Oriente) | Web del operador |
+| Telpark Oriente | 1,40 € la primera hora, máximo 7 €/día, 750 plazas, 24 h, 1,90 m, efectivo o Via Verde, tel. 925 003 158 | telpark.com/en (ficha de la estación de Oriente), consultada el 5 y el 6/12 | Web del operador |
 | Belém (EMEL) | 76 plazas, de 8:00 a 2:00, 1 € cada una de las dos primeras horas, 3,80 € por 3 h, 5,60 € por 4 h | emel.pt/pt/parques/belem | Oficial |
 | Torre de Belém | Zona roja desde enero de 2025, L–V 9–19 y S 9–13, máximo 2 h | Noticia de EMEL, 20/1/2025 | Oficial |
 | Tarifas de la calle | Verde 0,85 €, amarilla 1,25 €, roja 1,70 €, marrón 2,10 € (antes 0,80/1,20/1,60/2,00), en vigor desde el 4/8/2026 de forma gradual | EMEL tarifários + Renascença/Lusa 22/7/2026 + SAPO 24 | Oficial + prensa |
@@ -26,7 +26,10 @@ Estado: `noindex, nofollow`, fuera del sitemap, `notFound()` en producción. No 
 | ZAAC | Barrios históricos con acceso restringido; regla de 4 horas para no residentes autorizados según el reglamento | EMEL barrios históricos + Reglamento BM 30/12/2020 | Oficial |
 | Navidad | 2025: parques y lanzaderas gratis anunciados el 18/12. 2026: a 5/12 solo la noche del 29/11 en los siete Parques Navegante | EMEL dic. 2025, DN 18/12/2025, Echo Boomer 28/11/2026 | Oficial + prensa |
 | Puentes del Tajo | Solo cobran de sur a norte | Postal do Algarve con datos del ACP | Prensa |
-| Metro | 1,72 € el viaje con zapping; billete de 24 h de metro y autobús | Carris/Metro (ya enlazado desde el artículo de transporte) | Oficial |
+| Metro | 1,72 € el viaje con zapping; billete de 24 h de Carris y Metro 7,25 € | Tarifario 2026 del Metro de Lisboa | Oficial |
+| Multa y bloqueo | Multa de 30 a 150 € (art. 71 del Código da Estrada); bloqueo 87 €, remoción 111 €, depósito 32 € por 24 h (ligeros, desde el 1/3/2026) | Diário da República + FAQ de EMEL | Oficial |
+| Aeropuerto: extras | Tel. de las taquillas +351 964 660 007; Surf 36 × 200 × 88 a 14,40 € (como la XL); autobús a la T2 cada 12 min de 3:30 a 00:30 | Web de ANA (cacifos y Terminal 2) | Oficial |
+| Apps de consigna | Stasher desde 1,49 € por maleta y día; Bounce junto a Rossio 3,50 € por maleta y día | Web de cada empresa, 6/12 | Web del operador |
 
 ### Maletas
 
@@ -54,6 +57,8 @@ Regla aplicada: ninguna web de un competidor se usa como fuente definitiva del p
 5. Los suplementos de ANA no se suman: la deliberación habla de un único pago adicional para abrir, y las cifras de LUGGit coinciden. La tabla de totales no cambia.
 
 6. Corregido en la revisión final: «Lo esencial» de maletas decía que solo las taquillas del aeropuerto abren de noche, pero las de City Lockers en la Praça da Figueira también abren las 24 horas. Y el medio de pago de las taquillas de tren ya no se atribuye a LUGGit en «Lo esencial».
+
+9. Revisión de ChatGPT (`b3154be`, 6/12): cambió Telpark Oriente a 1,55/9,90 € citando «fichas oficiales indexadas». La ficha oficial de Telpark dice 1,40/7 €; se restaura (D-095). Sí acertó en que dos maletas de cabina caben en una M del aeropuerto (88 cm de fondo).
 
 ## 3. Pendiente de confirmar (llamada o visita)
 
