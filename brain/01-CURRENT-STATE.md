@@ -1,3 +1,31 @@
+## 6 diciembre 2026 — Borradores: revisión de ChatGPT integrada y lectura de turista (D-095)
+
+Se quedan las correcciones de ChatGPT que confirman las fuentes (multa y bloqueo oficiales, extras del aeropuerto, una M para dos maletas de cabina, vuelo de noche). Telpark Oriente vuelve a 7 € al día, que es lo que publica su ficha: los 9,90 € no tenían fuente. Vuelven las respuestas concretas que ChatGPT había cambiado por «confirma»: recomendación según el plan, tabla de 1 a 3 días, cargadores, lo más barato para las maletas y precios de las apps. Sigue `noindex`, sin merge.
+
+## 5 diciembre 2026 (noche) — Borradores: verificación con los operadores y pendientes fuera de la página (D-094)
+
+Datos de City Lockers, Portugal Luggage y ANA tomados de sus fuentes oficiales; nueva sección de Belém en aparcar y comparativa de un caso igual en maletas (dos maletas de cabina, 8 horas, solo precios oficiales). La caja de pendientes ya no se ve en la vista previa: todo está en el [registro interno](content/2026-12-05-REGISTRO-VERIFICACION-PARKING-MALETAS.md). Precios oficiales de Portugal Luggage ya incluidos con la captura de José (la estación de tren no es la opción más barata). Para el 9,5 falta: fotos, llamada a EMEL y una frase suya por artículo. Sigue `noindex`, sin merge.
+
+## 5 diciembre 2026 (noche) — Borradores: fotos únicas y Oriente para varios días (D-093)
+
+Fuera las fotos que ya salían en otras páginas; quedan dos por artículo, todas sin otro uso. Nuevo: aparcamiento de Oriente (Telpark, 7 €/día, 24 h) y plazas y cargadores de los aparcamientos del centro. Pendiente de José para el 9,5: adjuntar las fotos de Commons de la lista (D-093), fotos propias de taquillas y parquímetro, llamada a EMEL y una frase suya. Sigue `noindex`, sin merge.
+
+## 5 diciembre 2026 (noche) — Borradores: dudas resueltas con fuentes (D-092)
+
+Navidad 2026 y Parques Navegante actualizados con EMEL y prensa; precios de taquillas contrastados fuera de LUGGit (Stasher, LuggageHero); nueva sección de City Lockers para varios días; «Lo esencial» ya no repite la entrada. Queda para José: llamada a EMEL (24 h y noches en Campo Grande), visita con fotos de taquillas y una frase suya. Sigue `noindex`, sin merge.
+
+## 5 diciembre 2026 (noche) — Borradores: auditoría de fotos (D-091)
+
+Aparcar pasa a 5 fotos y maletas a 4, todas reales y casi todas de José; «Si tu vuelo sale por la noche» sube a H2. Pendiente de José: confirmar la procedencia de dos fotos de `public/images` y, si quiere, adjuntar candidatas de Commons (puente Vasco da Gama, Cais do Sodré, Campo das Cebolas). Sigue `noindex`, sin merge.
+
+## 5 diciembre 2026 (noche) — Borradores de aparcar y maletas, versión humanizada (D-090)
+
+José: «Mejóralo realmente según nuestro GitHub, estética, repositorios GitHub humanos, dale toque real». Reescritos con BLOG-HUMANO-AUTOPROMPT y los patrones de blader/humanizer (Wikipedia: Signs of AI writing). Fotos propias de `lisboa-originales` (Alfama de portada en aparcar, la Baixa con las matrículas difuminadas en una copia, Oriente en maletas). Sin cambios de plantilla ni de diseño. Aparcar 1.698 → 1.493 palabras; maletas 1.412 → 1.316. Sigue `noindex`, fuera del sitemap, sin merge. Falta una frase real de José para cada artículo (pedida en `pendiente`).
+
+## 5 diciembre 2026 — Borradores de aparcar y maletas en Preview (D-089)
+
+José pide mejorar los dos borradores de `editorial/borradores-parking-maletas-20261205` sin publicar. Hecho: `/borradores/[slug]` usa ya la plantilla del blog (componentes existentes, sin diseño nuevo), `canonical` corregido, textos reescritos con fuentes oficiales de EMEL, ANA, CP y Portugal Luggage (aparcar 1.743 palabras, maletas 1.436), sin fotos ni bloques comerciales y con la lista de comprobaciones presenciales en cada borrador. Investigación SEO y orden de los próximos artículos en la [nota](content/2026-12-05-BORRADORES-PARKING-MALETAS.md). Validación local (build webpack con fuentes reales servidas en local): typecheck y lint sin errores; sitemap 67/67 (148 URL, sin borradores), títulos 19/19, técnico 1.620/0, migración SEO 1.985/0, cronología OK; sin desbordes ni errores de consola a 390 y 1440 px; axe WCAG A/AA sin violaciones. Capturas en `docs/qa/2026-12-05-borradores/`. Sigue `noindex, nofollow`, fuera del sitemap, sin merge. Pendiente de José: revisión, comprobaciones en persona y decidir si quiere mapa.
+
 ## 4 diciembre 2026 (noche) — «Belém antes de 1940» publicado (D-088, E-030)
 
 José: «Publica». PR #148 fusionada. /blog/belem-antes-de-1940 queda indexable, en el blog y en el sitemap (148 URL), enlazada desde la guía de Belém y desde Pastéis. Revisar la indexación hacia el 25/12 y las impresiones a 28 días (1/1/2027).

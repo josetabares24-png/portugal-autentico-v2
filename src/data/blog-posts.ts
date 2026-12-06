@@ -1,4 +1,5 @@
 import { toIsoEditorialDate } from '@/lib/editorial-date';
+import { EDITORIAL_DRAFTS } from '@/data/editorial-drafts';
 
 export interface BlogPost {
   id: string;
@@ -13,6 +14,10 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  ...['donde-aparcar-en-lisboa', 'donde-dejar-maletas-lisboa'].map((id): BlogPost => {
+    const { article } = EDITORIAL_DRAFTS[id];
+    return { id, titulo: article.titulo, excerpt: article.descripcion, categoria: article.categoria, fecha: article.fecha, dateModified: article.dateModified, autor: 'José Tabares', imagen: article.imagen };
+  }),
   {
     id: 'belem-antes-de-1940',
     titulo: 'Enfrente de los Pastéis de Belém había un barrio',
