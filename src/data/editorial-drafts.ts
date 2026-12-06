@@ -33,9 +33,9 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       imagen: '/images/lisboa-originales/baixa-coches-senal-aparcamiento.webp',
       imageAlt: 'Una calle de la Baixa con coches circulando y, a la izquierda, el cartel azul de un aparcamiento',
       categoria: 'Transporte',
-      fecha: '5 Dic 2026',
+      fecha: '6 Dic 2026',
       fechaActualizacion: VERIFICADO,
-      dateModified: '2026-12-05',
+      dateModified: '2026-12-06',
       minutos: 7,
       links: [
         { href: '/blog/metro-lisboa-guia', label: 'Guía del Metro de Lisboa' },
@@ -111,7 +111,7 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
           ['Chão do Loureiro', '20 €', '40 €', '60 €'],
           ['Campo das Cebolas', '25 €', '50 €', '75 €'],
         ] },
-        { tipo: 'parrafo', texto: 'En tres días, Oriente sale por 21 € y Campo das Cebolas por 75 €. Con los 54 € de diferencia, dos personas pagan de sobra el metro: con zapping cada viaje cuesta 1,72 €, y el billete de 24 horas de metro y autobús, 7,25 € por persona. Campo Grande sería aún más barato (2,60 € el día laborable), pero EMEL no aclara si se puede dejar el coche de noche.' },
+        { tipo: 'parrafo', texto: 'Si el máximo diario cubre 24 horas consecutivas, tres días serían 21 € en Oriente y 75 € en Campo das Cebolas. Con esa diferencia estimada de 54 €, dos personas pagan de sobra el metro: con zapping cada viaje cuesta 1,72 €, y el billete de 24 horas de metro y autobús, 7,25 € por persona. Campo Grande sería aún más barato (2,60 € el día laborable), pero EMEL no aclara si se puede dejar el coche de noche.' },
         { tipo: 'enlace', texto: 'Qué tarjeta comprar y cuándo compensa el billete de 24 horas.', href: '/blog/tarjeta-navegante-lisboa', label: 'Tarjeta Navegante en Lisboa' },
 
         { tipo: 'subtitulo', texto: 'Aparcar en la calle' },
@@ -189,9 +189,9 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       imagen: '/images/commons/rossio-andenes-ingolfbln-wikimedia.webp',
       imageAlt: 'Andenes de la estación de Rossio, en Lisboa, con un tren de la línea de Sintra y viajeros caminando por el andén',
       categoria: 'Transporte',
-      fecha: '5 Dic 2026',
+      fecha: '6 Dic 2026',
       fechaActualizacion: VERIFICADO,
-      dateModified: '2026-12-05',
+      dateModified: '2026-12-06',
       minutos: 6,
       links: [
         { href: '/blog/aeropuerto-lisboa-al-centro', label: 'Del aeropuerto de Lisboa al centro' },
@@ -300,10 +300,10 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
           ['Aeropuerto, Terminal 1', 'Dos S', '24 €'],
           ['Aeropuerto, Terminal 1', 'Una L', '26,40 €'],
         ] },
-        { tipo: 'parrafo', texto: 'La más barata es una grande de City Lockers: 9 €, casi la mitad que en la estación de tren o que una M del aeropuerto. Los importes del tren salen de la tabla de Portugal Luggage; si la máquina marca otra cosa, vale lo que marque.' },
+        { tipo: 'parrafo', texto: 'Entre las taquillas de esta tabla, la más económica es una grande de City Lockers: 9 €, casi la mitad que en la estación de tren o que una M del aeropuerto. Los importes del tren salen de la tabla de Portugal Luggage; si la máquina marca otra cosa, vale lo que marque.' },
 
         { tipo: 'subtitulo', texto: 'Consignas en tiendas y hoteles' },
-        { tipo: 'parrafo', texto: 'Stasher, Bounce, Radical Storage, Nannybag y LuggageHero te guardan las maletas en tiendas, cafés y hoteles si reservas por la app. Cobran por maleta: en su web, Stasher anuncia desde 1,49 € por maleta y día, y Bounce, cerca de Rossio, 3,50 €. Para dos maletas, eso es de 3 a 7 € el día. Compara el precio final, la hora a la que cierra el punto y las condiciones de cancelación.' },
+        { tipo: 'parrafo', texto: 'Stasher, Bounce, Radical Storage, Nannybag y LuggageHero te guardan las maletas en tiendas, cafés y hoteles si reservas por la app. Cobran por maleta: en su web, Stasher anuncia desde 1,49 € por maleta y día, y Bounce, cerca de Rossio, 3,50 €. Para dos maletas, los importes de partida serían 2,98 € y 7 €, respectivamente, antes de posibles tasas o suplementos. Compara el precio final, la hora a la que cierra el punto y las condiciones de cancelación.' },
 
         { tipo: 'subtitulo', texto: 'Servicios que recogen y entregan las maletas' },
         { tipo: 'parrafo', texto: 'Servicios como LUGGit recogen el equipaje en una dirección y lo entregan en otra. Solicita un presupuesto para tu recorrido y comprueba la cobertura y las condiciones de entrega antes de reservar.' },
@@ -329,7 +329,7 @@ export const EDITORIAL_DRAFTS: Record<string, EditorialDraft> = {
       type: 'practical',
       sourceBlocks: [],
       rows: [
-        { label: 'Lo más barato', value: 'Para unas horas, una grande de City Lockers: 9 € hasta 12 horas, y caben dos maletas de cabina.' },
+        { label: 'Taquillas económicas', value: 'Una grande de City Lockers cuesta 9 € hasta 12 horas y puede admitir dos maletas de cabina. Las consignas en comercios pueden salir más baratas; compara el total.' },
         { label: 'Abiertas de noche', value: 'Las del aeropuerto, en Salidas de la Terminal 1, y las de City Lockers en el aparcamiento de la Praça da Figueira. Las de tren cierran con la estación.' },
         { label: 'Más de 24 horas', value: 'Aeropuerto, hasta 72 horas; City Lockers, hasta 7 días.' },
         { label: 'Cómo pagar', value: 'City Lockers: tarjeta, monedas o billetes. Aeropuerto: tarjeta o móvil. Tren: Portugal Luggage no lo publica; lleva monedas por si acaso.' },

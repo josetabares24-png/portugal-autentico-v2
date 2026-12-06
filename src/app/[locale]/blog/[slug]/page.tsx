@@ -11,6 +11,7 @@ import { ArticleToc } from '@/components/blog/ArticleToc';
 import type { Article, ArticleExtras, ArticleFaq, SectionPhoto } from '@/components/blog/article-types';
 import { slugify } from '@/components/blog/article-utils';
 import { blogPosts } from '@/data/blog-posts';
+import { EDITORIAL_DRAFTS } from '@/data/editorial-drafts';
 import { BLOG_BOOKING_PLACEMENTS } from '@/data/blog-booking-placements';
 import Stay22Script from '@/components/afiliados/Stay22Script';
 import { resolveBookingBlocks, type ResolvedBookingBlock } from '@/lib/booking-blocks';
@@ -6075,7 +6076,7 @@ function resolveArticleBookings(slug: string): ResolvedBookingBlock[] {
 }
 
 function getArticle(slug: string): Article | null {
-  return articles[slug] ?? null;
+  return articles[slug] ?? (blogPosts.some((post) => post.id === slug) ? EDITORIAL_DRAFTS[slug]?.article : undefined) ?? null;
 }
 
 const articleExtras: Record<string, ArticleExtras> = {
@@ -6236,7 +6237,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const seoTitle = article.seoTitle ?? getSeoTitle(article.titulo);
   const seoDescription = article.metaDescription ?? getSeoDescription(article.descripcion);
   const extras = articleExtras[slug];
-  const editorial = EDITORIAL_PILOT[slug] ?? EDITORIAL_TRANSPORT[slug] ?? EDITORIAL_NEIGHBORHOODS[slug] ?? EDITORIAL_FOOD[slug] ?? EDITORIAL_ATTRACTIONS[slug] ?? EDITORIAL_ITINERARIES[slug] ?? EDITORIAL_CULTURE[slug];
+  const editorial = EDITORIAL_DRAFTS[slug]?.essentials ?? EDITORIAL_PILOT[slug] ?? EDITORIAL_TRANSPORT[slug] ?? EDITORIAL_NEIGHBORHOODS[slug] ?? EDITORIAL_FOOD[slug] ?? EDITORIAL_ATTRACTIONS[slug] ?? EDITORIAL_ITINERARIES[slug] ?? EDITORIAL_CULTURE[slug];
   const baseHeadings = article.contenido
     .filter((bloque) => bloque.tipo === 'subtitulo' && bloque.texto)
     .map((bloque) => ({
@@ -6300,7 +6301,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const showNewsletter = articleHasNewsletter(slug);
   const isEditorialV2 = EDITORIAL_V2_SLUGS.has(slug);
   const heroImageAlt = heroAlt[slug] ?? article.imageAlt ?? article.titulo;
-  const photos = sectionPhotos[slug] ?? {};
+  const photos = EDITORIAL_DRAFTS[slug]?.fotos ?? sectionPhotos[slug] ?? {};
 
   const jsonLd = {
     '@context': 'https://schema.org',
