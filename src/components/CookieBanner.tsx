@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import { GYG_CONSENT_KEY, GYG_CONSENT_SCOPE, hasGetYourGuideConsent } from '@/lib/consent';
 
 type BannerLanguage = 'es' | 'en' | 'pt-BR';
 
@@ -9,7 +10,7 @@ const TEXT = {
   es: {
     title: 'Privacidad y cookies',
     close: 'Cerrar banner de cookies',
-    body: 'Usamos cookies opcionales para conocer las visitas y mejorar la guía. Puedes aceptarlas o rechazarlas.',
+    body: 'Usamos cookies opcionales para analizar las visitas, medir las recomendaciones de afiliados (como GetYourGuide en toda la web) y mostrar módulos de reserva. Puedes aceptarlas o rechazarlas.',
     cookiePolicy: 'Política de cookies',
     privacy: 'Privacidad',
     rejectLabel: 'Rechazar cookies',
@@ -22,7 +23,7 @@ const TEXT = {
   en: {
     title: 'Privacy and cookies',
     close: 'Close cookie banner',
-    body: 'We use optional analytics cookies to understand visits and improve the guide. You can accept or reject them.',
+    body: 'We use optional cookies to analyse visits, measure affiliate recommendations (such as GetYourGuide across the website) and display booking widgets. You can accept or reject them.',
     cookiePolicy: 'Cookie policy (Spanish)',
     privacy: 'Privacy policy (Spanish)',
     rejectLabel: 'Reject cookies',
@@ -35,7 +36,7 @@ const TEXT = {
   'pt-BR': {
     title: 'Privacidade e cookies',
     close: 'Fechar o aviso de cookies',
-    body: 'Usamos cookies opcionais de análise para entender as visitas e melhorar o guia. Você pode aceitar ou recusar.',
+    body: 'Usamos cookies opcionais para analisar visitas, medir recomendações de afiliados (como GetYourGuide em todo o site) e mostrar módulos de reserva. Você pode aceitar ou recusar.',
     cookiePolicy: 'Política de cookies (em espanhol)',
     privacy: 'Privacidade (em espanhol)',
     rejectLabel: 'Recusar cookies',
@@ -54,15 +55,19 @@ export default function CookieBanner({ language = 'es' }: { language?: BannerLan
   useEffect(() => {
     let storedConsent: string | null = null;
     let explicit: string | null = null;
+    let gygScope: string | null = null;
     try {
       storedConsent = localStorage.getItem('cookieConsent');
       explicit = localStorage.getItem('cookieConsentExplicit');
+      gygScope = localStorage.getItem(GYG_CONSENT_KEY);
     } catch { /* Sin almacenamiento disponible no hay consentimiento válido. */ }
     const hasValidConsent = storedConsent === 'accepted' || storedConsent === 'rejected';
 
     if (hasValidConsent && explicit === 'true') {
       document.documentElement.dataset.cookieConsent = storedConsent === 'accepted' ? 'accepted' : 'rejected';
-      setShow(false);
+      // Una aceptación anterior no autoriza el nuevo alcance global. No se
+      // vuelve a pedir permiso a quien ya rechazó.
+      setShow(storedConsent === 'accepted' && gygScope !== GYG_CONSENT_SCOPE);
     } else {
       setShow(true);
     }
@@ -75,9 +80,12 @@ export default function CookieBanner({ language = 'es' }: { language?: BannerLan
   }, []);
 
   const applyConsent = (value: 'accepted' | 'rejected') => {
+    const hadGygConsent = hasGetYourGuideConsent();
     try {
       localStorage.setItem('cookieConsent', value);
       localStorage.setItem('cookieConsentExplicit', 'true');
+      if (value === 'accepted') localStorage.setItem(GYG_CONSENT_KEY, GYG_CONSENT_SCOPE);
+      else localStorage.removeItem(GYG_CONSENT_KEY);
     } catch { /* Los consumidores mantienen analytics desactivado si no pueden leerlo. */ }
     document.documentElement.dataset.cookieConsent = value;
     setShow(false);
@@ -85,6 +93,9 @@ export default function CookieBanner({ language = 'es' }: { language?: BannerLan
     if (value === 'rejected') {
       (window as any).disableAnalytics = true;
       window.dispatchEvent(new CustomEvent('cookie-consent', { detail: value }));
+      // Un script de terceros ya ejecutado no se puede desactivar retirando
+      // su etiqueta. Reiniciar el documento al revocar el permiso ampliado.
+      if (hadGygConsent || document.getElementById('getyourguide-analytics')) window.location.reload();
     } else {
       (window as any).disableAnalytics = false;
       window.dispatchEvent(new CustomEvent('cookie-consent', { detail: value }));

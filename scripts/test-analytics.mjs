@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import { test, afterEach } from 'node:test';
 import { isProductionAnalyticsHost, syncAnalyticsConsent, GA_MEASUREMENT_ID } from '../src/lib/analytics-runtime.ts';
 import { trackEvent } from '../src/lib/analytics.ts';
+import { hasGetYourGuideConsent, GYG_CONSENT_KEY, GYG_CONSENT_SCOPE } from '../src/lib/consent.ts';
+import { readFileSync } from 'node:fs';
 
 afterEach(() => { delete globalThis.window; });
 
@@ -95,4 +97,37 @@ test('server rendering does not initialize or track', () => {
   delete globalThis.window;
   assert.equal(syncAnalyticsConsent(true), false);
   assert.doesNotThrow(() => trackEvent('affiliate_click'));
+});
+
+
+test('GetYourGuide global scope requires a renewed explicit acceptance', () => {
+  const { values } = browser();
+  assert.equal(hasGetYourGuideConsent(), false);
+  values.set(GYG_CONSENT_KEY, 'old');
+  assert.equal(hasGetYourGuideConsent(), false);
+  values.set(GYG_CONSENT_KEY, GYG_CONSENT_SCOPE);
+  assert.equal(hasGetYourGuideConsent(), true);
+  values.set('cookieConsentExplicit', 'false');
+  assert.equal(hasGetYourGuideConsent(), false);
+  values.set('cookieConsentExplicit', 'true');
+  values.set('cookieConsent', 'rejected');
+  assert.equal(hasGetYourGuideConsent(), false);
+  values.set('cookieConsent', 'accepted');
+  window.localStorage.getItem = () => { throw new Error('blocked'); };
+  assert.equal(hasGetYourGuideConsent(), false);
+  delete globalThis.window;
+  assert.equal(hasGetYourGuideConsent(), false);
+});
+
+test('one shared GetYourGuide analyzer for all public editions, not a local duplicate', () => {
+  const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
+  const shell = read('src/components/DocumentShell.tsx');
+  assert.equal((shell.match(/<GetYourGuideScript\s*\/>/g) || []).length, 1);
+  for (const locale of ['[locale]', 'en', 'pt-br']) {
+    assert.match(read('src/app/' + locale + '/layout.tsx'), /<DocumentShell\b/);
+  }
+  assert.doesNotMatch(read('src/components/traveler/TravelerGuideGetYourGuide.tsx'), /<GetYourGuideScript\b/);
+  assert.match(read('src/components/afiliados/GetYourGuideScript.tsx'), /useGetYourGuideConsent\(\)/);
+  assert.match(read('src/components/afiliados/GetYourGuideScript.tsx'), /data-gyg-partner-id="J2Z24GU"/);
+  assert.match(read('src/components/afiliados/Stay22Script.tsx'), /excludes: \['getyourguide'\]/);
 });

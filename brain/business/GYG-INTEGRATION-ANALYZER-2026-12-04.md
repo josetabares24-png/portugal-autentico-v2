@@ -1,0 +1,13 @@
+# GetYourGuide Integration Analyzer — 2026-12-04
+
+Estado: PREVIEW, no merge. Rama independiente de Belém.
+
+HECHO: en main 62d2c2a el script oficial ya existe con J2Z24GU y consentimiento, pero solo se montaba en TravelerGuideGetYourGuide. Documentación del socio: https://partner.getyourguide.support/hc/en-us/articles/13980983394333-How-to-install-the-Integration-Analyzer . El alcance de medición no era global. No hay prueba de comisiones perdidas; los enlaces directos conservan su afiliación.
+
+DECISIÓN: montar una sola instancia en DocumentShell compartido por ES/EN/PT-BR, retirar el montaje local, mantener afterInteractive y el mismo partner ID. Sin cambios de catálogo, enlaces, campañas, Stay22, GA4 ni diseño. Puesto que el aviso/políticas anteriores describían otro alcance, se actualizan los textos en tres idiomas y políticas; aceptación explícita renovada para el analizador global, sin volver a preguntar a quienes rechazaron. No se modifica la aceptación previa de los demás servicios. Revocar el alcance ampliado recarga el documento: quitar la etiqueta no detiene un script de terceros ya ejecutado.
+
+BASELINE: 13 apariciones estáticas GYG de la auditoría privada del 4-XII; no son clics ni ventas. Histórico GA4 33 eventos afiliados totales hasta 22-IX, no desglosados por proveedor. Recepción en panel GYG, sesiones, reservas, comisión neta actuales: desconocidas.
+
+VALIDACIÓN: test:analytics añade pruebas de aceptación antigua/nueva, rechazo, almacenamiento bloqueado, SSR y único montaje en las tres ediciones. Antes de merge: typecheck, build y smoke tests; inspección de red en navegador con aceptación, rechazo, navegación cliente hacia /guia/que-visitar, recarga y revocación, en ES/EN/PT-BR; contar exactamente un loader, comprobar render del widget y enlace directo/campaña sin consentimiento, comprobar que Stay22 no reescribe enlaces. Interceptar peticiones en pruebas automatizadas; no generar reservas ni tráfico comercial ficticio. Si el widget no se inicializa tras navegación SPA, confirmar API soportada por el proveedor antes de modificar. Verificar rendimiento y panel real una vez autorizado el despliegue. No asumir cobertura analítica por instalación ni comparar ventanas anteriores como si fueran equivalentes. No publicar hasta revisión y coordinación con PR de Belém.
+
+Limitaciones: no se ha verificado el contenido de cada petición del proveedor ni se ha auditado jurídicamente el consentimiento por categorías de todos los servicios. El cambio conserva el modelo actual de consentimiento conjunto; revisar legalmente si se requiere separación adicional antes de producción.

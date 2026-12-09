@@ -48,3 +48,21 @@ function getServerSnapshot() {
 export function useCookieConsent(): boolean {
   return useSyncExternalStore(subscribe, hasCookieConsent, getServerSnapshot);
 }
+
+// El analizador pasa de unas páginas concretas a todo el sitio público.
+// No extender automáticamente las aceptaciones del alcance anterior.
+export const GYG_CONSENT_KEY = 'getYourGuideConsentScope';
+export const GYG_CONSENT_SCOPE = 'sitewide-2026-12-04';
+
+export function hasGetYourGuideConsent(): boolean {
+  if (!hasCookieConsent()) return false;
+  try {
+    return window.localStorage.getItem(GYG_CONSENT_KEY) === GYG_CONSENT_SCOPE;
+  } catch {
+    return false;
+  }
+}
+
+export function useGetYourGuideConsent(): boolean {
+  return useSyncExternalStore(subscribe, hasGetYourGuideConsent, getServerSnapshot);
+}

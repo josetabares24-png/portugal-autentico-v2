@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 async function getLegalContent() {
   const content = `# Política de Privacidad
 
-**Última actualización:** 25 de octubre de 2026
+**Última actualización:** 4 de diciembre de 2026
 
 ## 1. Responsable del Tratamiento
 
@@ -64,12 +64,13 @@ Tus datos se utilizan para:
 - **Suscripciones anteriores:** Gestionar las preferencias y las solicitudes de baja de quienes se suscribieron antes de que se pausara la newsletter.
 - **Envío de tu presupuesto:** Mandarte por email, una sola vez, el PDF que has pedido desde la calculadora.
 - **Mejora del servicio:** Analizar el uso del sitio web de forma agregada, si aceptas las cookies analíticas (Google Analytics).
+- **Medición de afiliación:** Con aceptación actualizada, utilizar GetYourGuide para analizar el rendimiento de las recomendaciones en todo el sitio público y ayudar a atribuir reservas.
 
 ## 4. Base Legal
 
 Tratamos tus datos basándonos en:
 
-- **Consentimiento:** Para responder a tu formulario de contacto, para las comunicaciones que solicitas, y para las cookies analíticas.
+- **Consentimiento:** Para responder a tu formulario de contacto, para las comunicaciones que solicitas, y para las cookies opcionales de analítica y medición de afiliación.
 - **Interés legítimo:** Para el funcionamiento técnico y de seguridad del sitio.
 
 ## 5. Conservación de Datos
@@ -85,7 +86,7 @@ Según el tipo de dato, puede ser tratado por:
 
 - **Brevo:** Envío de emails de contacto, del presupuesto en PDF que pidas desde la calculadora y gestión de contactos históricos de la newsletter (altas nuevas pausadas).
 - **Google Analytics:** Análisis de tráfico web (con IP anonimizada), solo si aceptas las cookies analíticas.
-- **GetYourGuide y Tiqets:** Módulos de reserva de actividades incrustados en algunas páginas, solo si aceptas las cookies. Al cargarse reciben tu dirección IP y los datos de navegación propios de cualquier contenido incrustado, y registran que la visita llega desde este sitio para atribuir la reserva.
+- **GetYourGuide:** Analizador de integraciones en todo el sitio público, solo con aceptación actualizada, y módulos de reserva en algunas páginas. **Tiqets:** Módulos de reserva en algunas páginas, solo si aceptas las cookies. Al cargar estos servicios, los proveedores reciben tu dirección IP y pueden recibir datos de navegación e interacciones necesarios para medir integraciones y atribuir reservas. Consulta sus políticas y la política de cookies para más información.
 - **Stay22:** Enlaces de alojamiento. Al pulsar uno, Stay22 recibe tu visita y te redirige a la web de reservas. En las guías de alojamiento, si aceptas las cookies, además se carga su script, que guarda un identificador de sesión en tu navegador para atribuir la reserva a este sitio.
 - **Vercel:** Alojamiento y ejecución del sitio web.
 
