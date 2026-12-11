@@ -48,6 +48,9 @@ await Promise.all(Array.from({ length: 5 }, async () => {
     const graph = nodes(schema);
     const badDates = graph.flatMap((node) => ['datePublished', 'dateModified'].filter((key) => node[key] !== undefined && !isoDate(node[key])).map((key) => ({ key, value: node[key] })));
     check(url, 'schema dates use valid ISO dates', badDates.length === 0, JSON.stringify(badDates.slice(0, 5)));
+    // D-096: la web no vende ni organiza eventos; un Event en el schema dispara avisos de Search Console.
+    const eventNodes = graph.filter((node) => [].concat(node['@type'] || []).some((type) => /Event$/.test(type)));
+    check(url, 'no Event schema on non-event pages', eventNodes.length === 0, JSON.stringify(eventNodes.map((node) => node.name).slice(0, 3)));
     const breadcrumbs = graph.filter((node) => node['@type'] === 'BreadcrumbList');
     check(url, 'breadcrumb positions are consecutive', breadcrumbs.every((node) => Array.isArray(node.itemListElement) && node.itemListElement.every((item, i) => item.position === i + 1)));
     const main = document.querySelector('main');

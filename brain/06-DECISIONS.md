@@ -1168,3 +1168,16 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **Se recupera para que el turista no tenga que volver a Google:** entrada con la recomendación según el plan (varios días → Oriente; un día laborable → Campo Grande; cerca del alojamiento → EMEL centro); tabla de 1, 2 y 3 días con el supuesto de 24 horas a la vista (ChatGPT la había cambiado por «Qué confirmar»); diferencia de 54 € en tres días frente al metro; cargadores por aparcamiento; aire libre frente a cubierto; «Lo más barato» en «Lo esencial» de maletas; conclusión clara de la comparativa; precios de las apps de consigna tomados de su propia web (Stasher desde 1,49 €, Bounce junto a Rossio 3,50 € por maleta y día).
 - **Criterio:** cuando un dato es dudoso, se da con el supuesto a la vista y la forma de comprobarlo, no se sustituye por «confirma» o «consulta». Sin LUGGit comercial; sigue `noindex`, sin merge.
 - Validación: typecheck y eslint OK; 390/1440 sin desbordes ni errores; axe sin violaciones; lint editorial sin avisos; técnico 1.620/0; sitemap 67/67; títulos 19/19; migración SEO 1.985/0; cronología OK.
+
+## D-096 — Sin schema `Event` en páginas que no son eventos (aviso de Search Console), 11/12/2026
+
+**José:** reenvía el correo de Search Console «Se detectaron problemas de Datos estructurados de Eventos en estabaenlisboa.com» (7 problemas no críticos: faltan `offers`, `performer`, `image`, `organizer`, `eventStatus`…) junto a la URL `/blog/belem-antes-de-1940`.
+
+- **Baseline (HECHO):** el único `Event` de la web era la Exposição do Mundo Português de 1940, dentro de `BlogPosting.about` en `src/app/[locale]/blog/belem-antes-de-1940/page.tsx` (búsqueda en todo el repo; confirmado en el HTML del despliegue de producción `d4b0f75`). Solo tenía `name`, `startDate`, `endDate` y un `Place` sin dirección.
+- **Diagnóstico:** Google valida cualquier `Event` como un evento físico al que se puede ir, con dirección, entradas, organizador y estado. Un hecho de 1940 no puede dar ningún resultado enriquecido de eventos, así que los avisos no tienen arreglo útil.
+- **Descartado:** rellenar `offers`, `performer`, `organizer` o `eventStatus` sería inventar datos (y SEO de relleno). `ExhibitionEvent` también es un `Event` y daría el mismo aviso.
+- **Decisión:** la Exposición pasa a `Thing` con `name`, una `description` con sus fechas (23/6–2/12/1940, las de la Wikipedia en portugués y las del artículo) y `sameAs` a su artículo de Wikipedia. Se conserva el tema del artículo para los buscadores sin activar las reglas de eventos. No cambia nada visible ni `dateModified`.
+- **Prevención:** `smoke:technical-quality` comprueba que ninguna URL del sitemap tenga nodos cuyo `@type` acabe en `Event`. Si algún día la web publica un evento de verdad, se hace con todos los campos y se ajusta esta prueba.
+- **Después del merge (José):** en Search Console → Mejoras → Eventos, pulsar «Validar corrección». Google tarda días en volver a rastrear; el informe debería quedarse en 0 elementos.
+- Validación: typecheck y eslint OK; JSON-LD de la preview (`4fa9b4d`) sin ningún `Event` y texto visible idéntico al de producción.
+- **José autoriza el merge** el 11/12/2026 (PR #154).
