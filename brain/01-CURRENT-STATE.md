@@ -1,6 +1,6 @@
 ## 11 diciembre 2026 — Search Console: aviso de Eventos en «Belém antes de 1940» (D-096)
 
-El único `Event` de la web era la Exposição do Mundo Português dentro del `BlogPosting` del reportaje de Belém. Google lo validaba como un evento al que se puede ir y pedía entradas, organizador y estado. Pasa a `Thing` con `sameAs` a la Wikipedia; nada visible cambia. El smoke técnico vigila que no vuelva a aparecer un `Event`. Pendiente: merge y «Validar corrección» en Search Console.
+El único `Event` de la web era la Exposição do Mundo Português dentro del `BlogPosting` del reportaje de Belém. Google lo validaba como un evento al que se puede ir y pedía entradas, organizador y estado. Pasa a `Thing` con `sameAs` a la Wikipedia; nada visible cambia. El smoke técnico vigila que no vuelva a aparecer un `Event`. José autoriza el merge (PR #154). Pendiente: «Validar corrección» en Search Console.
 
 ## 6 diciembre 2026 — Borradores: revisión de ChatGPT integrada y lectura de turista (D-095)
 

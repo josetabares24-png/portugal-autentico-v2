@@ -1179,4 +1179,5 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **Decisión:** la Exposición pasa a `Thing` con `name`, una `description` con sus fechas (23/6–2/12/1940, las de la Wikipedia en portugués y las del artículo) y `sameAs` a su artículo de Wikipedia. Se conserva el tema del artículo para los buscadores sin activar las reglas de eventos. No cambia nada visible ni `dateModified`.
 - **Prevención:** `smoke:technical-quality` comprueba que ninguna URL del sitemap tenga nodos cuyo `@type` acabe en `Event`. Si algún día la web publica un evento de verdad, se hace con todos los campos y se ajusta esta prueba.
 - **Después del merge (José):** en Search Console → Mejoras → Eventos, pulsar «Validar corrección». Google tarda días en volver a rastrear; el informe debería quedarse en 0 elementos.
-- Validación: typecheck y eslint OK; JSON-LD de la preview revisado. Sin merge.
+- Validación: typecheck y eslint OK; JSON-LD de la preview (`4fa9b4d`) sin ningún `Event` y texto visible idéntico al de producción.
+- **José autoriza el merge** el 11/12/2026 (PR #154).
