@@ -140,9 +140,19 @@ const schema = [
     author: { '@type': 'Person', '@id': `${SITE}/sobre-nosotros#jose-tabares`, name: 'José Tabares', url: `${SITE}/sobre-nosotros` },
     publisher: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Estaba en Lisboa', url: SITE },
     isPartOf: { '@id': `${SITE}/#website` },
+    /*
+     * La Exposición de 1940 va como Thing, no como Event (D-096): Google valida
+     * cualquier Event como evento al que se puede ir (entradas, organizador,
+     * estado…) y Search Console avisaba por campos que un hecho de 1940 no tiene.
+     */
     about: [
       { '@type': 'Place', name: 'Belém, Lisboa' },
-      { '@type': 'Event', name: 'Exposição do Mundo Português', startDate: '1940-06-23', endDate: '1940-12-02', location: { '@type': 'Place', name: 'Belém, Lisboa' } },
+      {
+        '@type': 'Thing',
+        name: 'Exposição do Mundo Português',
+        description: 'Exposición celebrada en Belém del 23 de junio al 2 de diciembre de 1940.',
+        sameAs: 'https://pt.wikipedia.org/wiki/Exposi%C3%A7%C3%A3o_do_Mundo_Portugu%C3%AAs',
+      },
     ],
   },
   {
