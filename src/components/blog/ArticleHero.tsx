@@ -9,6 +9,7 @@ type ArticleHeroProps = {
   authorName: string;
   heroImage: string | null;
   heroImageAlt?: string;
+  caption?: string;
   isEditorialV2: boolean;
   editorialPilot?: boolean;
   /**
@@ -24,6 +25,7 @@ export function ArticleHero({
   authorName,
   heroImage,
   heroImageAlt,
+  caption,
   isEditorialV2,
   editorialPilot = false,
   breadcrumb = { href: '/blog', label: 'Blog' },
@@ -94,7 +96,10 @@ export function ArticleHero({
               fetchPriority="high"
             />
           </div>
-          <figcaption><PhotoAttribution image={heroImage} lang={labels.photoLang} /></figcaption>
+          <figcaption>
+            {caption && <span>{caption}</span>}
+            <PhotoAttribution image={heroImage} lang={labels.photoLang} />
+          </figcaption>
         </figure>
       )}
       {editorialPilot && (

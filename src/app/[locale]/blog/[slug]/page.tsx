@@ -1,3 +1,5 @@
+import clsx from 'clsx';
+import styles from './manuelino.module.css';
 import { languageAlternates } from '@/lib/language-alternates';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
@@ -5669,13 +5671,14 @@ const articles: Record<string, Article> = {
     seoTitle: "Estilo manuelino: qué es, características y dónde verlo",
     metaDescription: "Qué es el estilo manuelino en Portugal, sus características y símbolos, y dónde verlo: Jerónimos, Torre de Belém, esfera armilar y Cruz de Cristo.",
     descripcion: "Qué es el estilo manuelino en Portugal, cuáles son sus características y cómo reconocerlo, con los Jerónimos y la Torre de Belém como ejemplos principales.",
+    subtitulo: "El manuelino es la variante portuguesa del gótico tardío que floreció bajo Manuel I. En Belém puedes reconocerlo en las cuerdas, las cruces y las esferas talladas en piedra.",
     imagen: "/images/actividades/mosteiro-dos-jeronimos-claustro.webp",
     imageAlt: "Claustro del Mosteiro dos Jerónimos, uno de los grandes ejemplos del estilo manuelino",
     categoria: "Cultura",
     fecha: "11 Mar 2026",
     fechaActualizacion: "Actualizado en septiembre de 2026",
     dateModified: "2026-09-21",
-    minutos: 9,
+    minutos: 3,
     links: [
       { href: "/blog/belem-barrio-guia", label: "Qué ver en Belém" },
       { href: "/blog/monumentos-de-lisboa", label: "Monumentos de Lisboa" },
@@ -5685,53 +5688,48 @@ const articles: Record<string, Article> = {
     fuentes: [
       { label: "Visit Portugal — Descubrir el estilo manuelino", href: "https://www.visitportugal.com/pt-pt/node/73866" },
       { label: "Património Cultural — Mosteiro dos Jerónimos", href: "https://www.patrimoniocultural.gov.pt/pat_mun/mosteiros-dos-jeronimos-e-torre-de-belem-em-lisboa/" },
+      { label: "Património Cultural — Torre de Belém", href: "https://www.patrimoniocultural.gov.pt/pat_mun/torre-de-belem/" },
       { label: "Visit Portugal — Patrimonio Mundial", href: "https://www.visitportugal.com/pt-pt/content/patrimonio-mundial" },
     ],
     contenido: [
-      { tipo: "parrafo", texto: "El estilo manuelino es una expresión artística portuguesa desarrollada durante el reinado de D. Manuel I, entre finales del siglo XV y comienzos del XVI. Parte del gótico tardío, incorpora influencias renacentistas y una decoración muy ligada a la monarquía, la religión y el mundo marítimo de los Descubrimientos." },
-      { tipo: "parrafo", texto: "Si llegaste aquí buscando qué significa «manuelino» o cómo reconocerlo, quédate con una idea: no es simplemente piedra muy decorada. Sus edificios combinan una estructura heredada del gótico con símbolos que hablan del poder de D. Manuel I y de la expansión portuguesa de aquella época." },
+      { tipo: "parrafo", texto: "Fíjate en el centro de la foto del claustro de los Jerónimos. Bajo el arco grande de la planta baja caben cuatro arcos pequeños. Justo encima, en el mismo espacio, solo hay dos." },
+      { tipo: "parrafo", texto: "Cuando llegues a la Torre de Belém, busca la cuerda gruesa que rodea la fortaleza. Hasta los nudos están tallados en piedra." },
 
       { tipo: "subtitulo", texto: "Qué es el estilo manuelino" },
-      { tipo: "parrafo", texto: "Visit Portugal lo describe como una interpretación muy específica del gótico en estructura y decoración, nacida en Portugal durante el reinado de D. Manuel I. El término «manuelino» se adoptó más tarde, en el siglo XIX, para identificar este lenguaje artístico." },
-      { tipo: "parrafo", texto: "No todos los edificios de comienzos del siglo XVI son iguales ni todo elemento marítimo convierte una obra en manuelina. Lo útil es mirar el conjunto: arquitectura tardogótica, ornamentación naturalista, símbolos regios y religiosos y una decoración de gran densidad en portadas, ventanas, claustros y elementos estructurales." },
+      { tipo: "parrafo", texto: "El nombre viene de Manuel I, que reinó en Portugal entre 1495 y 1521. La palabra «manuelino» empezó a usarse en el siglo XIX." },
+      { tipo: "parrafo", texto: "En los Jerónimos conviven las bóvedas del gótico tardío con elementos del Renacimiento. En la decoración se mezclan las hojas y las ramas con los emblemas del rey que encargó el monasterio en plena expansión marítima portuguesa." },
 
       { tipo: "subtitulo", texto: "Características del estilo manuelino" },
       { tipo: "lista", items: [
-        "Esfera armilar: símbolo personal de D. Manuel I y una de las imágenes más fáciles de identificar.",
-        "Cruz de la Orden de Cristo: aparece de forma recurrente y conecta la decoración con el poder espiritual y político de la época.",
-        "Cuerdas, nudos y formas de inspiración marítima: referencias visuales al mundo de la navegación.",
-        "Hojas, ramas, animales y otros motivos naturalistas: la piedra se llena de formas orgánicas y ornamentación.",
-        "Base gótica tardía con influencias renacentistas: el manuelino transforma el gótico con un repertorio portugués propio.",
+        "Bóvedas de nervios. Mira hacia arriba y sigue las líneas de piedra que se cruzan en el techo.",
+        "Cuerdas y nudos. Las estrías en espiral imitan las hebras de un cabo de barco.",
+        "Motivos naturales. Las hojas se enroscan en torno a las columnas y entre la vegetación asoman animales.",
+        "Emblemas. La esfera armilar y la cruz de la Orden de Cristo se repiten en edificios con usos muy distintos.",
       ] },
 
       { tipo: "subtitulo", texto: "La esfera armilar y la Cruz de Cristo: las dos pistas más útiles" },
-      { tipo: "parrafo", texto: "Cuando visites un edificio y quieras saber si estás viendo decoración manuelina, empieza por buscar la esfera armilar y la Cruz de Cristo. Visit Portugal las destaca como símbolos recurrentes de las obras de la época de D. Manuel I." },
-      { tipo: "parrafo", texto: "Después mira el resto: cuerdas talladas, vegetación, formas marinas y una ornamentación que parece envolver puertas, ventanas y columnas. Es más fácil reconocer el manuelino por la repetición de este vocabulario que por una sola pieza aislada." },
+      { tipo: "parrafo", texto: "La esfera armilar parece una bola hueca hecha de aros. Uno de ellos la atraviesa en diagonal. Era el emblema personal de Manuel I y todavía la puedes ver en la bandera portuguesa, detrás del escudo." },
+      { tipo: "parrafo", texto: "En la cruz de la Orden de Cristo, los brazos se ensanchan en los extremos. Dentro se dibuja otra cruz más fina y recta. En piedra, donde falta el contraste del rojo y el blanco, conviene fijarse en ese doble contorno." },
 
       { tipo: "subtitulo", texto: "Mosteiro dos Jerónimos: el gran ejemplo en Lisboa" },
-      { tipo: "parrafo", texto: "El Mosteiro dos Jerónimos, en Belém, es el lugar más claro para entender el estilo. Património Cultural lo presenta como la «joya» del manuelino y explica que integra elementos del gótico final y del Renacimiento con simbología regia, cristológica y naturalista." },
-      { tipo: "parrafo", texto: "Los trabajos comenzaron en 1501. Para observar la decoración, no hace falta intentar verlo todo a la vez: fíjate primero en portadas y columnas, luego en el claustro y finalmente en los símbolos que se repiten. La lectura del edificio cambia cuando dejas de verlo como decoración abstracta y empiezas a reconocer su lenguaje." },
-      { tipo: "enlace", texto: "Si vas a dedicar tiempo a Belém, conviene organizar la zona como un bloque y no ir solo por una foto del monasterio.", href: "/blog/belem-barrio-guia", label: "Qué ver en Belém y cómo organizar la visita" },
+      { tipo: "parrafo", texto: "Las obras del monasterio empezaron en 1501, junto a la antigua playa de Restelo. Los monjes jerónimos tenían entre sus tareas rezar por el rey y asistir a los marineros que zarpaban de allí." },
+      { tipo: "parrafo", texto: "Antes de entrar, párate en la portada sur, la que mira al jardín de la Praça do Império. A distancia se distingue la altura de la portada. De cerca, las pequeñas figuras bajo sus doseles se llevan toda la atención. En el claustro puedes acercarte a las columnas y recorrer los relieves a la altura de los ojos." },
+      { tipo: "enlace", texto: "Para situar el monasterio y la torre en el barrio, consulta el recorrido por Belém.", href: "/blog/belem-barrio-guia", label: "Qué ver en Belém y cómo organizar la visita" },
 
       { tipo: "subtitulo", texto: "Torre de Belém: manuelino junto al Tajo" },
-      { tipo: "parrafo", texto: "La Torre de Belém es el otro gran referente lisboeta. Fue mandada construir por D. Manuel I y forma, junto con los Jerónimos, uno de los conjuntos más asociados al manuelino. Aquí el lenguaje ornamental se mezcla con la función defensiva de una torre situada en la entrada del estuario del Tajo." },
-      { tipo: "parrafo", texto: "La visita sirve para comparar dos maneras de utilizar el mismo lenguaje artístico: un gran monasterio y una construcción defensiva. Ver ambos el mismo día ayuda más a entender el estilo que memorizar una lista de características." },
+      { tipo: "parrafo", texto: "Desde la orilla se distinguen dos partes. Debajo de la torre alta y estrecha, casi a ras del agua, se extiende una plataforma mucho más ancha. Es el baluarte. Allí se distribuía la artillería que defendía la entrada al puerto de Lisboa." },
+      { tipo: "parrafo", texto: "Ahora sigue la cuerda de piedra alrededor de la torre. En esta fortaleza, construida entre 1514 y 1520 por encargo de Manuel I, vuelven a aparecer las esferas y las cruces del monasterio." },
 
       { tipo: "subtitulo", texto: "Otros lugares de Portugal donde aparece el manuelino" },
-      { tipo: "parrafo", texto: "El manuelino no pertenece solo a Lisboa. Visit Portugal destaca también el Mosteiro da Batalha, el Convento de Cristo en Tomar, el Mosteiro de Jesus en Setúbal y ejemplos en Sintra. Eso ayuda a entenderlo como un fenómeno artístico portugués de alcance nacional." },
+      { tipo: "parrafo", texto: "En Tomar, busca la ventana de la sala del capítulo del Convento de Cristo. Las cuerdas y las raíces casi ocultan el marco. En Batalha, fíjate en la portada de las Capelas Imperfeitas. También hay ejemplos en el Mosteiro de Jesus, en Setúbal, y en el Palacio Nacional de Sintra." },
 
       { tipo: "subtitulo", texto: "Cómo reconocerlo en menos de un minuto" },
-      { tipo: "lista", items: [
-        "Busca primero la esfera armilar.",
-        "Comprueba si aparece la Cruz de Cristo.",
-        "Mira si hay cuerdas, nudos, vegetación o motivos marinos tallados.",
-        "Observa si la estructura sigue pareciendo gótica aunque la decoración sea muy exuberante.",
-        "Relaciona la fecha del edificio con el reinado de D. Manuel I y comienzos del siglo XVI.",
-      ] },
+      { tipo: "parrafo", texto: "Una cuerda tallada por sí sola puede engañar. Busca cerca una esfera de aros o una cruz de brazos anchos y comprueba la fecha de esa parte del edificio. Una iglesia medieval puede tener una portada manuelina añadida siglos después." },
 
       { tipo: "subtitulo", texto: "Una ruta sencilla para verlo en Lisboa" },
-      { tipo: "parrafo", texto: "Si solo quieres entender el manuelino durante un viaje a Lisboa, no necesitas perseguir una docena de edificios. Dedica una mañana o una tarde a Belém, observa primero los Jerónimos y después la Torre de Belém. Con esos dos ejemplos ya tendrás suficiente contexto para reconocer sus símbolos cuando vuelvan a aparecer en otros lugares de Portugal." },
-      { tipo: "enlace", texto: "Si quieres colocar este estilo dentro de la historia de la ciudad y no verlo como una pieza aislada, continúa por la etapa de los Descubrimientos.", href: "/blog/descubrimientos-portugueses-lisboa", label: "Lisboa durante la era de los Descubrimientos" },
+      { tipo: "parrafo", texto: "Empieza en la portada sur de los Jerónimos. Desde la Praça do Império, dirígete al Padrão dos Descobrimentos. Una vez allí, ponte de cara al Tajo y sigue la orilla hacia la derecha hasta la Torre de Belém." },
+      { tipo: "parrafo", texto: "Desde la plaza y la orilla ya puedes comparar la portada con la fortaleza sin entrar en ninguno de los dos edificios. Para ver los arcos de la foto tendrás que entrar en el claustro." },
+      { tipo: "enlace", texto: "¿Por qué salían tantos barcos de esta parte del río?", href: "/blog/descubrimientos-portugueses-lisboa", label: "Lisboa durante la era de los Descubrimientos" },
     ]
   }
 };
@@ -5895,6 +5893,7 @@ const AUDITED_ARTICLE_FAQS: Record<string, ArticleFaq[]> = {
  * `imageAlt` cambiaría también el `og:image:alt`, y esta fase no toca metadata.
  */
 const heroAlt: Record<string, string> = {
+  'arquitectura-manuelina-lisboa': 'Dos pisos de arcos de piedra labrada alrededor del patio del monasterio de los Jerónimos',
   'azulejos-portugueses-historia': 'Panel de azulejos portugueses que representa el Terreiro do Paço histórico de Lisboa',
   'mejores-miradores-lisboa':
     'Vista de Alfama desde Portas do Sol, con los tejados de Lisboa y el río Tajo al fondo',
@@ -6299,6 +6298,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     (placement) => placement.offer.type === 'stay22-barrios',
   );
   const showNewsletter = articleHasNewsletter(slug);
+  const isManuelino = slug === 'arquitectura-manuelina-lisboa';
   const isEditorialV2 = EDITORIAL_V2_SLUGS.has(slug);
   const heroImageAlt = heroAlt[slug] ?? article.imageAlt ?? article.titulo;
   const photos = EDITORIAL_DRAFTS[slug]?.fotos ?? sectionPhotos[slug] ?? {};
@@ -6369,13 +6369,14 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   return (
     <main
       id="main-content"
-      className={`article-page bg-background-light${isEditorialV2 ? ' article-v2' : ''}`}
+      className={clsx('article-page bg-background-light', isEditorialV2 && 'article-v2', isManuelino && styles.manuelino)}
     >
       <ArticleHero
         article={article}
         authorName={AUTHOR_NAME}
         heroImage={visualHeroImage}
         heroImageAlt={heroImageAlt}
+        caption={isManuelino ? 'Claustro del monasterio de los Jerónimos, Belém.' : undefined}
         isEditorialV2={isEditorialV2}
         editorialPilot={Boolean(editorial)}
       />
