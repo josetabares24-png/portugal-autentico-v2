@@ -72,7 +72,13 @@ for (const pillar of [whatToSeeGuide, whereToEatGuide]) {
 }
 
 check(!pillarComponent.includes("'@type': 'FAQPage'"), 'los pilares no publican FAQPage sin posibilidad de rich result');
-check(!blogArticlePage.includes("'@type': 'FAQPage'"), 'el Blog conserva preguntas visibles sin schema FAQ decorativo');
+check(
+  blogArticlePage.includes('const faqs = AUDITED_ARTICLE_FAQS[slug] ?? []')
+    && blogArticlePage.includes('const faqLd = faqs.length > 0')
+    && blogArticlePage.includes('mainEntity: faqs.map(')
+    && blogArticlePage.includes('faqs={faqs}'),
+  'el Blog comparte las preguntas auditadas entre el artículo y el schema condicional',
+);
 check(
   (blogArticlePage.match(/href: ['"]\/que-ver-en-lisboa['"]/g) ?? []).length >= 3,
   'el pilar Qué ver recibe enlaces desde al menos tres guías contextuales',

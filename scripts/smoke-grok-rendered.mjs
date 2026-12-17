@@ -34,7 +34,12 @@ for(const [slug,review] of Object.entries(editorialPhotoReview)){
   const og=doc.querySelector('meta[property="og:image"]')?.getAttribute('content')||null;
   check(slug+' photo matches editorial decision',()=>{
     if(review.image){assert.ok(og?.endsWith(review.image));if(review.image.includes('/commons/'))assert.ok(doc.querySelector('.photo-attribution'));}
-    else {assert.equal(og,null);assert.equal(doc.querySelectorAll('.article-hero img').length,0);}
+    else {
+      assert.equal(doc.querySelectorAll('.article-hero img').length, 0);
+      assert.equal(og, 'https://estabaenlisboa.com/og-default.jpg');
+      assert.equal(doc.querySelector('meta[name="twitter:image"]')?.getAttribute('content'), og);
+      assert.equal(doc.querySelector('meta[property="og:image:alt"]')?.getAttribute('content'), 'Estaba en Lisboa');
+    }
   });
 }
 check('Home cards have unique photographs',()=>{

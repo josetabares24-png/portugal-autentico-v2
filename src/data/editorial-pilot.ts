@@ -25,9 +25,9 @@ export const EDITORIAL_PILOT: Record<string, EditorialPilot> = {
   'tarjeta-navegante-lisboa': {
     type: 'transport', sourceBlocks: [0, 3, 5, 7, 11, 20, 21],
     rows: [
-      { label: 'Qué comprar', value: 'Una Navegante ocasional por persona: 0,50 €.' },
+      { label: 'Qué comprar', value: 'Una Navegante ocasional por persona (0,50 €).' },
       { label: 'Pocos trayectos', value: 'Zapping: 1,72 € por viaje en Metro y Carris.' },
-      { label: 'Día intenso', value: '24 h Carris/Metro: 7,25 €. Supera al zapping desde el quinto viaje.' },
+      { label: 'Día intenso', value: '24 h Carris/Metro por 7,25 €. Compensa desde el quinto cobro de zapping.' },
       { label: 'Solo Metro', value: 'Contactless: 1,92 € por trayecto, una persona por tarjeta o dispositivo.' },
       { label: 'No mezclar', value: 'Zapping y 24 h no pueden estar cargados a la vez en la misma tarjeta.' },
     ],

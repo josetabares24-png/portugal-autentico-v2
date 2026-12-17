@@ -1,5 +1,5 @@
 import clsx from 'clsx';
-import styles from './manuelino.module.css';
+import styles from './lectura.module.css';
 import { languageAlternates } from '@/lib/language-alternates';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
@@ -954,6 +954,7 @@ const articles: Record<string, Article> = {
   'tarjeta-navegante-lisboa': {
     titulo: 'Tarjeta Navegante en Lisboa: cuál comprar y cuánto cuesta en 2026',
     descripcion: 'Qué tarjeta o billete comprar en Lisboa según tu viaje: Navegante ocasional con zapping, billete de 24 horas, contactless o Lisboa Card, con las tarifas oficiales de 2026 y las cuentas hechas.',
+    subtitulo: 'La Navegante ocasional cuesta 0,50 € y viene sin viajes. Para trayectos sueltos, carga zapping. A partir de cinco cobros en Metro o Carris te compensa el billete de 24 horas.',
     seoTitle: 'Tarjeta Navegante Lisboa: 0,50 €, zapping y qué incluye',
     metaDescription: 'La Navegante ocasional cuesta 0,50 € y no trae viajes: se carga con zapping (1,72 € por trayecto) o 24 h (7,25 €). Dónde comprarla y cuándo compensa.',
     imagen: '/images/lisboa-originales/electrico-15e-caf-lisboa.jpg',
@@ -982,18 +983,18 @@ const articles: Record<string, Article> = {
       { label: 'Visit Lisboa Shop: Lisboa Card, precios y condiciones', href: 'https://shop.visitlisboa.com/pt/products/lisboa-card' },
     ],
     contenido: [
-      { tipo: 'parrafo', texto: 'Si vienes unos días a Lisboa, compra una tarjeta Navegante ocasional por persona (0,50 €) y cárgala con zapping: cada viaje en Metro, autobús o tranvía te sale a 1,72 €. El día que vayas a hacer cuatro o cinco trayectos o más, cámbiate al billete de 24 horas (7,25 €). Y no subas al tranvía sin tarjeta: pagando a bordo, el mismo viaje cuesta 3,30 €.' },
+      { tipo: 'parrafo', texto: 'Si en Cais do Sodré pasas del metro al 15E para ir a Belém, hay una opción más barata. El billete Carris/Metro cubre los dos por 1,90 € si validas en menos de una hora. Con zapping pagas 3,44 €.' },
 
-      { tipo: 'parrafo', texto: 'Yo me muevo en metro con la Navegante.' },
+      { tipo: 'parrafo', texto: 'Yo me muevo en metro con la Navegante. Si vas a subir al tranvía, lleva la tarjeta cargada. El mismo viaje que con zapping cuesta 1,72 € te sale a 3,30 € si pagas a bordo.' },
 
       { tipo: 'subtitulo', texto: 'Qué comprar según tu viaje' },
       { tipo: 'lista', items: [
-        'Un día con mucho transporte: Navegante + billete de 24 horas Carris/Metro (7,25 €). Compensa desde el cuarto trayecto con billete sencillo o desde el quinto con zapping.',
-        'De 3 a 7 días, moviéndote sobre todo a pie: Navegante + zapping. Carga 10 o 15 € y recarga cuando haga falta. Es lo más barato si haces menos de cinco trayectos al día.',
-        'Llegada al aeropuerto: compra la Navegante en las máquinas de la estación de Metro Aeroporto (línea roja) y carga zapping. El trayecto al centro cuesta 1,72 €.',
+        'Un día con mucho transporte. El billete de 24 horas Carris/Metro (7,25 €) compensa a partir de cuatro billetes sencillos o cinco cobros de zapping.',
+        'De 3 a 7 días, sobre todo a pie. Para viajes sueltos en metro, autobús o tranvía, carga 10 o 15 € de zapping y recarga cuando haga falta. Hasta cuatro cobros al día sale más barato que el billete de 24 horas.',
+        'Llegada al aeropuerto: compra la Navegante en las máquinas de la estación de Metro Aeroporto (línea roja) y carga zapping. El viaje en metro al centro cuesta 1,72 €.',
         'Día en Sintra o Cascais: zapping también vale en el tren de CP (2,05 € cada trayecto). Si ese día vas a moverte mucho también por Lisboa, mira el de 24 horas Carris/Metro/CP (11,40 €).',
         'Muchos museos en 1-3 días: haz la cuenta con la Lisboa Card (31 € las 24 horas), que incluye el transporte y la entrada a monumentos como los Jerónimos o la Torre de Belém.',
-        'Un trayecto suelto en Metro y nada más: paga con tu tarjeta bancaria contactless en el torniquete (1,92 €). No necesitas comprar nada.',
+        'Un trayecto suelto en Metro y nada más: paga con tu tarjeta bancaria contactless en el torniquete (1,92 €). Te ahorras comprar la Navegante.',
       ] },
 
       { tipo: 'subtitulo', texto: 'Qué es la Navegante ocasional (y qué no es)' },
@@ -1003,24 +1004,24 @@ const articles: Record<string, Article> = {
 
       { tipo: 'subtitulo', texto: 'Precios 2026: billete sencillo, zapping, 24 horas y Lisboa Card' },
       { tipo: 'tabla', texto: 'Tarifas oficiales de Metro de Lisboa, Carris, CP y Visit Lisboa, comprobadas el 9 de octubre de 2026.', columnas: ['Opción', 'Precio', 'Qué cubre', 'Le conviene a'], filas: [
-        ['Billete Carris/Metro', '1,90 €', '60 minutos de viajes ilimitados en Carris y Metro desde la primera validación. No permite dos entradas seguidas al Metro.', 'Quien hace un trayecto con transbordo, por ejemplo Metro y luego tranvía'],
-        ['Zapping', '1,72 € por viaje (Metro y Carris); 2,05 € en CP', 'Saldo que se descuenta en cada viaje. Cada viaje vale para un solo operador.', 'Casi todos los visitantes, de 1 a 4 trayectos al día'],
-        ['24 horas Carris/Metro', '7,25 €', 'Metro, autobuses, tranvías y elevadores de Carris durante 24 horas', 'Días de 4 o más trayectos'],
-        ['24 horas Carris/Metro/Transtejo', '10,35 €', 'Lo anterior más el barco Cais do Sodré-Cacilhas', 'El día que cruzas a Almada'],
-        ['24 horas Carris/Metro/CP', '11,40 €', 'Lo anterior (sin barco) más los trenes urbanos de CP, incluidas las líneas de Sintra y Cascais', 'Día de Sintra o Cascais con mucho movimiento también en Lisboa'],
-        ['Contactless (tarjeta bancaria)', '1,92 € por viaje en Metro', 'Un viaje de Metro, pagando en el torniquete', 'Un trayecto suelto sin comprar tarjeta'],
-        ['Pago a bordo', '2,30 € autobús · 3,30 € tranvía', 'Un viaje, comprado al conductor', 'Nadie, si puedes evitarlo'],
-        ['Lisboa Card', '31 € (24 h) · 51 € (48 h) · 62 € (72 h)', 'Transporte público, incluidos los trenes de CP a Sintra y Cascais, y entrada a más de 50 museos y monumentos', 'Quien va a encadenar muchos monumentos en pocos días'],
+        ['Billete Carris/Metro', '1,90 €', '60 minutos de viajes ilimitados en Carris y Metro desde la primera validación. No permite dos entradas seguidas al Metro.', 'Quien hace un trayecto con transbordo, por ejemplo Metro y luego tranvía'],
+        ['Zapping', '1,72 € en Metro o Carris · 2,05 € en CP', 'Al cambiar de operador se descuenta otro viaje del saldo.', 'De 1 a 4 cobros al día en Metro o Carris'],
+        ['24 horas Carris / Metro', '7,25 €', 'Metro, autobuses, tranvías y elevadores de Carris durante 24 horas', 'Desde 4 billetes sencillos o 5 cobros de zapping'],
+        ['24 horas Carris / Metro / Transtejo', '10,35 €', 'Carris, Metro y barco entre Cais do Sodré y Cacilhas', 'El día que cruzas a Almada'],
+        ['24 horas Carris / Metro / CP', '11,40 €', 'Carris, Metro y trenes urbanos de CP, incluidos Sintra y Cascais. Sin barco', 'Día de Sintra o Cascais con mucho movimiento también en Lisboa'],
+        ['Contactless (tarjeta bancaria)', '1,92 € por viaje en Metro', 'Un viaje de Metro, pagando en el torniquete', 'Un trayecto suelto sin comprar tarjeta'],
+        ['Pago a bordo', '2,30 € autobús · 3,30 € tranvía', 'Un viaje, comprado al conductor', 'Si subes sin un billete o saldo suficiente'],
+        ['Lisboa Card', '31 € (24 h) · 51 € (48 h) · 62 € (72 h)', 'Transporte público, incluidos los trenes de CP a Sintra y Cascais, y entrada a más de 50 museos y monumentos', 'Quien va a encadenar muchos monumentos en pocos días'],
       ] },
 
       { tipo: 'subtitulo', texto: 'Las cuentas: cuándo compensa el billete de 24 horas' },
-      { tipo: 'parrafo', texto: 'El billete de 24 horas Carris/Metro cuesta 7,25 €. Con billetes sencillos de 1,90 €, lo superas en el cuarto trayecto (4 × 1,90 = 7,60 €). Con zapping a 1,72 €, cuatro viajes son 6,88 € y siguen saliendo más baratos; el quinto ya suma 8,60 €. Resumiendo: hasta cuatro trayectos en un día, zapping; cinco o más, 24 horas.' },
-      { tipo: 'parrafo', texto: 'Ojo con los transbordos. Un viaje zapping vale para un solo operador, así que Metro y luego tranvía son dos descuentos (3,44 €). El billete sencillo de 1,90 € cubre los dos si los haces dentro de 60 minutos. Si un día vas a encadenar Metro y tranvía varias veces, el billete de 24 horas te quita el problema.' },
-      { tipo: 'parrafo', texto: 'Las 24 horas cuentan desde la primera validación, no por día natural. Si lo activas a las 15:00, te sirve hasta las 15:00 del día siguiente, y puedes aprovechar dos tardes.' },
+      { tipo: 'parrafo', texto: 'Cuatro viajes de metro con zapping a 1,72 € suman 6,88 €. El quinto sube la cuenta a 8,60 €. Ahí ya sale mejor el billete de 24 horas Carris/Metro (7,25 €). Si compras billetes sencillos, basta con cuatro para pasarte de ese precio (4 × 1,90 € = 7,60 €).' },
+      { tipo: 'parrafo', texto: 'Cuenta los cobros. En la red regular de Carris puedes pasar del autobús al tranvía en una hora con un solo cobro de zapping. Valida en los dos. Si cambias de operador, por ejemplo del Metro a Carris, te descuentan otro viaje. En ese caso, el billete sencillo cubre ambas entradas si validas la segunda dentro de los 60 minutos desde la primera.' },
+      { tipo: 'parrafo', texto: 'Las 24 horas cuentan desde la primera validación, no por día natural. Si lo activas a las 15:00, te sirve hasta las 15:00 del día siguiente, así que también cubre los trayectos de la mañana siguiente.' },
 
       { tipo: 'subtitulo', texto: 'Sintra, Cascais y el barco a Cacilhas' },
       { tipo: 'parrafo', texto: 'Los trenes a Sintra (desde Rossio) y a Cascais (desde Cais do Sodré) son de CP, y la Navegante también funciona en ellos. Con zapping, cada trayecto en tren cuesta 2,05 €. Si no cargas zapping, el ida y vuelta Lisboa-Sintra o Lisboa-Cascais cuesta 5,10 €.' },
-      { tipo: 'parrafo', texto: 'El billete de 24 horas Carris/Metro/CP (11,40 €) cuesta 4,15 € más que el de Carris/Metro. Esa diferencia es casi lo que pagarías por los dos trenes con zapping (4,10 €). Así que solo compensa si ese día también te vas a mover mucho por Lisboa. Si vas a Sintra por la mañana y vuelves a cenar, zapping suele salir mejor.' },
+      { tipo: 'parrafo', texto: 'El billete de 24 horas Carris/Metro/CP (11,40 €) cuesta 4,15 € más que el de Carris/Metro. Esa diferencia es casi lo que pagarías por los dos trenes con zapping (4,10 €). Con solo dos viajes de tren, la ventaja del combinado es llevarlo todo en una tarjeta. Si prefieres combinar el billete de 24 horas con zapping, necesitas dos tarjetas. Si vas a Sintra por la mañana y vuelves a cenar, zapping suele salir mejor.' },
       { tipo: 'parrafo', texto: 'En Sintra, el autobús 434 que sube a la Pena no entra en ninguno de estos billetes. CP vende un billete combinado “Train & Bus” por 14 € al día, que incluye la línea de Sintra y los autobuses 434 y 435. Para Cacilhas, al otro lado del río, tienes el de 24 horas con Transtejo (10,35 €) o zapping.' },
       { tipo: 'enlace', texto: 'Cómo encajar el tren, el 434 y la hora de entrada a la Pena en un solo día.', href: '/blog/sintra-desde-lisboa', label: 'Sintra desde Lisboa' },
 
@@ -1031,7 +1032,7 @@ const articles: Record<string, Article> = {
       { tipo: 'subtitulo', texto: '¿Y la Lisboa Card?' },
       { tipo: 'parrafo', texto: 'La Lisboa Card no es una Navegante: es la tarjeta turística de Turismo de Lisboa. Incluye el transporte público (Metro, Carris y los trenes de CP a Sintra y Cascais) y la entrada a más de 50 museos y monumentos. Cuesta 31 € las 24 horas, 51 € las 48 y 62 € las 72. Para niños de 4 a 15 años, 21, 28 y 35 €.' },
       { tipo: 'parrafo', texto: 'Un ejemplo con precios oficiales: los Jerónimos (18 €), la Torre de Belém (15 €) y un día de transporte (7,25 €) suman 40,25 €. La de 24 horas cuesta 31 €. Si ese día solo vas a pasear y ver un museo, no compensa: con zapping te mueves por unos 7 €.' },
-      { tipo: 'parrafo', texto: 'Dos detalles antes de comprarla. Para los Jerónimos y la Torre de Belém tienes que reservar hora con el número de tu tarjeta, y no puedes hacerlo hasta que hayas cambiado el bono por la tarjeta física. Además, los grandes monumentos y museos nacionales cierran los lunes, así que no actives la tarjeta un lunes.' },
+      { tipo: 'parrafo', texto: 'Dos detalles antes de comprarla. Para los Jerónimos y la Torre de Belém tienes que reservar hora con el número de tu tarjeta, y no puedes hacerlo hasta que hayas cambiado el bono por la tarjeta física. Si vas a activarla un lunes, comprueba antes qué monumentos y museos abren ese día.' },
       { tipo: 'enlace', texto: 'En la Torre de Belém la Lisboa Card entra gratis, pero hay que reservar franja con el número de la tarjeta. Precio, horario y cómo reservar.', href: '/actividades/torre-de-belem', label: 'Entradas de la Torre de Belém' },
 
       { tipo: 'subtitulo', texto: 'Dónde comprar y recargar la Navegante' },
@@ -5696,7 +5697,7 @@ const articles: Record<string, Article> = {
       { tipo: "parrafo", texto: "Cuando llegues a la Torre de Belém, busca la cuerda gruesa que rodea la fortaleza. Hasta los nudos están tallados en piedra." },
 
       { tipo: "subtitulo", texto: "Qué es el estilo manuelino" },
-      { tipo: "parrafo", texto: "El nombre viene de Manuel I, que reinó en Portugal entre 1495 y 1521. La palabra «manuelino» empezó a usarse en el siglo XIX." },
+      { tipo: "parrafo", texto: "El estilo se desarrolló entre finales del siglo XV y principios del XVI. Toma su nombre de Manuel I, que reinó en Portugal entre 1495 y 1521. La palabra «manuelino» empezó a usarse en el siglo XIX." },
       { tipo: "parrafo", texto: "En los Jerónimos conviven las bóvedas del gótico tardío con elementos del Renacimiento. En la decoración se mezclan las hojas y las ramas con los emblemas del rey que encargó el monasterio en plena expansión marítima portuguesa." },
 
       { tipo: "subtitulo", texto: "Características del estilo manuelino" },
@@ -5709,7 +5710,7 @@ const articles: Record<string, Article> = {
 
       { tipo: "subtitulo", texto: "La esfera armilar y la Cruz de Cristo: las dos pistas más útiles" },
       { tipo: "parrafo", texto: "La esfera armilar parece una bola hueca hecha de aros. Uno de ellos la atraviesa en diagonal. Era el emblema personal de Manuel I y todavía la puedes ver en la bandera portuguesa, detrás del escudo." },
-      { tipo: "parrafo", texto: "En la cruz de la Orden de Cristo, los brazos se ensanchan en los extremos. Dentro se dibuja otra cruz más fina y recta. En piedra, donde falta el contraste del rojo y el blanco, conviene fijarse en ese doble contorno." },
+      { tipo: "parrafo", texto: "En la cruz de la Orden de Cristo, los brazos se ensanchan en los extremos. Dentro se dibuja otra cruz más fina y recta. En piedra, sin el contraste del rojo y el blanco, fíjate en ese doble contorno. Junto al emblema del rey, la cruz recuerda el vínculo entre la Corona y la orden religiosa." },
 
       { tipo: "subtitulo", texto: "Mosteiro dos Jerónimos: el gran ejemplo en Lisboa" },
       { tipo: "parrafo", texto: "Las obras del monasterio empezaron en 1501, junto a la antigua playa de Restelo. Los monjes jerónimos tenían entre sus tareas rezar por el rey y asistir a los marineros que zarpaban de allí." },
@@ -5727,7 +5728,7 @@ const articles: Record<string, Article> = {
       { tipo: "parrafo", texto: "Una cuerda tallada por sí sola puede engañar. Busca cerca una esfera de aros o una cruz de brazos anchos y comprueba la fecha de esa parte del edificio. Una iglesia medieval puede tener una portada manuelina añadida siglos después." },
 
       { tipo: "subtitulo", texto: "Una ruta sencilla para verlo en Lisboa" },
-      { tipo: "parrafo", texto: "Empieza en la portada sur de los Jerónimos. Desde la Praça do Império, dirígete al Padrão dos Descobrimentos. Una vez allí, ponte de cara al Tajo y sigue la orilla hacia la derecha hasta la Torre de Belém." },
+      { tipo: "parrafo", texto: "Reserva una mañana o una tarde para Belém. Empieza en la portada sur de los Jerónimos. Desde la Praça do Império, dirígete al Padrão dos Descobrimentos. Una vez allí, ponte de cara al Tajo y sigue la orilla hacia la derecha hasta la Torre de Belém." },
       { tipo: "parrafo", texto: "Desde la plaza y la orilla ya puedes comparar la portada con la fortaleza sin entrar en ninguno de los dos edificios. Para ver los arcos de la foto tendrás que entrar en el claustro." },
       { tipo: "enlace", texto: "¿Por qué salían tantos barcos de esta parte del río?", href: "/blog/descubrimientos-portugueses-lisboa", label: "Lisboa durante la era de los Descubrimientos" },
     ]
@@ -6164,6 +6165,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const seoTitle = article.seoTitle ?? getSeoTitle(article.titulo);
   const seoDescription = article.metaDescription ?? getSeoDescription(article.descripcion);
   const image = resolveBlogImage(slug, localImages[slug] || article.imagen);
+  // Una portada descartada por edición no debe reaparecer al compartir el enlace.
+  const socialImage = toAbsoluteUrl(image || '/og-default.jpg');
   const publishedDate = toIsoDate(article.fecha);
   const keywords = article.categoria === 'Portugal'
     ? ['portugal', 'viajar a portugal', 'guia portugal', article.categoria.toLowerCase(), slug.replace(/-/g, ' ')]
@@ -6194,14 +6197,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       ...(article.dateModified ? { modifiedTime: article.dateModified } : {}),
       authors: [AUTHOR_PROFILE_URL],
       section: article.categoria,
-      images: image ? [
+      images: [
         {
-          url: toAbsoluteUrl(image),
+          url: socialImage,
           width: 1200,
           height: 630,
-          alt: article.imageAlt ?? article.titulo,
+          alt: image ? (article.imageAlt ?? article.titulo) : 'Estaba en Lisboa',
         },
-      ] : [],
+      ],
     },
     /*
      * Sin este bloque, cada artículo heredaba el `twitter:title` y el
@@ -6215,10 +6218,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
      * sin imagen. La imagen es la misma que ya usa Open Graph aquí arriba.
      */
     twitter: {
-      card: image ? 'summary_large_image' : 'summary',
+      card: 'summary_large_image',
       title: seoTitle,
       description: seoDescription,
-      images: image ? [toAbsoluteUrl(image)] : [],
+      images: [socialImage],
     },
   };
 }
@@ -6298,7 +6301,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     (placement) => placement.offer.type === 'stay22-barrios',
   );
   const showNewsletter = articleHasNewsletter(slug);
+  // El piloto solo afecta a estas dos fichas, también en el HTML prerenderizado.
   const isManuelino = slug === 'arquitectura-manuelina-lisboa';
+  const isNavegante = slug === 'tarjeta-navegante-lisboa';
   const isEditorialV2 = EDITORIAL_V2_SLUGS.has(slug);
   const heroImageAlt = heroAlt[slug] ?? article.imageAlt ?? article.titulo;
   const photos = EDITORIAL_DRAFTS[slug]?.fotos ?? sectionPhotos[slug] ?? {};
@@ -6369,14 +6374,14 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   return (
     <main
       id="main-content"
-      className={clsx('article-page bg-background-light', isEditorialV2 && 'article-v2', isManuelino && styles.manuelino)}
+      className={clsx('article-page bg-background-light', isEditorialV2 && 'article-v2', (isManuelino || isNavegante) && styles.lectura, isManuelino && styles.claustro)}
     >
       <ArticleHero
         article={article}
         authorName={AUTHOR_NAME}
         heroImage={visualHeroImage}
         heroImageAlt={heroImageAlt}
-        caption={isManuelino ? 'Claustro del monasterio de los Jerónimos, Belém.' : undefined}
+        caption={isManuelino ? 'Claustro del monasterio de los Jerónimos, Belém.' : isNavegante ? 'Tranvía 15E de Carris, Lisboa.' : undefined}
         isEditorialV2={isEditorialV2}
         editorialPilot={Boolean(editorial)}
       />

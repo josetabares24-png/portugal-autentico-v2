@@ -104,8 +104,6 @@ export default function GrokQuickSearch({ articles }: { articles: readonly {labe
           onFocus={() => { if (term.trim() && !selected) setShowResults(true); }}
           placeholder="¿Qué quieres hacer en Lisboa?" autoComplete="off"
           aria-controls={showResults && term.trim() ? 'grok-home-search-results' : undefined}
-          aria-expanded={Boolean(showResults && term.trim())}
-          aria-autocomplete="list"
         />
         <button type="submit">Buscar</button>
       </form>

@@ -2,6 +2,8 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { parseHTML } from 'linkedom';
+import './register-ts.mjs';
+const { blogPostsByDate } = await import('../src/data/blog-posts.ts');
 
 const origin = process.env.SMOKE_BASE_URL;
 if (!origin) throw new Error('Set SMOKE_BASE_URL to the build or Preview being audited.');
@@ -11,7 +13,7 @@ if (!xmlResponse.ok) throw new Error(`Sitemap HTTP ${xmlResponse.status}`);
 const xml = await xmlResponse.text();
 const urls = [...new Set([
   ...[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => new URL(match[1]).pathname),
-  ...policy.noindexPaths, ...Array.from({ length: 7 }, (_, i) => `/blog?page=${i + 2}`),
+  ...policy.noindexPaths, ...Array.from({ length: Math.max(0, Math.ceil((blogPostsByDate.length - 4) / 9) - 1) }, (_, i) => `/blog?page=${i + 2}`),
 ])];
 const checks = [];
 const inventory = [];
@@ -68,6 +70,8 @@ await Promise.all(Array.from({ length: 5 }, async () => {
     const questions = graph.filter((node) => node['@type'] === 'FAQPage').flatMap((node) => node.mainEntity || []);
     const invisibleQuestions = questions.filter((question) => !visibleText.includes(normalize(question.name)));
     check(url, 'FAQ schema questions exist in page content', invisibleQuestions.length === 0, JSON.stringify(invisibleQuestions.map((item) => item.name).slice(0, 4)));
+    const invisibleAnswers = questions.filter(({ acceptedAnswer }) => !acceptedAnswer?.text || !visibleText.includes(normalize(acceptedAnswer.text)));
+    check(url, 'FAQ schema answers exist in page content', invisibleAnswers.length === 0, String(invisibleAnswers.length));
     inventory.push({ url, htmlBytes: Buffer.byteLength(html), schemaTypes: [...new Set(graph.flatMap((node) => node['@type'] || []))], badDateCount: badDates.length, faqCount: questions.length, offerCount: graph.filter((node) => node['@type'] === 'Offer').length, ratingCount: graph.filter((node) => node['@type'] === 'AggregateRating' || node['@type'] === 'Review').length });
   }
 }));

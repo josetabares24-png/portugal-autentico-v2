@@ -1,7 +1,7 @@
 'use client';
 
 
-import { useEffect, useRef } from 'react';
+import { useEffect, useMemo, useRef } from 'react';
 import Icon from '@/components/Icon';
 import { trackAffiliateClick } from '@/lib/affiliate-analytics';
 import { trackEvent } from '@/lib/analytics';
@@ -52,14 +52,14 @@ export function ItineraryContextualCta({
   const ref = useRef<HTMLElement>(null);
   const viewTracked = useRef(false);
 
-  const analyticsParams = {
+  const analyticsParams = useMemo(() => ({
     page_path: typeof window !== 'undefined' ? window.location.pathname : '',
     itinerary: itinerarySlug,
     activity: product?.id ?? stopTitle,
     provider: link?.provider ?? 'none',
     cta_position: position,
     cta_status: advice.status,
-  };
+  }), [itinerarySlug, stopTitle, position, advice.status, product?.id, link?.provider]);
 
   useEffect(() => {
     const node = ref.current;
@@ -83,7 +83,7 @@ export function ItineraryContextualCta({
 
     observer.observe(node);
     return () => observer.disconnect();
-  }, [itinerarySlug, stopTitle, position, advice.status, product?.id, link?.provider]);
+  }, [analyticsParams]);
 
   const canBook = Boolean(product && link);
 

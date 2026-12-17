@@ -260,7 +260,13 @@ test('cada atracción con producto apunta a uno real y con enlace', () => {
     const enlace = resolveBookingLink(producto, 'article');
     assert.ok(enlace, `${atraccion.id}: el producto no tiene ningún enlace`);
     assert.ok(/^https:\/\//.test(enlace.url), `${atraccion.id}: la URL no es https`);
-    assert.ok(enlace.campaign.length > 0, `${atraccion.id}: enlace sin campaña`);
+    if (atraccion.id === 'castelo-sao-jorge') {
+      assert.equal(enlace.provider, 'official');
+      assert.equal(enlace.url, 'https://www.boltickets.pt/Comprar/Bilhetes/169191-visita_castelo_de_sao_jorge-castelo_de_sao_jorge/');
+      assert.equal(enlace.campaign, '');
+    } else {
+      assert.ok(enlace.campaign.length > 0, `${atraccion.id}: enlace sin campaña`);
+    }
   }
 });
 

@@ -1,20 +1,24 @@
 /** Phase 2 DOM and preservation contract. GET only; requires an existing build server.
  * snapshot <file> captures the pre-change reference; check <file> verifies it.
- * The baseline includes all 69 live blog bodies plus two pillars and Castelo.
+ * lectura <file> verifies the two reviewed edits against main, including full text hashes.
+ * The baseline includes the live blog catalog plus two pillars and Castelo.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { parseHTML } from 'linkedom';
+import './register-ts.mjs';
+const { blogPostsByDate } = await import('../src/data/blog-posts.ts');
 
 const base = process.env.SMOKE_BASE_URL;
 if (!base) throw new Error('Set SMOKE_BASE_URL to the exact server / Preview under test');
 const [mode = 'check', baselineFile = '.snapshots/editorial-phase2-dom-base.json'] = process.argv.slice(2);
-const blog = JSON.parse(fs.readFileSync('.snapshots/editorial-phase2-base.json', 'utf8'));
-const paths = [...Object.entries(blog).filter(([,p]) => p.estado === 200).map(([s]) => `/blog/${s}`), '/que-ver-en-lisboa', '/donde-comer-en-lisboa', '/actividades/castelo-sao-jorge'];
+// Keep the legacy noindex article in the regression sample too.
+const paths = [...blogPostsByDate.map(({ id }) => `/blog/${id}`), '/blog/evitar-turistadas-lisboa', '/que-ver-en-lisboa', '/donde-comer-en-lisboa', '/actividades/castelo-sao-jorge'];
 const normalize = (s) => (s || '').replace(/\s+/g, ' ').trim();
-// D-067: only these three existing offers may move into the body, after the
+// D-067 and subsequent reviewed placements: only these existing offers may move into the body, after the
 // complete purchasing/walking answer. Every other page keeps the final policy.
 const contextualContracts = {
+  '/blog/quinta-da-regaleira-entradas': { id: 'reserva-blog-quinta-da-regaleira-entradas-pena-tiqets', after: 'pena-y-regaleira-el-mismo-dia', before: 'como-ir-desde-lisboa' },
   '/blog/palacio-da-pena-entradas': { id: 'reserva-blog-palacio-da-pena-entradas-pena-tiqets-arriba', after: 'donde-comprar-web-oficial-o-tiqets', before: 'horarios-y-dias-de-cierre' },
   '/blog/monasterio-jeronimos-entradas': { id: 'reserva-blog-monasterio-jeronimos-entradas-jeronimos-arriba', after: 'donde-comprar-la-entrada', before: 'horarios-y-cierres' },
   '/blog/alfama-historia-guia': { id: 'reserva-blog-alfama-historia-guia-free-tour-alfama', after: 'ruta-a-pie-por-alfama-sin-repetir-demasiadas-cuestas', before: 'miradores-de-alfama-santa-luzia-y-portas-do-sol' },
@@ -131,13 +135,22 @@ function capture(html, url) {
       outsideAffiliate: [...main.querySelectorAll('a[rel~="sponsored"]')].filter((e) => !e.closest('[data-editorial-cta="final"]')).length,
       disclosures: main.querySelectorAll('.article-booking-disclosure').length,
     },
-    affiliateLinks: [...main.querySelectorAll('.article-booking a[rel~="sponsored"]')].map((a) => ({ href: a.getAttribute('href'), rel: a.getAttribute('rel') })),
+    sponsoredSources: main.querySelectorAll('.article-sources a[rel~="sponsored"]').length,
+    affiliateLinks: [...main.querySelectorAll('a[rel~="sponsored"]')].map((a) => {
+      const slot = a.closest('[data-cta-slot]')?.getAttribute('data-cta-slot');
+      return {
+        href: a.getAttribute('href'), rel: a.getAttribute('rel'), target: a.getAttribute('target'),
+        text: normalize(a.textContent), ...(slot ? { slot } : {}),
+      };
+    }),
   };
 }
 const checks = [];
 const check = (name, pass, detail = '') => { checks.push({ name, pass, detail }); if (!pass) console.error(`FAIL ${name}: ${detail}`); };
 const same = (a,b) => JSON.stringify(a) === JSON.stringify(b);
 const before = mode === 'snapshot' ? null : JSON.parse(fs.readFileSync(baselineFile, 'utf8'));
+const reading = mode === 'lectura' ? await import('./check-lectura.mjs') : null;
+if (reading) reading.checkScope(before.pages, paths);
 const pages = {};
 for (const url of paths) {
   const r = await fetch(new URL(url, base), { redirect: 'manual', signal: AbortSignal.timeout(25000) });
@@ -145,9 +158,18 @@ for (const url of paths) {
   if (r.status !== 200) continue;
   const page = capture(await r.text(), url); pages[url] = page;
   if (!before) continue;
-  const old = before.pages[url];
+  let old = before.pages[url];
   check(`${url} baseline present`, Boolean(old));
   if (!old) continue;
+  if (reading) {
+    // The full page is checked first, before any generic DOM invariants.
+    try {
+      old = reading.reviewedPage(url, old, page);
+      check(`${url} reviewed differences only`, true);
+    } catch (error) {
+      check(`${url} reviewed differences only`, false, error.message);
+    }
+  }
   if (pilotPaths.size) {
     check(`${url} exact pilot scope`, page.pilot.essentials.length === (pilotPaths.has(url) ? 1 : 0));
     if (pilotPaths.has(url)) {
@@ -181,16 +203,22 @@ for (const url of paths) {
     };
     check(`${url} preserve ${key}`, same(canonicalize(old.protected[key]), canonicalize(page.protected[key])), key);
   }
-  check(`${url} one TOC`, page.structure.tocGroups === 1 && page.structure.tocNavs === 1 && page.structure.tocLinks === page.toc.length);
+  const historical = url === '/blog/belem-antes-de-1940';
+  const sinchi = url === '/blog/sinchi-restaurante-peruano-lisboa';
+  const tocCount = historical || sinchi ? 0 : 1;
+  check(`${url} TOC structure`, page.structure.tocGroups === tocCount && page.structure.tocNavs === tocCount && page.structure.tocLinks === page.toc.length);
   const toc = (items) => pilotPaths.has(url) && url.endsWith('/estacion-oriente-lisboa') ? items.map((item) => JSON.stringify(item)).sort() : items;
   check(`${url} TOC targets preserved`, same(toc(old.toc), toc(page.toc)));
-  check(`${url} one sources system`, page.structure.sourceGroups === (old.sources.length ? 1 : 0) && page.structure.sourceLinks === page.sources.length);
+  check(`${url} sources and historical credits`, page.structure.sourceGroups === (historical ? 2 : old.sources.length ? 1 : 0) && page.structure.sourceLinks === page.sources.length);
   check(`${url} source URLs preserved`, same(old.sources.map((s) => s.href), page.sources.map((s) => s.href)));
   check(`${url} all source labels preserved`, old.sources.every((s) => s.labels.every((label) => page.sources.find((p) => p.href === s.href)?.labels.some((text) => text.includes(label)))));
   check(`${url} no generic footer CTA/widget`, page.structure.oldFooterCta === 0 && page.structure.automaticWidget === 0);
   const contextual = contextualContracts[url];
   const bodyLinks = page.structure.contextual.reduce((sum, item) => sum + item.links, 0);
-  check(`${url} bounded contextual and final recommendations`, page.structure.finalModules <= 1 && page.structure.bookingBlocks <= 2 && page.structure.finalIsLast && page.structure.outsideAffiliate === bodyLinks);
+  const customLinks = sinchi ? 5 : url === '/blog/paseo-en-velero-lisboa-lisbon-byboat' ? 4 : 0;
+  check(`${url} sponsored source scope`, page.sponsoredSources === (url === '/blog/quinta-da-regaleira-entradas' ? 1 : 0));
+  check(`${url} all sponsored links in order`, same(page.affiliateLinks, old.affiliateLinks));
+  check(`${url} bounded contextual and final recommendations`, page.structure.finalModules <= 1 && page.structure.bookingBlocks <= 2 && page.structure.finalIsLast && page.structure.outsideAffiliate === bodyLinks + page.sponsoredSources + customLinks);
   check(`${url} exact contextual scope and answer first`, contextual
     ? page.structure.contextual.length === 1 && ['id','after','before'].every((key) => page.structure.contextual[0][key] === contextual[key]) && bodyLinks === 1
     : page.structure.contextual.length === 0 && bodyLinks === 0);

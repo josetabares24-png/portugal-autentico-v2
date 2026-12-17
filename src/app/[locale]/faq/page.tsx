@@ -106,27 +106,27 @@ export default function FAQPage() {
                 <div className="card-surface divide-y divide-border-soft overflow-hidden">
                   {category.questions.map((faq, qIndex) => {
                     const isOpen = openIndex === `${catIndex}-${qIndex}`;
+                    const answerId = `faq-${catIndex}-${qIndex}`;
                     return (
                       <div key={qIndex}>
                         <button
                           onClick={() => toggleFAQ(catIndex, qIndex)}
                           className="w-full py-5 px-6 flex items-start justify-between gap-4 text-left"
                           aria-expanded={isOpen}
+                          aria-controls={answerId}
                         >
                           <span className="font-semibold text-text-main text-sm md:text-base leading-snug">
                             {faq.question}
                           </span>
-                          <span className={`text-terracotta flex-shrink-0 text-lg leading-none transition-transform ${isOpen ? 'rotate-45' : ''}`}>
+                          <span aria-hidden="true" className={`text-terracotta flex-shrink-0 text-lg leading-none transition-transform ${isOpen ? 'rotate-45' : ''}`}>
                             +
                           </span>
                         </button>
-                        {isOpen && (
-                          <div className="pb-5 px-6">
-                            <p className="text-text-secondary text-sm leading-relaxed">
-                              {faq.answer}
-                            </p>
-                          </div>
-                        )}
+                        <div id={answerId} hidden={!isOpen} className="pb-5 px-6">
+                          <p className="text-text-secondary text-sm leading-relaxed">
+                            {faq.answer}
+                          </p>
+                        </div>
                       </div>
                     );
                   })}

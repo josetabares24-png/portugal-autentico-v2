@@ -24,6 +24,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import ts from 'typescript';
+import { parseHTML } from 'linkedom';
+import './register-ts.mjs';
+
+const { blogPostsByDate } = await import('../src/data/blog-posts.ts');
+const { editorialPhotoReview } = await import('../src/lib/editorial-photo-policy.ts');
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIR_SNAPSHOTS = path.join(RAIZ, '.snapshots');
@@ -42,14 +47,12 @@ const DIR_SNAPSHOTS = path.join(RAIZ, '.snapshots');
  *     que no aparece en el sitemap pero sí responde con 200
  */
 function leerSlugs() {
-  const posts = fs.readFileSync(path.join(RAIZ, 'src/data/blog-posts.ts'), 'utf8');
   const plantilla = fs.readFileSync(
     path.join(RAIZ, 'src/app/[locale]/blog/[slug]/page.tsx'),
     'utf8',
   );
 
-  const desdeIndice = [...posts.matchAll(/id:\s*'([a-z0-9-]+)'/g)].map((m) => m[1]);
-
+  const desdeIndice = leerSlugsDelIndice();
   const ini = plantilla.indexOf('const articles: Record<string, Article> = {');
   const fin = plantilla.indexOf('const localImages: Record<string, string> = {');
   const desdeArticulos = [
@@ -59,22 +62,9 @@ function leerSlugs() {
   return [...new Set([...desdeIndice, ...desdeArticulos])].sort();
 }
 
-// Mismo orden que `blogPostsByDate`, que es el que pagina /blog: fecha de
-// publicación descendente y, a igual fecha, el orden del archivo.
+// Incluye las fichas creadas con map, además de los objetos literales.
 function leerSlugsDelIndice() {
-  const posts = fs.readFileSync(path.join(RAIZ, 'src/data/blog-posts.ts'), 'utf8');
-  const meses = { ene: 1, feb: 2, mar: 3, abr: 4, may: 5, jun: 6, jul: 7, ago: 8, sep: 9, oct: 10, nov: 11, dic: 12 };
-  const aIso = (fecha) => {
-    const m = fecha.trim().toLowerCase().match(/^(\d{1,2})\s+([a-záéíóú]+)\s+(\d{4})$/);
-    return m && meses[m[2]] ? `${m[3]}-${String(meses[m[2]]).padStart(2, '0')}-${m[1].padStart(2, '0')}` : '';
-  };
-  const ids = [...posts.matchAll(/id:\s*'([a-z0-9-]+)'/g)].map((m) => m[1]);
-  const ordenados = [...posts.matchAll(/^\s*id: '([^']+)',[\s\S]*?^\s*fecha: '([^']+)'/gm)]
-    .map((m, index) => ({ id: m[1], publicado: aIso(m[2]), index }))
-    .sort((a, b) => b.publicado.localeCompare(a.publicado) || a.index - b.index)
-    .map((p) => p.id);
-  if (ordenados.length !== ids.length) throw new Error('No se pudo leer la fecha de todos los artículos del índice.');
-  return ordenados;
+  return blogPostsByDate.map(({ id }) => id);
 }
 
 // ---------------------------------------------------------------------------
@@ -191,7 +181,11 @@ function huella(html) {
     sizes: (m[0].match(/sizes="([^"]*)"/) || [])[1] ?? null,
   }));
 
+  const main = parseHTML(html).document.querySelector('main');
+  const ids = [...main.querySelectorAll('[id]')].map((element) => element.id);
   return {
+    destinos: ids,
+    twitterImage: meta(/name="twitter:image" content="([^"]*)"/),
     esV2: /class="[^"]*\barticle-page\b[^"]*\barticle-v2\b/.test(principal),
     tieneHero: /class="[^"]*\barticle-hero\b/.test(principal),
     title: meta(/<title>([^<]*)<\/title>/),
@@ -549,15 +543,31 @@ const INVARIANTES = [
     },
   },
   {
-    nombre: 'migrado a v2 con hero',
-    check: (h) => (h.esV2 && h.tieneHero ? null : `esV2=${h.esV2} tieneHero=${h.tieneHero}`),
+    nombre: 'portada editorial y tarjeta social',
+    check: (h, slug) => {
+      if (editorialPhotoReview[slug]?.image === null) {
+        return h.esV2 && !h.tieneHero && h.ogImage === 'https://estabaenlisboa.com/og-default.jpg'
+          && h.ogImageAlt === 'Estaba en Lisboa' && h.twitterImage === h.ogImage
+          ? null : 'portada retirada o tarjeta de marca incorrecta';
+      }
+      const portadaPropia = {
+        'belem-antes-de-1940': 'Grabado de 1882',
+        'sinchi-restaurante-peruano-lisboa': 'Terraza de Sinchi',
+        'paseo-en-velero-lisboa-lisbon-byboat': 'Velero navegando por el río Tajo',
+      }[slug];
+      if (portadaPropia) {
+        const [foto] = h.imagenes;
+        return foto?.src && foto.alt?.startsWith(portadaPropia) ? null : 'falta la portada propia';
+      }
+      return h.esV2 && h.tieneHero ? null : `esV2=${h.esV2} tieneHero=${h.tieneHero}`;
+    },
   },
   {
     nombre: 'anclas del índice resueltas',
     check: (h) => {
-      const ids = new Set(h.idsDeEncabezados);
-      const huerfanas = [...new Set(h.anclasDelIndice)].filter((a) => !ids.has(a));
-      return huerfanas.length ? `no existen: ${huerfanas.join(', ')}` : null;
+      // Las páginas de autor también enlazan secciones, no solo encabezados.
+      const errores = [...new Set(h.anclasDelIndice)].filter((a) => h.destinos.filter((id) => id === a).length !== 1);
+      return errores.length ? `destino ausente o duplicado: ${errores.join(', ')}` : null;
     },
   },
 ];

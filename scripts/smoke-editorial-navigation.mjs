@@ -38,17 +38,27 @@ for (const href of targets) {
 const { document: cover } = await page('/blog');
 check('cover has one H1 and retains its SEO promise', cover.querySelectorAll('h1').length === 1 && cover.querySelector('h1').textContent.trim() === 'Guías de Lisboa y Portugal');
 for (const id of ['lisboa', 'planea-tu-viaje', 'moverse', 'barrios', 'comer', 'historias', 'escapadas', 'catalogo']) check(`cover section target exists: ${id}`, cover.getElementById(id));
-check('selected articles have crawlable links', selected.every((id) => cover.querySelector(`main a[href="/blog/${id}"]`)));
+const archive = [cover];
 const nav = cover.querySelector('nav[aria-label="Navegación principal"]');
 check('primary navigation exists', nav);
-const navLink = (label) => [...nav.querySelectorAll('a')].find((link) => link.textContent.trim() === label);
-check('Historias and Planifica open distinct pages', new URL(navLink('Historias')?.getAttribute('href'), origin).pathname !== new URL(navLink('Planifica')?.getAttribute('href'), origin).pathname);
-check('planning opens its existing page', navLink('Planifica')?.getAttribute('href') === '/planifica-tu-viaje');
-check('tickets accessible from both navigation layouts', [...nav.querySelectorAll('a[href="/comprar-entradas"]')].filter((link) => link.textContent.trim() === 'Entradas').length === 2);
-check('free tours accessible from both primary navigation layouts', [...nav.querySelectorAll('a[href="/free-tours-lisboa"]')].filter((link) => link.textContent.trim() === 'Free tours').length === 2 && editorialNavigation.some((link) => link.href === '/free-tours-lisboa'));
-for (const href of ['/planifica-tu-viaje', '/comprar-entradas']) {
+const destinations = {
+  Blog: '/blog',
+  Entradas: '/comprar-entradas',
+  'Free tours': '/free-tours-lisboa',
+  Excursiones: '/blog/excursiones-desde-lisboa',
+  Itinerarios: '/itinerarios',
+  Alojamiento: '/blog/donde-alojarse-en-lisboa',
+};
+for (const [label, href] of Object.entries(destinations)) {
+  const links = [...nav.querySelectorAll('a')].filter((link) => link.textContent.trim() === label);
+  check(`${label} in both navigation layouts`, links.length === 2 && links.every((link) => link.getAttribute('href') === href));
+}
+for (const [label, href] of Object.entries({ Historias: '/blog#historias', Planifica: '/planifica-tu-viaje', 'Free tours': '/free-tours-lisboa' })) {
+  check(`editorial destination: ${label}`, editorialNavigation.some((link) => link.label === label && link.href === href));
+}
+for (const [href, robots] of [['/planifica-tu-viaje', 'noindex, follow'], ['/comprar-entradas', 'index, follow']]) {
   const { document } = await page(href);
-  check(`functional destination retains noindex, follow: ${href}`, document.querySelector('meta[name=robots]')?.getAttribute('content') === 'noindex, follow');
+  check(`indexing policy: ${href}`, document.querySelector('meta[name=robots]')?.getAttribute('content') === robots);
 }
 const { document: trips } = await page('/portugal');
 check('Escapadas opens with a destination photograph', trips.querySelector('main img')?.getAttribute('alt') === 'Palacio da Pena en Sintra, Portugal');
@@ -72,7 +82,7 @@ for (const link of homePortals) {
   check('home guide opens directly: ' + href, destination.status === 200);
 }
 check('home retains a visible author destination', home.querySelector('main a[href="/sobre-nosotros"]'));
-check('home has a seasonal selection using existing guides', home.querySelectorAll('section[aria-labelledby=home-seasonal-title] a[href^="/blog/"]').length >= 2);
+check('home has a seasonal selection using existing guides', home.querySelectorAll('nav[aria-label="Guías de temporada"] a[href^="/blog/"]').length >= 2);
 check('home preserves internal free tour access', home.querySelector('main a[href="/free-tours-lisboa"]'));
 for (const script of home.querySelectorAll('script[type="application/ld+json"]')) {
   let valid = true;
@@ -85,13 +95,18 @@ for (const script of cover.querySelectorAll('script[type="application/ld+json"]'
   try { JSON.parse(script.textContent); } catch { valid = false; }
   check('cover schema parses', valid);
 }
-check('pagination remains linked', [...Array(7)].every((_, i) => cover.querySelector(`a[href="/blog?page=${i + 2}"]`)));
-for (let number = 2; number <= 8; number++) {
+const totalPages = Math.max(1, Math.ceil((blogPosts.length - 4) / 9));
+check('pagination remains linked', [...Array(totalPages - 1)].every((_, i) => cover.querySelector(`a[href="/blog?page=${i + 2}"]`)));
+for (let number = 2; number <= totalPages; number++) {
   const { status, document } = await page(`/blog?page=${number}`);
+  archive.push(document);
   check(`archive page ${number} returns 200`, status === 200);
   check(`archive page ${number} canonical includes query`, document.querySelector('link[rel=canonical]')?.getAttribute('href') === `https://estabaenlisboa.com/blog?page=${number}`);
   check(`archive page ${number} title includes page`, document.querySelector('title')?.textContent.includes(`Página ${number}`));
   check(`archive page ${number} omits cover, keeps one H1`, !document.getElementById('barrios') && document.querySelectorAll('h1').length === 1);
+}
+for (const id of selected) {
+  check(`selected article has crawlable link: ${id}`, archive.some((doc) => doc.querySelector(`main a[href="/blog/${id}"]`)));
 }
 const report = { origin, selectedArticles: selected.length, fetchedPages: cache.size, checks, failures: checks.filter((item) => !item.pass) };
 if (process.env.SMOKE_EVIDENCE_DIR) {
