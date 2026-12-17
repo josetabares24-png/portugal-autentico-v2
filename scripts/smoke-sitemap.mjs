@@ -22,6 +22,12 @@ import net from 'node:net';
 import fs from 'node:fs';
 import path from 'node:path';
 import ts from 'typescript';
+import { DOMParser, parseHTML } from 'linkedom';
+import './register-ts.mjs';
+
+// El catálogo también incluye artículos que se incorporan con map().
+const { blogPosts } = await import('../src/data/blog-posts.ts');
+const blogSlugs = blogPosts.map(({ id }) => id);
 
 const PROD_ORIGIN = 'https://estabaenlisboa.com';
 const isWindows = process.platform === 'win32';
@@ -205,7 +211,7 @@ function readSlugs(file, regex, group = 1) {
 
 function checkSourceSlugDuplicates() {
   const sets = [
-    { label: 'blogPosts', slugs: readSlugs('src/data/blog-posts.ts', /^\s{4}id:\s*'([^']+)'/gm) },
+    { label: 'blogPosts', slugs: blogSlugs },
     { label: 'activities', slugs: readSlugs('src/data/activities.ts', /^\s{4}slug:\s*'([^']+)'/gm) },
   ];
 
@@ -261,8 +267,7 @@ function checkDateParsing() {
   );
 
   // Fechas reales de los artículos
-  const src = fs.readFileSync(path.join(process.cwd(), 'src/data/blog-posts.ts'), 'utf8');
-  const fechas = [...src.matchAll(/^\s{4}fecha:\s*'([^']+)'/gm)].map((m) => m[1]);
+  const fechas = blogPosts.map(({ fecha }) => fecha);
   const noParse = fechas.filter((f) => parseSpanishDate(f) === undefined);
   record(
     'todas las fechas de blogPosts se interpretan',
@@ -429,9 +434,7 @@ function checkActivities(locs) {
 }
 
 function checkBlog(locs) {
-  const src = fs.readFileSync(path.join(process.cwd(), 'src/data/blog-posts.ts'), 'utf8');
-  const slugs = [...src.matchAll(/^\s{4}id:\s*'([^']+)'/gm)].map((m) => m[1]);
-
+  const slugs = blogSlugs;
   const inSitemap = locs
     .filter((u) => u.startsWith(`${PROD_ORIGIN}/blog/`))
     .map((u) => u.replace(`${PROD_ORIGIN}/blog/`, ''));
@@ -443,6 +446,10 @@ function checkBlog(locs) {
     missing.length === 0,
     missing.length ? `faltan: ${missing.join(', ')}` : `${expectedSlugs.length} artículos publicables`
   );
+
+  const extra = inSitemap.filter((slug) => !expectedSlugs.includes(slug));
+  record('el sitemap del blog solo contiene fichas del catálogo', extra.length === 0,
+    extra.length ? `sobran: ${extra.join(', ')}` : 'sin fichas ajenas al catálogo');
 
   const dupes = inSitemap.filter((s, i) => inSitemap.indexOf(s) !== i);
   record('cada artículo aparece una sola vez', dupes.length === 0, dupes.length ? [...new Set(dupes)].join(', ') : 'sin repeticiones');
@@ -464,7 +471,14 @@ function checkBlog(locs) {
   return { slugs, exists };
 }
 
-async function checkEveryUrl(locs, baseUrl) {
+async function checkEveryUrl(locs, baseUrl, xml) {
+  const sitemap = new DOMParser().parseFromString(xml, 'application/xml');
+  const lastModified = new Map([...sitemap.querySelectorAll('url')].map(entry => [
+    entry.querySelector('loc')?.textContent,
+    entry.querySelector('lastmod')?.textContent.slice(0, 10),
+  ]));
+  const inconsistentDates = [];
+  let datedPosts = 0;
   const problems = [];
   let noCanonical = 0;
   let checked = 0;
@@ -501,6 +515,20 @@ async function checkEveryUrl(locs, baseUrl) {
       continue;
     }
 
+    if (localPath.startsWith('/blog/') && blogSlugs.includes(localPath.slice('/blog/'.length))) {
+      const { document } = parseHTML(html);
+      const post = [...document.querySelectorAll('script[type="application/ld+json"]')]
+        .map(script => JSON.parse(script.textContent)).find(data => data['@type'] === 'BlogPosting');
+      // Sin fecha editorial declarada el sitemap puede usar la publicación.
+      if (post?.dateModified) {
+        datedPosts++;
+        const day = post.dateModified.slice(0, 10);
+        if (day !== lastModified.get(loc)) {
+          inconsistentDates.push(`${localPath} ${day} != ${lastModified.get(loc)}`);
+        }
+      }
+    }
+
     if (!getTitle(html)) problems.push(`${localPath} -> sin <title>`);
   }
 
@@ -509,6 +537,10 @@ async function checkEveryUrl(locs, baseUrl) {
     problems.length === 0,
     problems.length ? problems.slice(0, 8).join(' | ') : `${checked} URLs verificadas`
   );
+
+  record('lastmod coincide con la actualización declarada en BlogPosting',
+    datedPosts > 0 && inconsistentDates.length === 0,
+    inconsistentDates.length ? inconsistentDates.join(' | ') : `${datedPosts} artículos con fecha de revisión`);
 
   if (noCanonical > 0) {
     info('URLs sin etiqueta canonical', `${noCanonical} de ${checked} (error del contrato de sitemap)`);
@@ -870,7 +902,7 @@ async function main() {
     await checkNewImages(baseUrl);
     log('');
     log(`== Comprobando las ${locs.length} URLs una a una ==`);
-    await checkEveryUrl(locs, baseUrl);
+    await checkEveryUrl(locs, baseUrl, xml);
 
     log(`\nTOTAL DE URLS EN EL SITEMAP: ${locs.length}`);
     log(`\n${results.length - failures}/${results.length} comprobaciones OK.`);

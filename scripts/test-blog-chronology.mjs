@@ -1,17 +1,15 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-// Prueba compatible con Node 20: lee el catálogo fuente sin intentar cargar
-// directamente un módulo TypeScript en el runner de GitHub.
+import './register-ts.mjs';
+
+const { blogPosts, blogPostsByDate } = await import('../src/data/blog-posts.ts');
 const source = readFileSync('src/data/blog-posts.ts', 'utf8');
 const home = readFileSync('src/components/home/GrokHome.tsx', 'utf8');
 const archive = readFileSync('src/app/[locale]/blog/BlogClient.tsx', 'utf8');
 const blogPage = readFileSync('src/app/[locale]/blog/page.tsx', 'utf8');
 
-const matches = [...source.matchAll(/^\s*id: '([^']+)',[\s\S]*?^\s*fecha: '([^']+)'/gm)];
-const articles = matches.map((match, i) => ({
-  id: match[1], fecha: match[2], index: i,
-}));
+const articles = blogPosts.map(({ id, fecha }, index) => ({ id, fecha, index }));
 const months = { ene: 1, feb: 2, mar: 3, abr: 4, may: 5, jun: 6,
   jul: 7, ago: 8, sep: 9, oct: 10, nov: 11, dic: 12 };
 function publicationDate(fecha) {
@@ -23,7 +21,7 @@ function publicationDate(fecha) {
   return result.toISOString().slice(0, 10);
 }
 
-assert.ok(articles.length >= 60, 'El catálogo debe conservar todas las publicaciones.');
+assert.ok(articles.length >= 77, 'El catálogo debe conservar todas las publicaciones.');
 assert.equal(new Set(articles.map(a => a.id)).size, articles.length, 'No hay artículos duplicados.');
 const dated = articles.map(article => ({ ...article, published: publicationDate(article.fecha) }));
 assert.ok(dated.every(a => a.published), 'Todas las fechas de publicación deben ser válidas.');
@@ -31,6 +29,8 @@ const chronological = [...dated].sort((a,b) =>
   b.published.localeCompare(a.published) || a.index - b.index);
 // Sin nombres fijos: cada publicación nueva cambia quién va primero y la
 // prueba no debe caducar con ella (antes exigía que ByBoat fuese la última).
+assert.deepEqual(blogPostsByDate.map(({ id }) => id), chronological.map(({ id }) => id),
+  'La paginación sigue el orden de publicación, también para artículos generados.');
 const today = new Date().toISOString().slice(0, 10);
 assert.ok(chronological[0].published <= today, 'Ninguna publicación tiene fecha futura.');
 assert.ok(source.includes('export const blogPostsByDate: BlogPost[]'), 'Debe existir un orden editorial único.');

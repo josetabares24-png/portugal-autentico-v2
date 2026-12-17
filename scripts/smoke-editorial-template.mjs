@@ -1,6 +1,7 @@
 /** Phase 2 DOM and preservation contract. GET only; requires an existing build server.
  * snapshot <file> captures the pre-change reference; check <file> verifies it.
  * lectura <file> verifies the two reviewed edits against main, including full text hashes.
+ * transporte <file> verifies the six reviewed changes against the two-pilot snapshot.
  * The baseline includes the live blog catalog plus two pillars and Castelo.
  */
 import fs from 'node:fs';
@@ -149,7 +150,8 @@ const checks = [];
 const check = (name, pass, detail = '') => { checks.push({ name, pass, detail }); if (!pass) console.error(`FAIL ${name}: ${detail}`); };
 const same = (a,b) => JSON.stringify(a) === JSON.stringify(b);
 const before = mode === 'snapshot' ? null : JSON.parse(fs.readFileSync(baselineFile, 'utf8'));
-const reading = mode === 'lectura' ? await import('./check-lectura.mjs') : null;
+const reading = mode === 'lectura' ? await import('./check-lectura.mjs')
+  : mode === 'transporte' ? await import('./check-transporte.mjs') : null;
 if (reading) reading.checkScope(before.pages, paths);
 const pages = {};
 for (const url of paths) {
