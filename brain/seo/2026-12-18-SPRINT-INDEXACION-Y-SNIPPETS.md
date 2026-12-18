@@ -127,3 +127,52 @@ Los títulos en frase normal solo cambian el texto, pero también se ven en las 
 - **Traslado desde el aeropuerto como producto.** Hay 1.274 impresiones sin producto. Es un producto comercial nuevo y, por L-009, necesita la aprobación de José.
 - **/quiz.** Se queda en 404 intencionado.
 - **DNS de Clerk.** Acción de José.
+
+## 8. Valoración y siguientes pasos (respuesta a José, 18/12)
+
+**Revisión página a página en Notion:** «Estaba en Lisboa → Revisión 18/12 · Páginas cambiadas (pendientes de tu OK)», con 21 páginas: 15 de este sprint y 6 de D-097.
+
+**Nota por área (OPINIÓN, no métrica).** Antes = producción el 18/12; después = la rama si se aprueba. La prueba real es Search Console a +28 días (E-033, E-034).
+
+| Área | Antes | Después | Motivo |
+|---|---:|---:|---|
+| SEO técnico | 8 | 8,5 | Rastreo limpio y la 404 de Oriente arreglada; falta el DNS de Clerk |
+| Indexación y calidad del catálogo | 5 | 6 | 3 de unos 15 rescatados y novedades fusionado |
+| Snippets y CTR | 6 | 6,5 | 4 snippets; metro, el peor CTR, sin tocar a propósito |
+| Enlaces internos | 6,5 | 7 | 6 enlaces hacia páginas débiles o con venta |
+| Contenido y voz humana | 6,5 | 7 | Las guías nuevas son buenas; el lote de marzo sigue sonando a IA |
+| Conversión e ingresos | 5 | 6 | Con D-097. Los free tours son la única señal comercial clara |
+| Medición | 6,5 | 7 | Evento `search` de D-097; Search Console sigue a mano |
+| Diseño y experiencia | 8 | 8 | Sin rediseño |
+| Idiomas (en/pt) | 5 | 5 | 11 páginas sin impresiones todavía |
+| Identidad de marca | 7 | 7 | La voz de José está en las guías nuevas y falta en el lote antiguo |
+
+**Cuánto se reescribió de verdad (HECHO):**
+
+| Artículo | Palabras nuevas o reescritas |
+|---|---|
+| gastronomía | 71 de 682 (10 %) |
+| terremoto | 136 de 1.073 (13 %) |
+| vinos | 111 de 487 (23 %) |
+
+El resto del cuerpo es el texto anterior. Los títulos y las mayúsculas son un cambio mecánico, no de voz.
+
+**Lo que se pasó por alto:**
+- Superlativos sin fuente en descripciones que ve Google:
+  - descubrimientos: «Lisboa era la capital del mundo»;
+  - Belém: «la pastelería más famosa del mundo».
+- El cuerpo de monumentos y descubrimientos sigue siendo el texto antiguo.
+- Ninguno de los artículos rescatados tiene una experiencia propia de José, y no se puede inventar.
+- Fotos poco propias: descubrimientos usa un paseo en barco; vinos, una foto genérica.
+
+**Repositorios:** solo `josetabares24-png/portugal-autentico-v2`. No hizo falta ningún repositorio externo ni dependencias nuevas.
+
+**Propuestas siguientes**, por orden de evidencia:
+1. Plano del metro: 3.602 impresiones y 0,22 % de CTR.
+2. Search Console por API, para dejar de depender de ZIP manuales. Requiere la autorización de José.
+3. Rescate del resto del lote de marzo y quitar los superlativos.
+4. Guías de febrero y marzo de 2027. Evidencia: enero tiene 1.864 impresiones.
+5. Festivales 2027, porque la página actual dice 2026.
+6. Lisboa en Semana Santa 2027. HIPÓTESIS: el pico del puente de diciembre sugiere que los puentes españoles tiran de la demanda.
+7. Fusionar las dos páginas de los Pastéis.
+8. Producto de traslado desde el aeropuerto: 1.274 impresiones. Requiere aprobación por L-009.
