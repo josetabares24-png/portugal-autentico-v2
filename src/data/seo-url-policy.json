@@ -68,6 +68,14 @@
     {
       "source": "/colaboraciones/previa-sinchi",
       "destination": "/blog/sinchi-restaurante-peruano-lisboa"
+    },
+    {
+      "source": "/blog/oriente-estacion-estacao-lisboa-tren-autobus-metro-es.html",
+      "destination": "/blog/estacion-oriente-lisboa"
+    },
+    {
+      "source": "/blog/novedades-lisboa-2026",
+      "destination": "/blog/festivales-eventos-lisboa-2026"
     }
   ],
   "noindexPaths": [
@@ -83,11 +91,6 @@
     {
       "source": "/blog/restaurantes-romanticos-lisboa",
       "destination": "/blog/lisboa-en-pareja",
-      "reason": "WAIT: revisión editorial completa en Fase 7"
-    },
-    {
-      "source": "/blog/novedades-lisboa-2026",
-      "destination": "/blog/festivales-eventos-lisboa-2026",
       "reason": "WAIT: revisión editorial completa en Fase 7"
     }
   ]

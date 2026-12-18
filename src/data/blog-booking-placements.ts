@@ -213,6 +213,16 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
         'Si más que un food hall buscas probar cocina portuguesa con alguien que te explique qué pides, un tour gastronómico es otra forma de hacerlo. No es lo mismo que comer en el mercado: revisa en la ficha qué incluye.',
     },
   ],
+  // gastronomia-portuguesa-guia · 18/12/2026 (D-098): artículo rescatado de
+  // «rastreada sin indexar». El tour es exactamente lo que trata la guía
+  // (probar platos portugueses con alguien que los explique). Módulo final.
+  'gastronomia-portuguesa-guia': [
+    {
+      offer: { type: 'product', productId: 'tour-gastronomico' },
+      intro:
+        'Si prefieres probar varios de estos platos en una tarde y que alguien te explique qué es cada uno, un tour gastronómico lo resuelve. No sustituye a la tasca del mediodía: es otra forma de empezar.',
+    },
+  ],
   // como-moverse-por-lisboa · 788 impresiones
   'como-moverse-por-lisboa': [
     {

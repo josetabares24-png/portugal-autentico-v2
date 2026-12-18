@@ -1,5 +1,20 @@
 # Metrics system
 
+## 18 diciembre 2026 — GSC, Indexación → Páginas (export manual de José)
+
+A 14/12/2026: **150 indexadas, 44 sin indexar**. Evolución: 117 indexadas y 33 sin indexar el 24/11; el 8/12 se pasa a 44 sin indexar, al descubrirse las páginas en/pt.
+
+| Motivo | Páginas |
+|---|---:|
+| Página con redirección (intencionado) | 14 |
+| `noindex` (intencionado) | 3 |
+| 404 | 2 |
+| Rastreada: actualmente sin indexar (validación iniciada) | 15 |
+| Descubierta: actualmente sin indexar | 10 |
+| Indexada sin contenido (no crítico) | 1 |
+
+El export no trae la lista de URL; la atribución por motivo es HIPÓTESIS. Lectura y acciones en [el sprint del 18/12](seo/2026-12-18-SPRINT-INDEXACION-Y-SNIPPETS.md). Se vuelve a medir en E-033.
+
 ## 18 diciembre 2026 — GSC, rendimiento a 6 meses (export manual de José)
 
 **Fuente:** export del informe Rendimiento que José subió el 18/12. Va del 17/06 al 16/12/2026, búsqueda web. Es dato directo de Search Console, no una cifra contada en conversación.

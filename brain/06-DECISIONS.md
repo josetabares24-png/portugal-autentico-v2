@@ -1196,3 +1196,27 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **L-003:** es un cambio visual (bloque nuevo dentro del artículo y bloques que cambian de sitio). Va con capturas antes/después en móvil y ordenador, en `docs/qa/2026-12-18-reservas/`. **No se fusiona sin el visto bueno visual y la autorización de José.**
 - Medición en E-032.
 
+
+## D-098 — Indexación: rescatar el lote antiguo con demanda, fusionar novedades y snippets en posición 4–10, 18/12/2026
+
+**José**, con el export de Indexación: «haz todas las mejoras […] actuar como líder seo […] tu decide lo que quieras solo dame propuesta visual antes de main». Detalle en [el sprint](seo/2026-12-18-SPRINT-INDEXACION-Y-SNIPPETS.md).
+
+- **Baseline (HECHO):** 44 sin indexar y 150 indexadas a 14/12.
+  - 15 en «Rastreada: actualmente sin indexar» y 10 en «Descubierta».
+  - 2 en 404 y 1 indexada sin contenido.
+  - 14 redirecciones y 3 `noindex`, ambas intencionadas.
+  - Rastreo de producción limpio: 150 URL en 200, sin enlaces internos a redirecciones ni a 404, canonical y hreflang correctos.
+- **Decisión:**
+  - Se rescatan con reescritura humana, título nuevo y enlaces de entrada gastronomía, terremoto y vinos (0 impresiones en 6 meses).
+  - novedades-lisboa-2026 se fusiona con un 301 en festivales-eventos-lisboa-2026: 0 impresiones, ningún enlace y destino equivalente.
+  - La URL .html antigua de Oriente pasa de 404 a 301.
+  - Snippets nuevos para bacalhau, monumentos, descubrimientos y pasteles (motor de decisión A).
+  - Los títulos pasan de Title Case a frase normal, sin cambiar anclas.
+- **No se toca:**
+  - metro y transporte, cambiados por Codex el 17/12, para poder atribuir;
+  - E-006 y E-007;
+  - /quiz, que sigue en 404 intencionado.
+- **L-009:** solo se reutiliza el tour gastronómico existente, en el módulo final de la guía de gastronomía.
+- **L-003:** los bloques de enlace y el módulo de reserva nuevos son un cambio visual. Las capturas antes/después en móvil y ordenador están en `docs/qa/2026-12-18-seo/`. **No se fusiona sin el visto bueno visual y la autorización de José.**
+- **Pendiente de José:** borrar el DNS y la cuenta de Clerk (D-077). Es la causa probable de «indexada sin contenido».
+- Medición en E-033 (indexación) y E-034 (snippets).

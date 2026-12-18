@@ -1,3 +1,28 @@
+## 18 diciembre 2026 (noche) — Sprint SEO de indexación y snippets, en Preview (D-098, E-033, E-034)
+
+José subió el export de **Indexación**. A 14/12 había 150 indexadas y 44 sin indexar:
+- 15 «Rastreada»;
+- 10 «Descubierta»;
+- 14 redirecciones y 3 `noindex`, intencionadas;
+- 2 en 404;
+- 1 sin contenido.
+
+El rastreo de producción está limpio. El problema es de calidad y de señal, no técnico.
+
+En la rama `claude/peaceful-galileo-7kbdde`, sin merge:
+- **Rescate** de gastronomía (ahora «comida típica»), terremoto y vinos, con entrada reescrita, título y meta nuevos y enlaces de entrada.
+- **301:** novedades-lisboa-2026 → festivales, y la URL .html antigua de Oriente → estacion-oriente-lisboa. El sitemap pasa de 150 a 149 URL.
+- **Snippets** de bacalhau, monumentos, descubrimientos y pasteles.
+- **Títulos** en frase normal, sin cambiar anclas.
+- **Enlaces internos** desde manuelino, Baixa, Time Out y Cómo pagar.
+- **Tour gastronómico**, producto existente, en el módulo final de la guía de comida.
+
+Capturas antes/después en `docs/qa/2026-12-18-seo/`. Pendiente de José:
+- visto bueno visual y autorización de merge (junto con D-097);
+- borrar el DNS de Clerk.
+
+[Sprint](seo/2026-12-18-SPRINT-INDEXACION-Y-SNIPPETS.md).
+
 ## 18 diciembre 2026 (tarde) — Export de Search Console analizado; faltan las 17 no indexadas
 
 José subió el export de **Rendimiento** a 6 meses, no el de Indexación. Lo que sale de él:

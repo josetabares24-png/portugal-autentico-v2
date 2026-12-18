@@ -335,3 +335,42 @@ José pidió terminar los experimentos y ver si funcionaron. Con los datos que h
 - Diciembre mezcla estacionalidad: comparar con la misma semana del periodo anterior cuando la haya.
 - Si la API de GuruWalk falla, el bloque lo dice y deja el botón de siempre.
 
+
+## E-033 — Rescate del lote antiguo y limpieza de indexación (propuesto), 18/12/2026
+
+**Estado: PROPUESTO, en Preview (D-098).** D0 = despliegue en producción.
+
+**Baseline (HECHO):**
+- En Search Console, a 14/12: 44 sin indexar, de las cuales 15 «Rastreada» y 10 «Descubierta», 2 en 404 y 1 sin contenido; 150 indexadas.
+- Rendimiento a 6 meses: gastronomia-portuguesa-guia, terremoto-lisboa-1755, vinos-portugueses-guia y novedades-lisboa-2026 con 0 impresiones.
+
+**Qué medir:**
+- **A +14 días:** inspección de URL de los tres artículos rescatados (¿indexados?) y si «Rastreada: actualmente sin indexar» baja de 15.
+- **A +28 días:** impresiones y consultas de los tres, que hoy están en 0; la 404 de Oriente fuera del informe; si festivales recoge alguna consulta de «novedades Lisboa 2026».
+
+**Hipótesis:** la calidad y los enlaces, no un fallo técnico, explican «Rastreada sin indexar». Si a +28 días siguen sin indexar, se revisa si conviene fusionarlos con guías más fuertes en lugar de insistir.
+
+**Riesgo:** atribuir a esto la indexación de las páginas en/pt, que siguen su propio ritmo. Leerlas aparte.
+
+## E-034 — Snippets en posición 4–10 (propuesto), 18/12/2026
+
+**Estado: PROPUESTO, en Preview (D-098).** D0 = despliegue en producción.
+
+**Baseline (6 meses hasta el 16/12):**
+
+| Página | Clics | Impresiones | CTR | Posición |
+|---|---:|---:|---:|---:|
+| bacalhau-plato-portugal | 2 | 900 | 0,22 % | 9,64 |
+| descubrimientos-portugueses-lisboa | 2 | 218 | 0,92 % | 7,49 |
+| monumentos-de-lisboa | 0 | 2 | — | 8,5 |
+| pasteles-de-belem | 0 | 3 | — | 9,33 |
+
+**Qué medir:** comparar 28 días tras D0 con los 28 días anteriores, en CTR y posición por página y en las consultas «bacalhau», «bacalao portugués» y «descubrimientos portugueses».
+
+**Señales de éxito:**
+- bacalhau por encima del 1 % de CTR sin perder posición;
+- descubrimientos con más clics a igual posición.
+
+**Riesgos:**
+- Monumentos y pasteles casi no tienen impresiones: ahí lo que se mide es si entran en el índice (E-033), no el CTR.
+- Pasteles comparte intención con /actividades/pasteis-de-belem. Si una pierde lo que gana la otra, se revisa la canibalización (D-098, pendiente).

@@ -1,0 +1,129 @@
+# Sprint SEO del 18/12/2026: indexación, artículos rescatados y snippets
+
+**Encargo de José** (con el export de Indexación, `Estaba_indexa.zip`): «Según todo lo analizado haz todas las mejoras […] actuar como líder seo para que mi página multiplique y tengamos ingresos reales utiliza apis aprobadas y tu decide lo que quieras solo dame propuesta visual antes de main».
+
+Va en la rama `claude/peaceful-galileo-7kbdde`, sin merge. Decisión D-098 y experimentos E-033 y E-034.
+
+## 1. Qué dice el export de Indexación (HECHO)
+
+El export solo trae recuentos por motivo, no la lista de URL. A 14/12/2026 había 150 páginas indexadas y 44 sin indexar.
+
+| Motivo | Páginas | Validación |
+|---|---:|---|
+| Página con redirección | 14 | No iniciada |
+| Excluida por `noindex` | 3 | No iniciada |
+| No encontrada (404) | 2 | No iniciada |
+| Rastreada: actualmente sin indexar | 15 | Iniciada |
+| Descubierta: actualmente sin indexar | 10 | — |
+| Indexada sin contenido (no crítico) | 1 | No iniciada |
+
+- El 8/12 se pasa de 33 a 44 sin indexar, justo cuando Google descubre las páginas en inglés y portugués. Las indexadas suben de 117 (24/11) a 150.
+- **Las redirecciones (14) y los `noindex` (3) son intencionados.** Las 13 URL antiguas con impresiones se comprobaron con curl el 18/12 y redirigen bien. Los `noindex` son páginas legales, /faq y utilidades.
+
+## 2. Diagnóstico por motivo
+
+| Motivo | Lectura | Tipo | Acción |
+|---|---|---|---|
+| 404 (2) | /quiz, retirado en junio, y `/blog/oriente-estacion-estacao-lisboa-tren-autobus-metro-es.html`, que tenía 1 impresión. | HECHO, según el export de Rendimiento. | Oriente .html pasa a 301 hacia /blog/estacion-oriente-lisboa. /quiz se queda en 404: el embudo ya no existe y no hay destino equivalente. |
+| Indexada sin contenido (1) | Casi seguro `clerk.estabaenlisboa.com`, con 219 impresiones y 5 clics, que no tiene contenido propio. | HIPÓTESIS fuerte. | Lo tiene que hacer José: borrar el registro DNS de Clerk y la cuenta, pendiente desde D-077. |
+| Rastreada sin indexar (15) | Encaja con el lote de marzo de 2026 escrito con IA. Señales: títulos en Title Case, entradas genéricas, seoTitle débil y pocos enlaces de entrada. | HIPÓTESIS, porque el export no trae URL. | Se rescatan los artículos con interés de búsqueda y se fusiona el que duplica a otro. Ver el apartado 3. |
+| Descubierta sin indexar (10) | Probablemente las 11 páginas en/pt de diciembre que no tienen ninguna impresión. | HIPÓTESIS. | Esperar. Son recientes y en Preview no se puede hacer nada útil. |
+
+**Síntomas en el export de Rendimiento a 6 meses:**
+- Cero impresiones: gastronomia-portuguesa-guia, terremoto-lisboa-1755, novedades-lisboa-2026 y vinos-portugueses-guia.
+- Casi cero: monumentos (2), pasteles-de-belem (3), festivales (4), excursiones (17), historia y lisboa-en-pareja.
+
+**Rastreo propio de producción, 150 URL del sitemap:**
+- todas responden 200;
+- ningún enlace interno apunta a una redirección o a un 404;
+- canonical y hreflang correctos, con x-default;
+- ningún título duplicado.
+
+El problema no es técnico. Es de calidad y de señal.
+
+## 3. Autoprompt y cuestionamiento
+
+**«¿Reescribo los 15 artículos?»** No. Sin la lista de URL sería trabajar a ciegas y meter mucho cambio a la vez, que no se puede atribuir (L-004). Se eligen los que tienen demanda demostrable en las consultas o encajan con la venta:
+- gastronomía, terremoto y vinos, que tienen cero impresiones;
+- bacalhau, con 900 impresiones y posición 9,6.
+
+**«¿Borro novedades-lisboa-2026?»** Tiene 0 impresiones en 6 meses y ningún enlace de entrada. Su contenido (qué pasa en Lisboa en 2026) ya lo cubre mejor /blog/festivales-eventos-lisboa-2026. AGENTS.md pide revisar Search Console, enlaces y destino antes de redirigir:
+- sin demanda;
+- sin enlaces;
+- destino equivalente.
+
+Se fusiona con un 301 y no se borra contenido útil. Estaba en `deferredRedirects` como «WAIT: revisión editorial completa en Fase 7». Esa revisión es esta.
+
+**«¿Cambio el título de metro y transporte, que tienen el peor CTR?»** No. Codex los tocó el 17/12 (`6bba57e`). Cambiarlos ahora mezclaría dos cambios en la misma ventana. El CTR del metro (0,22 %) se explica porque el snippet ya da el horario, así que hay cero clics, y porque las consultas de «mapa/plano» no encuentran un plano en la página. Queda como propuesta: un plano propio en SVG o el de Commons, «Lisbon metro.svg» (CC BY-SA 3.0, 2014; la red no cambia desde 2012). Commons respondió 429 desde este entorno.
+
+**«¿Mantengo las mayúsculas inglesas porque el slug no cambia?»** Las paso a frase normal: «Los 15 Monumentos de Lisboa que No Te Puedes Perder» suena a traducción automática, y L-002 dice que si José no lo diría así, no se publica así.
+- Se descartó el conversor automático porque destrozaba nombres portugueses («cais do sodré»).
+- Se aplicaron 25 cambios revisados uno a uno. Cada uno comprueba que el `id` del encabezado, y por tanto el ancla, no cambia.
+- Los encabezados con «—» conservan la raya: la plantilla parte el título en título y entradilla. Los dos puntos cambiaban el aspecto.
+
+**«¿Meto widgets de GetYourGuide en todos los artículos de comida?»** No (L-009 y D-097). Solo se añade el tour gastronómico, un producto que ya existe, en el módulo final de la guía de gastronomía. Es exactamente lo que trata el artículo. Ningún proveedor ni producto nuevo.
+
+**«¿Toco los experimentos protegidos?»** No: E-006 (cafés) y E-007 (comer barato) no cambian. Solo cambia el texto de dos tarjetas «Relacionadas», que viene del catálogo, y no afecta al bloque de reservas que se mide.
+
+## 4. Cambios en la rama
+
+**Redirecciones** (`src/data/seo-url-policy.json`):
+- `/blog/oriente-estacion-estacao-lisboa-tren-autobus-metro-es.html` → `/blog/estacion-oriente-lisboa`
+- `/blog/novedades-lisboa-2026` → `/blog/festivales-eventos-lisboa-2026`. Sale del catálogo y de «Relacionadas». El sitemap pasa de 150 a 149 URL.
+
+**Artículos rescatados**, con título, seoTitle, meta, entrada reescrita con voz humana y dateModified a 18/12:
+- **Terremoto de 1755.**
+  - Magnitud corregida a «estimada en torno a 8,7» en lugar de «8,5».
+  - Nuevo párrafo sobre Quake con el precio oficial verificado el 4/12: de 23,50 a 29,50 €, hora reservada, sin menores de 4 años.
+  - Enlace a la Baixa.
+- **Comida típica portuguesa.** Nuevo enfoque de consulta («comida típica») y tour gastronómico en el módulo final (GetYourGuide, afiliado, producto existente).
+- **Vinos portugueses.** Se quitó un superlativo sin fuente y se reescribió un párrafo del Oporto que se contradecía.
+
+**Snippets** (motor de decisión A, posición 4–10 con CTR flojo):
+- bacalhau: 900 impresiones, 2 clics, posición 9,6;
+- monumentos;
+- descubrimientos: 218 impresiones, posición 7,5;
+- pasteles de Belém.
+
+**Enlaces internos hacia páginas con poca señal o con venta:**
+
+| Desde | Hacia |
+|---|---|
+| Manuelino | Jerónimos entradas |
+| Manuelino | Torre de Belém |
+| Baixa | Terremoto |
+| Time Out Market | Comida típica |
+| Cómo pagar | Volta (devolución de envases) |
+
+**Títulos en frase normal:** H1 y encabezados de descubrimientos, azulejos, monumentos, Belém, festivales, mejor época, terremoto, vinos y bacalhau. El catálogo `blog-posts.ts` queda sincronizado.
+
+**Tests:** `test-blog-chronology` baja el mínimo a 76 artículos, con un comentario que remite a D-098.
+
+## 5. Qué es cambio visual (L-003)
+
+Los bloques de enlace nuevos y el módulo de reserva de gastronomía añaden elementos a la página. Las capturas antes/después en móvil (390) y ordenador (1440) están en `docs/qa/2026-12-18-seo/`:
+- `compare-*`: misma sección y mismo tamaño, producción a la izquierda y rama a la derecha;
+- `antes-*` y `despues-*` por separado.
+
+Los títulos en frase normal solo cambian el texto, pero también se ven en las capturas. **Nada se fusiona sin el visto bueno visual y la autorización de José.**
+
+## 6. Comprobaciones
+
+- `tsc`, `lint` y `build` correctos (con `GURUWALK_AFFILIATE_REF`).
+- Smokes contra el build local, todos correctos: seo-migration, sitemap, titles, blog, editorial-navigation, technical-quality, free-tours, tiqets, grok-redesign, grok-rendered, english-pilot, activities y traveler-guides.
+- Tests correctos: booking-search, analytics, editorial-date, blog-chronology, free-tour-options, english-bookings y english-tours.
+- `smoke:editorial-template` necesita una foto previa que no está en el repositorio. Se hizo una de producción y se comparó el DOM de los 80 artículos. Solo cambian:
+  - las páginas tocadas;
+  - los títulos de las tarjetas «Relacionadas»;
+  - Nochevieja, por D-097.
+- 301 comprobados en local; la página de gastronomía responde 200.
+
+## 7. Lo que no se hizo y por qué
+
+- **Plano del metro.** Es una propuesta visual y Commons limita las descargas desde aquí.
+- **Consolidar /actividades.** Son 300–550 palabras y la pareja /blog/pasteles-de-belem y /actividades/pasteis-de-belem canibaliza. Requiere decidir qué hace /actividades: hoy tiene `noindex` como índice y sus fichas tienen poca demanda.
+- **Torre de Belém en /actividades.** Tiene 1.919 palabras pero solo 20 impresiones, en posición 52. Hay que investigar la intención («torre de belém entradas» lo ganan la web oficial y los marketplaces) antes de tocarla.
+- **Guías de febrero y marzo de 2027.** La evidencia es que lisboa-en-enero tiene 1.864 impresiones. Es contenido nuevo y va en propuesta aparte.
+- **Traslado desde el aeropuerto como producto.** Hay 1.274 impresiones sin producto. Es un producto comercial nuevo y, por L-009, necesita la aprobación de José.
+- **/quiz.** Se queda en 404 intencionado.
+- **DNS de Clerk.** Acción de José.
