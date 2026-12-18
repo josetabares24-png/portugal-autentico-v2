@@ -10,7 +10,7 @@ Capturas en `docs/qa/2026-12-18-tanda2/`. Hoja de ruta honesta hacia 1.000 clics
 
 Pendiente de José:
 - visto bueno visual y merge de D-097, D-098 y D-099;
-- borrar los 5 CNAME de Clerk;
+- Clerk: José borró los 5 CNAME el 18/12 (comprobado en Vercel: quedan 14 registros, ninguno de Clerk). Falta pedir la retirada en Eliminaciones de Search Console si `clerk.estabaenlisboa.com` sigue apareciendo y borrar la app en el panel de Clerk;
 - exports de los paneles de afiliados (90 días).
 
 ## 18 diciembre 2026 (noche) — Sprint SEO de indexación y snippets, en Preview (D-098, E-033, E-034)

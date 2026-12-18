@@ -1245,3 +1245,4 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **No se toca:** donde-alojarse-en-lisboa, porque su posición ~60 no se arregla con un snippet; E-006 y E-007.
 - **Atribución:** monumentos y descubrimientos salen de E-034 y pasan a E-035, porque ahora cambian título y cuerpo a la vez.
 - **L-003:** los dos módulos y los tips de arriba son cambio visual. Capturas antes/después en móvil y ordenador en `docs/qa/2026-12-18-tanda2/`. **No se fusiona sin el visto bueno visual y la autorización de José.**
+- **18/12, Clerk (D-077):** José borró los 5 CNAME. Comprobado en Vercel: no queda ninguno y siguen intactos Brevo, Google, el correo, CAA y los ALIAS. Se espera que «Indexada sin contenido» (E-033) desaparezca cuando Google vuelva a rastrear.
