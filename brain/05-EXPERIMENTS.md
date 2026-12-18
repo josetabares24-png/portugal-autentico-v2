@@ -373,4 +373,33 @@ José pidió terminar los experimentos y ver si funcionaron. Con los datos que h
 
 **Riesgos:**
 - Monumentos y pasteles casi no tienen impresiones: ahí lo que se mide es si entran en el índice (E-033), no el CTR.
+- **18/12 (D-099):** monumentos y descubrimientos salen de este experimento y pasan a E-035, porque también cambia el cuerpo. E-034 queda con bacalhau y pasteles.
 - Pasteles comparte intención con /actividades/pasteis-de-belem. Si una pierde lo que gana la otra, se revisa la canibalización (D-098, pendiente).
+
+## E-035 — Tanda 2 de guías viejas reescritas (propuesto), 18/12/2026
+
+**Estado: PROPUESTO, en Preview (D-099).** D0 = despliegue en producción.
+
+**Baseline (GSC, 6 meses hasta el 16/12):**
+
+| Página | Clics | Impresiones | CTR | Posición |
+|---|---:|---:|---:|---:|
+| belem-barrio-guia | 3 | 260 | 1,15 % | 17,82 |
+| descubrimientos-portugueses-lisboa | 2 | 218 | 0,92 % | 7,49 |
+| excursiones-desde-lisboa | 0 | 17 | 0 % | 35,41 |
+| monumentos-de-lisboa | 0 | 2 | — | 8,5 |
+
+Consultas de Belém sin clics y con posición por encima de 28: «free tour belem» (102 impresiones), «belem lisboa», «que ver en belem», «barrio belem lisboa».
+
+**Qué medir:** 28 días tras D0 frente a los 28 anteriores, en impresiones, posición y clics por página. Hay que mirar también los clics en el módulo Jerónimos + Torre de Monumentos y Descubrimientos (`affiliate_click` por `page_path`).
+
+**Señales de éxito:**
+- Belém entra en la primera página (posición ≤ 10) para «que ver en belem» o «belem lisboa».
+- Descubrimientos gana clics a igual posición.
+- Monumentos y Excursiones entran en el índice y suben de impresiones.
+- Al menos un clic de afiliado desde los módulos nuevos en 28 días.
+
+**Riesgos:**
+- Diciembre y enero son temporada baja para Belém: comparar con prudencia.
+- Los clics en el módulo no son ventas (L-009). La venta solo se confirma en el panel de Tiqets.
+

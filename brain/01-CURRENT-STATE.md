@@ -1,3 +1,18 @@
+## 18 diciembre 2026 (madrugada) — Tanda 2 de guías viejas con voz humana, en Preview (D-099, E-035)
+
+En la rama `claude/peaceful-galileo-7kbdde`, sin merge, cuatro guías reescritas: monumentos, descubrimientos, Belém y excursiones.
+- Datos corregidos con lo ya verificado: Torre 1514–1520, precios del castillo, Padrão 10 € y Carmo 7 €.
+- Fuera superlativos y mitos.
+- Títulos y metas nuevos. Belém apunta a «qué ver en Belém».
+- Módulo final de la entrada Jerónimos + Torre (producto existente) en Monumentos y Descubrimientos.
+
+Capturas en `docs/qa/2026-12-18-tanda2/`. Hoja de ruta honesta hacia 1.000 clics al día: [ROADMAP](seo/2026-12-18-ROADMAP-1000-CLICS.md).
+
+Pendiente de José:
+- visto bueno visual y merge de D-097, D-098 y D-099;
+- borrar los 5 CNAME de Clerk;
+- exports de los paneles de afiliados (90 días).
+
 ## 18 diciembre 2026 (noche) — Sprint SEO de indexación y snippets, en Preview (D-098, E-033, E-034)
 
 José subió el export de **Indexación**. A 14/12 había 150 indexadas y 44 sin indexar:

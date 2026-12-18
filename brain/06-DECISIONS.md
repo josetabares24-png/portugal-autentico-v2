@@ -1220,3 +1220,28 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **L-003:** los bloques de enlace y el módulo de reserva nuevos son un cambio visual. Las capturas antes/después en móvil y ordenador están en `docs/qa/2026-12-18-seo/`. **No se fusiona sin el visto bueno visual y la autorización de José.**
 - **Pendiente de José:** borrar el DNS y la cuenta de Clerk (D-077). Es la causa probable de «indexada sin contenido».
 - Medición en E-033 (indexación) y E-034 (snippets).
+
+## D-099 — Tanda 2 de guías viejas: voz humana, datos corregidos y entradas de Belém, 18/12/2026
+
+**José:** «Puedes rescatar más artículos? Soluciona guías viejas darle voz humana, mejórame ventas». Detalle en [el sprint](seo/2026-12-18-SPRINT-INDEXACION-Y-SNIPPETS.md), sección 9, y [la hoja de ruta](seo/2026-12-18-ROADMAP-1000-CLICS.md).
+
+- **Elección (HECHO, GSC 6 meses al 16/12):** guías que Codex no revisó, con frases de IA y datos dudosos, y con demanda o intención de compra.
+  - belem-barrio-guia: 260 impresiones, posición 17,8.
+  - descubrimientos-portugueses-lisboa: 218 impresiones, posición 7,5.
+  - monumentos-de-lisboa: casi sin impresiones, pero es la guía general de monumentos.
+  - excursiones-desde-lisboa: 17 impresiones, posición 35; la descripción prometía Fátima y no hay sección de Fátima.
+- **Cambios:**
+  - Reescritura con voz de José (L-002). Fuera superlativos sin fuente: «el monasterio más bello», «la ciudad más cosmopolita del mundo», «el museo más importante», «sueño de piedra», «Jules Verne», «Edén glorioso», «sí o sí».
+  - Datos corregidos con lo ya verificado en `bookings.ts` y en el artículo del manuelino:
+    - Torre de Belém: «entre 1514 y 1520», antes 1516–1521.
+    - Castelo: 17 €; 8,50 € de 13 a 25 años; 14 € desde 65; gratis por debajo de 12. Antes decía «gratis para menores de 13».
+    - Padrão: 10 € y entra en la Lisboa Card.
+    - Carmo: 7 € y cierra los domingos.
+  - Fuera mitos de Descubrimientos: la «escuela de Sagres» como hecho, Nuno Tristão «primero en cruzar el Trópico», «sesenta veces el coste del viaje», «260 millones», «instrumentos originales». La esclavitud se nombra como «personas esclavizadas» y tiene sección propia.
+  - Belém: fuera el restaurante del Museu dos Coches (sin verificar), la «receta que saben tres personas» y la cola de «40 minutos».
+  - Títulos, `seoTitle` y metas nuevos. Belém apunta a «qué ver en Belém». Excursiones ya no promete Fátima.
+  - Catálogo sincronizado: títulos, resúmenes y `dateModified` 2026-12-18.
+- **Ventas (L-009, sin producto nuevo):** el módulo final de la entrada combinada Jerónimos + Torre (Tiqets) pasa a Monumentos y a Descubrimientos. Es el mismo producto y el mismo componente que ya usan Belém y los itinerarios.
+- **No se toca:** donde-alojarse-en-lisboa, porque su posición ~60 no se arregla con un snippet; E-006 y E-007.
+- **Atribución:** monumentos y descubrimientos salen de E-034 y pasan a E-035, porque ahora cambian título y cuerpo a la vez.
+- **L-003:** los dos módulos y los tips de arriba son cambio visual. Capturas antes/después en móvil y ordenador en `docs/qa/2026-12-18-tanda2/`. **No se fusiona sin el visto bueno visual y la autorización de José.**

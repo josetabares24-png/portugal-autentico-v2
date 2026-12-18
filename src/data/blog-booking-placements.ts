@@ -223,6 +223,23 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
         'Si prefieres probar varios de estos platos en una tarde y que alguien te explique qué es cada uno, un tour gastronómico lo resuelve. No sustituye a la tasca del mediodía: es otra forma de empezar.',
     },
   ],
+  // 18/12/2026 (D-099): guías reescritas en la tanda 2. Las dos hablan de
+  // los Jerónimos y la Torre con precios; el producto es exactamente ese.
+  // Módulo final, como en el resto de artículos.
+  'monumentos-de-lisboa': [
+    {
+      offer: { type: 'product', productId: 'jeronimos-torre-belem' },
+      intro:
+        'Si vas a entrar en los Jerónimos y en la Torre el mismo día, puedes comprar las dos entradas juntas. Compara antes el precio con el de las dos sueltas y recuerda que los lunes cierran.',
+    },
+  ],
+  'descubrimientos-portugueses-lisboa': [
+    {
+      offer: { type: 'product', productId: 'jeronimos-torre-belem' },
+      intro:
+        'Si después de leer esto vas a Belém y quieres entrar en el claustro de los Jerónimos y en la Torre, aquí tienes las dos entradas juntas. Compara el precio con el de las dos sueltas antes de elegir.',
+    },
+  ],
   // como-moverse-por-lisboa · 788 impresiones
   'como-moverse-por-lisboa': [
     {

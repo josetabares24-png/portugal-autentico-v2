@@ -176,3 +176,45 @@ El resto del cuerpo es el texto anterior. Los títulos y las mayúsculas son un 
 6. Lisboa en Semana Santa 2027. HIPÓTESIS: el pico del puente de diciembre sugiere que los puentes españoles tiran de la demanda.
 7. Fusionar las dos páginas de los Pastéis.
 8. Producto de traslado desde el aeropuerto: 1.274 impresiones. Requiere aprobación por L-009.
+
+## 9. Tanda 2: guías viejas con voz humana (D-099, E-035)
+
+José, después de la valoración: «Puedes rescatar más artículos? Soluciona guías viejas darle voz humana, mejórame ventas».
+
+**Autoprompt usado en cada guía:**
+- ¿Lo diría José hablando con alguien? Si no, fuera.
+- ¿Cada dato está en una fuente del repo (`bookings.ts`, otra guía revisada, la lista de fuentes)? Si no, se quita o se dice con cautela.
+- ¿Qué buscaba la persona que llegó desde Google y lo encuentra en las dos primeras líneas?
+- ¿Hay una entrada que ya vendemos y que resuelve lo que cuenta la guía?
+
+**Cuestionamiento:** se descartó tocar el snippet de alojamiento. Está en posición ~60 para «dónde alojarse en Lisboa», y un título nuevo no arregla eso. Pide una reescritura propia en la tanda 3.
+
+**Lo que cambia:**
+- **Monumentos:** cuerpo reescrito.
+  - Torre 1514–1520.
+  - Precios del castillo, Padrão y Carmo, con los datos de `bookings.ts`.
+  - Tip de «cierran los lunes» arriba.
+  - Enlace a Sintra.
+  - Módulo final Jerónimos + Torre.
+- **Descubrimientos:** de mito a historia.
+  - Sagres contado como leyenda.
+  - Sección «Lo que costó a otros pueblos».
+  - Qué ver en Belém con precios.
+  - Enlace a «Belém antes de 1940».
+  - Módulo final Jerónimos + Torre.
+- **Belém:** título a «qué ver en Belém».
+  - Cómo llegar (15E o tren).
+  - Tip de los lunes.
+  - Torre 1514–1520.
+  - Pastéis sin mitos.
+  - Ruta de medio día sin el restaurante sin verificar.
+- **Excursiones:** la descripción ya no promete Fátima; título y meta nuevos; fuera clichés.
+
+**Capturas:** `docs/qa/2026-12-18-tanda2/` (4 vistas × móvil y ordenador, antes y después).
+
+**Comprobaciones:**
+- typecheck, lint y build;
+- cronología (76);
+- smokes: titles, seo-migration (149 URL), sitemap, blog, editorial-navigation, technical-quality, free-tours, tiqets, grok-redesign, grok-rendered, english-pilot, activities, traveler-guides e itineraries. Todos sin fallos.
+
+**Hoja de ruta hacia 1.000 clics al día y la web a 9:** [ROADMAP-1000-CLICS](2026-12-18-ROADMAP-1000-CLICS.md).
