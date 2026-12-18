@@ -90,7 +90,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
       offer: { type: 'product', productId: 'pena-tiqets' },
       position: 'after-summary',
       intro:
-        'La hora que eliges es la de entrada al palacio. Cuenta también la subida desde la puerta del parque. La entrada de Tiqets incluye el palacio y el parque y no admite cambios ni devoluciones.',
+        'La hora que eliges es la de entrada al palacio. Cuenta también la subida desde la puerta del parque. La entrada de Tiqets incluye el palacio y el parque y no admite cambios ni devoluciones. Si vas con menores de 18 a partir de enero, compra en la web oficial: allí sus entradas son gratis.',
     },
     {
       offer: { type: 'product', productId: 'sintra-completa' },
@@ -109,7 +109,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
       offer: { type: 'product', productId: 'pena-tiqets' },
       beforeHeading: 'como-ir-desde-lisboa',
       intro:
-        'Si haces Pena y Regaleira el mismo día, la entrada que marca el horario es la de la Pena. Esta es la del palacio y el parque con hora fija, en español. En Tiqets no se devuelve ni se cambia de fecha; si quieres poder moverla, cómprala en la web de Parques de Sintra.',
+        'Si haces Pena y Regaleira el mismo día, la entrada que marca el horario es la de la Pena. Esta es la del palacio y el parque con hora fija, en español. En Tiqets no se devuelve ni se cambia de fecha. Si quieres poder moverla, o si vas con menores de 18 a partir de enero (allí no pagan), cómprala en la web de Parques de Sintra.',
     },
   ],
   // obidos-vila-natal · artículo nuevo (9/10/2026), sin datos aún.
@@ -266,13 +266,21 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
         'Si la estación es la puerta de entrada a un día en Parque das Nações, el Oceanário es la visita que más tiempo pide. La entrada se puede dejar resuelta antes de ir.',
     },
   ],
-  // arquitectura-manuelina-lisboa · 242 impresiones
+  // arquitectura-manuelina-lisboa · 242 impresiones (2.095 en GSC a 18/12/2026,
+  // posición 8,2). 18/12/2026 (D-100): se añade el combinado Jerónimos + Torre
+  // como módulo final; la guía termina en la ruta por Belém y dice que para ver
+  // los arcos hay que entrar en el claustro.
   'arquitectura-manuelina-lisboa': [
     {
       offer: { type: 'free-tour', categoryId: 'belem' },
       beforeHeading: 'otros-lugares-de-portugal-donde-aparece-el-manuelino',
       intro:
         'Si prefieres que alguien te señale estos detalles sobre el terreno, hay free tours por Belém centrados en los Jerónimos, la Torre y la historia marítima.',
+    },
+    {
+      offer: { type: 'product', productId: 'jeronimos-torre-belem' },
+      intro:
+        'Si quieres ver de cerca el claustro y subir a la Torre el mismo día, aquí tienes las dos entradas juntas. La iglesia de los Jerónimos es gratis; lo que se paga es el claustro. Compara el precio con el de las dos sueltas antes de elegir.',
     },
   ],
   // tram-28-historia-guia · 183 impresiones

@@ -1,3 +1,13 @@
+## 18 diciembre 2026 (tarde) — Tanda 3: entradas de Pena, Regaleira y Jerónimos, y manuelino, en Preview (D-100, E-036)
+
+En la rama `claude/peaceful-galileo-7kbdde`, sin merge. Datos comprobados el 18/12 en las webs oficiales.
+- **Pena:** precios de 2027. Desde el 1 de enero, los menores de 18 no pagan y el parque sube a 15 €. Lo mismo en las versiones en inglés y portugués.
+- **Regaleira:** fuera el año del título. Sin cambios de precio anunciados. Se aclara que la entrada gratis de menores no vale aquí, y el acuario se cuenta con cautela.
+- **Jerónimos:** 18 € confirmado; título con el precio y sin año.
+- **Manuelino:** definición de una frase, y título y meta nuevos. El combinado Jerónimos + Torre queda como alternativa plegada del módulo final.
+
+Capturas en `docs/qa/2026-12-18-tanda3/`.
+
 ## 18 diciembre 2026 (madrugada) — Tanda 2 de guías viejas con voz humana, en Preview (D-099, E-035)
 
 En la rama `claude/peaceful-galileo-7kbdde`, sin merge, cuatro guías reescritas: monumentos, descubrimientos, Belém y excursiones.

@@ -403,3 +403,34 @@ Consultas de Belém sin clics y con posición por encima de 28: «free tour bele
 - Diciembre y enero son temporada baja para Belém: comparar con prudencia.
 - Los clics en el módulo no son ventas (L-009). La venta solo se confirma en el panel de Tiqets.
 
+
+## E-036 — Tanda 3: guías de entradas con datos de 2027 (propuesto), 18/12/2026
+
+**Estado: PROPUESTO, en Preview (D-100).** D0 = despliegue en producción.
+
+**Baseline (GSC, 6 meses hasta el 16/12):**
+
+| Página | Clics | Impresiones | CTR | Posición |
+|---|---:|---:|---:|---:|
+| monasterio-jeronimos-entradas | 39 | 2.260 | 1,73 % | 6,93 |
+| arquitectura-manuelina-lisboa | 18 | 2.095 | 0,86 % | 8,18 |
+| quinta-da-regaleira-entradas | 5 | 1.061 | 0,47 % | 7,93 |
+| palacio-da-pena-entradas | 7 | 833 | 0,84 % | 7,55 |
+
+Consultas de referencia:
+- «estilo manuelino»: 478 impresiones, posición 7,89, 0 clics.
+- «estilo manuelino portugal»: 165 impresiones, 2 clics.
+- «regaleira.byblueticket»: 13 impresiones, posición 8,6.
+- «entradas oficiales palacio da pena»: 7 impresiones, posición 9,7.
+- «monasterio de los jeronimos»: 11 impresiones, posición 5,8.
+
+**Qué medir:** 28 días tras D0 frente a los 28 anteriores, en CTR, clics y posición por página. Hay que mirar también los clics de afiliado (`affiliate_click` por `page_path`) en la Pena, la Regaleira y el manuelino.
+
+**Señales de éxito:**
+- CTR del manuelino ≥ 1,5 % con posición parecida.
+- Regaleira y Pena ≥ 1,5 % de CTR.
+- Jerónimos mantiene o sube clics.
+
+**Riesgos:**
+- Enero es temporada baja, y el aviso de menores gratis puede restar clics de familias a Tiqets en la Pena. Es una decisión de honestidad, no un error.
+- Los clics no son ventas (L-009).

@@ -218,3 +218,34 @@ José, después de la valoración: «Puedes rescatar más artículos? Soluciona 
 - smokes: titles, seo-migration (149 URL), sitemap, blog, editorial-navigation, technical-quality, free-tours, tiqets, grok-redesign, grok-rendered, english-pilot, activities, traveler-guides e itineraries. Todos sin fallos.
 
 **Hoja de ruta hacia 1.000 clics al día y la web a 9:** [ROADMAP-1000-CLICS](2026-12-18-ROADMAP-1000-CLICS.md).
+
+## 10. Tanda 3: guías de entradas con datos de 2027 (D-100, E-036)
+
+José: «Si» a la tanda 3 propuesta (Regaleira, Pena, Jerónimos y manuelino) y «Continua».
+
+**Por qué estas cuatro:** son las guías sin revisar con más impresiones (6.249 entre las cuatro) y todas están en posición 7–8. Ahí el título y la meta mandan en el clic. Tres son de compra de entrada.
+
+**Autoprompt usado:**
+- ¿El precio, el horario y las condiciones son los de la web oficial de hoy, y lo serán dentro de dos semanas?
+- Si algo cambia el 1 de enero, ¿lo digo con las dos fechas en lugar de esconderlo?
+- ¿El título responde a la consulta con un dato (precio, «oficial», «menores gratis») en lugar de un año?
+- ¿Recomiendo comprar donde le conviene al lector, aunque no sea donde gano comisión?
+
+**Cuestionamiento:**
+- ¿Poner «2027» en el título de la Pena el 18/12? Sí. Los precios de 2027 ya son oficiales y quien busca ahora viaja en enero o después. Para quien va antes del 31/12, el cuerpo dice qué vale hasta esa fecha.
+- ¿Avisar de que con menores conviene la web oficial, y no Tiqets? Sí. Es verdad, y una recomendación que luego no se cumple cuesta más confianza que una comisión.
+- ¿Reescribir el manuelino entero? No. Ya tenía voz humana y datos con fuente desde septiembre. Su problema es el CTR: definición arriba, título y meta.
+- ¿Un módulo nuevo en el manuelino? Solo como alternativa plegada del módulo que ya existe, y con capturas para que José decida.
+
+**Lo nuevo y verificado:**
+- Parques de Sintra: menores de 18 gratis desde el 1/1/2027; parque a 15 €; sin billete familia en la essencial y la de parque; las entradas compradas en 2026 se pueden mover hasta el 31/03/2027.
+- Regaleira: los mismos precios de enero de 2026; no aplica la gratuidad de Parques de Sintra; el aviso del acuario ya no está en la portada.
+- Jerónimos: 18 €, mismos horarios y cierres. Torre: 15 €.
+- Tiqets: los precios en USD que devuelve la ficha equivalen a los mismos euros de octubre (22,40 €, 19,50 € y 34 €). No se cambian las fechas de consulta de Tiqets porque no se vieron en euros.
+
+**Capturas:** `docs/qa/2026-12-18-tanda3/` (Pena arriba, tabla de la Pena, Regaleira arriba y final del manuelino; móvil y ordenador; antes y después).
+
+**Comprobaciones:**
+- typecheck, lint y build; cronología (76);
+- smokes sin fallos: titles, seo-migration (149 URL), sitemap, blog, editorial-navigation, technical-quality, free-tours, tiqets, grok-redesign, grok-rendered, english-pilot, activities, traveler-guides e itineraries;
+- `smoke:editorial-template` no arranca porque falta `.snapshots/editorial-phase2-dom-base.json` en el repo. Ya pasaba antes de esta tanda.

@@ -1067,16 +1067,16 @@ const articles: Record<string, Article> = {
   },
 
   'palacio-da-pena-entradas': {
-    titulo: 'Palacio da Pena: entradas, horarios y cómo ir desde Lisboa (2026)',
-    descripcion: 'Qué incluye cada entrada al Palacio da Pena, precios oficiales de 2026, cómo funciona la hora fija, dónde comprar y cómo subir desde Lisboa en tren desde Rossio y autobús 434.',
-    seoTitle: 'Palacio da Pena 2026: entradas, horarios y cómo ir',
-    metaDescription: 'Entrada a Pena desde 20 € con hora fija y sin tolerancia de retraso. Horarios, qué incluye cada billete y cómo subir en tren desde Rossio y autobús 434.',
+    titulo: 'Palacio da Pena: entradas, horarios y cómo ir desde Lisboa',
+    descripcion: 'Qué incluye cada entrada al Palacio da Pena, los precios oficiales de 2027 y lo que cambia el 1 de enero, cómo funciona la hora fija, dónde comprar y cómo subir desde Lisboa en tren desde Rossio y autobús 434.',
+    seoTitle: 'Palacio da Pena 2027: entradas, menores gratis y cómo ir',
+    metaDescription: 'Adulto 20 €, con hora fija y sin margen si llegas tarde. Desde el 1 de enero de 2027, los menores de 18 no pagan. Qué incluye cada billete y cómo subir.',
     imagen: '/images/commons/sintra-palacio-pena-wikimedia.webp',
     imageAlt: 'Palácio da Pena en Sintra, edificio de colores sobre la sierra',
     categoria: 'Guías',
     fecha: '9 Oct 2026',
-    fechaActualizacion: 'Verificado el 9 de octubre de 2026',
-    dateModified: '2026-10-09',
+    fechaActualizacion: 'Verificado el 18 de diciembre de 2026',
+    dateModified: '2026-12-18',
     minutos: 9,
     links: [
       { href: '/blog/sintra-desde-lisboa', label: 'Sintra desde Lisboa en un día' },
@@ -1088,7 +1088,9 @@ const articles: Record<string, Article> = {
     ],
     fuentes: [
       { label: 'Parques de Sintra: Parque y Palacio Nacional da Pena (horarios, precios y cómo llegar)', href: 'https://www.parquesdesintra.pt/pt/parques-monumentos/parque-e-palacio-nacional-da-pena/' },
-      { label: 'Parques de Sintra: horarios y precios de todas las modalidades', href: 'https://www.parquesdesintra.pt/pt/planear-a-visita/horarios-e-precos/' },
+      { label: 'Parques de Sintra: horarios y precios de 2027', href: 'https://www.parquesdesintra.pt/pt/planear-a-visita/horarios-e-precos/' },
+      { label: 'Parques de Sintra: horarios y precios de 2026', href: 'https://www.parquesdesintra.pt/pt/planear-a-visita/horarios-e-precos-2026/' },
+      { label: 'Parques de Sintra: entradas gratis para menores de 18 desde 2027', href: 'https://www.parquesdesintra.pt/pt/planear-a-visita/bilhetes-menores-18-anos/' },
       { label: 'Parques de Sintra: condiciones de la entrada con hora', href: 'https://www.parquesdesintra.pt/pt/planear-a-visita/bilhetes-palacio-da-pena/' },
       { label: 'Parques de Sintra: Visita total y sus horarios', href: 'https://www.parquesdesintra.pt/pt/parques-monumentos/parque-e-palacio-nacional-da-pena/visita-total/' },
       { label: 'Parques de Sintra: preguntas frecuentes (cambios, cierres, residentes, transfer)', href: 'https://www.parquesdesintra.pt/pt/planear-a-visita/faqs/' },
@@ -1099,9 +1101,9 @@ const articles: Record<string, Article> = {
       { label: 'IPMA: previsión por localidad', href: 'https://www.ipma.pt/pt/otempo/prev.localidade.hora/' },
     ],
     contenido: [
-      { tipo: 'parrafo', texto: 'La entrada básica al Palacio da Pena cuesta 20 € e incluye el palacio y todo el parque, pero el interior se visita a una hora fija y sin tolerancia de retraso. El parque abre de 9:00 a 19:00 y el palacio, de 9:30 a 18:30. Yo subo en tren desde Rossio y, en Sintra, en el autobús 434, y llevo la entrada comprada de antes.' },
+      { tipo: 'parrafo', texto: 'La entrada básica al Palacio da Pena cuesta 20 € e incluye el palacio y todo el parque, pero el interior se visita a una hora fija y sin tolerancia de retraso. Desde el 1 de enero de 2027, los menores de 18 años no pagan. El parque abre de 9:00 a 19:00 y el palacio, de 9:30 a 18:30. Yo subo en tren desde Rossio y, en Sintra, en el autobús 434, y llevo la entrada comprada de antes.' },
       { tipo: 'lista', items: [
-        'Visita essencial (palacio y parque): 20 € adultos; 18 € de 6 a 17 años y mayores de 65. Menores de 6, gratis.',
+        'Visita essencial (palacio y parque): 20 € adultos y 18 € mayores de 65. Menores de 18, gratis desde el 1 de enero de 2027 (hasta el 31 de diciembre, de 6 a 17 años pagan 18 €).',
         'La hora del billete es la de entrada al palacio, no al parque. Calcula unos 30 minutos desde la puerta; si llegas tarde, no entras ni te devuelven el dinero.',
         'Sin coche: tren de la Línea de Sintra desde Rossio (unos 40 minutos) y autobús 434 desde la estación de Sintra.',
         'Parque: de 9:00 a 19:00 (última entrada, 18:00). Palacio: de 9:30 a 18:30 (último billete, 17:30; última entrada, 18:00).',
@@ -1110,15 +1112,17 @@ const articles: Record<string, Article> = {
       ] },
 
       { tipo: 'subtitulo', texto: 'Qué entrada elegir' },
-      { tipo: 'parrafo', texto: 'Parques de Sintra vende cuatro formas de visitar la Pena. Estas son sus tarifas oficiales:' },
-      { tipo: 'tabla', texto: 'Tarifas de Parques de Sintra consultadas el 9 de octubre de 2026. Los menores de 6 años no pagan en ninguna.', columnas: ['Entrada', 'Qué incluye', 'Adulto (18-64)', '6-17 años', 'Mayores de 65', 'Familia (2+2)'], filas: [
-        ['Visita essencial', 'Palacio Nuevo con hora, más el parque y el Chalet de la Condesa d\'Edla', '20 €', '18 €', '18 €', '65 €'],
+      { tipo: 'parrafo', texto: 'Parques de Sintra vende cuatro formas de visitar la Pena. Estas son sus tarifas oficiales para 2027:' },
+      { tipo: 'tabla', texto: 'Tarifas de 2027 de Parques de Sintra, consultadas el 18 de diciembre de 2026. Los menores de 6 años no pagan en ninguna. Como los menores de 18 entran gratis, la essencial y la de parque ya no tienen billete familia.', columnas: ['Entrada', 'Qué incluye', 'Adulto (18-64)', '6-17 años', 'Mayores de 65', 'Familia (2+2)'], filas: [
+        ['Visita essencial', 'Palacio Nuevo con hora, más el parque y el Chalet de la Condesa d\'Edla', '20 €', 'Gratis', '18 €', '—'],
         ['Visita total', 'Lo anterior más los Aposentos Privados, en grupo de hasta 20 personas con un asistente', '45 €', '20 €', '35 €', '115 €'],
         ['Visita guiada al palacio', 'Con un mediador cultural, 90 minutos', '75 €', '20 €', '67,5 €', '170 €'],
-        ['Solo parque', 'Parque y Chalet, sin entrar en el palacio', '12 €', '10 €', '10 €', '40 €'],
+        ['Solo parque', 'Parque y Chalet, sin entrar en el palacio', '15 €', 'Gratis', '12 €', '—'],
       ] },
-      { tipo: 'parrafo', texto: 'Hay dos suplementos opcionales: el transfer de ida y vuelta entre la puerta del parque y el palacio (4,50 €, a partir de 6 años) y un circuito hop on hop off por el parque (4,50 €). La Visita total tiene pocas horas al día: cuando lo consulté, a las 11:15, 14:15, 15:00, 15:45, 16:15 y 17:00.' },
-      { tipo: 'parrafo', texto: 'Para una primera visita, la essencial ya incluye el palacio y todo el parque; la total añade los Aposentos Privados. Si te basta con los jardines y ver el palacio por fuera, el billete de parque cuesta 12 €.' },
+      { tipo: 'parrafo', texto: 'Hasta el 31 de diciembre de 2026 valen los precios de 2026. En la essencial, los jóvenes de 6 a 17 años pagan 18 € y hay billete familia de 65 €. El de parque cuesta 12 € (10 € jóvenes y mayores de 65). La total y la guiada no cambian.' },
+      { tipo: 'parrafo', texto: 'Las entradas gratis de los menores también hay que sacarlas. En la web oficial solo se pueden pedir junto con un billete de adulto, hasta cinco por adulto. En la taquilla no hace falta ir con un adulto. Lleva algún documento con su edad, porque te lo pueden pedir.' },
+      { tipo: 'parrafo', texto: 'Hay dos suplementos opcionales: el transfer de ida y vuelta entre la puerta del parque y el palacio (4,50 €, a partir de 6 años) y un circuito hop on hop off por el parque (4,50 €). Al comprar online también puedes añadir el transporte: viajes sin límite durante 24 horas en los autobuses 434 y 435. Compara su precio con el billete diario de los autobuses antes de añadirlo. La Visita total tiene pocas horas al día: cuando lo consulté, a las 11:15, 14:15, 15:00, 15:45, 16:15 y 17:00.' },
+      { tipo: 'parrafo', texto: 'Para una primera visita, la essencial ya incluye el palacio y todo el parque; la total añade los Aposentos Privados. Si te basta con los jardines y ver el palacio por fuera, el billete de parque cuesta 15 € desde enero de 2027 (12 € hasta el 31 de diciembre).' },
 
       { tipo: 'subtitulo', texto: 'Cómo funciona la hora de entrada' },
       { tipo: 'lista', items: [
@@ -1134,16 +1138,17 @@ const articles: Record<string, Article> = {
       { tipo: 'parrafo', texto: 'Yo la compro con antelación: así eliges la hora que te conviene y no haces cola en la taquilla. Puedes comprarla en dos sitios, y la diferencia que importa está en los cambios.' },
       { tipo: 'tabla', texto: 'Condiciones consultadas el 9 de octubre de 2026 en la web de Parques de Sintra y en la ficha de Tiqets.', columnas: ['', 'Web oficial (Parques de Sintra)', 'Tiqets'], filas: [
         ['Precio de la Visita essencial', '20 €', 'El que marque su ficha; el 9 de octubre de 2026, 22,40 €'],
-        ['Cambiar día u hora', 'Sí, online, hasta las 18:00 del día anterior y dentro de un año', 'No'],
+        ['Cambiar día u hora', 'Sí, online, hasta las 18:00 del día anterior. Si la compraste en 2026, solo puedes moverla hasta el 31 de marzo de 2027', 'No'],
+        ['Menores de 18, desde el 1 de enero de 2027', 'Gratis, junto con un billete de adulto', 'Mira en la ficha si hay entrada gratis o a qué precio'],
         ['Devolución', 'Solo si se cancela el evento o el monumento cierra de forma extraordinaria', 'No es reembolsable'],
         ['Si llegas tarde a tu hora', 'No entras y no se devuelve', 'No entras y no se devuelve'],
       ] },
-      { tipo: 'parrafo', texto: 'Si tu día en Sintra es fijo, cualquiera de las dos sirve. Si viajas en una época de tiempo inestable y quieres poder pasar la Pena al día más despejado, cómprala en la web oficial: la de Tiqets no se puede cambiar de fecha. Lo que compres en la taquilla tampoco se puede cambiar.' },
+      { tipo: 'parrafo', texto: 'Si tu día en Sintra es fijo, cualquiera de las dos sirve. Si viajas en una época de tiempo inestable y quieres poder pasar la Pena al día más despejado, cómprala en la web oficial: la de Tiqets no se puede cambiar de fecha. Lo que compres en la taquilla tampoco se puede cambiar. Y si vas con menores a partir de enero, en la web oficial sus entradas son gratis.' },
       { tipo: 'parrafo', texto: 'Con la Lisboa Card no entras gratis: da un 10 % de descuento en la Pena. Los residentes en Portugal entran gratis los domingos y festivos nacionales, sacando el billete en la taquilla con el Cartão de Cidadão o un certificado de residencia.' },
       { tipo: 'enlace', texto: 'Si dudas entre comprar las entradas sueltas o la Lisboa Card, aquí están las cuentas.', href: '/blog/lisboa-card-vale-la-pena', label: '¿Vale la pena la Lisboa Card?' },
 
       { tipo: 'subtitulo', texto: 'Horarios y días de cierre' },
-      { tipo: 'tabla', texto: 'Horario publicado por Parques de Sintra, consultado el 9 de octubre de 2026.', columnas: ['', 'Abre', 'Cierra', 'Última entrada'], filas: [
+      { tipo: 'tabla', texto: 'Horario publicado por Parques de Sintra para 2027 (igual que el de 2026), consultado el 18 de diciembre de 2026.', columnas: ['', 'Abre', 'Cierra', 'Última entrada'], filas: [
         ['Parque', '9:00', '19:00', '18:00'],
         ['Palacio', '9:30', '18:30', '18:00 (último billete, 17:30)'],
         ['Chalet de la Condesa d\'Edla', '9:00', '17:30', '17:00'],
@@ -1733,16 +1738,16 @@ const articles: Record<string, Article> = {
     ],
   },
   'quinta-da-regaleira-entradas': {
-    titulo: 'Quinta da Regaleira: entradas, horarios y cómo ir desde Lisboa (2026)',
-    descripcion: 'Precios oficiales de 2026 de la Quinta da Regaleira, cómo funcionan las franjas de entrada, por qué conviene comprar en la taquilla oficial, qué se visita y cómo llegar en tren y autobús 435.',
-    seoTitle: 'Quinta da Regaleira: entradas 20 €, horario y cómo ir',
-    metaDescription: 'Entrada 20 € con franja y 1 hora de margen. Solo vende la web oficial, cierra el 24, 25 y 31 de diciembre y el 1 de enero. Cómo ir desde Lisboa.',
+    titulo: 'Quinta da Regaleira: entradas, horarios y cómo ir desde Lisboa',
+    descripcion: 'Precios oficiales de la Quinta da Regaleira (vigentes desde enero de 2026 y sin cambios anunciados para 2027), cómo funcionan las franjas de entrada, por qué conviene comprar en la taquilla oficial, qué se visita y cómo llegar en tren y autobús 435.',
+    seoTitle: 'Quinta da Regaleira: entrada oficial 20 €, horario y cómo ir',
+    metaDescription: 'Adulto 20 €, con franja y una hora de margen. Dónde comprar la entrada oficial (regaleira.byblueticket.pt), qué días cierra y cómo llegar desde Lisboa.',
     imagen: '/images/sintra-palacio-turistas.jpg',
     imageAlt: 'Fachada del palacio de la Quinta da Regaleira, en Sintra, con visitantes en la terraza',
     categoria: 'Guías',
     fecha: '25 Oct 2026',
-    fechaActualizacion: 'Verificado el 24 de noviembre de 2026',
-    dateModified: '2026-11-24',
+    fechaActualizacion: 'Verificado el 18 de diciembre de 2026',
+    dateModified: '2026-12-18',
     minutos: 8,
     links: [
       { href: '/blog/palacio-da-pena-entradas', label: 'Palacio da Pena: entradas y horarios' },
@@ -1753,7 +1758,8 @@ const articles: Record<string, Article> = {
     ],
     fuentes: [
       { label: 'Quinta da Regaleira: visitas, horarios, franjas y precios 2026', href: 'https://www.regaleira.pt/es/visitas' },
-      { label: 'Quinta da Regaleira: avisos (acuario cerrado, taquilla oficial, precios 2026)', href: 'https://www.regaleira.pt/es/' },
+      { label: 'Quinta da Regaleira: avisos (taquilla oficial, franjas, precios 2026)', href: 'https://www.regaleira.pt/es/' },
+      { label: 'Parques de Sintra: entradas gratis para menores de 18 desde 2027 (no incluye la Regaleira)', href: 'https://www.parquesdesintra.pt/pt/planear-a-visita/bilhetes-menores-18-anos/' },
       { label: 'Taquilla online oficial de la Quinta da Regaleira (BlueTicket)', href: 'https://regaleira.byblueticket.pt' },
       { label: 'Sintra434: autobuses 434 y 435 y billete diario', href: 'https://www.sintra434.com/pt/route/sintra-todos-os-palacios-e-castelos-hop-on-hop-off' },
       { label: 'CP: precios de los trenes urbanos de Lisboa 2026 (PDF)', href: 'https://cp.pt/info/documents/d/cp/precos-comboios-urbanos-lisboa' },
@@ -1761,20 +1767,20 @@ const articles: Record<string, Article> = {
       { label: 'Tiqets: Quinta da Regaleira, entrada con audioguía (condiciones)', href: 'https://www.tiqets.com/es/atracciones-sintra-c76496/entradas-para-quinta-da-regaleira-entrada-audioguia-digital-p1106027/' },
     ],
     contenido: [
-      { tipo: 'parrafo', texto: 'La entrada de adulto a la Quinta da Regaleira cuesta 20 € en 2026. Se compra para una franja de inicio, cada media hora entre las 10:00 y las 16:30, y te dan hasta una hora de margen si llegas tarde. Una vez dentro puedes quedarte hasta el cierre. La Fundação Cultursintra, que la gestiona, dice que su taquilla online es la única autorizada para vender entradas.' },
+      { tipo: 'parrafo', texto: 'La entrada de adulto a la Quinta da Regaleira cuesta 20 €, y la web oficial no anuncia cambios para 2027. Se compra para una franja de inicio, cada media hora entre las 10:00 y las 16:30, y te dan hasta una hora de margen si llegas tarde. Una vez dentro puedes quedarte hasta el cierre. La Fundação Cultursintra, que la gestiona, dice que su taquilla online es la única autorizada para vender entradas.' },
       { tipo: 'lista', items: [
-        'Precios 2026: adulto (18-64) 20 €; de 6 a 17 años y mayores de 65, 15 €; menores de 6, gratis. Familia de 2 adultos y 2 jóvenes, 60 €.',
+        'Precios: adulto (18-64) 20 €; de 6 a 17 años y mayores de 65, 15 €; menores de 6, gratis. Familia de 2 adultos y 2 jóvenes, 60 €.',
+        'La entrada gratis para menores de 18 que empieza en 2027 es de Parques de Sintra (la Pena, el Castelo dos Mouros…). No vale en la Regaleira.',
         'Franjas de entrada: cada 30 minutos de 10:00 a 16:30, con una hora de tolerancia de retraso.',
         'De octubre a marzo abre a las 10:00 y cierra a las 18:30. De abril a septiembre, de 9:00 a 19:30. La última entrada es a las 17:30 todo el año.',
         'Cierra el 1 de enero y el 24, el 25 y el 31 de diciembre.',
         'Compra en regaleira.byblueticket.pt. La Fundação no se hace responsable de entradas compradas en otras webs.',
         'Sin coche: tren desde Rossio hasta Sintra y, en Sintra, autobús 435 o a pie desde el centro.',
-        'El acuario de la quinta está cerrado por obras de conservación.',
       ] },
 
-      { tipo: 'subtitulo', texto: 'Precios de 2026' },
-      { tipo: 'parrafo', texto: 'Los precios cambiaron en enero de 2026. Estos son los de la web oficial:' },
-      { tipo: 'tabla', texto: 'Precios oficiales de la Quinta da Regaleira desde enero de 2026 (consultados el 25 de octubre de 2026).', columnas: ['Entrada', 'Precio'], filas: [
+      { tipo: 'subtitulo', texto: 'Precios' },
+      { tipo: 'parrafo', texto: 'Los precios actuales están en vigor desde enero de 2026. El 18 de diciembre, la web oficial no anunciaba cambios para 2027. Son estos:' },
+      { tipo: 'tabla', texto: 'Precios oficiales de la Quinta da Regaleira desde enero de 2026 (consultados el 18 de diciembre de 2026).', columnas: ['Entrada', 'Precio'], filas: [
         ['Adulto (18 a 64 años)', '20 €'],
         ['Joven (6 a 17 años)', '15 €'],
         ['Mayor de 65', '15 €'],
@@ -1783,11 +1789,11 @@ const articles: Record<string, Article> = {
         ['Familia: 2 adultos o mayores + 2 jóvenes', '60 €'],
         ['Audioguía', '5 €, solo en la taquilla de la quinta'],
       ] },
-      { tipo: 'parrafo', texto: 'Los residentes en el municipio de Sintra entran gratis. La entrada gratis de los domingos para residentes en Portugal no vale aquí: esa medida es de los museos y monumentos del Estado, y la Regaleira no forma parte de ellos.' },
+      { tipo: 'parrafo', texto: 'Los residentes en el municipio de Sintra entran gratis. La entrada gratis de los domingos para residentes en Portugal no vale aquí: esa medida es de los museos y monumentos del Estado, y la Regaleira no forma parte de ellos. Tampoco la de los menores de 18 que Parques de Sintra estrena en 2027: la Regaleira la gestiona otra entidad, la Fundação Cultursintra, y aquí los jóvenes pagan 15 €.' },
       { tipo: 'parrafo', texto: 'En la taquilla se puede pagar en efectivo o con tarjeta, salvo American Express.' },
 
       { tipo: 'subtitulo', texto: 'Horarios y franjas de entrada' },
-      { tipo: 'tabla', texto: 'Horario oficial de la Quinta da Regaleira (consultado el 25 de octubre de 2026).', columnas: ['Meses', 'Abre', 'Última entrada', 'Cierra'], filas: [
+      { tipo: 'tabla', texto: 'Horario oficial de la Quinta da Regaleira (consultado el 18 de diciembre de 2026).', columnas: ['Meses', 'Abre', 'Última entrada', 'Cierra'], filas: [
         ['Enero a marzo', '10:00', '17:30', '18:30'],
         ['Abril a septiembre', '9:00', '17:30', '19:30'],
         ['Octubre a diciembre', '10:00', '17:30', '18:30'],
@@ -1814,7 +1820,7 @@ const articles: Record<string, Article> = {
       { tipo: 'lista', items: [
         'Del palacio solo se visita la planta principal.',
         'La capilla entra en el recorrido, pero cierra media hora antes que el jardín.',
-        'El acuario está cerrado por obras de conservación (aviso de la web oficial, octubre de 2026). Si una web de reventa lo anuncia, no cuentes con él.',
+        'El acuario estuvo cerrado por obras de conservación (aviso de la web oficial en octubre de 2026). En diciembre el aviso ya no aparece, pero tampoco se anuncia la reapertura: pregunta en la taquilla.',
         'La audioguía se alquila en la taquilla por 5 €.',
         'Hay sitios cerrados o con acceso limitado según el día: la entrada da acceso a lo que esté abierto.',
       ] },
@@ -1840,16 +1846,16 @@ const articles: Record<string, Article> = {
   },
 
   'monasterio-jeronimos-entradas': {
-    titulo: 'Monasterio de los Jerónimos: entradas, horarios y cómo ir (2026)',
-    descripcion: 'Qué se paga y qué es gratis en los Jerónimos, precios de 2026, dónde comprar la entrada con hora, cómo reducir la cola y cómo llegar en tren desde Cais do Sodré.',
-    seoTitle: 'Monasterio de los Jerónimos: entradas y horario 2026',
-    metaDescription: 'Claustro 18 € con hora, iglesia gratis y cerrado los lunes. Dónde comprar, cómo reducir la cola y cómo llegar en tren desde Cais do Sodré en 8 minutos.',
+    titulo: 'Monasterio de los Jerónimos: entradas, horarios y cómo ir',
+    descripcion: 'Qué se paga y qué es gratis en los Jerónimos, precios oficiales, dónde comprar la entrada con hora, cómo reducir la cola y cómo llegar en tren desde Cais do Sodré.',
+    seoTitle: 'Monasterio de los Jerónimos: entrada 18 €, horario y cómo ir',
+    metaDescription: 'La iglesia es gratis; el claustro cuesta 18 € con hora y se agota. Cierra los lunes. Dónde comprar la entrada oficial, cómo evitar colas y cómo llegar.',
     imagen: '/images/actividades/mosteiro-dos-jeronimos-claustro.webp',
     imageAlt: 'Claustro del Monasterio de los Jerónimos en Belém',
     categoria: 'Cultura',
     fecha: '9 Oct 2026',
-    fechaActualizacion: 'Verificado el 9 de octubre de 2026',
-    dateModified: '2026-10-09',
+    fechaActualizacion: 'Verificado el 18 de diciembre de 2026',
+    dateModified: '2026-12-18',
     minutos: 10,
     links: [
       { href: '/blog/belem-barrio-guia', label: 'Qué ver en Belém' },
@@ -1886,8 +1892,8 @@ const articles: Record<string, Article> = {
       { tipo: 'parrafo', texto: 'El claustro de dos pisos y el antiguo refectorio de los monjes son la parte de pago. Las fotos del monasterio que conoces casi siempre son del claustro. Si vas con poco tiempo o sin presupuesto para entradas, la iglesia ya justifica la parada. Si quieres el claustro, cuenta al menos una hora de visita, sin contar la espera.' },
       { tipo: 'parrafo', texto: 'Si quieres ver las dos partes, ten en cuenta que cada una tiene su cola y su horario. El claustro abre a las 9:30; la iglesia, a las 10:30 de martes a sábado y a las 14:00 los domingos.' },
 
-      { tipo: 'subtitulo', texto: 'Precios 2026' },
-      { tipo: 'tabla', texto: 'Precios de 2026.', columnas: ['Entrada', 'Precio'], filas: [
+      { tipo: 'subtitulo', texto: 'Precios' },
+      { tipo: 'tabla', texto: 'Precios oficiales, consultados el 18 de diciembre de 2026. No hay cambios anunciados para 2027.', columnas: ['Entrada', 'Precio'], filas: [
         ['Claustro, billete normal', '18 €'],
         ['Mayores de 65 años', '9 € (50 %)'],
         ['Jóvenes de 13 a 24 años', '9 € (50 %)'],
@@ -1912,7 +1918,7 @@ const articles: Record<string, Article> = {
       { tipo: 'parrafo', texto: 'Con la Lisboa Card el claustro entra en la tarjeta, pero hay que reservar día y hora con el número de la tarjeta. Esa reserva solo se puede hacer después de cambiar el bono por la tarjeta física, y los cupos para la Lisboa Card son limitados.' },
 
       { tipo: 'subtitulo', texto: 'Horarios y cierres' },
-      { tipo: 'tabla', texto: 'Horario de octubre de 2026.', columnas: ['', 'Abre', 'Cierra', 'Última entrada'], filas: [
+      { tipo: 'tabla', texto: 'Horario oficial, consultado el 18 de diciembre de 2026.', columnas: ['', 'Abre', 'Cierra', 'Última entrada'], filas: [
         ['Claustro (martes a domingo)', '9:30', '17:30', '17:00'],
         ['Iglesia (martes a sábado)', '10:30', '17:00', '17:00'],
         ['Iglesia (domingos y festivos religiosos)', '14:00', '17:00', '17:00'],
@@ -5713,16 +5719,16 @@ const articles: Record<string, Article> = {
   },
   "arquitectura-manuelina-lisboa": {
     titulo: "Estilo manuelino en Portugal: qué es, características y ejemplos",
-    seoTitle: "Estilo manuelino: qué es, características y dónde verlo",
-    metaDescription: "Qué es el estilo manuelino en Portugal, sus características y símbolos, y dónde verlo: Jerónimos, Torre de Belém, esfera armilar y Cruz de Cristo.",
+    seoTitle: "Estilo manuelino: qué es, 4 características y dónde verlo",
+    metaDescription: "El gótico final portugués de la época de Manuel I (1495-1521). Cómo reconocerlo por sus cuerdas, esferas y cruces talladas, y dónde verlo en Lisboa.",
     descripcion: "Qué es el estilo manuelino en Portugal, cuáles son sus características y cómo reconocerlo, con los Jerónimos y la Torre de Belém como ejemplos principales.",
     subtitulo: "El manuelino es la variante portuguesa del gótico tardío que floreció bajo Manuel I. En Belém puedes reconocerlo en las cuerdas, las cruces y las esferas talladas en piedra.",
     imagen: "/images/actividades/mosteiro-dos-jeronimos-claustro.webp",
     imageAlt: "Claustro del Mosteiro dos Jerónimos, uno de los grandes ejemplos del estilo manuelino",
     categoria: "Cultura",
     fecha: "11 Mar 2026",
-    fechaActualizacion: "Actualizado en septiembre de 2026",
-    dateModified: "2026-09-21",
+    fechaActualizacion: "Revisado el 18 de diciembre de 2026",
+    dateModified: "2026-12-18",
     minutos: 3,
     links: [
       { href: "/blog/belem-barrio-guia", label: "Qué ver en Belém" },
@@ -5741,6 +5747,7 @@ const articles: Record<string, Article> = {
       { tipo: "parrafo", texto: "Cuando llegues a la Torre de Belém, busca la cuerda gruesa que rodea la fortaleza. Hasta los nudos están tallados en piedra." },
 
       { tipo: "subtitulo", texto: "Qué es el estilo manuelino" },
+      { tipo: "parrafo", texto: "El manuelino es la forma portuguesa del gótico final. La estructura sigue siendo gótica, aparecen detalles del Renacimiento y la decoración se llena de cuerdas, plantas y emblemas del rey." },
       { tipo: "parrafo", texto: "El estilo se desarrolló entre finales del siglo XV y principios del XVI. Toma su nombre de Manuel I, que reinó en Portugal entre 1495 y 1521. La palabra «manuelino» empezó a usarse en el siglo XIX." },
       { tipo: "parrafo", texto: "En los Jerónimos conviven las bóvedas del gótico tardío con elementos del Renacimiento. En la decoración se mezclan las hojas y las ramas con los emblemas del rey que encargó el monasterio en plena expansión marítima portuguesa." },
 
@@ -5861,9 +5868,10 @@ const AUDITED_ARTICLE_FAQS: Record<string, ArticleFaq[]> = {
     { q: '¿Dónde comprar bolo-rei en Lisboa?', a: 'En casi cualquier pastelaria y en los supermercados, de noviembre a Reyes; muchas pastelarias lo venden por porciones. La Confeitaria Nacional, en la Praça da Figueira, dice que fue la primera en hacerlo en Portugal.' },
   ],
   'palacio-da-pena-entradas': [
-    { q: '¿Cuánto cuesta entrar al Palacio da Pena en 2026?', a: 'La Visita essencial (palacio y parque) cuesta 20 € para adultos y 18 € de 6 a 17 años y para mayores de 65. Los menores de 6 no pagan. La Visita total, con los Aposentos Privados, cuesta 45 €, y solo el parque, 12 €.' },
+    { q: '¿Cuánto cuesta entrar al Palacio da Pena en 2027?', a: 'La Visita essencial (palacio y parque) cuesta 20 € para adultos y 18 € para mayores de 65. Los menores de 18 no pagan desde el 1 de enero de 2027; hasta el 31 de diciembre de 2026, de 6 a 17 años pagan 18 €. La Visita total, con los Aposentos Privados, cuesta 45 €, y solo el parque, 15 € (12 € en 2026).' },
+    { q: '¿Los niños y adolescentes entran gratis?', a: 'Desde el 1 de enero de 2027, sí: los menores de 18 no pagan la Visita essencial ni la de parque. En la web oficial su entrada va junto con un billete de adulto, hasta cinco por adulto; en la taquilla no hace falta. En la Visita total y en la guiada, de 6 a 17 años pagan 20 €.' },
     { q: '¿Hace falta reservar hora?', a: 'Sí. El interior del palacio se visita con día y hora, y no hay tolerancia de retraso. La hora es la de entrada al palacio: calcula unos 30 minutos desde la puerta del parque.' },
-    { q: '¿Puedo cambiar la fecha de la entrada?', a: 'Si la compras en la web de Parques de Sintra, sí: hasta las 18:00 del día anterior y dentro de un año. La comprada en taquilla no se puede cambiar, y la de Tiqets tampoco, ni se devuelve.' },
+    { q: '¿Puedo cambiar la fecha de la entrada?', a: 'Si la compras en la web de Parques de Sintra, sí, hasta las 18:00 del día anterior. Las compradas en 2026 solo se pueden mover hasta el 31 de marzo de 2027; las compradas desde 2027, hasta un año después de la primera fecha. La comprada en taquilla no se puede cambiar, y la de Tiqets tampoco, ni se devuelve.' },
     { q: '¿Me devuelven el dinero si llego tarde?', a: 'No. Si llegas al palacio después de tu hora, no entras y el billete no se reembolsa.' },
     { q: '¿Cómo llego desde Lisboa sin coche?', a: 'En tren de la Línea de Sintra desde Rossio (unos 40 minutos) y, desde la estación de Sintra, en el autobús 434, que sube a la Pena. En coche particular no se puede subir.' },
     { q: '¿Cuánto cuesta el autobús 434?', a: 'El billete diario de los autobuses 434 y 435 cuesta 13,50 €, un 8 % menos online, y vale 24 horas. Si también vas en tren, el billete Train & Bus de CP (14 € el día) incluye la Línea de Sintra y los dos autobuses.' },
@@ -5904,13 +5912,14 @@ const AUDITED_ARTICLE_FAQS: Record<string, ArticleFaq[]> = {
     { q: "¿Qué cierra los lunes?", a: "Los Jerónimos y la Torre de Belém cierran todos los lunes. El Castelo de São Jorge y el Oceanário abren todos los días." },
   ],
   'quinta-da-regaleira-entradas': [
-    { q: '¿Cuánto cuesta la entrada a la Quinta da Regaleira?', a: 'En 2026, 20 € los adultos de 18 a 64 años y 15 € de 6 a 17 años y mayores de 65. Los menores de 6 no pagan. La familia de 2 adultos y 2 jóvenes cuesta 60 €.' },
+    { q: '¿Cuánto cuesta la entrada a la Quinta da Regaleira?', a: 'Desde enero de 2026, y sin cambios anunciados para 2027, 20 € los adultos de 18 a 64 años y 15 € de 6 a 17 años y mayores de 65. Los menores de 6 no pagan. La familia de 2 adultos y 2 jóvenes cuesta 60 €.' },
     { q: '¿Dónde se compra la entrada oficial?', a: 'En la taquilla online oficial, regaleira.byblueticket.pt, o en la taquilla de la quinta. La Fundação Cultursintra dice que su taquilla online es la única plataforma autorizada y que no responde por entradas compradas en otras webs.' },
     { q: '¿Qué pasa si llego tarde a mi franja?', a: 'Tienes como mucho una hora de margen sobre la hora de la entrada. Una vez dentro, puedes quedarte hasta el cierre.' },
     { q: '¿Se puede cambiar la fecha?', a: 'Si la compraste en la web oficial, sí, con al menos 48 horas de antelación. No hay devoluciones salvo cierre no previsto de la quinta.' },
     { q: '¿Qué días cierra?', a: 'El 1 de enero y el 24, el 25 y el 31 de diciembre.' },
     { q: '¿Cómo llego desde la estación de Sintra?', a: 'En el autobús 435, que va a la Regaleira, Seteais y Monserrate, o andando desde el centro histórico. El billete diario de los autobuses 434 y 435 cuesta 13,50 €.' },
-    { q: '¿Está abierto el acuario?', a: 'No. En octubre de 2026 la web oficial avisa de que está cerrado por obras de conservación.' },
+    { q: '¿Los menores entran gratis en 2027, como en la Pena?', a: 'No. Esa medida es de Parques de Sintra, y la Regaleira la gestiona otra entidad, la Fundação Cultursintra. Aquí, de 6 a 17 años pagan 15 €; los menores de 6 no pagan.' },
+    { q: '¿Está abierto el acuario?', a: 'En octubre de 2026 la web oficial avisaba de que estaba cerrado por obras de conservación. El 18 de diciembre ese aviso ya no aparece, pero tampoco hay anuncio de reapertura. Pregunta en la taquilla.' },
   ],
   'monasterio-jeronimos-entradas': [
     { q: '¿Cuánto cuesta entrar en los Jerónimos?', a: 'El claustro cuesta 18 € (9 € para mayores de 65 y jóvenes de 13 a 24 años). Los menores de 12 entran gratis. La iglesia es gratuita para todo el mundo.' },

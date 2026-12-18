@@ -455,7 +455,8 @@
     "answer": "Escolha um ingresso que inclua o palácio se você quer entrar; o ingresso só do parque é outra visita. O horário de entrada no palácio não é a hora de chegar à estação de Sintra nem ao portão do parque. Deixe uma boa margem para o transporte local e a subida.",
     "essentials": [
       ["Visita Essencial, adulto", "€ 20 na tabela oficial"],
-      ["Só o parque, adulto", "€ 12 na tabela oficial"],
+      ["Só o parque, adulto", "€ 12 até 31/12/2026; € 15 a partir de 1/1/2027"],
+      ["Menores de 18", "Grátis a partir de 1/1/2027 (visita essencial e parque)"],
       ["Horário do palácio", "9h30–18h30; confira o seu horário"],
       ["Horário do parque", "9h–19h"],
       ["Desde a estação de Sintra", "Transporte local, como o ônibus 434"],
@@ -466,7 +467,7 @@
         "id": "escolha-a-visita",
         "title": "Palácio e parque, ou só o parque?",
         "paragraphs": [
-          "A Visita Essencial oficial para adulto custa € 20; a visita ao parque custa € 12. Outros tipos de visita e faixas etárias têm preços próprios. Decida se você quer ver os interiores do palácio antes de comparar ofertas.",
+          "A Visita Essencial oficial para adulto custa € 20; a visita ao parque custa € 12 até 31 de dezembro de 2026 e € 15 a partir de 1 de janeiro de 2027. A partir de 1 de janeiro de 2027, menores de 18 anos não pagam; na compra online, os ingressos grátis vão junto com um ingresso de adulto, até cinco por adulto. Outros tipos de visita e faixas etárias têm preços próprios. Decida se você quer ver os interiores do palácio antes de comparar ofertas.",
           "Uma visita guiada ou um passeio de um dia saindo de Lisboa é outro produto. O transporte até a Pena não vem incluído automaticamente na entrada."
         ],
         "columns": ["Você quer ver", "Ingresso"],
@@ -561,8 +562,8 @@
         "https://bilheteira.parquesdesintra.pt/"
       ]
     ],
-    "reviewed": "2026-12-02",
-    "checked": "2026-10-25"
+    "reviewed": "2026-12-18",
+    "checked": "2026-12-18"
   },
   {
     "slug": "como-se-locomover-em-lisboa",

@@ -1246,3 +1246,30 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **Atribución:** monumentos y descubrimientos salen de E-034 y pasan a E-035, porque ahora cambian título y cuerpo a la vez.
 - **L-003:** los dos módulos y los tips de arriba son cambio visual. Capturas antes/después en móvil y ordenador en `docs/qa/2026-12-18-tanda2/`. **No se fusiona sin el visto bueno visual y la autorización de José.**
 - **18/12, Clerk (D-077):** José borró los 5 CNAME. Comprobado en Vercel: no queda ninguno y siguen intactos Brevo, Google, el correo, CAA y los ALIAS. Se espera que «Indexada sin contenido» (E-033) desaparezca cuando Google vuelva a rastrear.
+
+## D-100 — Tanda 3: entradas de Pena, Regaleira y Jerónimos con datos de 2027, y manuelino, 18/12/2026
+
+**José:** «Si» (a «¿Empiezo la tanda 3 con las páginas de entradas de Regaleira, Pena y Jerónimos, y con la de arquitectura manuelina?») y «Continua». Detalle en [el sprint](seo/2026-12-18-SPRINT-INDEXACION-Y-SNIPPETS.md), sección 10.
+
+- **Elección (HECHO, GSC 6 meses al 16/12):** son las guías sin revisar con más impresiones e intención de compra, todas en posición 7–8 y con CTR bajo.
+  - monasterio-jeronimos-entradas: 2.260 impresiones, posición 6,9, 39 clics.
+  - arquitectura-manuelina-lisboa: 2.095 impresiones, posición 8,2, 18 clics.
+  - quinta-da-regaleira-entradas: 1.061 impresiones, posición 7,9, 5 clics.
+  - palacio-da-pena-entradas: 833 impresiones, posición 7,6, 7 clics.
+- **Fuentes oficiales consultadas el 18/12** (hosts añadidos al entorno con permiso de José): Parques de Sintra (precios 2027, precios 2026, entradas para menores de 18, entradas de la Pena, preguntas frecuentes), regaleira.pt (visitas y portada) y mosteirojeronimos.torrebelem.gov.pt (visitar).
+- **HECHO nuevo que cambia la Pena:**
+  - Desde el 1 de enero de 2027, los menores de 18 años entran gratis en los monumentos de Parques de Sintra. Online, su entrada va con un billete de adulto, hasta cinco por adulto; en la taquilla, sin adulto.
+  - El billete de parque pasa de 12 € a 15 € (mayores de 65: 12 €). La Visita essencial y la de parque ya no tienen billete familia. La total y la guiada no cambian (jóvenes 20 €).
+  - Las entradas compradas en 2026 solo se pueden mover hasta el 31/03/2027; las de 2027, un año desde la primera fecha.
+- **Cambios:**
+  - **Pena:** tabla de 2027 y párrafo con lo que vale hasta el 31/12; cómo se sacan las entradas gratis de los menores; transporte 434/435 que ya se puede añadir online (sin precio publicado: se pide comparar). Nueva fila en la tabla web oficial / Tiqets; FAQ de precio en 2027 y FAQ nueva de menores. `seoTitle` «Palacio da Pena 2027: entradas, menores gratis y cómo ir».
+  - **Pena en inglés y portugués:** precio del parque (12 € → 15 €) y fila de menores gratis. Fechas actualizadas (`english-pena-ticket.ts`, sitemap y `reviewed` en portugués).
+  - **Regaleira:** fuera «(2026)» del H1. Precios vigentes desde enero de 2026, sin cambios anunciados para 2027. Se aclara que la entrada gratis de menores de Parques de Sintra no vale aquí (la gestiona la Fundação Cultursintra). El acuario se suaviza: el aviso de cierre ya no está, pero no hay anuncio de reapertura. `seoTitle` con «entrada oficial» y la meta nombra regaleira.byblueticket.pt (consulta con impresiones).
+  - **Jerónimos:** 18 € confirmado en la web oficial. Fuera el año del H1 y del título; «Precios 2026» pasa a «Precios», con fecha de consulta. `seoTitle` con el precio.
+  - **Manuelino:** ya tenía voz humana (revisado en septiembre). Se añade una definición de una frase bajo «Qué es el estilo manuelino» (anclaje con 151 impresiones como enlace de sitio), y `seoTitle` y meta nuevos. Los anclajes con impresiones no cambian.
+  - Catálogo sincronizado: títulos, resúmenes y `dateModified` 2026-12-18.
+- **Ventas (L-009, sin producto nuevo):**
+  - El combinado Jerónimos + Torre (Tiqets) pasa a ser la alternativa plegada del módulo final del manuelino, detrás del free tour de Belém. Es el componente existente (`ArticleBookingRecommendations`).
+  - Las intros de la Pena (arriba) y de la Regaleira avisan de que, con menores desde enero, conviene la web oficial. Es honesto, aunque puede restar clics a Tiqets en familias.
+- **Anclajes:** `#precios-2026` (Jerónimos, 2 impresiones) y `#precios-de-2026` (Regaleira) pasan a `#precios`. No hay enlaces internos a ellos.
+- **L-003:** el módulo plegado del manuelino es un cambio de distribución. El resto es texto en componentes existentes. Capturas antes/después en móvil y ordenador en `docs/qa/2026-12-18-tanda3/`. **No se fusiona sin el visto bueno de José.**

@@ -89,7 +89,7 @@ const CONTENT_LAST_MODIFIED: Record<string, string> = {
   '/en/lisbon-airport-to-city-centre': '2026-10-23',
   '/en/lisbon-metro-guide': '2026-10-23',
   '/en/lisbon-3-day-itinerary': '2026-10-23',
-  '/en/pena-palace-tickets': '2026-10-26',
+  '/en/pena-palace-tickets': '2026-12-18',
   '/en/lisbon-free-walking-tours': '2026-10-23',
   // Piloto em português do Brasil (E-027): portada del 2/12; las guías llevan
   // su fecha propia en portuguese-pilot-articles.json.
