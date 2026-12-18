@@ -1,5 +1,7 @@
 # Quitar Clerk de la web (2026-10-25)
 
+> **Estado 18/12/2026:** José borró los 5 CNAME de Clerk (`clerk`, `accounts`, `clkmail`, `clk._domainkey`, `clk2._domainkey`). Comprobado en la API de DNS de Vercel: quedan 14 registros, todos de Brevo, Google, correo, CAA y los ALIAS de Vercel. Falta la retirada en Search Console si el subdominio sigue saliendo, y borrar la app en el panel de Clerk.
+
 Rama local `fix/quitar-clerk` desde origin/main `348ccba`, **sin publicar** (L-003). José: «No uso el panel /admin; prepara en local cómo quitar Clerk y enséñamelo antes de publicar».
 
 ## Qué dependía de Clerk (comprobado en el código y en producción el 25/10)

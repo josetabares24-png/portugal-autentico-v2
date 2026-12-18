@@ -1181,3 +1181,128 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **Después del merge (José):** en Search Console → Mejoras → Eventos, pulsar «Validar corrección». Google tarda días en volver a rastrear; el informe debería quedarse en 0 elementos.
 - Validación: typecheck y eslint OK; JSON-LD de la preview (`4fa9b4d`) sin ningún `Event` y texto visible idéntico al de producción.
 - **José autoriza el merge** el 11/12/2026 (PR #154).
+
+## D-097 — Reservas en el punto de decisión: buscador, horas de GuruWalk en el artículo y alojamiento en Nochevieja, 18/12/2026
+
+**José**, tras la propuesta de Codex: «Hazlo e incluye widget de ticket guruwalk o getyourguide donde creas conveniente para mejorar conversión». Detalle en [la nota](business/2026-12-18-WIDGETS-Y-BUSCADOR.md).
+
+- **Baseline (HECHO):** cinco de las consultas de ejemplo de Codex daban «No encontré una coincidencia». Navidad (44 clics en noviembre) solo ofrecía el free tour al final, después de las preguntas frecuentes. Nochevieja (32) tenía el alojamiento al final, aunque su sección «Dónde dormir» lo anunciaba.
+- **Decisión:**
+  - El buscador entiende día, compañía, idioma y tours por barrio. Nuevo evento `search` con consentimiento.
+  - El free tour de «Lisboa imprescindible» enseña las horas en español para una fecha (`liveDates`) en Navidad, Barrios y Chiado. Usa la misma API y los mismos enlaces con ref que /free-tours-lisboa.
+  - Navidad y Nochevieja pasan su bloque existente al cierre de la sección que lo justifica (mecanismo D-075).
+- **GetYourGuide, descartado por ahora:** sin datos de conversión, su widget depende de las cookies y trae su propio diseño (D-031, D-042). Se reconsidera si E-032 o el panel del partner muestran reservas.
+- **L-009:** ningún producto ni proveedor nuevo; los enlaces y campañas existentes no cambian.
+- **L-003:** es un cambio visual (bloque nuevo dentro del artículo y bloques que cambian de sitio). Va con capturas antes/después en móvil y ordenador, en `docs/qa/2026-12-18-reservas/`. **No se fusiona sin el visto bueno visual y la autorización de José.**
+- Medición en E-032.
+
+
+## D-098 — Indexación: rescatar el lote antiguo con demanda, fusionar novedades y snippets en posición 4–10, 18/12/2026
+
+**José**, con el export de Indexación: «haz todas las mejoras […] actuar como líder seo […] tu decide lo que quieras solo dame propuesta visual antes de main». Detalle en [el sprint](seo/2026-12-18-SPRINT-INDEXACION-Y-SNIPPETS.md).
+
+- **Baseline (HECHO):** 44 sin indexar y 150 indexadas a 14/12.
+  - 15 en «Rastreada: actualmente sin indexar» y 10 en «Descubierta».
+  - 2 en 404 y 1 indexada sin contenido.
+  - 14 redirecciones y 3 `noindex`, ambas intencionadas.
+  - Rastreo de producción limpio: 150 URL en 200, sin enlaces internos a redirecciones ni a 404, canonical y hreflang correctos.
+- **Decisión:**
+  - Se rescatan con reescritura humana, título nuevo y enlaces de entrada gastronomía, terremoto y vinos (0 impresiones en 6 meses).
+  - novedades-lisboa-2026 se fusiona con un 301 en festivales-eventos-lisboa-2026: 0 impresiones, ningún enlace y destino equivalente.
+  - La URL .html antigua de Oriente pasa de 404 a 301.
+  - Snippets nuevos para bacalhau, monumentos, descubrimientos y pasteles (motor de decisión A).
+  - Los títulos pasan de Title Case a frase normal, sin cambiar anclas.
+- **No se toca:**
+  - metro y transporte, cambiados por Codex el 17/12, para poder atribuir;
+  - E-006 y E-007;
+  - /quiz, que sigue en 404 intencionado.
+- **L-009:** solo se reutiliza el tour gastronómico existente, en el módulo final de la guía de gastronomía.
+- **L-003:** los bloques de enlace y el módulo de reserva nuevos son un cambio visual. Las capturas antes/después en móvil y ordenador están en `docs/qa/2026-12-18-seo/`. **No se fusiona sin el visto bueno visual y la autorización de José.**
+- **Pendiente de José:** borrar el DNS y la cuenta de Clerk (D-077). Es la causa probable de «indexada sin contenido».
+- Medición en E-033 (indexación) y E-034 (snippets).
+
+## D-099 — Tanda 2 de guías viejas: voz humana, datos corregidos y entradas de Belém, 18/12/2026
+
+**José:** «Puedes rescatar más artículos? Soluciona guías viejas darle voz humana, mejórame ventas». Detalle en [el sprint](seo/2026-12-18-SPRINT-INDEXACION-Y-SNIPPETS.md), sección 9, y [la hoja de ruta](seo/2026-12-18-ROADMAP-1000-CLICS.md).
+
+- **Elección (HECHO, GSC 6 meses al 16/12):** guías que Codex no revisó, con frases de IA y datos dudosos, y con demanda o intención de compra.
+  - belem-barrio-guia: 260 impresiones, posición 17,8.
+  - descubrimientos-portugueses-lisboa: 218 impresiones, posición 7,5.
+  - monumentos-de-lisboa: casi sin impresiones, pero es la guía general de monumentos.
+  - excursiones-desde-lisboa: 17 impresiones, posición 35; la descripción prometía Fátima y no hay sección de Fátima.
+- **Cambios:**
+  - Reescritura con voz de José (L-002). Fuera superlativos sin fuente: «el monasterio más bello», «la ciudad más cosmopolita del mundo», «el museo más importante», «sueño de piedra», «Jules Verne», «Edén glorioso», «sí o sí».
+  - Datos corregidos con lo ya verificado en `bookings.ts` y en el artículo del manuelino:
+    - Torre de Belém: «entre 1514 y 1520», antes 1516–1521.
+    - Castelo: 17 €; 8,50 € de 13 a 25 años; 14 € desde 65; gratis por debajo de 12. Antes decía «gratis para menores de 13».
+    - Padrão: 10 € y entra en la Lisboa Card.
+    - Carmo: 7 € y cierra los domingos.
+  - Fuera mitos de Descubrimientos: la «escuela de Sagres» como hecho, Nuno Tristão «primero en cruzar el Trópico», «sesenta veces el coste del viaje», «260 millones», «instrumentos originales». La esclavitud se nombra como «personas esclavizadas» y tiene sección propia.
+  - Belém: fuera el restaurante del Museu dos Coches (sin verificar), la «receta que saben tres personas» y la cola de «40 minutos».
+  - Títulos, `seoTitle` y metas nuevos. Belém apunta a «qué ver en Belém». Excursiones ya no promete Fátima.
+  - Catálogo sincronizado: títulos, resúmenes y `dateModified` 2026-12-18.
+- **Ventas (L-009, sin producto nuevo):** el módulo final de la entrada combinada Jerónimos + Torre (Tiqets) pasa a Monumentos y a Descubrimientos. Es el mismo producto y el mismo componente que ya usan Belém y los itinerarios.
+- **No se toca:** donde-alojarse-en-lisboa, porque su posición ~60 no se arregla con un snippet; E-006 y E-007.
+- **Atribución:** monumentos y descubrimientos salen de E-034 y pasan a E-035, porque ahora cambian título y cuerpo a la vez.
+- **L-003:** los dos módulos y los tips de arriba son cambio visual. Capturas antes/después en móvil y ordenador en `docs/qa/2026-12-18-tanda2/`. **No se fusiona sin el visto bueno visual y la autorización de José.**
+- **18/12, Clerk (D-077):** José borró los 5 CNAME. Comprobado en Vercel: no queda ninguno y siguen intactos Brevo, Google, el correo, CAA y los ALIAS. Se espera que «Indexada sin contenido» (E-033) desaparezca cuando Google vuelva a rastrear.
+
+## D-100 — Tanda 3: entradas de Pena, Regaleira y Jerónimos con datos de 2027, y manuelino, 18/12/2026
+
+**José:** «Si» (a «¿Empiezo la tanda 3 con las páginas de entradas de Regaleira, Pena y Jerónimos, y con la de arquitectura manuelina?») y «Continua». Detalle en [el sprint](seo/2026-12-18-SPRINT-INDEXACION-Y-SNIPPETS.md), sección 10.
+
+- **Elección (HECHO, GSC 6 meses al 16/12):** son las guías sin revisar con más impresiones e intención de compra, todas en posición 7–8 y con CTR bajo.
+  - monasterio-jeronimos-entradas: 2.260 impresiones, posición 6,9, 39 clics.
+  - arquitectura-manuelina-lisboa: 2.095 impresiones, posición 8,2, 18 clics.
+  - quinta-da-regaleira-entradas: 1.061 impresiones, posición 7,9, 5 clics.
+  - palacio-da-pena-entradas: 833 impresiones, posición 7,6, 7 clics.
+- **Fuentes oficiales consultadas el 18/12** (hosts añadidos al entorno con permiso de José): Parques de Sintra (precios 2027, precios 2026, entradas para menores de 18, entradas de la Pena, preguntas frecuentes), regaleira.pt (visitas y portada) y mosteirojeronimos.torrebelem.gov.pt (visitar).
+- **HECHO nuevo que cambia la Pena:**
+  - Desde el 1 de enero de 2027, los menores de 18 años entran gratis en los monumentos de Parques de Sintra. Online, su entrada va con un billete de adulto, hasta cinco por adulto; en la taquilla, sin adulto.
+  - El billete de parque pasa de 12 € a 15 € (mayores de 65: 12 €). La Visita essencial y la de parque ya no tienen billete familia. La total y la guiada no cambian (jóvenes 20 €).
+  - Las entradas compradas en 2026 solo se pueden mover hasta el 31/03/2027; las de 2027, un año desde la primera fecha.
+- **Cambios:**
+  - **Pena:** tabla de 2027 y párrafo con lo que vale hasta el 31/12; cómo se sacan las entradas gratis de los menores; transporte 434/435 que ya se puede añadir online (sin precio publicado: se pide comparar). Nueva fila en la tabla web oficial / Tiqets; FAQ de precio en 2027 y FAQ nueva de menores. `seoTitle` «Palacio da Pena 2027: entradas, menores gratis y cómo ir».
+  - **Pena en inglés y portugués:** precio del parque (12 € → 15 €) y fila de menores gratis. Fechas actualizadas (`english-pena-ticket.ts`, sitemap y `reviewed` en portugués).
+  - **Regaleira:** fuera «(2026)» del H1. Precios vigentes desde enero de 2026, sin cambios anunciados para 2027. Se aclara que la entrada gratis de menores de Parques de Sintra no vale aquí (la gestiona la Fundação Cultursintra). El acuario se suaviza: el aviso de cierre ya no está, pero no hay anuncio de reapertura. `seoTitle` con «entrada oficial» y la meta nombra regaleira.byblueticket.pt (consulta con impresiones).
+  - **Jerónimos:** 18 € confirmado en la web oficial. Fuera el año del H1 y del título; «Precios 2026» pasa a «Precios», con fecha de consulta. `seoTitle` con el precio.
+  - **Manuelino:** ya tenía voz humana (revisado en septiembre). Se añade una definición de una frase bajo «Qué es el estilo manuelino» (anclaje con 151 impresiones como enlace de sitio), y `seoTitle` y meta nuevos. Los anclajes con impresiones no cambian.
+  - Catálogo sincronizado: títulos, resúmenes y `dateModified` 2026-12-18.
+- **Ventas (L-009, sin producto nuevo):**
+  - El combinado Jerónimos + Torre (Tiqets) pasa a ser la alternativa plegada del módulo final del manuelino, detrás del free tour de Belém. Es el componente existente (`ArticleBookingRecommendations`).
+  - Las intros de la Pena (arriba) y de la Regaleira avisan de que, con menores desde enero, conviene la web oficial. Es honesto, aunque puede restar clics a Tiqets en familias.
+- **Anclajes:** `#precios-2026` (Jerónimos, 2 impresiones) y `#precios-de-2026` (Regaleira) pasan a `#precios`. No hay enlaces internos a ellos.
+- **L-003:** el módulo plegado del manuelino es un cambio de distribución. El resto es texto en componentes existentes. Capturas antes/después en móvil y ordenador en `docs/qa/2026-12-18-tanda3/`. **No se fusiona sin el visto bueno de José.**
+
+## D-101 — Tanda 4: Óbidos al día, guía de alojamiento reescrita y fuera la casa de Cristiano Ronaldo, 18/12/2026
+
+**José:** «Si empieza y quita lo de la casa de cristiano borremos eso creo que es mejor» (a «¿Empiezo la tanda 4 con Óbidos, la casa de Cristiano Ronaldo y la guía de alojamiento?»). Detalle en [el sprint](seo/2026-12-18-SPRINT-INDEXACION-Y-SNIPPETS.md), sección 11.
+
+- **Retirada de `casa-cristiano-ronaldo-portugal-quinta-da-marinha`:**
+  - GSC (6 meses al 16/12): 17 clics, 1.580 impresiones, posición 7,72.
+  - Todas las consultas son de famosos («dónde vive / casa de Cristiano Ronaldo»): no son viajeros y no dan ventas. El artículo no recibía enlaces internos salvo la lista de relacionados.
+  - Se quita del catálogo, de relacionados, de `media.ts` y de la política de fotos. 301 a `/blog/que-ver-cascais-desde-lisboa`, la guía más cercana de verdad (la Quinta da Marinha está en Cascais), en `seo-url-policy.json`.
+  - Cronología: mínimo a 75 con comentario. seo-migration pasa a 20 redirecciones y 148 URL en el sitemap.
+- **Óbidos Vila Natal**, datos comprobados el 18/12 en obidosvilanatal.pt, rodoviariadooeste.pt y cp.pt (hosts añadidos con permiso de José):
+  - Título y meta para «cómo llegar» (176 + 151 impresiones con 0–1 clics): Rápida Verde desde Campo Grande, 1 hora, 9,45 €, último regreso 21:45; entrada 12 € y niños 8 €; hasta el 3 de enero.
+  - Tren: desde el 13/12 vuelve a parar en Óbidos (Torres Vedras–Caldas), pero sigue el autobús de sustitución de CP entre Meleças y Torres Vedras (unas 2 h 10 min solo desde Meleças). Corregido también en la guía de Navidad, que aún decía que todo el tramo iba en autobús.
+  - Aviso del cierre del 16/12 por el temporal, horario de puertas con ejemplo, y una sola entrada para vales y sesiones (había un punto duplicado).
+  - El H2 «Cómo ir desde Lisboa: autobús Rápida Verde desde Campo Grande» no cambia: tiene impresiones y es el anclaje del bloque de Óbidos.
+- **Dónde alojarse en Lisboa** (585 impresiones, posición 33, 4 clics; «donde alojarse en lisboa» en posición 63):
+  - Respuesta corta arriba según el tipo de viaje, y tabla de 12 zonas con estación de metro, cuestas y ruido de noche.
+  - Párrafos de cada zona con voz humana y datos concretos: salida de Baixa-Chiado al Largo do Chiado, tranvía 28 en Graça, Rato para Príncipe Real, línea Roja directa a Saldanha y Oriente, transbordos en Alameda y São Sebastião, tren o tranvía 15 a Belém, fiestas de junio en Alfama y Mouraria.
+  - Nueva sección «Del aeropuerto a cada zona» (con lo ya verificado en la guía del aeropuerto) y una lista de comprobaciones antes de reservar.
+  - 5 FAQ y enlaces a las guías de Alfama, Chiado y Bairro Alto, Mouraria, Belém y el aeropuerto.
+  - `seoTitle` «Dónde alojarse en Lisboa: mejores zonas y cuáles evitar».
+  - La tasa turística se menciona sin cifra: la web municipal no se puede leer desde el entorno y no se inventa.
+  - Ningún hotel concreto: José no ha dormido en ellos. El módulo Stay22 por barrios sigue igual.
+- **L-003:** la tabla y las FAQ usan componentes existentes, pero añaden bloques visibles arriba. Capturas antes/después en móvil y ordenador en `docs/qa/2026-12-18-tanda4/`. En móvil la tabla se ve como tarjetas; se quitó la columna «Va bien para» (repetía la respuesta corta) para acortarla. **No se fusiona sin el visto bueno de José.**
+
+## D-102 — Publicación en main de D-097 a D-101, 18/12/2026
+
+**José:** «Termina todo y main», en respuesta a «¿Fusiono en main todo lo de la rama `claude/peaceful-galileo-7kbdde`, es decir, las decisiones D-097 a D-101, incluidos esos cambios visuales?». Es la autorización de merge y el visto bueno visual (L-003) de las capturas de `docs/qa/2026-12-18-reservas/`, `-seo/`, `-tanda2/`, `-tanda3/` y `-tanda4/`.
+
+- **Entra:** buscador natural y horas de GuruWalk en los artículos, salto al alojamiento en Nochevieja (D-097); rescate de indexación, novedades fusionadas y snippets (D-098); tandas 2, 3 y 4 de guías viejas (D-099, D-100, D-101), con la retirada de la casa de Cristiano Ronaldo (301 a Cascais).
+- **No entra: la maqueta del widget de GetYourGuide** en «Excursiones desde Lisboa» (commit `e42f0e1`). Se hizo solo para comparar en la Preview, el commit decía «no autorizado para producción» y D-097 deja GetYourGuide descartado por ahora. Con L-009, un producto comercial nuevo necesita su propia aprobación. Se retira el código antes del merge; se puede recuperar revirtiendo el commit de retirada si José lo aprueba con datos.
+- **QA antes del merge:** typecheck, lint, build, cronología y todos los smokes de la rama, sin fallos. Verificación en producción: en el estado actual.
+- **D0 de E-032 a E-037:** 18/12/2026.

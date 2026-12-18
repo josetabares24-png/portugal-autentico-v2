@@ -52,6 +52,7 @@ This is the active learning register.
 | E-028 | Tanda inglesa 3: 10 guías (Olaias, Parque das Nações, Baixa, barrios, miradores, café, Lisboa Card, fado, manuelino, Belém) | Más guías prácticas y culturales con demanda en español amplían las consultas inglesas que encuentra la web | indexación a 2–3 semanas; impresiones y clics 28/60 d por URL /en/; clics de afiliado `web_en_*` | Preview (2/12) | producción + 21 días (indexación) y + 28 días |
 | E-029 | Tanda portuguesa 2: 10 guías bajo /pt-br/ (transporte, Oriente, pagar, Time Out, Volta, Graça, bonde 28, aplicativos, patinetes, free tours) | Con 15 guías, la edición pt-BR tiene masa suficiente para recibir búsquedas brasileñas | indexación a 2–3 semanas; impresiones y clics 28/60 d; clics `free-tours-lisboa-pt-br` | Preview (2/12) | producción + 21 días (indexación) y + 60 días |
 | E-030 | Reportaje «Belém antes de 1940» (historia con fuentes primarias, sin afiliación) | Un reportaje de historia sin competencia para viajeros en español capta consultas de cola larga y enlaces, y da a la guía de Belém un artículo hermano | indexación a 2–3 semanas; impresiones, consultas y clics 28/60 d; clics desde la guía de Belém y Pastéis (GA4 page_referrer) | LIVE (4/12) | 25/12 (indexación) y 1/1/2027 (+28 d) |
+| E-032 | Navidad, Nochevieja, Barrios, Chiado y buscador de la portada | Una reserva en la sección que la justifica, y con horas reales para una fecha, convierte más que un botón al final; un buscador que entiende «mañana», «con niños» o «en español» deja menos búsquedas vacías | affiliate_click / affiliate_view por artículo y `booking_slot`; clics con `affiliate_link_placement=article-dates`; eventos `search` con `has_results=false` | PROPUESTO (Preview, D-097) | +28 d desde D0 (separar Navidad y Nochevieja de los días normales) |
 
 ### E-008 visual iteration note — 2026-09-26
 
@@ -312,3 +313,158 @@ José pidió terminar los experimentos y ver si funcionaron. Con los datos que h
 ## E-031 — Guías «Dónde aparcar en Lisboa» y «Dónde dejar las maletas en Lisboa» (propuesto), 5/12/2026
 
 **Status: PROPUESTO, en Preview (D-089).** No empieza hasta que José apruebe y se publique: D0 = despliegue en producción. Baseline: las URL /blog/donde-aparcar-en-lisboa y /blog/donde-dejar-maletas-lisboa no existen (0 impresiones). Consultas a vigilar: «dónde aparcar en lisboa», «aparcar en lisboa barato/gratis/centro», «parking lisboa», «emel tarifas», «consigna lisboa», «consigna rossio/oriente», «dejar maletas aeropuerto lisboa», «taquillas maletas lisboa». HIPÓTESIS: las SERP las ocupan marketplaces y una guía independiente con datos oficiales puede entrar en primera página en 60–90 días; sin volúmenes medidos, no hay previsión de clics. Medir a +28 y +56 días: impresiones, posición y consultas por URL, y clics hacia Metro, Navegante, aeropuerto, Oriente y dónde alojarse. Riesgo: precios que cambian (tarifas de EMEL por fases); revisar cada trimestre.
+
+## E-032 — Reservas en el punto de decisión (en marcha), 18/12/2026
+
+**Estado: EN MARCHA (D-097, publicado con D-102).** D0 = 18/12/2026, merge en main y despliegue en producción.
+
+**Baseline.**
+- Desde el despliegue de `833ada8` (18/12) ya se miden `affiliate_view`, `affiliate_click` y `booking_slot`. Los días entre el 18/12 y D0 son el periodo «antes», con la misma instrumentación: Navidad y Nochevieja con el bloque en `final`, y sin horas en el artículo.
+- En GA4 hay que leer, por `article_slug` y `booking_slot`, los clics por cada 100 vistas del enlace.
+- Buscador: antes del cambio no había evento de búsqueda. La referencia son las consultas de prueba de Codex, de las que cinco no daban resultado; quedan en `scripts/test-booking-search.mjs`.
+
+**Qué medir a +28 días.**
+- Clics por cada 100 vistas en Navidad (`body` contra el `final` del periodo anterior) y en Nochevieja (alojamiento).
+- Búsquedas por fecha (`free_tour_search` con `placement=article-dates`) y clics con `affiliate_link_placement=article-dates`.
+- Proporción de `search` sin resultado y sus términos.
+- En GuruWalk, reservas por la campaña `free-tour-centro` (utm_content con `-fecha-`).
+
+**Hipótesis.** Ninguno de estos datos demuestra una venta. Las reservas confirmadas se cruzan con el panel de GuruWalk y de Stay22.
+
+**Riesgos.**
+- Diciembre mezcla estacionalidad: comparar con la misma semana del periodo anterior cuando la haya.
+- Si la API de GuruWalk falla, el bloque lo dice y deja el botón de siempre.
+
+
+## E-033 — Rescate del lote antiguo y limpieza de indexación (en marcha), 18/12/2026
+
+**Estado: EN MARCHA (D-098, publicado con D-102).** D0 = 18/12/2026, merge en main y despliegue en producción.
+
+**Baseline (HECHO):**
+- En Search Console, a 14/12: 44 sin indexar, de las cuales 15 «Rastreada» y 10 «Descubierta», 2 en 404 y 1 sin contenido; 150 indexadas.
+- Rendimiento a 6 meses: gastronomia-portuguesa-guia, terremoto-lisboa-1755, vinos-portugueses-guia y novedades-lisboa-2026 con 0 impresiones.
+
+**Qué medir:**
+- **A +14 días:** inspección de URL de los tres artículos rescatados (¿indexados?) y si «Rastreada: actualmente sin indexar» baja de 15.
+- **A +28 días:** impresiones y consultas de los tres, que hoy están en 0; la 404 de Oriente fuera del informe; si festivales recoge alguna consulta de «novedades Lisboa 2026».
+
+**Hipótesis:** la calidad y los enlaces, no un fallo técnico, explican «Rastreada sin indexar». Si a +28 días siguen sin indexar, se revisa si conviene fusionarlos con guías más fuertes en lugar de insistir.
+
+**Riesgo:** atribuir a esto la indexación de las páginas en/pt, que siguen su propio ritmo. Leerlas aparte.
+
+## E-034 — Snippets en posición 4–10 (en marcha), 18/12/2026
+
+**Estado: EN MARCHA (D-098, publicado con D-102).** D0 = 18/12/2026, merge en main y despliegue en producción.
+
+**Baseline (6 meses hasta el 16/12):**
+
+| Página | Clics | Impresiones | CTR | Posición |
+|---|---:|---:|---:|---:|
+| bacalhau-plato-portugal | 2 | 900 | 0,22 % | 9,64 |
+| descubrimientos-portugueses-lisboa | 2 | 218 | 0,92 % | 7,49 |
+| monumentos-de-lisboa | 0 | 2 | — | 8,5 |
+| pasteles-de-belem | 0 | 3 | — | 9,33 |
+
+**Qué medir:** comparar 28 días tras D0 con los 28 días anteriores, en CTR y posición por página y en las consultas «bacalhau», «bacalao portugués» y «descubrimientos portugueses».
+
+**Señales de éxito:**
+- bacalhau por encima del 1 % de CTR sin perder posición;
+- descubrimientos con más clics a igual posición.
+
+**Riesgos:**
+- Monumentos y pasteles casi no tienen impresiones: ahí lo que se mide es si entran en el índice (E-033), no el CTR.
+- **18/12 (D-099):** monumentos y descubrimientos salen de este experimento y pasan a E-035, porque también cambia el cuerpo. E-034 queda con bacalhau y pasteles.
+- Pasteles comparte intención con /actividades/pasteis-de-belem. Si una pierde lo que gana la otra, se revisa la canibalización (D-098, pendiente).
+
+## E-035 — Tanda 2 de guías viejas reescritas (en marcha), 18/12/2026
+
+**Estado: EN MARCHA (D-099, publicado con D-102).** D0 = 18/12/2026, merge en main y despliegue en producción.
+
+**Baseline (GSC, 6 meses hasta el 16/12):**
+
+| Página | Clics | Impresiones | CTR | Posición |
+|---|---:|---:|---:|---:|
+| belem-barrio-guia | 3 | 260 | 1,15 % | 17,82 |
+| descubrimientos-portugueses-lisboa | 2 | 218 | 0,92 % | 7,49 |
+| excursiones-desde-lisboa | 0 | 17 | 0 % | 35,41 |
+| monumentos-de-lisboa | 0 | 2 | — | 8,5 |
+
+Consultas de Belém sin clics y con posición por encima de 28: «free tour belem» (102 impresiones), «belem lisboa», «que ver en belem», «barrio belem lisboa».
+
+**Qué medir:** 28 días tras D0 frente a los 28 anteriores, en impresiones, posición y clics por página. Hay que mirar también los clics en el módulo Jerónimos + Torre de Monumentos y Descubrimientos (`affiliate_click` por `page_path`).
+
+**Señales de éxito:**
+- Belém entra en la primera página (posición ≤ 10) para «que ver en belem» o «belem lisboa».
+- Descubrimientos gana clics a igual posición.
+- Monumentos y Excursiones entran en el índice y suben de impresiones.
+- Al menos un clic de afiliado desde los módulos nuevos en 28 días.
+
+**Riesgos:**
+- Diciembre y enero son temporada baja para Belém: comparar con prudencia.
+- Los clics en el módulo no son ventas (L-009). La venta solo se confirma en el panel de Tiqets.
+
+
+## E-036 — Tanda 3: guías de entradas con datos de 2027 (en marcha), 18/12/2026
+
+**Estado: EN MARCHA (D-100, publicado con D-102).** D0 = 18/12/2026, merge en main y despliegue en producción.
+
+**Baseline (GSC, 6 meses hasta el 16/12):**
+
+| Página | Clics | Impresiones | CTR | Posición |
+|---|---:|---:|---:|---:|
+| monasterio-jeronimos-entradas | 39 | 2.260 | 1,73 % | 6,93 |
+| arquitectura-manuelina-lisboa | 18 | 2.095 | 0,86 % | 8,18 |
+| quinta-da-regaleira-entradas | 5 | 1.061 | 0,47 % | 7,93 |
+| palacio-da-pena-entradas | 7 | 833 | 0,84 % | 7,55 |
+
+Consultas de referencia:
+- «estilo manuelino»: 478 impresiones, posición 7,89, 0 clics.
+- «estilo manuelino portugal»: 165 impresiones, 2 clics.
+- «regaleira.byblueticket»: 13 impresiones, posición 8,6.
+- «entradas oficiales palacio da pena»: 7 impresiones, posición 9,7.
+- «monasterio de los jeronimos»: 11 impresiones, posición 5,8.
+
+**Qué medir:** 28 días tras D0 frente a los 28 anteriores, en CTR, clics y posición por página. Hay que mirar también los clics de afiliado (`affiliate_click` por `page_path`) en la Pena, la Regaleira y el manuelino.
+
+**Señales de éxito:**
+- CTR del manuelino ≥ 1,5 % con posición parecida.
+- Regaleira y Pena ≥ 1,5 % de CTR.
+- Jerónimos mantiene o sube clics.
+
+**Riesgos:**
+- Enero es temporada baja, y el aviso de menores gratis puede restar clics de familias a Tiqets en la Pena. Es una decisión de honestidad, no un error.
+- Los clics no son ventas (L-009).
+
+## E-037 — Tanda 4: Óbidos y alojamiento (en marcha), 18/12/2026
+
+**Estado: EN MARCHA (D-101, publicado con D-102).** D0 = 18/12/2026, merge en main y despliegue en producción.
+
+**Baseline (GSC, 6 meses hasta el 16/12):**
+
+| Página | Clics | Impresiones | CTR | Posición |
+|---|---:|---:|---:|---:|
+| obidos-vila-natal | 45 | 4.102 | 1,10 % | 8,03 |
+| donde-alojarse-en-lisboa | 4 | 585 | 0,68 % | 33,09 |
+| casa-cristiano-ronaldo-portugal-quinta-da-marinha (retirada, 301) | 17 | 1.580 | 1,08 % | 7,72 |
+
+Consultas de referencia:
+- «óbidos vila natal como llegar»: 176 impresiones, posición 7,5, 0 clics.
+- «óbidos navidad como llegar»: 151 impresiones, 1 clic.
+- «obidos vila natal 2026»: 171 impresiones, posición 5,65.
+- «donde alojarse en lisboa»: 84 impresiones, posición 63.
+- «mejor zona para alojarse en lisboa»: 20 impresiones, posición 52.
+- «mejores barrios de lisboa»: 28 impresiones, posición 18,9.
+
+**Qué medir:**
+- Óbidos: CTR y clics hasta el 3 de enero, cuando acaba Vila Natal. La ventana es corta; si no da para comparar, se mide en la temporada de 2027.
+- Alojamiento: posición y clics 28 y 56 días tras D0. Clics en el módulo Stay22 (`affiliate_click` por `page_path`).
+- Cascais: que la 301 no le quite posición (hoy 180 impresiones, posición 27,6).
+
+**Señales de éxito:**
+- Óbidos: CTR ≥ 2 % en las consultas de «cómo llegar».
+- Alojamiento: posición media por debajo de 25 a los 56 días.
+
+**Riesgos:**
+- «Dónde alojarse en Lisboa» es una consulta muy disputada (medios grandes y Booking). Puede no moverse aunque la guía sea mejor.
+- Los clics no son ventas (L-009).
+- En noviembre de 2027, el título de Óbidos debe pasar a la edición 2027.

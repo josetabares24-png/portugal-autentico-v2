@@ -17,28 +17,65 @@ const broadTerms = new Set([
   'comida', 'noche', 'tarjeta', 'tarjetas', 'tren', 'pase', 'paseo', 'hora',
 ]);
 const tourAreas: Record<string, string> = {
-  centro: 'imprescindible', alfama: 'alfama', belem: 'belem', misterios: 'misterios', nocturno: 'nocturna',
+  centro: 'imprescindible', baixa: 'imprescindible', chiado: 'imprescindible', rossio: 'imprescindible',
+  alfama: 'alfama', belem: 'belem', misterios: 'misterios', leyendas: 'misterios',
+  nocturno: 'nocturna', noche: 'nocturna',
 };
+
+// When, in what language or with whom: they qualify the request but do not
+// name what to book. "Entradas para el Oceanário mañana" asks for the
+// Oceanário; the day is chosen later, on the ticket page.
+const context = new Set([
+  'hoy', 'manana', 'pasado', 'ahora', 'esta', 'este', 'tarde', 'finde', 'fin', 'semana', 'proximo', 'proxima',
+  'lunes', 'martes', 'miercoles', 'jueves', 'viernes', 'sabado', 'domingo',
+  'con', 'sin', 'los', 'mi', 'mis', 'me', 'nos', 'nosotros', 'pareja', 'amigos', 'grupo', 'hay', 'ir',
+  'espanol', 'castellano', 'idioma', 'billete', 'billetes', 'boleto', 'boletos',
+]);
+// Who is coming. Dropped when something else names the visit ("Oceanário con
+// niños"); kept when it is all there is ("entradas con niños").
+const audience = new Set(['ninos', 'nino', 'nina', 'ninas', 'hijos', 'familia', 'bebe', 'bebes', 'adolescentes']);
+const tourWords = new Set(['tour', 'tours', 'free', 'visita', 'visitas', 'guiada', 'guiadas', 'guiado', 'guiados',
+  'guia', 'guias', 'recorrido', 'recorridos', 'pie', 'walking', 'gratis', 'gratuito', 'gratuitos']);
+const tourRequest = /\b(?:free ?tours?|tours?|visitas? guiadas?|recorridos?|walking)\b/;
 
 export function bookingSearch(input: string, products: readonly SearchProduct[]): SearchDestination[] {
   const query = normalizeSearch(input);
   if (/^(?:precio|horario|como llegar|como ir|cuanto cuesta|a que hora)\b.*\b(oceanario|acuario)\b/.test(query)) {
     return [{ label: 'Oceanário de Lisboa', href: '/actividades/oceanario-lisboa' }];
   }
-  const words = query.split(' ').filter(word => !filler.has(word));
+  const words = query.split(' ').filter(word => !filler.has(word) && !context.has(word));
   const purchasing = words.some(word => intent.test(word));
-  const subject = words.filter(word => !intent.test(word));
+  let subject = words.filter(word => !intent.test(word));
+  const named = subject.filter(word => !audience.has(word));
+  if (named.length) subject = named;
   if (!subject.length) return purchasing ? [{ label: 'Entradas y actividades', href: '/comprar-entradas' }] : [];
-
-  if (/\b(?:free ?tours?|tours? gratis|tours? gratuitos?)\b/.test(query)) {
-    const area = subject.find(word => Object.hasOwn(tourAreas, word));
-    if (area) {
-      const label = area === 'belem' ? 'Belém' : area[0].toUpperCase() + area.slice(1);
-      return [{ label: 'Free tours · ' + label, href: '/free-tours-lisboa#ruta-' + tourAreas[area] }];
-    }
-    return [{ label: 'Free tours por fecha', href: '/free-tours-lisboa#disponibilidad' }];
+  if (purchasing && !named.length) {
+    // "Entradas con niños": the family guide first, then the two tickets
+    // whose catalogue entry is about children.
+    return [
+      { label: 'Lisboa con niños', href: '/blog/lisboa-con-ninos' },
+      ...products.filter(product => product.searchTerms.includes('ninos'))
+        .map(product => ({ label: product.name, href: '/comprar-entradas#' + product.id })),
+    ].slice(0, 3);
   }
-  if (/\b(hotel(?:es)?|alojamientos?|apartamentos?|hostal(?:es)?)\b/.test(query)) {
+
+  // Walking tours: GuruWalk's are in Spanish and bookable by date. A tour
+  // with its own product ("tour gastronómico", "tour Sintra") falls through.
+  if (tourRequest.test(query)) {
+    const rest = subject.filter(word => !tourWords.has(word));
+    if (rest.every(word => Object.hasOwn(tourAreas, word))) {
+      const area = rest[0];
+      if (area) {
+        const label = { belem: 'Belém', noche: 'Nocturno', leyendas: 'Misterios' }[area] ?? area[0].toUpperCase() + area.slice(1);
+        return [{ label: 'Free tours · ' + label, href: '/free-tours-lisboa#ruta-' + tourAreas[area] }];
+      }
+      return [{ label: 'Free tours por fecha', href: '/free-tours-lisboa#disponibilidad' }];
+    }
+  }
+  if (/\b(hotel(?:es)?|alojamientos?|apartamentos?|hostal(?:es)?|dormir)\b/.test(query)) {
+    if (/\b(nochevieja|fin de ano|fuegos)\b/.test(query)) {
+      return [{ label: 'Dónde dormir en Nochevieja', href: '/blog/nochevieja-lisboa#reserva-blog-nochevieja-lisboa-alojamiento' }];
+    }
     const compare = purchasing || /\b(baixa|chiado|alfama|graca|avenida|principe real|saldanha|parque das nacoes|intendente|belem)\b/.test(query);
     return compare
       ? [{ label: 'Ver alojamientos por barrio', href: '/blog/donde-alojarse-en-lisboa#reserva-blog-donde-alojarse-en-lisboa-alojamiento' }]

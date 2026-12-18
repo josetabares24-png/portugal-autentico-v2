@@ -63,6 +63,11 @@ export interface BlogBookingPlacement {
   /** Una o dos frases con el porqué, en la voz del artículo. */
   intro: string;
   ctaLabel?: string;
+  /**
+   * Solo free tours: el bloque añade el buscador de horas de GuruWalk para
+   * una fecha (mismos tours y enlaces que /free-tours-lisboa). D-097.
+   */
+  liveDates?: boolean;
 }
 
 export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
@@ -79,7 +84,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
       offer: { type: 'product', productId: 'pena-tiqets' },
       position: 'after-summary',
       intro:
-        'La hora que eliges es la de entrada al palacio. Cuenta también la subida desde la puerta del parque. La entrada de Tiqets incluye el palacio y el parque y no admite cambios ni devoluciones.',
+        'La hora que eliges es la de entrada al palacio. Cuenta también la subida desde la puerta del parque. La entrada de Tiqets incluye el palacio y el parque y no admite cambios ni devoluciones. Si vas con menores de 18 a partir de enero, compra en la web oficial: allí sus entradas son gratis.',
     },
     {
       offer: { type: 'product', productId: 'sintra-completa' },
@@ -98,7 +103,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
       offer: { type: 'product', productId: 'pena-tiqets' },
       beforeHeading: 'como-ir-desde-lisboa',
       intro:
-        'Si haces Pena y Regaleira el mismo día, la entrada que marca el horario es la de la Pena. Esta es la del palacio y el parque con hora fija, en español. En Tiqets no se devuelve ni se cambia de fecha; si quieres poder moverla, cómprala en la web de Parques de Sintra.',
+        'Si haces Pena y Regaleira el mismo día, la entrada que marca el horario es la de la Pena. Esta es la del palacio y el parque con hora fija, en español. En Tiqets no se devuelve ni se cambia de fecha. Si quieres poder moverla, o si vas con menores de 18 a partir de enero (allí no pagan), cómprala en la web de Parques de Sintra.',
     },
   ],
   // obidos-vila-natal · artículo nuevo (9/10/2026), sin datos aún.
@@ -145,6 +150,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'free-tour', categoryId: 'imprescindible' },
       position: 'after-summary',
+      liveDates: true,
       intro:
         'Para ver las luces después del paseo, busca un recorrido de tarde que termine cerca del Rossio. Comprueba la hora y el punto final de cada ruta. Al acabar, tú decides la propina.',
     },
@@ -201,6 +207,33 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
         'Si más que un food hall buscas probar cocina portuguesa con alguien que te explique qué pides, un tour gastronómico es otra forma de hacerlo. No es lo mismo que comer en el mercado: revisa en la ficha qué incluye.',
     },
   ],
+  // gastronomia-portuguesa-guia · 18/12/2026 (D-098): artículo rescatado de
+  // «rastreada sin indexar». El tour es exactamente lo que trata la guía
+  // (probar platos portugueses con alguien que los explique). Módulo final.
+  'gastronomia-portuguesa-guia': [
+    {
+      offer: { type: 'product', productId: 'tour-gastronomico' },
+      intro:
+        'Si prefieres probar varios de estos platos en una tarde y que alguien te explique qué es cada uno, un tour gastronómico lo resuelve. No sustituye a la tasca del mediodía: es otra forma de empezar.',
+    },
+  ],
+  // 18/12/2026 (D-099): guías reescritas en la tanda 2. Las dos hablan de
+  // los Jerónimos y la Torre con precios; el producto es exactamente ese.
+  // Módulo final, como en el resto de artículos.
+  'monumentos-de-lisboa': [
+    {
+      offer: { type: 'product', productId: 'jeronimos-torre-belem' },
+      intro:
+        'Si vas a entrar en los Jerónimos y en la Torre el mismo día, puedes comprar las dos entradas juntas. Compara antes el precio con el de las dos sueltas y recuerda que los lunes cierran.',
+    },
+  ],
+  'descubrimientos-portugueses-lisboa': [
+    {
+      offer: { type: 'product', productId: 'jeronimos-torre-belem' },
+      intro:
+        'Si después de leer esto vas a Belém y quieres entrar en el claustro de los Jerónimos y en la Torre, aquí tienes las dos entradas juntas. Compara el precio con el de las dos sueltas antes de elegir.',
+    },
+  ],
   // como-moverse-por-lisboa · 788 impresiones
   'como-moverse-por-lisboa': [
     {
@@ -227,13 +260,21 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
         'Si la estación es la puerta de entrada a un día en Parque das Nações, el Oceanário es la visita que más tiempo pide. La entrada se puede dejar resuelta antes de ir.',
     },
   ],
-  // arquitectura-manuelina-lisboa · 242 impresiones
+  // arquitectura-manuelina-lisboa · 242 impresiones (2.095 en GSC a 18/12/2026,
+  // posición 8,2). 18/12/2026 (D-100): se añade el combinado Jerónimos + Torre
+  // como módulo final; la guía termina en la ruta por Belém y dice que para ver
+  // los arcos hay que entrar en el claustro.
   'arquitectura-manuelina-lisboa': [
     {
       offer: { type: 'free-tour', categoryId: 'belem' },
       beforeHeading: 'otros-lugares-de-portugal-donde-aparece-el-manuelino',
       intro:
         'Si prefieres que alguien te señale estos detalles sobre el terreno, hay free tours por Belém centrados en los Jerónimos, la Torre y la historia marítima.',
+    },
+    {
+      offer: { type: 'product', productId: 'jeronimos-torre-belem' },
+      intro:
+        'Si quieres ver de cerca el claustro y subir a la Torre el mismo día, aquí tienes las dos entradas juntas. La iglesia de los Jerónimos es gratis; lo que se paga es el claustro. Compara el precio con el de las dos sueltas antes de elegir.',
     },
   ],
   // tram-28-historia-guia · 183 impresiones
@@ -250,6 +291,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'free-tour', categoryId: 'imprescindible' },
       beforeHeading: 'alfama-el-barrio-que-sobrevivio-al-terremoto',
+      liveDates: true,
       intro:
         'Para una primera visita, un free tour por Baixa, Chiado y Rossio te ayuda a situarte en el centro antes de recorrerlo por tu cuenta.',
     },
@@ -264,6 +306,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'free-tour', categoryId: 'imprescindible' },
       beforeHeading: 'bairro-alto-que-cambia-al-subir',
+      liveDates: true,
       intro:
         'Si es tu primera vez en Lisboa, un free tour por Baixa, Chiado y Rossio te explica esta zona antes de que la recorras a tu aire.',
     },

@@ -7,7 +7,6 @@
 export const BLOG_RELATED_POST_IDS: Record<string, readonly string[]> = {
   'portugal-en-7-dias': ['como-moverse-por-portugal', 'sintra-desde-lisboa', 'lisboa-vs-porto'],
   'como-moverse-por-portugal': ['portugal-en-7-dias', 'como-pagar-en-portugal', 'estacion-oriente-lisboa'],
-  'casa-cristiano-ronaldo-portugal-quinta-da-marinha': ['que-ver-cascais-desde-lisboa', 'como-moverse-por-portugal', 'como-pagar-en-portugal'],
   'palacio-da-pena-entradas': ['sintra-desde-lisboa', 'quinta-da-regaleira-entradas', 'excursiones-desde-lisboa'],
   'quinta-da-regaleira-entradas': ['palacio-da-pena-entradas', 'sintra-desde-lisboa', 'excursiones-desde-lisboa'],
   'obidos-vila-natal': ['lisboa-en-navidad', 'excursiones-desde-lisboa', 'lisboa-con-ninos'],
@@ -57,8 +56,7 @@ export const BLOG_RELATED_POST_IDS: Record<string, readonly string[]> = {
   'terremoto-lisboa-1755': ['historia-de-lisboa', 'monumentos-de-lisboa', 'descubrimientos-portugueses-lisboa'],
   'descubrimientos-portugueses-lisboa': ['belem-barrio-guia', 'arquitectura-manuelina-lisboa', 'historia-de-lisboa'],
   'azulejos-portugueses-historia': ['arquitectura-manuelina-lisboa', 'historia-de-lisboa', 'donde-fotografiar-lisboa'],
-  'novedades-lisboa-2026': ['festivales-eventos-lisboa-2026', 'mejor-epoca-visitar-lisboa', 'mejores-apps-lisboa'],
-  'festivales-eventos-lisboa-2026': ['lisboa-en-navidad', 'nochevieja-lisboa', 'novedades-lisboa-2026'],
+  'festivales-eventos-lisboa-2026': ['lisboa-en-navidad', 'nochevieja-lisboa', 'mejor-epoca-visitar-lisboa'],
   'lisboa-vs-porto': ['como-moverse-por-portugal', 'lisboa-en-7-dias', 'presupuesto-viajar-lisboa'],
   'monumentos-de-lisboa': ['historia-de-lisboa', 'belem-barrio-guia', 'arquitectura-manuelina-lisboa'],
   'semana-santa-lisboa': ['festivales-eventos-lisboa-2026', 'historia-de-lisboa', 'fado-historia-origen'],

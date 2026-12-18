@@ -228,6 +228,16 @@
   color: #fff;
 }
 
+.article-page .article-content aside.article-booking .article-tour-dates-field {
+  color: var(--eel-sea);
+}
+.article-page .article-content aside.article-booking .article-tour-dates-field:focus-within {
+  outline-color: var(--eel-sea);
+}
+.article-page .article-content aside.article-booking a.article-tour-dates-book {
+  color: var(--eel-sea-dark);
+}
+
 /* Hero compartido de las dos páginas con reserva, enlazando al buscador real. */
 .grok-booking-hero {
   background: var(--eel-deep);

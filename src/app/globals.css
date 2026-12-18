@@ -1562,6 +1562,141 @@ button:active:not(:disabled) {
   color: #6f665d;
 }
 
+/* Horas de free tour para una fecha dentro del bloque (ArticleFreeTourDates,
+   D-097). Mismo marco y tipografía que el bloque; nada de tarjetas nuevas. */
+.article-content aside.article-booking .article-tour-dates {
+  margin: 0 0 1rem;
+  padding: 0.9rem 0 1rem;
+  border-top: 1px solid rgba(15, 23, 42, 0.08);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+.article-content aside.article-booking .article-tour-dates-label {
+  display: block;
+  margin: 0 0 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--article-main);
+}
+
+.article-content aside.article-booking .article-tour-dates-row {
+  display: grid;
+  gap: 0.5rem;
+}
+
+@media (min-width: 480px) {
+  .article-content aside.article-booking .article-tour-dates-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}
+
+.article-content aside.article-booking .article-tour-dates-field {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.6rem;
+  border: 1px solid rgba(15, 23, 42, 0.18);
+  border-radius: 4px;
+  background: #fff;
+  padding: 0 0.75rem;
+  color: var(--article-link);
+}
+
+.article-content aside.article-booking .article-tour-dates-field:focus-within {
+  outline: 2px solid var(--article-link);
+  outline-offset: 1px;
+}
+
+.article-content aside.article-booking .article-tour-dates-field input {
+  min-width: 0;
+  width: 100%;
+  height: 2.75rem;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font-size: 1rem;
+  color: var(--article-main);
+  color-scheme: light;
+  appearance: none;
+}
+
+.article-content aside.article-booking .article-tour-dates-field input:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.article-content aside.article-booking .article-tour-dates-submit {
+  border-radius: 4px;
+}
+
+.article-content aside.article-booking p.article-tour-dates-note,
+.article-content aside.article-booking p.article-tour-dates-day {
+  margin: 0.85rem 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: #6f665d;
+}
+
+.article-content aside.article-booking p.article-tour-dates-day::first-letter {
+  text-transform: uppercase;
+}
+
+.article-content aside.article-booking ul.article-tour-dates-list {
+  margin: 0.35rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.article-content aside.article-booking ul.article-tour-dates-list li {
+  margin: 0;
+  padding: 0.75rem 0;
+  border-top: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.article-content aside.article-booking ul.article-tour-dates-list li:first-child {
+  border-top: 0;
+}
+
+.article-content aside.article-booking ul.article-tour-dates-list li::before {
+  content: none;
+}
+
+.article-content aside.article-booking p.article-tour-dates-name {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.article-content aside.article-booking p.article-tour-dates-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem;
+  margin: 0.2rem 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: #6f665d;
+}
+
+.article-content aside.article-booking p.article-tour-dates-meta svg {
+  color: #c99a2e;
+}
+
+.article-content aside.article-booking a.article-tour-dates-book {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: 0.3rem;
+  margin-right: 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--article-link);
+  text-decoration-line: underline;
+  text-underline-offset: 3px;
+}
+
 /* Acceso desde «Lo esencial» al primer bloque de reserva del artículo
    (salto interno; el enlace de afiliado y su aviso están en el bloque). */
 .article-content .article-essential-booking,

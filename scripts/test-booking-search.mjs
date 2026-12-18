@@ -34,9 +34,29 @@ test('queries land on the requested ticket, tour or area without opening a partn
   })) assert.equal(first(query), href, query);
 });
 
+// Codex's December check (D-097): the day, who is coming or the language of
+// the tour must not empty the search.
+test('dates, company and language qualify the request instead of blocking it', () => {
+  for (const [query, href] of Object.entries({
+    'Entradas para el Oceanário mañana': '/comprar-entradas#oceanario',
+    'Entradas para el Oceanário con niños': '/comprar-entradas#oceanario',
+    'Reservar entradas para los Jerónimos mañana': '/comprar-entradas#jeronimos',
+    'entradas castillo hoy': '/comprar-entradas#castelo-sao-jorge',
+    'Tours por Belém en español': '/free-tours-lisboa#ruta-belem',
+    'tour alfama en español': '/free-tours-lisboa#ruta-alfama',
+    'tour en español': '/free-tours-lisboa#disponibilidad',
+    'free tour de noche': '/free-tours-lisboa#ruta-nocturna',
+    'hoteles en nochevieja': '/blog/nochevieja-lisboa#reserva-blog-nochevieja-lisboa-alojamiento',
+    'entradas con niños': '/blog/lisboa-con-ninos',
+    'tour gastronómico mañana': '/comprar-entradas#tour-gastronomico',
+    'tour sintra': '/comprar-entradas#sintra-completa',
+  })) assert.equal(first(query), href, query);
+});
+
 test('no product for vague or informational queries', () => {
   for (const query of ['entradas de metro', 'tarjeta navegante', 'reservar cena',
-    'merece la pena la Lisboa Card', 'tram 28', 'comer en Lisboa', 'Lisboa en 3 días']) {
+    'merece la pena la Lisboa Card', 'tram 28', 'comer en Lisboa', 'Lisboa en 3 días',
+    'Dónde escuchar fado en Lisboa', 'visita guiada jerónimos', 'sintra mañana']) {
     assert.equal(first(query), undefined, query);
   }
 });

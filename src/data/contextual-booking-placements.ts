@@ -20,6 +20,19 @@ export const CONTEXTUAL_BOOKING_PLACEMENTS: Record<string, { contentId: string; 
     contentId: 'blog-monasterio-jeronimos-entradas-jeronimos-arriba',
     beforeHeading: 'horarios-y-cierres',
   },
+  // D-097 (18/12/2026): el free tour con horas por fecha al cerrar «Las luces
+  // de Navidad», donde el texto propone un paseo de tarde que acabe en el
+  // Rossio. Antes salía al final, después de las preguntas frecuentes.
+  'lisboa-en-navidad': {
+    contentId: 'blog-lisboa-en-navidad-free-tour-imprescindible-arriba',
+    beforeHeading: 'mercados-de-navidad',
+  },
+  // D-097: el alojamiento por barrio al cerrar «Dónde dormir si vienes por la
+  // Nochevieja», que es donde se decide. Antes quedaba seis pantallas más abajo.
+  'nochevieja-lisboa': {
+    contentId: 'blog-nochevieja-lisboa-alojamiento',
+    beforeHeading: 'cenar-en-nochevieja',
+  },
   'alfama-historia-guia': {
     contentId: 'blog-alfama-historia-guia-free-tour-alfama',
     beforeHeading: 'miradores-de-alfama-santa-luzia-y-portas-do-sol',

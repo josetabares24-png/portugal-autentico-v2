@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { bookingSearch, normalizeSearch as normalize, type SearchProduct } from '@/lib/booking-search';
+import { trackEvent } from '@/lib/analytics';
 import s from './GrokHome.module.css';
 
 // Rutas canónicas y artículos ya existentes. No se generan páginas de búsqueda
@@ -22,13 +23,20 @@ const topics = [
   { label: 'Pastéis de Belém', href: '/blog/pasteles-de-belem', keywords: 'pasteis pasteles nata belem gastronomia dulce comida' },
   { label: 'Alojamiento en Lisboa', href: '/blog/donde-alojarse-en-lisboa', keywords: 'lisboa hotel dormir alojamiento barrios zonas seguridad' },
   { label: 'Transporte y tranvías', href: '/blog/como-moverse-por-lisboa', keywords: 'metro tranvia electrico 28 15e aeropuerto transporte billetes llegar' },
+  { label: 'Tranvía 28', href: '/blog/tram-28-historia-guia', keywords: 'tram 28 tranvia electrico eletrico recorrido horario billete precio colas' },
   { label: 'Dónde comer', href: '/donde-comer-en-lisboa', keywords: 'lisboa restaurantes comida comer pastel gastronomia mercado' },
   { label: 'Entradas y actividades', href: '/comprar-entradas', keywords: 'lisboa reservar tickets entradas monumentos actividades precios' },
-  { label: 'Fado en Lisboa', href: '/blog/donde-escuchar-fado-autentico', keywords: 'fado musica noche concierto cantar alfama reservar' },
+  { label: 'Fado en Lisboa', href: '/blog/donde-escuchar-fado-autentico', keywords: 'fado musica noche concierto cantar escuchar casa de fados espectaculo alfama reservar' },
+  { label: 'Navidad en Lisboa', href: '/blog/lisboa-en-navidad', keywords: 'navidad luces mercados diciembre nochebuena 24 25 belenes' },
+  { label: 'Nochevieja en Lisboa', href: '/blog/nochevieja-lisboa', keywords: 'nochevieja fin ano fuegos artificiales 31 diciembre reveillon' },
   { label: 'Miradores de Lisboa', href: '/blog/mejores-miradores-lisboa', keywords: 'miradores mirador atardecer vistas panoramicas foto' },
 ];
 
-const ignore = new Set(['en','a','de','del','el','la','los','las','por','para','que','quiero','quieres','hacer','visitar','lisboa']);
+// Question words, dates, company and language do not say what the reader is
+// looking for: "dónde escuchar fado mañana con niños" is about fado.
+const ignore = new Set(['en','a','al','de','del','el','la','los','las','un','una','y','o','por','para','que','quiero','quieres','hacer','visitar','lisboa',
+  'donde','como','cual','cuales','cuando','mejor','mejores','hay','ir','con','sin','mi','mis','nos',
+  'hoy','manana','pasado','esta','este','finde','espanol','castellano','visita','visitas','guiada','guiadas','guiado']);
 function findTopics(input: string, articles: readonly {label: string; href: string}[]) {
   const query = normalize(input);
   if(!query) return [];
@@ -40,7 +48,12 @@ function findTopics(input: string, articles: readonly {label: string; href: stri
     const label = normalize(topic.label);
     const haystack = normalize(topic.label + ' ' + topic.keywords);
     const matched = meaningful.filter(word => haystack.includes(word)).length;
-    const score = (label.includes(query) ? 8 : 0) + matched * 2 - (meaningful.length - matched) * 4;
+    // A word in the title weighs more than one in the keywords, and a title
+    // that starts with the request («Miradores de Lisboa») beats one that
+    // only mentions it («Alfama y sus miradores»).
+    const inLabel = meaningful.filter(word => label.split(' ').includes(word)).length;
+    const score = (label.includes(query) ? 8 : 0) + (label.startsWith(meaningful.join(' ')) ? 3 : 0) + inLabel
+      + matched * 2 - (meaningful.length - matched) * 4;
     return { ...topic, score };
   }).filter(topic => topic.score > 0).sort((a,b) => b.score-a.score).slice(0,6);
 }
@@ -86,6 +99,14 @@ export default function GrokQuickSearch({ articles, products }: { products: read
     // Al pulsar Buscar siempre se abre la guía más relevante.
     // Las demás coincidencias siguen disponibles al escribir en el menú.
     const destination = selected?.label === term ? selected.href : results[0]?.href;
+    // D-097: qué búsquedas se quedan sin respuesta. Solo con consentimiento
+    // (trackEvent) y con el texto normalizado: sin @, puntos ni mayúsculas.
+    trackEvent('search', {
+      search_term: normalize(term).slice(0, 60),
+      has_results: Boolean(destination),
+      destination: destination ?? 'none',
+      result_type: !destination ? 'none' : matches.some(match => match.href === destination) ? 'booking' : 'guide',
+    });
     if (destination) {
       setShowResults(false);
       router.push(destination);

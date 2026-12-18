@@ -297,7 +297,8 @@
     "answer": "Choose a ticket that includes the palace if you want to go inside; a park-only ticket is a different visit. The palace entry time is not the time to arrive at Sintra station or the park gate. Leave a generous margin for the local transfer and the uphill approach.",
     "essentials": [
       ["Essential adult visit", "€20 on the official price list"],
-      ["Park-only adult visit", "€12 on the official price list"],
+      ["Park-only adult visit", "€12 until 31 Dec 2026; €15 from 1 Jan 2027"],
+      ["Under 18", "Free from 1 Jan 2027 (essential and park visits)"],
       ["Palace hours", "09:30–18:30; check your entry slot"],
       ["Park hours", "09:00–19:00"],
       ["From Sintra station", "Local transfer, including bus 434"],
@@ -311,7 +312,7 @@
         "id": "choose-the-visit",
         "title": "Palace and park, or park only?",
         "paragraphs": [
-          "The official adult Essential Visit costs €20; the park visit costs €12. Other visit types and age categories have their own prices. Decide whether you want palace interiors before comparing offers.",
+          "The official adult Essential Visit costs €20; the park visit costs €12 until 31 December 2026 and €15 from 1 January 2027. From 1 January 2027, under-18s get in free; when you book online, their free tickets go with an adult ticket, up to five per adult. Other visit types and age categories have their own prices. Decide whether you want palace interiors before comparing offers.",
           "A guided visit or a day trip from Lisbon is a different product. Transport to Pena is not automatically included in admission."
         ],
         "columns": ["You want to see", "Ticket"],

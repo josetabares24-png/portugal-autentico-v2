@@ -3,6 +3,7 @@
 import { ArrowUpRight } from 'lucide-react';
 import { BookingAnchor } from '@/components/afiliados/BookingAnchor';
 import Link from 'next/link';
+import { ArticleFreeTourDates } from './ArticleFreeTourDates';
 
 /*
  * Bloque de reserva dentro de un artículo.
@@ -41,6 +42,8 @@ export interface ArticleBookingBlockProps {
    * sustituye al botón único: un botón por opción, mismo marco.
    */
   options?: { id: string; label: string; url: string; campaign: string }[];
+  /** Free tour: horas de GuruWalk para una fecha antes del botón (D-097). */
+  liveDates?: boolean;
 }
 
 const PARTNER_LABEL: Record<ArticleBookingBlockProps['partner'], string> = {
@@ -64,6 +67,7 @@ export function ArticleBookingBlock({
   articleSlug,
   disclosure = 'full',
   options,
+  liveDates = false,
   slot = 'body',
 }: ArticleBookingBlockProps) {
   return (
@@ -73,6 +77,9 @@ export function ArticleBookingBlock({
           {kind} · {name}
         </p>
         <p className="article-booking-intro">{intro}</p>
+        {liveDates && partner === 'guruwalk' && (
+          <ArticleFreeTourDates articleSlug={articleSlug} contentId={contentId} campaign={campaign} slot={slot} />
+        )}
         {options && options.length > 0 ? (
           <ul className="article-booking-options grid grid-cols-2 gap-2" role="list">
             {options.map((option) => (

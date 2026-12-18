@@ -1,3 +1,129 @@
+## 18 diciembre 2026 (noche) — D-097 a D-101 publicados en main (D-102)
+
+José: «Termina todo y main». Se fusiona la rama `claude/peaceful-galileo-7kbdde` con:
+- reservas en el punto de decisión, el buscador natural y Nochevieja (D-097);
+- el sprint de indexación y snippets (D-098);
+- las tandas 2, 3 y 4 de guías viejas (D-099, D-100, D-101), con la casa de Cristiano Ronaldo retirada (301 a Cascais).
+
+La maqueta del widget de GetYourGuide no entra: se quitó del código antes del merge (L-009). D0 de E-032 a E-037: 18/12/2026.
+
+Sigue pendiente de José:
+- Search Console: pedir en Eliminaciones la retirada de `clerk.estabaenlisboa.com` si sigue apareciendo, y borrar la app en el panel de Clerk;
+- exports de los paneles de afiliados (Tiqets, GetYourGuide, GuruWalk y Stay22, 90 días).
+
+## 18 diciembre 2026 (noche) — Tanda 4: Óbidos, alojamiento y fuera la casa de Cristiano Ronaldo, en Preview (D-101, E-037)
+
+En la rama `claude/peaceful-galileo-7kbdde`, sin merge.
+- **Casa de Cristiano Ronaldo:** retirada a petición de José. 301 a la guía de Cascais. Solo atraía búsquedas de famosos (17 clics en 6 meses).
+- **Óbidos Vila Natal:** título y meta para «cómo llegar», datos comprobados el 18/12. El tren vuelve a parar en Óbidos desde el 13/12, pero sigue el autobús de sustitución hasta Torres Vedras. También corregido en la guía de Navidad.
+- **Dónde alojarse:** reescrita con respuesta corta, tabla de 12 zonas (metro, cuestas, ruido), sección del aeropuerto y 5 FAQ.
+
+Capturas en `docs/qa/2026-12-18-tanda4/`. Nada de D-097 a D-101 está en main.
+
+## 18 diciembre 2026 (tarde) — Tanda 3: entradas de Pena, Regaleira y Jerónimos, y manuelino, en Preview (D-100, E-036)
+
+En la rama `claude/peaceful-galileo-7kbdde`, sin merge. Datos comprobados el 18/12 en las webs oficiales.
+- **Pena:** precios de 2027. Desde el 1 de enero, los menores de 18 no pagan y el parque sube a 15 €. Lo mismo en las versiones en inglés y portugués.
+- **Regaleira:** fuera el año del título. Sin cambios de precio anunciados. Se aclara que la entrada gratis de menores no vale aquí, y el acuario se cuenta con cautela.
+- **Jerónimos:** 18 € confirmado; título con el precio y sin año.
+- **Manuelino:** definición de una frase, y título y meta nuevos. El combinado Jerónimos + Torre queda como alternativa plegada del módulo final.
+
+Capturas en `docs/qa/2026-12-18-tanda3/`.
+
+## 18 diciembre 2026 (madrugada) — Tanda 2 de guías viejas con voz humana, en Preview (D-099, E-035)
+
+En la rama `claude/peaceful-galileo-7kbdde`, sin merge, cuatro guías reescritas: monumentos, descubrimientos, Belém y excursiones.
+- Datos corregidos con lo ya verificado: Torre 1514–1520, precios del castillo, Padrão 10 € y Carmo 7 €.
+- Fuera superlativos y mitos.
+- Títulos y metas nuevos. Belém apunta a «qué ver en Belém».
+- Módulo final de la entrada Jerónimos + Torre (producto existente) en Monumentos y Descubrimientos.
+
+Capturas en `docs/qa/2026-12-18-tanda2/`. Hoja de ruta honesta hacia 1.000 clics al día: [ROADMAP](seo/2026-12-18-ROADMAP-1000-CLICS.md).
+
+Pendiente de José:
+- visto bueno visual y merge de D-097, D-098 y D-099;
+- Clerk: José borró los 5 CNAME el 18/12 (comprobado en Vercel: quedan 14 registros, ninguno de Clerk). Falta pedir la retirada en Eliminaciones de Search Console si `clerk.estabaenlisboa.com` sigue apareciendo y borrar la app en el panel de Clerk;
+- exports de los paneles de afiliados (90 días).
+
+## 18 diciembre 2026 (noche) — Sprint SEO de indexación y snippets, en Preview (D-098, E-033, E-034)
+
+José subió el export de **Indexación**. A 14/12 había 150 indexadas y 44 sin indexar:
+- 15 «Rastreada»;
+- 10 «Descubierta»;
+- 14 redirecciones y 3 `noindex`, intencionadas;
+- 2 en 404;
+- 1 sin contenido.
+
+El rastreo de producción está limpio. El problema es de calidad y de señal, no técnico.
+
+En la rama `claude/peaceful-galileo-7kbdde`, sin merge:
+- **Rescate** de gastronomía (ahora «comida típica»), terremoto y vinos, con entrada reescrita, título y meta nuevos y enlaces de entrada.
+- **301:** novedades-lisboa-2026 → festivales, y la URL .html antigua de Oriente → estacion-oriente-lisboa. El sitemap pasa de 150 a 149 URL.
+- **Snippets** de bacalhau, monumentos, descubrimientos y pasteles.
+- **Títulos** en frase normal, sin cambiar anclas.
+- **Enlaces internos** desde manuelino, Baixa, Time Out y Cómo pagar.
+- **Tour gastronómico**, producto existente, en el módulo final de la guía de comida.
+
+Capturas antes/después en `docs/qa/2026-12-18-seo/`. Pendiente de José:
+- visto bueno visual y autorización de merge (junto con D-097);
+- borrar el DNS de Clerk.
+
+[Sprint](seo/2026-12-18-SPRINT-INDEXACION-Y-SNIPPETS.md).
+
+## 18 diciembre 2026 (tarde) — Export de Search Console analizado; faltan las 17 no indexadas
+
+José subió el export de **Rendimiento** a 6 meses, no el de Indexación. Lo que sale de él:
+
+- **Crecimiento:** 28 días con 390 clics frente a 261.
+- **Diciembre:** el pico del puente (3–9/12) ya pasó; la semana del 10 al 16 vuelve al nivel de finales de noviembre.
+- **Las 13 URL antiguas con impresiones** redirigen bien a la actual (comprobado con curl).
+- **404 con impresiones:** /quiz y una URL .html antigua de Oriente.
+- **`clerk.estabaenlisboa.com` sigue con impresiones.** El DNS de Clerk está pendiente de José desde D-077.
+- **4 artículos del 2/11 llevan 6 semanas sin una impresión:** gastronomia-portuguesa-guia, terremoto-lisboa-1755, novedades-lisboa-2026 y vinos-portugueses-guia. Los cuatro son indexables y están en el sitemap; dos no tienen ningún enlace desde otros artículos. **Hipótesis:** son parte de las 17.
+
+**Pendiente:** export de Indexación → Páginas, por motivo. No se ha tocado código ni producción. [Detalle](data/GSC-RENDIMIENTO-2026-12-16.md).
+
+## 18 diciembre 2026 — Reservas en el punto de decisión, en Preview (D-097, E-032)
+
+José pide ejecutar la propuesta estratégica de Codex e incluir un widget de reserva donde convenga.
+
+En la rama `claude/peaceful-galileo-7kbdde`, sin merge:
+- el buscador de la portada entiende día, compañía, idioma y tours por barrio (las consultas de Codex que daban vacío ya llevan a su ficha);
+- las horas de free tour de GuruWalk para una fecha dentro del bloque en Navidad, Barrios y Chiado;
+- el free tour de Navidad y el alojamiento de Nochevieja al cierre de su sección.
+
+GetYourGuide no entra: no hay datos de que convierta y su widget depende de las cookies. Capturas en `docs/qa/2026-12-18-reservas/`. Pendiente de José:
+- visto bueno visual y autorización de merge;
+- la lista de las 17 URL sin indexar de Search Console.
+
+[Nota](business/2026-12-18-WIDGETS-Y-BUSCADOR.md).
+
+## 17–18 diciembre 2026 — Trabajo de Codex directo en main (registro)
+
+José autorizó a Codex a publicar directamente. Commits:
+- `086f1b0` y `ec1e153`: prototipo manuelino y lectura en Navegante;
+- `6bba57e`: cinco guías de transporte y fechas de 77 artículos;
+- `5953266`: Navidad y Nochevieja con el programa 2026/27, horario del Oceanário;
+- `d702ecf`: menos Visit Lisboa y lectura en nueve guías;
+- `833ada8`: buscador conectado a 30 productos, free tours sin hora fuera del recuento, Castelo/BOL coherente, eventos `affiliate_view` y `booking_slot`.
+
+Producción READY, CI verde y sitemap con 150 URL.
+
+Notas:
+- `content/2026-12-17-PROTOTIPO-MANUELINO.md`
+- `content/2026-12-17-PILOTOS-LECTURA.md`
+- `content/2026-12-17-SEO-TRANSPORTE.md`
+- `content/2026-12-18-AUDITORIA-FIESTAS.md`
+- `content/2026-12-18-VOZ-EDITORIAL.md`
+- `business/2026-12-18-RESERVAS.md`
+
+Pendientes con fecha:
+- cierre del mercado del Rossio (22/12);
+- avisos de transporte de Nochevieja (antes del 31/12);
+- revalidar 1,92 € de la tarjeta bancaria en el metro;
+- medir `affiliate_view`/`affiliate_click` 28 días desde el 18/12;
+- doce imágenes de redes de más de 1 MB.
+
 ## 11 diciembre 2026 — Search Console: aviso de Eventos en «Belém antes de 1940» (D-096)
 
 El único `Event` de la web era la Exposição do Mundo Português dentro del `BlogPosting` del reportaje de Belém. Google lo validaba como un evento al que se puede ir y pedía entradas, organizador y estado. Pasa a `Thing` con `sameAs` a la Wikipedia; nada visible cambia. El smoke técnico vigila que no vuelva a aparecer un `Event`. José autoriza el merge (PR #154). Pendiente: «Validar corrección» en Search Console.
@@ -45,6 +171,10 @@ José pide créditos menos visibles, quitar el mapa y humanizar. En la Preview d
 ## 4 diciembre 2026 — «Belém antes de 1940» reescrito en Preview (D-086)
 
 Auditoría completa del borrador de la PR #148: fuentes primarias contrastadas (con tres correcciones a la investigación de Pongo), nuevo titular y entrada, grabados de 1882 de dominio público como portada, mapa local 1909/hoy con lo derribado calculado y ubicación del lector, y SEO técnico corregido (el canonical apuntaba a la portada). Sigue en `noindex`, sin merge. Pendiente: aprobación de José, acuarela de Roque Gameiro (Wikimedia limitó las descargas), licencia CC0 del plano y prueba en iPhone. Ver [nota](content/2026-12-04-BELEM-ANTES-DE-1940-PREVIEW.md).
+
+## 2 diciembre 2026 (noche, 4) — Publicado en producción (D-085)
+
+PR #147 fusionado (`62d2c2a`) tras typecheck, smoke SEO, GitGuardian y Vercel en verde. Producción READY (`dpl_DF8PVxKwUu6yMznmbLNF6jjd2Y4j`). Comprobado en estabaenlisboa.com: sitemap con 147 URL (105 es, 26 en, 16 pt); portada, Metro, `/en`, Belém, Lisboa Card, `/pt-br`, free tours y Metro en portugués responden 200, con `lang` correcto, selector de tres idiomas, indexables y sin «Brasil» visible; `smoke:english-pilot` contra producción 880/0; sin errores en tiempo de ejecución. **D0 de E-026, E-027, E-028 y E-029: 2/12/2026.** Siguiente lectura: indexación de las URL nuevas a 2–3 semanas (hacia el 16–23/12) con GSC.
 
 ## 2 diciembre 2026 (noche, 3) — Publicación aprobada (D-085)
 
