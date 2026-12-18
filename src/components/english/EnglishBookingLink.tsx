@@ -1,5 +1,6 @@
 "use client";
-import { trackAffiliateClick } from "@/lib/affiliate-analytics";
+import { ArrowUpRight } from 'lucide-react';
+import { BookingAnchor } from "@/components/afiliados/BookingAnchor";
 
 const variantStyles = {
   button:
@@ -37,28 +38,21 @@ export default function EnglishBookingLink({
 }) {
   if (!href) return <p>{unavailableText}</p>;
   return (
-    <a
+    <BookingAnchor
       href={href}
       target="_blank"
       rel={partner === "official" ? "noopener noreferrer" : "sponsored noopener noreferrer"}
       className={className ?? `inline-flex min-h-12 items-center gap-2 font-body text-sm font-bold leading-snug transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 ${variantStyles[variant]}`}
-      onClick={() =>
-        partner !== 'official' && trackAffiliateClick({
-          affiliate_partner: partner,
-          affiliate_campaign: campaign,
-          affiliate_content: content,
-          affiliate_placement: placement,
-          page_path: window.location.pathname,
-          link_url: href,
-          link_domain: new URL(href).hostname,
-          outbound: "true",
-          destination: "lisboa",
-        })
-      }
+      tracking={{
+        affiliate_partner: partner,
+        affiliate_campaign: campaign,
+        affiliate_content: content,
+        affiliate_placement: placement,
+      }}
     >
       {children}
-      <span aria-hidden="true">↗</span>
+      <ArrowUpRight aria-hidden="true" size={15} className="inline-block shrink-0 align-middle" />
       <span className="sr-only"> ({partner === 'official' ? 'BOL' : newTabText})</span>
-    </a>
+    </BookingAnchor>
   );
 }

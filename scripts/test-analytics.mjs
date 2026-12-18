@@ -96,3 +96,31 @@ test('server rendering does not initialize or track', () => {
   assert.equal(syncAnalyticsConsent(true), false);
   assert.doesNotThrow(() => trackEvent('affiliate_click'));
 });
+
+test('booking views and clicks respect consent, vendor and destination', async () => {
+  const { trackAffiliateEvent } = await import('../src/lib/affiliate-analytics.ts');
+  const href = 'https://www.tiqets.com/ticket?partner=test&tq_campaign=test';
+  const context = {
+    affiliate_partner: 'tiqets', affiliate_campaign: 'test',
+    affiliate_content: 'ticket', affiliate_placement: 'article-final', booking_slot: 'alternative',
+  };
+  const calls = [];
+  const { values, window } = browser();
+  window.location.pathname = '/blog/test';
+  window.gtag = (...args) => calls.push(args);
+  trackAffiliateEvent('affiliate_view', href, context);
+  trackAffiliateEvent('affiliate_click', href, context);
+  assert.equal(calls[0][1], 'affiliate_view');
+  assert.equal(calls[0][2].link_url, undefined);
+  assert.equal(calls[1][1], 'affiliate_click');
+  assert.equal(calls[1][2].link_url, href);
+  assert.equal(calls[1][2].link_domain, 'www.tiqets.com');
+  assert.equal(calls[1][2].page_path, '/blog/test');
+  assert.equal(calls[1][2].booking_slot, 'alternative');
+  trackAffiliateEvent('affiliate_click', href, { ...context, affiliate_partner: 'official' });
+  trackAffiliateEvent('affiliate_click', 'invalid', context);
+  values.set('cookieConsent', 'rejected');
+  trackAffiliateEvent('affiliate_view', href, context);
+  trackAffiliateEvent('affiliate_click', href, context);
+  assert.equal(calls.length, 2);
+});

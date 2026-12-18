@@ -105,29 +105,31 @@ export async function loadLiveTours(
     page: 1,
   });
 
+  // Check a second pair only if the first three walks leave a gap.
+  // Never trade a confirmed departure for a higher ranked undated link.
   const products = destination.featured_products
     .filter((product) => isAllowedBookingUrl(product.url))
-    .slice(0, 3);
-
-  const availability = await Promise.allSettled(
-    products.map((product) =>
-      client.availability({
-        tourId: product.id,
-        fromDate: date,
-        toDate: date,
-        language,
-      }),
-    ),
-  );
-
-  return products.flatMap((product, index) => {
-    const result = availability[index];
-    const events =
-      result.status === "fulfilled" ? (result.value.dates[date] ?? []) : [];
-    const slots = confirmedSlots(events, language);
-
-    return [
-      {
+    .filter((product, index, list) => list.findIndex(p => p.id === product.id) === index)
+    .slice(0, 5);
+  const confirmed: LiveFreeTour[] = [];
+  const alternatives: LiveFreeTour[] = [];
+  let failed = false;
+  for (let start = 0; start < products.length && confirmed.length < 3; start += 3) {
+    const batch = products.slice(start, start + 3);
+    const availability = await Promise.allSettled(
+      batch.map((product) =>
+        client.availability({ tourId: product.id, fromDate: date, toDate: date, language }),
+      ),
+    );
+    for (const [index, product] of batch.entries()) {
+      const result = availability[index];
+      if (result.status === "rejected") {
+        failed = true;
+        continue;
+      }
+      const slots = confirmedSlots(result.value.dates[date] ?? [], language);
+      const group = slots.length ? confirmed : alternatives;
+      group.push({
         id: product.id,
         name: normalizeTourName(product.name),
         rating: product.rating_out_of_5,
@@ -135,9 +137,11 @@ export async function loadLiveTours(
         imageUrl: normalizeImageUrl(product.image_url),
         url: product.url,
         slots,
-      },
-    ];
-  });
+      });
+    }
+  }
+  if (!confirmed.length && failed) throw new Error("Spanish tour availability is unavailable");
+  return (confirmed.length ? confirmed : alternatives).slice(0, 3);
 }
 
 function confirmedSlots(
@@ -148,13 +152,13 @@ function confirmedSlots(
   return events
     .flatMap((event) => {
       const eventLanguage = (event.language ?? "").trim().toLowerCase();
-      const englishEvent = ["en", "english", "inglés", "ingles"].includes(
-        eventLanguage,
-      );
+      const accepted = language === "en"
+        ? ["en", "english", "inglés", "ingles"]
+        : ["es", "spanish", "español", "espanol", "castellano"];
       if (
         !isAllowedBookingUrl(event.booking_url) ||
         seenTimes.has(event.start_time) ||
-        (language === "en" && !englishEvent)
+        !accepted.includes(eventLanguage)
       ) {
         return [];
       }
@@ -167,5 +171,5 @@ function confirmedSlots(
         },
       ];
     })
-    .slice(0, 3);
+    .sort((a, b) => a.time.localeCompare(b.time));
 }

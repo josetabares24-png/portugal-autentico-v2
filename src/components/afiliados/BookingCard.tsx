@@ -1,10 +1,10 @@
 'use client';
 
+import { BookingAnchor } from '@/components/afiliados/BookingAnchor';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useState } from 'react';
 import { ArrowUpRight, Landmark } from 'lucide-react';
-import { trackAffiliateClick } from '@/lib/affiliate-analytics';
 import { resolveBookingLink, type BookableProduct, type BookingPlacement } from '@/data/bookings';
 import type { TiqetsProductSnapshot } from '@/types/tiqets-live';
 import { formatPhotoCreditShort, getPhotoCredit } from '@/data/photo-credits';
@@ -94,10 +94,10 @@ export function BookingCard({
     : baseLink;
   const isUnavailable = tiqetsProduct?.saleStatus === 'unavailable';
   const livePrice =
-    typeof tiqetsProduct?.price === 'number' && tiqetsProduct.currency
+    !isUnavailable && typeof tiqetsProduct?.price === 'number' && tiqetsProduct.currency
       ? formatPrice(tiqetsProduct.price, tiqetsProduct.currency)
       : null;
-  const officialPrice = !livePrice ? product.officialPrice : undefined;
+  const officialPrice = !livePrice && !isUnavailable ? product.officialPrice : undefined;
   const hasLiveDetails = Boolean(
     tiqetsProduct &&
       (livePrice || tiqetsProduct.smartphoneTicket || tiqetsProduct.saleStatus === 'unavailable')
@@ -137,13 +137,6 @@ export function BookingCard({
     : null;
   const visual =
     product.preferProviderImage && providerVisual ? providerVisual : ownVisual ?? providerVisual;
-
-  let linkDomain = '';
-  try {
-    linkDomain = new URL(link.url).hostname;
-  } catch {
-    // La navegación sigue funcionando aunque la dimensión no pueda parsearse.
-  }
 
   return (
     /*
@@ -261,11 +254,11 @@ export function BookingCard({
               {livePrice ? (
                 <p className="text-xs text-text-secondary">
                   Desde{' '}
-                  <strong className="text-sm font-bold text-night">{livePrice}</strong>
+                  <strong className="text-sm font-bold text-night">{livePrice}</strong> en Tiqets
                 </p>
               ) : (
                 <span className="text-xs font-semibold text-night">
-                  {isUnavailable ? 'Sin fechas abiertas ahora' : 'Disponible para reservar'}
+                  {isUnavailable ? 'Sin fechas abiertas ahora' : 'Consulta las fechas en Tiqets'}
                 </span>
               )}
               {tiqetsProduct?.smartphoneTicket ? (
@@ -289,32 +282,23 @@ export function BookingCard({
             </p>
           ) : null}
 
-          <a
+          <BookingAnchor
             href={link.url}
             target="_blank"
             rel={link.provider === 'official' ? 'noopener noreferrer' : 'sponsored noopener noreferrer'}
             className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-md bg-terracotta px-4 py-2 text-center font-body text-sm font-bold leading-snug text-white transition-colors hover:bg-primary-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta"
-            onClick={() =>
-              link.provider !== 'official' && trackAffiliateClick({
-                affiliate_partner: link.provider,
-                affiliate_campaign: link.campaign,
-                affiliate_content: product.id,
-                affiliate_placement: placementLabel,
-                // Qué enlace se usó de verdad: mientras no existan los propios
-                // de cada ubicación, esto deja visible que se recurrió a otro.
-                affiliate_link_placement: link.usedPlacement,
-                destination: 'lisboa',
-                link_url: link.url,
-                link_domain: linkDomain,
-                outbound: 'true',
-                page_path: typeof window !== 'undefined' ? window.location.pathname : '',
-              })
-            }
+            tracking={{
+              affiliate_partner: link.provider,
+              affiliate_campaign: link.campaign,
+              affiliate_content: product.id,
+              affiliate_placement: placementLabel,
+              affiliate_link_placement: link.usedPlacement,
+            }}
           >
             {ctaLabel}
             <ArrowUpRight size={16} strokeWidth={2} aria-hidden="true" />
             <span className="sr-only"> (se abre en una pestaña nueva)</span>
-          </a>
+          </BookingAnchor>
           {decisionGuide ? (
             <Link
               href={decisionGuide.guide.href}

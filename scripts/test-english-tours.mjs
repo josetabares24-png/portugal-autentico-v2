@@ -135,3 +135,28 @@ test("outbound destinations require HTTPS, GuruWalk host and referral", () => {
     assert.equal(isAllowedBookingUrl(bad), false);
   assert.equal(isAllowedBookingUrl(bookingUrl(1)), true);
 });
+
+test('Spanish availability skips other languages and fills empty places with later walks', async () => {
+  const p = provider(id => {
+    if (id === 1) throw Error('timeout');
+    if (id === 2) return [];
+    return [event(id, 'en'), event(id, 'Español', '16:00'), event(id, 'es', '11:00')];
+  });
+  p.client.discover = async () => ({
+    featured_products: [1, 2, 3, 3, 4, 5, 6].map(id => ({
+      id, url: bookingUrl(id), name: 'Walk ' + id, image_url: null,
+    })),
+  });
+  const result = await loadLiveTours(date, 'es', p.client);
+  assert.deepEqual(result.map(t => t.id), [3, 4, 5]);
+  assert.equal(p.calls.length, 5);
+  for (const tour of result) {
+    assert.deepEqual(tour.slots.map(slot => slot.time), ['11:00', '16:00']);
+    assert.equal(tour.slots[0].url, bookingUrl(tour.id));
+  }
+});
+
+test('failed Spanish requests do not produce fake availability', async () => {
+  const p = provider(() => { throw Error('offline'); });
+  await assert.rejects(loadLiveTours(date, 'es', p.client), /unavailable/);
+});

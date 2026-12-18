@@ -4,12 +4,12 @@ export const finderCopy = {
     eyebrow: "Reserva tu plaza",
     title: "Encuentra un free tour para tu fecha",
     intro:
-      "Elige el día y te enseño hasta tres free tours en español con plaza libre, con su hora y el enlace para reservar.",
+      "Elige el día y compara hasta tres recorridos en español. Verás las horas de salida en Lisboa antes de reservar en GuruWalk.",
     date: "Día del recorrido",
     loading: "Buscando",
     search: "Ver tours disponibles",
     noteLabel: "Información sobre la reserva y los enlaces afiliados",
-    note: "Reserva en GuruWalk sin pago previo; al terminar decides la propina. Algunos enlaces son afiliados.",
+    note: "Reservas sin pagar por adelantado. Al terminar el paseo decides la propina. Algunos enlaces son afiliados.",
     disclosure: "Cómo funcionan los enlaces de afiliado",
     available: "Disponibles para",
     tourLabel: "Free tour en español",
@@ -17,9 +17,9 @@ export const finderCopy = {
     times: "Horarios disponibles:",
     confirmation: "Confirmas la hora y la reserva en GuruWalk.",
     empty:
-      "No aparecieron recorridos para ese día. Prueba otra fecha o compara las zonas que encontrarás más abajo.",
+      "No hemos podido confirmar salidas para ese día. Prueba con otra fecha.",
     error:
-      "Ahora mismo no pudimos traer los horarios. Puedes comparar las rutas debajo y volver a intentarlo más tarde.",
+      "Ahora mismo no podemos consultar las horas. Puedes elegir un recorrido y comprobar la fecha en GuruWalk.",
   },
   en: {
     locale: "en-GB",

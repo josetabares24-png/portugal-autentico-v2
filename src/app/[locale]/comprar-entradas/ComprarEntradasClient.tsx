@@ -28,7 +28,7 @@ const bookingRules = [
   {
     icon: Route,
     title: 'Compra según tu ruta',
-    text: 'No acumules reservas. Empieza por el itinerario y paga solo por lo que realmente cabe en tus días.',
+    text: 'Elige primero la visita con hora fija. Deja tiempo para el trayecto antes de reservar la siguiente.',
   },
 ];
 
@@ -98,14 +98,14 @@ export default function ComprarEntradasClient({ tiqetsProducts }: ComprarEntrada
         image="/images/lisboa-originales/alfama-lisboa-tejados-rio-tejo.jpg"
         imageAlt="Tejados de Alfama y el río Tajo fotografiados desde un mirador de Lisboa"
         objectPosition="center 58%"
-        eyebrow="Compra solo lo que compensa"
+        eyebrow="Entradas por zona"
         title="Comprar entradas en Lisboa"
-        description="Las entradas y planes que conviene reservar antes, ordenados por zona: Lisboa, Belém, Sintra, museos y experiencias."
+        description="Elige qué quieres visitar, compara lo que incluye cada entrada y consulta los horarios para tu día en Lisboa."
         primaryHref="#catalogo"
         primaryLabel="Elegir y comprar entradas"
         secondaryHref="/free-tours-lisboa"
         secondaryLabel="Prefiero empezar con un free tour"
-        signals={['Precio antes de pagar', 'Pago en el proveedor', 'Sin coste adicional']}
+        signals={['Precio antes de pagar', 'Pago en el proveedor', 'Enlaces de afiliación']}
         breadcrumb={(
           <nav aria-label="Breadcrumb" className="mb-auto flex items-center gap-2 pt-1 font-body text-[11px] font-semibold uppercase tracking-[0.14em] text-white/70">
             <Link href="/" className="transition-colors hover:text-gold">Inicio</Link>
@@ -120,16 +120,14 @@ export default function ComprarEntradasClient({ tiqetsProducts }: ComprarEntrada
           <div className="grid gap-4 border-b border-border-soft pb-7 lg:grid-cols-[0.85fr_1.15fr] lg:items-end lg:gap-16">
             <div>
               <p className="mb-2 font-body text-xs font-bold uppercase tracking-[0.16em] text-terracotta">
-                Reserva con criterio
+                Elige por zona
               </p>
               <h2 className="font-display text-3xl font-semibold not-italic leading-tight text-night md:text-4xl">
                 Entradas que sí conviene comprar antes
               </h2>
             </div>
             <p className="max-w-2xl font-body text-sm leading-relaxed text-text-secondary md:text-base">
-              He reunido {HUB_PRODUCTS.length} entradas y planes para elegir sin dar vueltas.
-              Mira primero si te cubre la Lisboa Card y confirma el precio final con el vendedor
-              antes de pagar.
+              Aquí tienes {HUB_PRODUCTS.length} visitas y experiencias. Si ya llevas la Lisboa Card, comprueba qué incluye para evitar pagar dos veces. Cada botón abre la ficha del vendedor.
             </p>
           </div>
 

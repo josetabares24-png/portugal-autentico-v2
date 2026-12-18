@@ -1,6 +1,8 @@
 'use client';
 
 
+import { ArrowUpRight } from 'lucide-react';
+import { BookingAnchor } from '@/components/afiliados/BookingAnchor';
 import Link from 'next/link';
 import Icon from '@/components/Icon';
 import {
@@ -23,27 +25,6 @@ import {
  * cada partner. La divulgación de afiliados no va aquí: la ficha ya la lleva
  * una sola vez más abajo, y repetirla bajo cada botón sería ruido.
  */
-
-/**
- * Manda el clic a Google Analytics con el mismo criterio de consentimiento
- * que `AffiliateLink`: sólo con aceptación explícita, y todo envuelto porque
- * medir nunca puede impedir que el enlace se abra.
- */
-function trackClick(params: Record<string, string>) {
-  try {
-    if (typeof window === 'undefined') return;
-    if (window.disableAnalytics === true) return;
-    if (typeof window.gtag !== 'function') return;
-
-    const consent = window.localStorage.getItem('cookieConsent');
-    const explicit = window.localStorage.getItem('cookieConsentExplicit');
-    if (consent !== 'accepted' || explicit !== 'true') return;
-
-    window.gtag('event', 'affiliate_click', params);
-  } catch {
-    // Medición best-effort.
-  }
-}
 
 interface BookingCtaProps {
   /** Ficha desde la que se pulsa. Decide qué producto se ofrece, si hay alguno. */
@@ -90,13 +71,6 @@ export function BookingCta({ activitySlug, placement = 'activities' }: BookingCt
     );
   }
 
-  let linkDomain = '';
-  try {
-    linkDomain = new URL(link.url).hostname;
-  } catch {
-    // Medición best-effort: no bloquea el CTA.
-  }
-
   return (
     <div className="mb-10 overflow-hidden rounded-xl border border-border-soft/70 bg-white shadow-card">
       <span aria-hidden="true" className="block h-1 w-full bg-gradient-to-r from-terracotta to-gold" />
@@ -107,34 +81,24 @@ export function BookingCta({ activitySlug, placement = 'activities' }: BookingCt
           Precio y disponibilidad
         </p>
 
-        <a
+        <BookingAnchor
           href={link.url}
           target="_blank"
           rel={link.provider === 'official' ? 'noopener noreferrer' : 'sponsored noopener noreferrer'}
           className="btn-primary w-full px-7 py-3.5 text-base sm:w-auto"
-          onClick={() =>
-            link.provider !== 'official' && trackClick({
-              affiliate_partner: link.provider,
-              affiliate_campaign: link.campaign,
-              affiliate_content: `activity-${activitySlug}`,
-              // La ubicación real desde la que se pulsó, no la del enlace: si
-              // todavía se está usando el de artículo por no haber uno propio,
-              // esto lo deja visible en la medición.
-              affiliate_placement: placement,
-              affiliate_link_placement: link.usedPlacement,
-              destination: 'lisboa',
-              link_url: link.url,
-              link_domain: linkDomain,
-              outbound: 'true',
-              activity_slug: activitySlug,
-              page_path: typeof window !== 'undefined' ? window.location.pathname : '',
-            })
-          }
+          tracking={{
+            affiliate_partner: link.provider,
+            affiliate_campaign: link.campaign,
+            affiliate_content: `activity-${activitySlug}`,
+            activity_slug: activitySlug,
+            affiliate_placement: placement,
+            affiliate_link_placement: link.usedPlacement,
+          }}
         >
           {product.ctaLabel}
-          <span aria-hidden="true"> ↗</span>
+          <ArrowUpRight aria-hidden="true" size={15} className="inline-block shrink-0 align-middle" />
           <span className="sr-only"> ({link.provider === 'official' ? 'taquilla oficial' : 'enlace de afiliado'}, se abre en una pestaña nueva)</span>
-        </a>
+        </BookingAnchor>
 
         {/* Precios y horarios no se copian: los pone el proveedor y cambian
             por temporada. Una segunda copia se desactualiza sola.
@@ -142,9 +106,8 @@ export function BookingCta({ activitySlug, placement = 'activities' }: BookingCt
             que los bloques de reserva de los artículos. */}
         {link.provider === 'official' ? <p className="mt-4 text-sm text-text-secondary">La entrada sencilla se compra en la taquilla oficial. Consulta los descuentos antes de elegir.</p> : (
         <p className="mt-4 text-sm leading-relaxed text-text-secondary">
-          Reservas en {link.provider === 'tiqets' ? 'Tiqets' : 'GetYourGuide'}. Si lo haces desde
-          aquí, me llevo una pequeña comisión y a ti te cuesta lo mismo. Precios y horarios,
-          actualizados en su web.{' '}
+          En {link.provider === 'tiqets' ? 'Tiqets' : 'GetYourGuide'} puedes ver las fechas, el precio final y las condiciones de cancelación.
+          Si reservas desde aquí, recibo una comisión sin coste adicional para ti.{' '}
           <Link
             href="/aviso-legal#3-afiliados-y-enlaces-a-terceros"
             className="text-terracotta underline underline-offset-2 hover:no-underline"

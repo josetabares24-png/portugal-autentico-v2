@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { freeTourBookingOptions } from '../src/lib/free-tour-booking-options.ts';
+import { freeTourBookingOptions, remainingDepartures } from '../src/lib/free-tour-booking-options.ts';
 
 const url = 'https://www.guruwalk.com/walks/123?beginsAt=2026-10-23&endsAt=2026-10-23&ref=offline';
 const tour = { id: 123, name: 'Tour de prueba', url, rating: 0, reviews: 0, slots: [] };
@@ -34,4 +34,16 @@ test('fallback remains bookable without slots and keeps the original URL', () =>
   assert.equal(options.length, 1);
   assert.equal(options[0].url, url);
   assert.equal(options[0].label, 'Ver tour y reservar');
+});
+
+test('cached times expire in Lisbon time before limiting to three departures', () => {
+  const all = ['09:00', '10:00', '11:00', '12:00', '13:00', '14:00', '15:00'];
+  const tours = [{ ...tour, slots: all.map((time, i) => ({ time, url, eventId: i })) }];
+  const now = new Date('2026-07-12T10:00:00Z'); // 11:00 in Lisbon
+  const times = date => remainingDepartures(tours, date, now)[0]?.slots.map(s => s.time);
+  assert.equal(times('2026-07-11'), undefined);
+  assert.deepEqual(times('2026-07-12'), ['12:00', '13:00', '14:00']);
+  assert.deepEqual(times('2026-07-13'), ['09:00', '10:00', '11:00']);
+  assert.deepEqual(remainingDepartures([tour], '2026-07-12', now), []);
+  assert.deepEqual(remainingDepartures(tours, '2026-07-12', new Date('2026-07-12T15:00:00Z')), []);
 });

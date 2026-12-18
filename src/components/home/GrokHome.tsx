@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { blogPostsByDate } from '@/data/blog-posts';
 import TrackedInternalLink from '@/components/TrackedInternalLink';
 import { uniqueArticleImages } from '@/components/blog/EditorialArticleCard';
+import { HUB_PRODUCTS } from '@/data/bookings';
 import GrokQuickSearch from './GrokQuickSearch';
 import { PhotoAttribution } from '@/components/ui/PhotoAttribution';
 import s from './GrokHome.module.css';
@@ -83,7 +84,10 @@ export default function GrokHome() {
           <p className={s.scriptLabel}>Guías, entradas y actividades</p>
           <h1 id="home-grok-title">Todo para planear tu viaje a <span className={s.city}>Lisboa</span></h1>
           <p className={s.heroText}>Artículos claros, rutas y consejos desde la ciudad. Consulta las opciones antes de reservar.</p>
-          <GrokQuickSearch articles={blogPostsByDate.map(post => ({ label: post.titulo, href: '/blog/' + post.id }))} />
+          <GrokQuickSearch
+            products={HUB_PRODUCTS.map(({ id, name, searchTerms }) => ({ id, name, searchTerms }))}
+            articles={blogPostsByDate.map(post => ({ label: post.titulo, href: '/blog/' + post.id }))}
+          />
           <nav className={s.quickLinks} aria-label="Búsquedas populares">
             <Link href="/itinerarios/lisboa-2-dias-completo">Qué ver en 2 días</Link>
             <Link href="/comprar-entradas">Entradas Belém</Link>

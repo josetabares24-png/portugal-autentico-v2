@@ -1,3 +1,4 @@
+import { remainingDepartures } from "@/lib/free-tour-booking-options";
 import { loadLiveTours } from "@/lib/live-free-tours";
 import { unstable_cache } from "next/cache";
 import { NextRequest, NextResponse } from "next/server";
@@ -34,7 +35,7 @@ const getLiveToursForDate = unstable_cache(
       discover: discoverGuruWalkDestination,
       availability: checkGuruWalkAvailability,
     }),
-  ["guruwalk-lisboa-live-v4-english-selection"],
+  ["guruwalk-lisboa-live-v5-confirmed"],
   { revalidate: 900, tags: ["guruwalk-lisboa-live"] },
 );
 
@@ -50,7 +51,8 @@ export async function GET(request: NextRequest) {
   const today = lisbonToday();
   const lastAllowedDate = addDays(today, MAX_ADVANCE_DAYS);
 
-  if (!ISO_DATE.test(date) || date < today || date > lastAllowedDate) {
+  if (!ISO_DATE.test(date) || date < today || date > lastAllowedDate ||
+      !Number.isFinite(Date.parse(date)) || addDays(date, 0) !== date) {
     return NextResponse.json(
       {
         error:
@@ -63,11 +65,16 @@ export async function GET(request: NextRequest) {
   }
 
   try {
-    const tours = await getLiveToursForDate(date, language);
-    const payload: LiveFreeToursResponse = { date, tours, source: "guruwalk" };
+    const results = await getLiveToursForDate(date, language);
+    const tours = remainingDepartures(results, date, new Date());
+    const alternatives = results.filter(tour => !tour.slots.length);
+    const payload: LiveFreeToursResponse = {
+      date, tours, source: "guruwalk",
+      ...(!tours.length && alternatives.length ? { alternatives } : {}),
+    };
     return NextResponse.json(payload, {
       headers: {
-        "Cache-Control": "public, s-maxage=900, stale-while-revalidate=3600",
+        "Cache-Control": date === today ? "no-store" : "public, s-maxage=900, stale-while-revalidate=3600",
       },
     });
   } catch (error) {

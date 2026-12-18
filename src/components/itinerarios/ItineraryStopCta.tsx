@@ -1,8 +1,8 @@
 'use client';
 
 
+import { BookingAnchor } from '@/components/afiliados/BookingAnchor';
 import Icon from '@/components/Icon';
-import { trackAffiliateClick } from '@/lib/affiliate-analytics';
 import type { BookableProduct, BookingLinkResolved } from '@/data/bookings';
 
 /*
@@ -32,39 +32,24 @@ interface ItineraryStopCtaProps {
 
 export function ItineraryStopCta({ product, link, itinerarySlug, stopTitle }: ItineraryStopCtaProps) {
   return (
-    <a
+    <BookingAnchor
       href={link.url}
       target="_blank"
       rel={link.provider === 'official' ? 'noopener noreferrer' : 'sponsored noopener noreferrer'}
       className="btn-primary"
-      onClick={() =>
-        link.provider !== 'official' && trackAffiliateClick({
-          /*
-           * El proveedor lo dice el ENLACE, no el producto.
-           *
-           * Desde que un producto puede tener enlaces de partners distintos
-           * según la ubicación, los dos campos ya no coinciden: el Palacio da
-           * Pena figura como producto de Tiqets, pero su enlace de artículo
-           * —el que usa esta página— es de GetYourGuide. Etiquetarlo con el
-           * proveedor del producto mandaría a Analytics una atribución falsa.
-           */
-          affiliate_partner: link.provider,
-          affiliate_campaign: link.campaign,
-          affiliate_content: product.id,
-          affiliate_placement: `itinerario-${itinerarySlug}`,
-          // Qué ubicación se usó de verdad: mientras no exista una propia de
-          // itinerarios, esto deja visible que se recurrió a la de artículo.
-          affiliate_link_placement: link.usedPlacement,
-          destination: 'lisboa',
-          itinerary_stop: stopTitle,
-          page_path: typeof window !== 'undefined' ? window.location.pathname : '',
-        })
-      }
+      tracking={{
+        affiliate_partner: link.provider,
+        affiliate_campaign: link.campaign,
+        affiliate_content: product.id,
+        affiliate_placement: `itinerario-${itinerarySlug}`,
+        affiliate_link_placement: link.usedPlacement,
+        itinerary_stop: stopTitle,
+      }}
     >
       <Icon name="confirmation_number" size={15} aria-hidden="true" className="flex-shrink-0" />
       {product.ctaLabel}
       <Icon name="open_in_new" size={13} aria-hidden="true" className="flex-shrink-0" />
       <span className="sr-only"> (se abre en una pestaña nueva)</span>
-    </a>
+    </BookingAnchor>
   );
 }

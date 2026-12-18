@@ -31,3 +31,24 @@ export function freeTourBookingOptions(tour: LiveFreeTour, language: 'es' | 'en'
     accessibleLabel: `${language === 'en' ? 'View' : 'Ver'} ${slots.map((slot) => formatFreeTourTime(slot.time)).join(' / ')}: ${tour.name}, ${language === 'en' ? 'on' : 'en'} GuruWalk`,
   }));
 }
+
+/** Recheck cached departures in Lisbon time, including on summer time. */
+export function remainingDepartures(tours: LiveFreeTour[], date: string, now: Date) {
+  const timeZone = 'Europe/Lisbon';
+  const parts = new Intl.DateTimeFormat('en-GB', {
+    timeZone, year: 'numeric', month: '2-digit', day: '2-digit',
+  }).formatToParts(now);
+  const fields = Object.fromEntries(parts.map(({ type, value }) => [type, value]));
+  const today = [fields.year, fields.month, fields.day].join('-');
+  const current = new Intl.DateTimeFormat('en-GB', {
+    timeZone, hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+  }).format(now);
+  if (date < today) return [];
+  return tours.flatMap(tour => {
+    const slots = tour.slots.filter(slot => {
+      const time = formatFreeTourTime(slot.time);
+      return /^([01]\d|2[0-3]):[0-5]\d$/.test(time) && (date > today || time > current);
+    }).slice(0, 3);
+    return slots.length ? [{ ...tour, slots }] : [];
+  });
+}

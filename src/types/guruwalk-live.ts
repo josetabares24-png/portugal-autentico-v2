@@ -17,5 +17,7 @@ export interface LiveFreeTour {
 export interface LiveFreeToursResponse {
   date: string;
   tours: LiveFreeTour[];
+  /** Undated Spanish directory links, never counted as available. */
+  alternatives?: LiveFreeTour[];
   source: 'guruwalk';
 }

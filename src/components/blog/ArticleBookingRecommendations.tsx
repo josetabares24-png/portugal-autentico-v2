@@ -19,7 +19,7 @@ export function ArticleBookingRecommendations({ bookings }: { bookings: ArticleB
       <ArticleBookingBlock {...unique[0]} disclosure="full" slot="final" />
       {unique.length > 1 && (
         <details className="border-t border-border-soft py-3">
-          <summary className="min-h-11 cursor-pointer py-3 text-sm font-semibold">Otra opción de reserva</summary>
+          <summary className="min-h-11 cursor-pointer py-3 text-sm font-semibold">{unique[1].kind} · {unique[1].name}</summary>
           <ArticleBookingBlock {...unique[1]} disclosure={unique[1].partner === unique[0].partner ? 'short' : 'full'} slot="alternative" />
         </details>
       )}

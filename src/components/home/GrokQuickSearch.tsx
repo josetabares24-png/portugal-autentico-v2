@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
+import { bookingSearch, normalizeSearch as normalize, type SearchProduct } from '@/lib/booking-search';
 import s from './GrokHome.module.css';
 
 // Rutas canónicas y artículos ya existentes. No se generan páginas de búsqueda
@@ -28,9 +29,6 @@ const topics = [
 ];
 
 const ignore = new Set(['en','a','de','del','el','la','los','las','por','para','que','quiero','quieres','hacer','visitar','lisboa']);
-function normalize(value: string) {
-  return value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
-}
 function findTopics(input: string, articles: readonly {label: string; href: string}[]) {
   const query = normalize(input);
   if(!query) return [];
@@ -47,14 +45,18 @@ function findTopics(input: string, articles: readonly {label: string; href: stri
   }).filter(topic => topic.score > 0).sort((a,b) => b.score-a.score).slice(0,6);
 }
 
-export default function GrokQuickSearch({ articles }: { articles: readonly {label: string; href: string}[] }) {
+export default function GrokQuickSearch({ articles, products }: { products: readonly SearchProduct[]; articles: readonly {label: string; href: string}[] }) {
   const router = useRouter();
   const input = useRef<HTMLInputElement>(null);
   const wrap = useRef<HTMLDivElement>(null);
   const [term, setTerm] = useState('');
   const [showResults, setShowResults] = useState(false);
   const [selected, setSelected] = useState<{ label: string; href: string } | null>(null);
-  const results = findTopics(term, articles);
+  const matches = term.trim() ? bookingSearch(term, products) : [];
+  const results = [
+    ...matches,
+    ...findTopics(term, articles).filter(topic => !matches.some(match => match.href.split('#')[0] === topic.href)),
+  ].slice(0, 6);
 
   // En Safari iOS, tocar un botón puede desenfocar el input con relatedTarget
   // nulo. Solo cerramos al tocar FUERA del buscador, nunca al tocar una opción.

@@ -1,9 +1,9 @@
 'use client';
 
 
+import { BookingAnchor } from '@/components/afiliados/BookingAnchor';
 import { useEffect, useMemo, useRef } from 'react';
 import Icon from '@/components/Icon';
-import { trackAffiliateClick } from '@/lib/affiliate-analytics';
 import { trackEvent } from '@/lib/analytics';
 import type {
   BookableProduct,
@@ -116,24 +116,20 @@ export function ItineraryContextualCta({
           <p className="mb-2 font-body text-[11px] leading-relaxed text-text-secondary">
             {product.name} · {PROVIDER_LABELS[link.provider]}
           </p>
-          <a
+          <BookingAnchor
             href={link.url}
             target="_blank"
             rel={link.provider === 'official' ? 'noopener noreferrer' : 'sponsored noopener noreferrer'}
             className="btn-primary"
-            onClick={() => {
-              trackEvent('itinerary_cta_click', analyticsParams);
-              link.provider !== 'official' && trackAffiliateClick({
-                affiliate_partner: link.provider,
-                affiliate_campaign: link.campaign,
-                affiliate_content: product.id,
-                affiliate_placement: `itinerario-${itinerarySlug}`,
-                affiliate_link_placement: link.usedPlacement,
-                destination: 'lisboa',
-                itinerary_stop: stopTitle,
-                cta_position: String(position),
-                page_path: typeof window !== 'undefined' ? window.location.pathname : '',
-              });
+            onClick={() => trackEvent('itinerary_cta_click', analyticsParams)}
+            tracking={{
+              affiliate_partner: link.provider,
+              affiliate_campaign: link.campaign,
+              affiliate_content: product.id,
+              affiliate_placement: `itinerario-${itinerarySlug}`,
+              affiliate_link_placement: link.usedPlacement,
+              itinerary_stop: stopTitle,
+              cta_position: String(position),
             }}
           >
             <Icon
@@ -150,7 +146,7 @@ export function ItineraryContextualCta({
               className="flex-shrink-0"
             />
             <span className="sr-only"> ({link.provider === 'official' ? 'taquilla oficial' : 'enlace de afiliado'}, se abre en una pestaña nueva)</span>
-          </a>
+          </BookingAnchor>
         </div>
       )}
     </aside>

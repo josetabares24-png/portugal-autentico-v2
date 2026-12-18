@@ -79,7 +79,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
       offer: { type: 'product', productId: 'pena-tiqets' },
       position: 'after-summary',
       intro:
-        'Entrada al palacio y al parque con hora fija, comprada en español. Ojo: en Tiqets no se devuelve ni se puede cambiar de fecha. Si quieres poder moverla por el tiempo, cómprala en la web oficial.',
+        'La hora que eliges es la de entrada al palacio. Cuenta también la subida desde la puerta del parque. La entrada de Tiqets incluye el palacio y el parque y no admite cambios ni devoluciones.',
     },
     {
       offer: { type: 'product', productId: 'sintra-completa' },
@@ -125,7 +125,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
       offer: { type: 'stay22-barrios', barrios: ['baixa', 'chiado', 'alfama'] },
       beforeHeading: 'cenar-en-nochevieja',
       intro:
-        'Si quieres volver a pie después de los fuegos, aquí ves qué alojamiento queda libre en la Baixa, el Chiado y Alfama para tus fechas.',
+        'Para volver andando desde la Praça do Comércio, empieza por la Baixa. Si prefieres el Chiado o Alfama, mira la cuesta que te queda hasta el hotel. Elige un barrio e indica las noches de tu viaje.',
     },
     // Sin salida fechada verificada de Bloo t438806: no se ofrece esta reserva.
   ],
@@ -137,7 +137,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'product', productId: 'oceanario' },
       intro:
-        'Si te toca un día de lluvia, el Oceanário es toda la visita bajo techo y abre todos los días, el 1 de enero de 11:00 a 20:00. Si prefieres comprar en español, esta es la entrada que pone el propio Oceanário.',
+        'El 1 de enero el Oceanário abre a las 11:00. Si vas después de comer, compara las franjas de la tarde antes de elegir hora. El recorrido es bajo techo.',
     },
   ],
   // lisboa-en-navidad · artículo nuevo (9/10/2026), sin datos aún.
@@ -146,13 +146,13 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
       offer: { type: 'free-tour', categoryId: 'imprescindible' },
       position: 'after-summary',
       intro:
-        'Si quieres recorrer la Baixa, el Chiado y el Rossio con alguien que te cuente su historia, hay free tours por el centro. Si eliges uno que acabe al anochecer, terminas con las luces encendidas.',
+        'Para ver las luces después del paseo, busca un recorrido de tarde que termine cerca del Rossio. Comprueba la hora y el punto final de cada ruta. Al acabar, tú decides la propina.',
     },
     {
       offer: { type: 'product', productId: 'oceanario' },
       beforeHeading: 'nochevieja-en-la-praca-do-comercio',
       intro:
-        'El 25 de diciembre y el 1 de enero cierran casi todos los monumentos, pero el Oceanário abre con horario especial. Mira las horas de ese día en su web antes de comprar.',
+        'El 25 de diciembre y el 1 de enero el Oceanário abre de 11:00 a 20:00. Si quieres dedicarle dos horas, elige una entrada hasta las 18:00.',
     },
   ],
   'monasterio-jeronimos-entradas': [
@@ -160,13 +160,13 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
       offer: { type: 'product', productId: 'jeronimos' },
       position: 'after-summary',
       intro:
-        'Es el billete oficial del claustro con franja horaria, comprado en español. No se puede devolver ni cambiar de fecha: cómpralo cuando tengas el día decidido.',
+        'Para entrar en la iglesia no necesitas este billete. Para el claustro, elige día y hora. La entrada de Tiqets no se puede cambiar ni devolver.',
     },
     {
       offer: { type: 'product', productId: 'jeronimos-torre-belem' },
       beforeHeading: 'que-ves-con-cada-entrada',
       intro:
-        'Si haces Jerónimos y Torre el mismo día, puedes comprar las dos entradas juntas. Sale 1 € más caro que comprarlas por separado en la taquilla; revisa en la ficha las condiciones de cambio.',
+        'Si quieres entrar también en la Torre, puedes comprar las dos visitas juntas. Compara el importe final con las dos entradas sueltas y deja margen para caminar entre los monumentos.',
     },
   ],
   // tarjeta-navegante-lisboa · 1.060 impresiones / 23 clics (28 d a 07/10)
@@ -176,7 +176,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
       offer: { type: 'product', productId: 'lisboa-card' },
       position: 'after-summary',
       intro:
-        'Para moverte en metro, autobús y tranvía basta la Navegante. La Lisboa Card solo compensa si en los mismos días vas a entrar en varios museos o monumentos; en esta guía tienes las cuentas.',
+        'Para metro, autobús y tranvía te basta la Navegante. Si también vas a entrar en varios monumentos, compara lo que suman las entradas con la tarjeta de 24, 48 o 72 horas. Tendrás que recogerla en Lisboa.',
     },
     {
       // 25/10/2026 (D-075): la Lisboa Card pasa al cuerpo, al cerrar
@@ -280,14 +280,14 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'product', productId: 'sintra-completa' },
       beforeHeading: 'que-comprobar-la-noche-anterior',
-      intro: 'Si prefieres no organizar trenes y autobuses dentro de Sintra, también hay excursiones de día completo desde Lisboa.',
+      intro: 'Si prefieres salir de Lisboa con el transporte organizado, compara el punto de encuentro y las entradas incluidas con lo que pagarías por libre.',
     },
   ],
   'excursiones-desde-lisboa': [
     {
       offer: { type: 'product', productId: 'sintra-completa' },
       beforeHeading: '2-cascais-medio-dia-que-sabe-a-mas',
-      intro: 'Si solo tienes un día para Sintra y no quieres pelearte con trenes y autobuses, puedes hacerla en excursión organizada.',
+      intro: 'Si solo tienes un día, mira cuánto tiempo deja la excursión en cada parada y qué monumentos se pagan aparte.',
     },
   ],
   'lisboa-card-vale-la-pena': [
@@ -295,7 +295,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
       offer: { type: 'product', productId: 'lisboa-card' },
       position: 'after-summary',
       intro:
-        'Antes de comprarla, haz la cuenta de esta guía con lo que de verdad vas a visitar. Si te sale a favor, aquí la puedes dejar comprada antes del viaje.',
+        'Elige cuántas horas vas a usarla y mira dónde te viene bien recoger la tarjeta física. Si vas a empezar por Belém, comprueba también las reservas de los monumentos.',
     },
     {
       offer: { type: 'product', productId: 'lisboa-card' },
@@ -307,7 +307,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'product', productId: 'fado' },
       beforeHeading: 'como-comportarse-durante-el-fado',
-      intro: 'Si prefieres dejar resuelta la noche con un espectáculo concreto, puedes reservar plaza antes de ir: las casas pequeñas se llenan.',
+      intro: 'Si ya tienes mesa para cenar, mira a qué hora empieza la sesión y cuánto dura. Comprueba qué incluye la entrada antes de contar con la cena.',
     },
   ],
   'alfama-historia-guia': [
@@ -340,7 +340,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'product', productId: 'oceanario' },
       beforeHeading: 'parque-das-nacoes-y-el-paseo-junto-al-rio',
-      intro: 'Si el Oceanário entra en vuestro plan, podéis llevar la entrada comprada y no depender de la taquilla ese día.',
+      intro: 'Al elegir la hora, compara el total para toda la familia. En la web del Oceanário la entrada de adulto baja a partir de las 16:00. Comprueba cuánto cuesta para vuestra fecha en Tiqets.',
     },
   ],
   // Itinerarios del blog y Belém · bloques nuevos (9/10/2026), sin datos aún.
@@ -395,7 +395,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
         barrios: ['baixa', 'chiado', 'alfama', 'graca', 'avenida', 'saldanha', 'principe-real', 'parque-nacoes'],
       },
       intro:
-        'Si aún no tienes alojamiento, aquí ves qué queda libre en cada barrio para tus fechas. Para siete noches, antes de reservar mira en el mapa si la calle es tranquila: el centro es lo más ruidoso de noche.',
+        'Para una semana, compara el precio de las siete noches en la Baixa y en Saldanha. Mira qué estación te queda cerca para los días de excursión.',
     },
   ],
   // donde-alojarse-en-lisboa · Stay22 (9/10/2026). Un solo bloque con un
@@ -409,7 +409,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
       },
       beforeHeading: 'baixa-practica-para-una-primera-visita',
       intro:
-        'Si ya tienes la zona clara, aquí ves qué alojamiento queda libre en cada barrio para tus fechas. Antes de reservar, mira en el mapa si está en cuesta o encima de una calle con ruido: es lo que más cambia la estancia.',
+        'Elige un barrio y pon las fechas de tu viaje. Si vienes con maletas, mira el trayecto a pie desde el metro. En Alfama o Graça, dos calles pueden suponer una buena cuesta.',
     },
   ],
   'belem-barrio-guia': [

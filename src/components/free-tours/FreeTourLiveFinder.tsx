@@ -1,10 +1,10 @@
 /* eslint-disable @next/next/no-img-element */
 "use client";
 
+import { BookingAnchor } from '@/components/afiliados/BookingAnchor';
 import { FormEvent, useEffect, useState } from "react";
 import { ArrowUpRight, CalendarDays, LoaderCircle, Star } from "lucide-react";
 import Link from "next/link";
-import { trackAffiliateClick } from "@/lib/affiliate-analytics";
 import { trackEvent } from "@/lib/analytics";
 import type {
   LiveFreeTour,
@@ -13,6 +13,7 @@ import type {
 import {
   freeTourBookingOptions,
   formatFreeTourTime,
+  remainingDepartures,
 } from "@/lib/free-tour-booking-options";
 
 import { PhotoAttribution } from "@/components/ui/PhotoAttribution";
@@ -71,34 +72,6 @@ function daysAheadBucket(date: string) {
   if (days <= 30) return "8-30";
   if (days <= 90) return "31-90";
   return "91-180";
-}
-
-function trackLiveClick(
-  tour: LiveFreeTour,
-  url: string,
-  content: string,
-  language: "es" | "en",
-) {
-  let linkDomain = "";
-  try {
-    linkDomain = new URL(url).hostname;
-  } catch {
-    // La reserva sigue abriendo aunque la dimensión no pueda parsearse.
-  }
-
-  trackAffiliateClick({
-    affiliate_partner: "guruwalk",
-    affiliate_campaign:
-      language === "en" ? "free-tours-live-date-en" : "free-tours-live-date",
-    affiliate_content: content,
-    affiliate_placement: "live-date-finder",
-    destination: "lisboa",
-    tour_id: String(tour.id),
-    link_url: url,
-    link_domain: linkDomain,
-    outbound: "true",
-    page_path: typeof window !== "undefined" ? window.location.pathname : "",
-  });
 }
 
 function LiveTourImage({
@@ -167,6 +140,7 @@ export default function FreeTourLiveFinder({
         `/api/free-tours?date=${encodeURIComponent(date)}${language === "en" ? "&language=en" : ""}`,
         {
           cache: "no-store",
+          signal: AbortSignal.timeout?.(15000),
         },
       );
       const payload = (await response.json()) as
@@ -177,17 +151,18 @@ export default function FreeTourLiveFinder({
         throw new Error("error" in payload ? payload.error : undefined);
       }
 
-      setTours(payload.tours);
+      const available = remainingDepartures(payload.tours, payload.date, new Date());
+      setTours(available.length || language === 'en' ? available : payload.alternatives ?? []);
       setResultDate(payload.date);
       setState("success");
       trackEvent("free_tour_search_result", {
         placement: "live-date-finder",
         days_ahead_bucket: searchWindow,
-        result_count: payload.tours.length,
+        result_count: available.length,
         language,
-        has_results: payload.tours.length > 0,
+        has_results: available.length > 0,
       });
-      if (payload.tours.length === 0) {
+      if (available.length === 0) {
         setMessage(copy.empty);
       }
     } catch {
@@ -301,14 +276,16 @@ export default function FreeTourLiveFinder({
                     Browse the English directory →
                   </Link>
                 </>
-              ) : null}
+              ) : (
+                <>{" "}<a href="#comparar-rutas" className="font-bold underline underline-offset-4">Ver recorridos por barrio</a></>
+              )}
             </p>
           ) : null}
 
           {state === "success" && tours.length > 0 ? (
             <div className="mt-9">
               <p className="mb-4 font-body text-xs font-bold uppercase tracking-[0.16em] text-text-secondary">
-                {copy.available} {formatDate(resultDate, copy.locale)}
+                {tours[0].slots.length ? copy.available : "Sin hora confirmada para"} {formatDate(resultDate, copy.locale)}
               </p>
               <div className="grid gap-6 md:grid-cols-3">
                 {tours.map((tour, index) => {
@@ -369,29 +346,29 @@ export default function FreeTourLiveFinder({
                         )}
                         <div className="mt-5 flex flex-wrap gap-2 border-t border-border-soft pt-4">
                           {bookingOptions.map((option) => (
-                            <a
+                            <BookingAnchor
                               key={option.url}
                               href={option.url}
                               target="_blank"
                               rel="sponsored noopener noreferrer"
-                              aria-label={option.accessibleLabel}
-                              onClick={() =>
-                                trackLiveClick(
-                                  tour,
-                                  option.url,
-                                  option.content,
-                                  language,
-                                )
-                              }
+                              aria-label={tour.slots.length ? option.accessibleLabel : `Consultar otras fechas de ${tour.name} en GuruWalk`}
                               className="inline-flex min-h-11 items-center gap-1.5 rounded-md bg-terracotta px-4 py-2.5 font-body text-sm font-bold text-white transition-colors hover:bg-primary-dark"
+                              tracking={{
+                                affiliate_partner: "guruwalk",
+                                affiliate_campaign: language === "en" ? "free-tours-live-date-en" : "free-tours-live-date",
+                                affiliate_content: option.content,
+                                affiliate_placement: "live-date-finder",
+                                tour_id: String(tour.id),
+                                booking_slot: tour.slots.length ? "confirmed" : "other-dates",
+                              }}
                             >
-                              {option.label}
+                              {tour.slots.length ? option.label : "Consultar otras fechas"}
                               <ArrowUpRight size={14} aria-hidden="true" />
-                            </a>
+                            </BookingAnchor>
                           ))}
                         </div>
                         <p className="mt-3 font-body text-xs leading-relaxed text-text-secondary">
-                          {copy.confirmation}
+                          {tour.slots.length ? copy.confirmation : "Consulta otras fechas en GuruWalk."}
                         </p>
                       </div>
                     </article>

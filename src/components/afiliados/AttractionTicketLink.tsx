@@ -1,6 +1,7 @@
 'use client';
 
-import { trackAffiliateClick } from '@/lib/affiliate-analytics';
+import { ArrowUpRight } from 'lucide-react';
+import { BookingAnchor } from '@/components/afiliados/BookingAnchor';
 import { trackEvent } from '@/lib/analytics';
 import { findProductById, resolveBookingLink } from '@/data/bookings';
 
@@ -48,18 +49,11 @@ export function AttractionTicketLink({ productId, nombre, etiqueta, trackingEven
 
   if (!product || !link) return null;
 
-  let linkDomain = '';
-  try {
-    linkDomain = new URL(link.url).hostname;
-  } catch {
-    // Medición best-effort: un enlace válido para navegar no debe romper el render.
-  }
-
   return (
-    <a
+    <BookingAnchor
       href={link.url}
       target="_blank"
-      rel="sponsored noopener noreferrer"
+      rel={link.provider === 'official' ? 'noopener noreferrer' : 'sponsored noopener noreferrer'}
       className="font-body text-sm font-semibold text-terracotta underline-offset-4 hover:underline"
       onClick={() => {
         if (trackingEvent) {
@@ -70,19 +64,13 @@ export function AttractionTicketLink({ productId, nombre, etiqueta, trackingEven
             position: trackingPosition ?? 'recommendations',
           });
         }
-
-        trackAffiliateClick({
-          affiliate_partner: link.provider,
-          affiliate_campaign: link.campaign,
-          affiliate_content: `calculadora-${productId}`,
-          affiliate_placement: 'calculadora',
-          affiliate_link_placement: link.usedPlacement,
-          destination: 'lisboa',
-          link_url: link.url,
-          link_domain: linkDomain,
-          outbound: 'true',
-          page_path: typeof window !== 'undefined' ? window.location.pathname : '',
-        });
+      }}
+      tracking={{
+        affiliate_partner: link.provider,
+        affiliate_campaign: link.campaign,
+        affiliate_content: `calculadora-${productId}`,
+        affiliate_placement: 'calculadora',
+        affiliate_link_placement: link.usedPlacement,
       }}
     >
       {etiqueta ? (
@@ -93,8 +81,8 @@ export function AttractionTicketLink({ productId, nombre, etiqueta, trackingEven
       ) : (
         <>Ver entradas para {nombre}</>
       )}
-      <span aria-hidden="true"> ↗</span>
-      <span className="sr-only"> (enlace de afiliado, se abre en una pestaña nueva)</span>
-    </a>
+      <ArrowUpRight aria-hidden="true" size={15} className="inline-block shrink-0 align-middle" />
+      <span className="sr-only"> ({link.provider === 'official' ? 'taquilla oficial' : 'enlace de afiliado'}, se abre en una pestaña nueva)</span>
+    </BookingAnchor>
   );
 }

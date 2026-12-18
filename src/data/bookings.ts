@@ -248,7 +248,7 @@ export const BOOKABLE_PRODUCTS: BookableProduct[] = [
     provider: 'tiqets',
     category: 'entradas',
     blurb:
-      'Una de las visitas más fáciles de recomendar en Parque das Nações, y el mejor refugio si el día se pone gris.',
+      'Reserva entre hora y media y dos horas para recorrerlo. Si puedes ir por la tarde, compara el precio de las distintas franjas.',
     kind: 'Entrada',
     badge: 'Ideal con niños',
     image: '/images/actividades/oceanario-de-lisboa.webp',
@@ -633,7 +633,7 @@ export const BOOKABLE_PRODUCTS: BookableProduct[] = [
     provider: 'getyourguide',
     category: 'experiencias',
     blurb:
-      'Ver Lisboa desde el agua le cambia la escala a la ciudad. Si puedes elegir hora, la del atardecer.',
+      'Para ver la puesta de sol desde el río, compara la hora de salida con la del atardecer y localiza el muelle antes de reservar.',
     kind: 'Experiencia',
     badge: 'Plan de tarde',
     image: '/images/actividades/passeio-barco-rio-tejo-lisboa.webp',
@@ -664,7 +664,7 @@ export const BOOKABLE_PRODUCTS: BookableProduct[] = [
     provider: 'getyourguide',
     category: 'experiencias',
     blurb:
-      'Para escuchar fado sin acabar en un local de paso: las casas buenas son pequeñas y se llenan.',
+      'Elige la sesión que te deje tiempo para cenar. Comprueba en la ficha la dirección de la sala y si incluye alguna consumición.',
     kind: 'Experiencia',
     badge: 'Plan de noche',
     image: '/images/fado-tasca-noche.jpg',
@@ -824,7 +824,7 @@ export const BOOKABLE_PRODUCTS: BookableProduct[] = [
     provider: 'getyourguide',
     category: 'excursiones',
     blurb:
-      'Para quien tiene un solo día y no quiere pelearse con trenes y autobuses.',
+      'Para salir de Lisboa con el transporte organizado. Comprueba qué entradas incluye la modalidad que elijas.',
     kind: 'Excursión',
     badge: 'Desde Lisboa',
     image: '/images/sintra-palacio-turistas.jpg',

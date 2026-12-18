@@ -6,6 +6,16 @@ import { findProductById, resolveBookingLink } from '@/data/bookings';
 import { buildAffiliateUrl, withTiqetsCampaign } from '@/lib/affiliate';
 import { STAY22_BARRIOS, buildStay22Url, stay22Campaign } from '@/data/stay22';
 
+// In a guide the next step is usually to compare dates or prices.
+// Keep the catalogue's direct purchase wording on the catalogue itself.
+const articleActions: Record<string, string> = {
+  'pena-tiqets': 'Ver horas de entrada a Pena',
+  'sintra-palacio-pena': 'Ver entradas al palacio y al parque',
+  'lisboa-card': 'Ver precios de la Lisboa Card',
+  jeronimos: 'Ver horarios del claustro',
+  oceanario: 'Ver horarios del Oceanário',
+};
+
 export type ResolvedBookingBlock = ArticleBookingBlockProps & {
   beforeHeading?: string;
   position?: BookingBlockPosition;
@@ -85,8 +95,7 @@ export function resolveBookingBlocks(
       intro: placement.intro,
       kind: product.kind,
       name: product.name,
-      ctaLabel: placement.ctaLabel ?? product.ctaLabel,
-      preserveContextualCta: Boolean(placement.ctaLabel),
+      ctaLabel: placement.ctaLabel ?? articleActions[product.id] ?? product.ctaLabel,
       url,
       partner: link.provider,
       campaign,

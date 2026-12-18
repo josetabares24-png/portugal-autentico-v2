@@ -1,7 +1,8 @@
 'use client';
 
+import { ArrowUpRight } from 'lucide-react';
+import { BookingAnchor } from '@/components/afiliados/BookingAnchor';
 import Link from 'next/link';
-import { trackAffiliateClick } from '@/lib/affiliate-analytics';
 
 /*
  * Bloque de reserva dentro de un artículo.
@@ -19,7 +20,6 @@ export interface ArticleBookingBlockProps {
   kind: string;
   name: string;
   ctaLabel: string;
-  preserveContextualCta?: boolean;
   url: string;
   partner: 'getyourguide' | 'tiqets' | 'guruwalk' | 'stay22' | 'official';
   campaign: string;
@@ -66,13 +66,6 @@ export function ArticleBookingBlock({
   options,
   slot = 'body',
 }: ArticleBookingBlockProps) {
-  let linkDomain = '';
-  try {
-    linkDomain = new URL(url).hostname;
-  } catch {
-    // Medición best-effort.
-  }
-
   return (
     <aside id={`reserva-${contentId}`} data-cta-slot={slot} className="article-booking not-prose my-6 scroll-mt-28 border-l-2 border-terracotta pl-5">
       <div>
@@ -84,67 +77,53 @@ export function ArticleBookingBlock({
           <ul className="article-booking-options grid grid-cols-2 gap-2" role="list">
             {options.map((option) => (
               <li key={option.id} className="h-full">
-                <a
+                <BookingAnchor
                   href={option.url}
                   target="_blank"
                   rel="sponsored nofollow noopener noreferrer"
                   className="article-booking-option btn-outline h-full w-full px-3 py-2.5 text-sm"
-                  onClick={() =>
-                    trackAffiliateClick({
-                      affiliate_partner: partner,
-                      affiliate_campaign: option.campaign,
-                      affiliate_content: `${contentId}-${option.id}`,
-                      affiliate_placement: slot === 'body' ? 'article-body' : 'article-final',
-                      affiliate_link_placement: linkPlacement,
-                      destination: 'lisboa',
-                      link_url: option.url,
-                      link_domain: 'www.stay22.com',
-                      outbound: 'true',
-                      article_slug: articleSlug,
-                      page_path: typeof window !== 'undefined' ? window.location.pathname : '',
-                    })
-                  }
+                  tracking={{
+                    affiliate_partner: partner,
+                    affiliate_campaign: option.campaign,
+                    affiliate_content: `${contentId}-${option.id}`,
+                    affiliate_placement: slot === 'body' ? 'article-body' : 'article-final',
+                    affiliate_link_placement: linkPlacement,
+                    article_slug: articleSlug,
+                    booking_slot: slot,
+                  }}
                 >
-                  {option.label}
-                  <span aria-hidden="true"> ↗</span>
+                  <span className="sr-only">Buscar alojamiento en </span>{option.label}
+                  <ArrowUpRight aria-hidden="true" size={15} className="inline-block shrink-0 align-middle" />
                   <span className="sr-only"> ({partner === 'official' ? 'taquilla oficial' : 'enlace de afiliado'}, se abre en una pestaña nueva)</span>
-                </a>
+                </BookingAnchor>
               </li>
             ))}
           </ul>
         ) : (
-          <a
+          <BookingAnchor
             href={url}
             target="_blank"
             rel={partner === 'official' ? 'noopener noreferrer' : 'sponsored noopener noreferrer'}
             className="article-booking-button btn-primary w-full px-6 py-3 text-base sm:w-auto"
-            onClick={() =>
-              partner !== 'official' && trackAffiliateClick({
-                affiliate_partner: partner,
-                affiliate_campaign: campaign,
-                affiliate_content: contentId,
-                affiliate_placement: slot === 'body' ? 'article-body' : 'article-final',
-                affiliate_link_placement: linkPlacement,
-                destination: 'lisboa',
-                link_url: url,
-                link_domain: linkDomain,
-                outbound: 'true',
-                article_slug: articleSlug,
-                page_path: typeof window !== 'undefined' ? window.location.pathname : '',
-              })
-            }
+            tracking={{
+              affiliate_partner: partner,
+              affiliate_campaign: campaign,
+              affiliate_content: contentId,
+              affiliate_placement: slot === 'body' ? 'article-body' : 'article-final',
+              affiliate_link_placement: linkPlacement,
+              article_slug: articleSlug,
+              booking_slot: slot,
+            }}
           >
             {ctaLabel.replace(/^Comprar\b/, 'Ver')}
-            <span aria-hidden="true"> ↗</span>
+            <ArrowUpRight aria-hidden="true" size={15} className="inline-block shrink-0 align-middle" />
             <span className="sr-only"> ({partner === 'official' ? 'taquilla oficial' : 'enlace de afiliado'}, se abre en una pestaña nueva)</span>
-          </a>
+          </BookingAnchor>
         )}
         {partner === 'official' ? <p className="article-booking-disclosure">Entrada sencilla en la taquilla oficial.</p> : partner === 'stay22' ? (
           <p className="article-booking-disclosure">
-            Cada botón abre la búsqueda de alojamiento en ese barrio en Booking u otra web de
-            reservas, a través de Stay22. Si reservas desde aquí, me llevo una pequeña comisión
-            y a ti te cuesta lo mismo. Son búsquedas por zona, no hoteles en los que haya
-            dormido: vivo en Lisboa.{' '}
+            Stay22 abre Booking u otra web de reservas con la zona elegida. Comprueba la dirección en el mapa.
+            Si reservas, recibo una comisión sin coste adicional para ti.{' '}
             <Link
               href="/aviso-legal#3-afiliados-y-enlaces-a-terceros"
               className="underline underline-offset-2 hover:text-terracotta"
@@ -155,8 +134,7 @@ export function ArticleBookingBlock({
           </p>
         ) : disclosure === 'full' ? (
           <p className="article-booking-disclosure">
-            Reservas en {PARTNER_LABEL[partner]}. Si lo haces desde aquí, me llevo una pequeña
-            comisión y a ti te cuesta lo mismo. Solo enlazo lo que le recomendaría a un amigo.{' '}
+            La reserva se hace en {PARTNER_LABEL[partner]}. Si reservas desde aquí, recibo una comisión sin coste adicional para ti.{' '}
             <Link
               href="/aviso-legal#3-afiliados-y-enlaces-a-terceros"
               className="underline underline-offset-2 hover:text-terracotta"

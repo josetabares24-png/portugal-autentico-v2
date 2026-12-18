@@ -50,8 +50,8 @@ export const TICKET_GUIDES: Record<string, TicketGuide> = {
       imageAlt: 'Murallas y torres del Castelo de São Jorge sobre Lisboa',
       categoria: 'Entradas',
       fecha: '10 Oct 2026',
-      fechaActualizacion: 'Verificado el 25 de octubre de 2026',
-      dateModified: '2026-10-25',
+      fechaActualizacion: 'Actualizado el 18 de diciembre de 2026',
+      dateModified: '2026-12-18',
       minutos: 7,
       links: [
         { href: '/blog/alfama-historia-guia', label: 'Qué ver en Alfama' },
@@ -136,13 +136,13 @@ export const TICKET_GUIDES: Record<string, TicketGuide> = {
           filas: [
             ['BOL, venta online oficial', '17 €', 'Quien quiere comprar en el canal oficial'],
             ['Taquilla del castillo', '17 €', 'Quien llega sin billete o quiere enseñar el justificante del descuento allí mismo'],
-            ['Tiqets', 'El de su ficha, según la fecha', 'Quien prefiere comprar en español; esta entrada lleva audioguía en inglés'],
+            ['Otros vendedores', 'Depende del paquete', 'Si buscas una audioguía, comprueba el idioma y qué parte del precio corresponde a la entrada.'],
           ],
         },
         {
           tipo: 'parrafo',
           texto:
-            'Con el billete comprado no pasas por la taquilla: vas directo a la entrada. Si lo compras en Tiqets, cualquier problema con esa entrada se resuelve con Tiqets, no con el castillo.',
+            'Con el billete de BOL puedes ir directamente a la entrada. Si compras un paquete a otro vendedor, tendrás que gestionar con él cualquier cambio o incidencia.',
         },
 
         { tipo: 'subtitulo', texto: 'Horarios y cierres' },
@@ -297,7 +297,7 @@ export const TICKET_GUIDES: Record<string, TicketGuide> = {
         offer: { type: 'product', productId: 'castelo-sao-jorge' },
         position: 'after-summary',
         intro:
-          'Si prefieres comprarla en español, Tiqets vende la entrada con audioguía en inglés y se puede cancelar gratis hasta 24 horas antes. Mira el precio en su ficha antes de pagar; la venta oficial del castillo es BOL.',
+          'Si ya tienes la Lisboa Card de adulto, el acceso está incluido. Si necesitas entrada, elige la tarifa que te corresponde en BOL y lleva el justificante si tienes descuento.',
       },
     ],
   },
@@ -527,9 +527,10 @@ export const TICKET_GUIDES: Record<string, TicketGuide> = {
     placements: [
       {
         offer: { type: 'product', productId: 'oceanario' },
+        ctaLabel: 'Ver horarios y precios del Oceanário',
         position: 'after-summary',
         intro:
-          'Si prefieres comprarla en español, Tiqets vende la entrada que pone el propio Oceanário. No es reembolsable.',
+          'Si tienes la tarde libre, compara la tarifa de las 16:00 con la de la mañana. En Tiqets eliges el día y la hora en español. Esta entrada no admite cambios ni devoluciones.',
       },
     ],
   },
