@@ -1,3 +1,16 @@
+## 18 diciembre 2026 (tarde) — Export de Search Console analizado; faltan las 17 no indexadas
+
+José subió el export de **Rendimiento** a 6 meses, no el de Indexación. Lo que sale de él:
+
+- **Crecimiento:** 28 días con 390 clics frente a 261.
+- **Diciembre:** el pico del puente (3–9/12) ya pasó; la semana del 10 al 16 vuelve al nivel de finales de noviembre.
+- **Las 13 URL antiguas con impresiones** redirigen bien a la actual (comprobado con curl).
+- **404 con impresiones:** /quiz y una URL .html antigua de Oriente.
+- **`clerk.estabaenlisboa.com` sigue con impresiones.** El DNS de Clerk está pendiente de José desde D-077.
+- **4 artículos del 2/11 llevan 6 semanas sin una impresión:** gastronomia-portuguesa-guia, terremoto-lisboa-1755, novedades-lisboa-2026 y vinos-portugueses-guia. Los cuatro son indexables y están en el sitemap; dos no tienen ningún enlace desde otros artículos. **Hipótesis:** son parte de las 17.
+
+**Pendiente:** export de Indexación → Páginas, por motivo. No se ha tocado código ni producción. [Detalle](data/GSC-RENDIMIENTO-2026-12-16.md).
+
 ## 18 diciembre 2026 — Reservas en el punto de decisión, en Preview (D-097, E-032)
 
 José pide ejecutar la propuesta estratégica de Codex e incluir un widget de reserva donde convenga.
