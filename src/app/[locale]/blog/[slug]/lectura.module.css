@@ -1,4 +1,4 @@
-/* Piloto de lectura para el manuelino y la tarjeta Navegante. */
+/* Tratamiento de lectura de los artículos revisados. */
 .lectura div:has(> :global(.article-breadcrumb)) {
   max-width: 72rem;
 }
@@ -66,7 +66,7 @@
   box-shadow: none;
 }
 
-.lectura :global(.article-lead)::first-letter {
+.entrada :global(.article-lead)::first-letter {
   float: none;
   margin: 0;
   font: inherit;

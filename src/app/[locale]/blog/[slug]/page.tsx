@@ -62,7 +62,7 @@ const articles: Record<string, Article> = {
       { label: 'Dica de Portugal (2026): visita a la Basílica da Estrela y precio del pesebre', href: 'https://dicadeportugal.com/pontos-turisticos/basilica-da-estrela-em-lisboa/' },
     ],
     contenido: [
-      { tipo: 'parrafo', texto: 'En Portugal el pesebre (el nacimiento, o el belén, como dicen en España) se llama presépio, y los más bonitos de Lisboa son barrocos. Si solo vas a ver uno, que sea el de la Basílica da Estrela: es de Joaquim Machado de Castro y tiene unas 500 piezas de corcho y terracota, según Visit Lisboa. El segundo está en la Sé y lo firmó el mismo escultor en 1766. El tercero es una sala entera del Museu Nacional de Arte Antiga, que acaba de reabrir a medias tras las obras.' },
+      { tipo: 'parrafo', texto: 'Si solo tienes tiempo para ver un belén en Lisboa, ve a la Basílica da Estrela y pregunta por el presépio. En la sacristía te esperan unas 500 piezas de corcho y terracota de Joaquim Machado de Castro. El mismo escultor firmó en 1766 el de la Sé. Para ver cómo cambiaron los nacimientos portugueses con los siglos, el Museu Nacional de Arte Antiga les dedica una sala entera. El museo ha reabierto solo en parte tras las obras.' },
 
       { tipo: 'subtitulo', texto: 'El pesebre de la Basílica da Estrela' },
       { tipo: 'parrafo', texto: 'Machado de Castro es también el autor de la estatua ecuestre de D. José I que preside la Praça do Comércio, así que es fácil que ya hayas visto algo suyo sin saberlo. En la Estrela cambió de escala: cientos de figuras pequeñas de terracota sobre un paisaje de corcho.' },
@@ -78,7 +78,7 @@ const articles: Record<string, Article> = {
       { tipo: 'parrafo', texto: 'En diciembre de 2015 el Museu Nacional de Arte Antiga (MNAA) abrió una sala dedicada a la historia del nacimiento portugués: 25 obras de barro pintado, desde el siglo XVI hasta principios del XIX. Lo más antiguo son unos fragmentos de un nacimiento del convento de Santa Catarina da Carnota, en Alenquer, de 1570.' },
       { tipo: 'parrafo', texto: 'La sala discute una idea muy extendida: que cualquier nacimiento barroco portugués es de Machado de Castro. Pone nombre a otros barristas de la época, como António Ferreira o José Joaquim de Barros, conocido como Barros Laborão.' },
       { tipo: 'nota', texto: 'El museo ha estado en obras y reabrió solo en parte el 21 de noviembre de 2026, con 16 salas renovadas; la galería de pintura europea sigue cerrada. No hay confirmación publicada de que la sala de los nacimientos esté entre las abiertas: compruébalo en la web del museo antes de ir.' },
-      { tipo: 'parrafo', texto: 'Según Visit Lisboa, el MNAA abre de martes a domingo de 10:00 a 18:00, con última entrada a las 17:30, y cierra los lunes, el 25 de diciembre y el 1 de enero. La entrada es gratis con la Lisboa Card.' },
+      { tipo: 'parrafo', texto: 'El horario habitual del MNAA es de martes a domingo de 10:00 a 18:00. La última entrada es a las 17:30. Cierra los lunes, el 25 de diciembre y el 1 de enero. Con la Lisboa Card, la entrada es gratuita.' },
       { tipo: 'enlace', texto: 'Si vas a entrar en varios museos, mira si te compensa la tarjeta.', href: '/blog/lisboa-card-vale-la-pena', label: 'Lisboa Card 2026: qué incluye y cuándo compensa' },
 
       { tipo: 'subtitulo', texto: 'Cómo verlos en una mañana' },
@@ -453,15 +453,15 @@ const articles: Record<string, Article> = {
   },
   'restaurantes-romanticos-lisboa': {
     titulo: 'Restaurantes románticos en Lisboa: 6 opciones según el tipo de cita',
-    descripcion: 'Seis restaurantes para una cena especial en Lisboa, elegidos por ambiente, vistas o formato de la experiencia, con fuentes actuales y sin asumir que lo más caro es siempre lo más romántico.',
+    descripcion: 'Una mesa dentro de las murallas del castillo, una cena en las alturas junto al Tajo o un bife en São Bento. Seis restaurantes para elegir según el plan de esa noche.',
     seoTitle: 'Restaurantes románticos en Lisboa: 6 opciones',
     metaDescription: 'Restaurantes románticos en Lisboa para una cena especial: vistas, ambiente íntimo, cocina portuguesa y experiencias de alta gama según tu tipo de cita.',
     imagen: '/images/fado-tasca-noche.jpg',
     imageAlt: 'Mesa preparada para una cena nocturna en Lisboa',
     categoria: 'Gastronomía',
     fecha: '15 Ene 2026',
-    fechaActualizacion: 'Actualizado en septiembre de 2026',
-    dateModified: '2026-09-21',
+    fechaActualizacion: 'Actualizado el 18 de diciembre de 2026',
+    dateModified: '2026-12-18',
     minutos: 9,
     links: [
       { href: '/blog/lisboa-en-pareja', label: 'Planes para hacer en pareja en Lisboa' },
@@ -479,7 +479,7 @@ const articles: Record<string, Article> = {
       { label: 'Visit Lisboa: Páteo Alfacinha', href: 'https://www.visitlisboa.com/en/places/pateo-alfacinha-restaurantes' },
     ],
     contenido: [
-      { tipo: 'parrafo', texto: 'Una cena romántica en Lisboa no tiene que significar automáticamente rooftop, menú degustación y una cuenta enorme. Para algunas parejas lo importante son las vistas; para otras, una sala pequeña, buena conversación o un restaurante clásico donde la noche pueda alargarse. Por eso esta selección está organizada por tipo de cita, no como un ranking.' },
+      { tipo: 'parrafo', texto: 'Para cenar con vistas al Tajo, la primera decisión es en qué parte de Lisboa quieres acabar la noche. Desde el castillo puedes bajar a pie hacia Alfama. Si eliges Fifty Seconds, estarás junto al río en el Parque das Nações, al otro lado de la ciudad.' },
 
       { tipo: 'subtitulo', texto: 'Fifty Seconds: para una cena panorámica de alta gama' },
       { tipo: 'parrafo', texto: 'Fifty Seconds está en la Torre Vasco da Gama, en Parque das Nações. La Guía MICHELIN lo clasifica expresamente como una opción romántica y destaca la experiencia de comer a gran altura con vistas sobre Lisboa. Es una elección para quien quiere que el restaurante sea el plan principal de la noche, no simplemente el lugar donde cenar entre dos actividades.' },
@@ -492,14 +492,14 @@ const articles: Record<string, Article> = {
       { tipo: 'parrafo', texto: 'El restaurante Henrique Sá Pessoa, en Páteo Bagatela, aparece en la selección MICHELIN como romántico y ofrece una propuesta más enfocada en cocina de autor. Lo elegiría cuando la comida en sí es el centro de la cita y no necesitas estar junto a un mirador o una zona de bares para que la noche funcione.' },
 
       { tipo: 'subtitulo', texto: '1147 Lisboa: cenar dentro del Castelo con vistas' },
-      { tipo: 'parrafo', texto: '1147 Lisboa ocupa la antigua Casa do Leão, dentro de las murallas del Castelo de São Jorge. Visit Lisboa lo describe como un espacio con vistas panorámicas sobre la ciudad y el Tajo y lo señala como escenario para cenas románticas. Es una opción especialmente lógica si ya vas a pasar la tarde por Alfama o el castillo.' },
-      { tipo: 'parrafo', texto: 'Comprueba siempre las condiciones de acceso a la zona del castillo y el horario de tu reserva: aquí la ubicación forma parte de la experiencia, pero también condiciona cómo llegas y cómo vuelves.' },
+      { tipo: 'parrafo', texto: 'El 1147 Lisboa ocupa la antigua Casa do Leão, dentro de las murallas del Castelo de São Jorge. Desde allí se ven los tejados de Lisboa y el Tajo. Si subes desde Alfama a última hora de la tarde, puedes quedarte a cenar allí antes de volver al centro.' },
+      { tipo: 'parrafo', texto: 'Antes de reservar, pregunta al restaurante por dónde se entra a la hora de la cena y si hace falta una entrada para el castillo.' },
 
       { tipo: 'subtitulo', texto: 'Café São Bento: una cena clásica e íntima' },
-      { tipo: 'parrafo', texto: 'Café São Bento está cerca de la Assembleia da República y mantiene una sala de estilo clásico. Visit Lisboa destaca su ambiente íntimo y su especialidad histórica en bife. Es una alternativa para quien prefiere una cena más tradicional, sin convertir la noche en una experiencia de lujo o en una búsqueda de la mejor terraza.' },
+      { tipo: 'parrafo', texto: 'Cerca de la Assembleia da República, el Café São Bento tiene una sala clásica y recogida para cenar y conversar con calma. Aquí el plato por el que se conoce la casa es el bife.' },
 
       { tipo: 'subtitulo', texto: 'Páteo Alfacinha: para vistas al Tajo con un ambiente más portugués' },
-      { tipo: 'parrafo', texto: 'En Ajuda, Páteo Alfacinha combina gastronomía portuguesa con espacios que cambian según la temporada. Visit Lisboa menciona específicamente su terraza con vista hacia el Tajo y el puente 25 de Abril como adecuada también para cenas románticas. La ubicación queda fuera del núcleo de Baixa-Chiado, así que funciona mejor cuando buscas una noche con destino propio y no una cena improvisada durante un paseo por el centro.' },
+      { tipo: 'parrafo', texto: 'En el Páteo Alfacinha, en Ajuda, pregunta si la terraza está abierta el día de tu reserva. Desde allí se ven el Tajo y el puente 25 de Abril. Los espacios disponibles cambian con la temporada. Si vienes de la Baixa o del Chiado, cuenta con el desplazamiento de ida y vuelta.' },
 
       { tipo: 'subtitulo', texto: 'Cómo elegir sin equivocarte de restaurante' },
       { tipo: 'lista', items: [
@@ -725,7 +725,7 @@ const articles: Record<string, Article> = {
       { tipo: 'parrafo', texto: 'Desde São Pedro de Alcântara se mira hacia la Baixa y la colina del Castelo de São Jorge. Está junto a la parte alta del Elevador da Glória y encaja bien con Chiado, Príncipe Real o Bairro Alto.' },
 
       { tipo: 'subtitulo', texto: 'Santa Catarina: Tajo, puente y ambiente al final del día' },
-      { tipo: 'parrafo', texto: 'Santa Catarina, también conocido por el Adamastor, mira hacia el estuario del Tajo y el puente 25 de Abril. Visit Lisboa destaca especialmente su ambiente de final de tarde. Si buscas un mirador para combinar con Cais do Sodré o Bica, tiene más sentido que cruzar hasta Graça solo para ver el atardecer.' },
+      { tipo: 'parrafo', texto: 'Si al final de la tarde estás en Bica o en Cais do Sodré, puedes ver la puesta de sol desde Santa Catarina sin cruzar la ciudad hasta Graça. Al mirador lo oirás llamar también Adamastor. Desde allí se ven el estuario del Tajo y el puente 25 de Abril.' },
 
       { tipo: 'subtitulo', texto: 'Cómo combinar los miradores sin repetir cuestas' },
       { tipo: 'lista', items: [
@@ -850,7 +850,7 @@ const articles: Record<string, Article> = {
       { tipo: 'subtitulo', texto: 'Paseo junto al Tajo' },
       { tipo: 'parrafo', texto: 'El frente ribereño es plano y funciona bien para caminar sin un itinerario rígido. Es una de las zonas más sencillas de Lisboa para familias, carritos o quien quiera descansar de las cuestas del centro histórico.' },
       { tipo: 'subtitulo', texto: 'Telecabina: opcional, no imprescindible' },
-      { tipo: 'parrafo', texto: 'La telecabina recorre unos 1.230 metros junto al estuario y el trayecto dura aproximadamente entre 8 y 12 minutos según Visit Lisboa. Tiene sentido si te apetece la vista aérea; si tienes poco tiempo, el paseo a pie ya permite entender la zona.' },
+      { tipo: 'parrafo', texto: 'La telecabina recorre unos 1.230 metros junto al Tajo en 8 a 12 minutos. Si quieres ver el Parque das Nações desde arriba y también pasear junto al agua, haz un trayecto en la cabina y vuelve andando por la orilla.' },
       { tipo: 'subtitulo', texto: 'Cuánto tiempo dedicar' },
       { tipo: 'lista', items: ['2 horas: Oriente + paseo ribereño.', 'Media jornada: añade Oceanário o telecabina.', 'Día completo: Oceanário + paseo largo + comida y una segunda actividad.'] },
       { tipo: 'enlace', texto: 'La Línea Roja es la forma más directa de llegar desde muchas zonas de la ciudad.', href: '/blog/metro-lisboa-guia', label: 'Metro de Lisboa: guía 2026' },
@@ -1008,7 +1008,7 @@ const articles: Record<string, Article> = {
       { tipo: 'aviso', texto: 'Una tarjeta por persona. La Navegante ocasional es individual: aunque le cargues varios viajes, no puedes pasar el torniquete y dársela a la persona que va detrás. Si viajáis dos, comprad dos tarjetas.' },
 
       { tipo: 'subtitulo', texto: 'Precios 2026: billete sencillo, zapping, 24 horas y Lisboa Card' },
-      { tipo: 'tabla', texto: 'Tarifas oficiales de Metro de Lisboa, Carris, CP y Visit Lisboa, comprobadas el 9 de octubre de 2026.', columnas: ['Opción', 'Precio', 'Qué cubre', 'Le conviene a'], filas: [
+      { tipo: 'tabla', texto: 'Tarifas oficiales de Metro de Lisboa, Carris, CP y Turismo de Lisboa, comprobadas el 9 de octubre de 2026.', columnas: ['Opción', 'Precio', 'Qué cubre', 'Le conviene a'], filas: [
         ['Billete Carris/Metro', '1,90 €', '60 minutos de viajes ilimitados en Carris y Metro desde la primera validación. No permite dos entradas seguidas al Metro.', 'Quien hace un trayecto con transbordo, por ejemplo Metro y luego tranvía'],
         ['Zapping', '1,72 € en Metro o Carris · 2,05 € en CP', 'Al cambiar de operador se descuenta otro viaje del saldo.', 'De 1 a 4 cobros al día en Metro o Carris'],
         ['24 horas Carris / Metro', '7,25 €', 'Metro, autobuses, tranvías y elevadores de Carris durante 24 horas', 'Desde 4 billetes sencillos o 5 cobros de zapping'],
@@ -1174,15 +1174,15 @@ const articles: Record<string, Article> = {
 
   'lisboa-en-navidad': {
     titulo: 'Lisboa en Navidad 2026: luces, mercados y qué abre cada día',
-    descripcion: 'El mercado del Rossio termina el 21 de diciembre. Si llegas en Nochebuena, aún podrás ver las luces de la Baixa y visitar Wonderland.',
+    descripcion: 'El mercado del Rossio acaba el 21 de diciembre. Las luces de la Baixa siguen hasta el 6 de enero y Wonderland, hasta el día 3.',
     seoTitle: 'Navidad en Lisboa 2026: luces hasta el 6 de enero',
     metaDescription: 'Luces en la Baixa del 29 de noviembre al 6 de enero. Fechas del mercado del Rossio y de Wonderland, y qué abre el 24, el 25 y el 31 de diciembre.',
     imagen: '/images/lisboa-originales/rua-augusta-arco-lisboa.webp',
     imageAlt: 'Rua Augusta con el Arco al fondo, el tramo central del paseo de las luces de Navidad en la Baixa',
     categoria: 'Planificación',
     fecha: '9 Oct 2026',
-    fechaActualizacion: 'Actualizado el 17 de diciembre de 2026',
-    dateModified: '2026-12-17',
+    fechaActualizacion: 'Actualizado el 18 de diciembre de 2026',
+    dateModified: '2026-12-18',
     minutos: 9,
     links: [
       { href: '/blog/festivales-eventos-lisboa-2026', label: 'Festivales y eventos en Lisboa 2026' },
@@ -1221,11 +1221,11 @@ const articles: Record<string, Article> = {
       { label: 'Confeitaria Nacional: historia del bolo-rei', href: 'https://confeitarianacional.com/sobre-nos/' },
     ],
     contenido: [
-      { tipo: 'parrafo', texto: 'Si vienes a Lisboa entre Navidad y Año Nuevo, Wonderland sigue abierto hasta el 3 de enero de 2027 y las luces de la Baixa, hasta el día 6. Para el 24, el 25 y el 31, consulta la tabla de horarios antes de elegir qué visitar.' },
+      { tipo: 'parrafo', texto: 'Si llegas en Nochebuena, ve primero al Parque Eduardo VII. El 24 de diciembre Wonderland cierra a las 16:00. Después puedes bajar hacia el Rossio y recorrer la Rua Augusta hasta el árbol de la Praça do Comércio. Para el día de Navidad, cambia el orden de los planes. Wonderland abre a las 16:00.' },
       { tipo: 'lista', items: [
-        'Mercado del Rossio: del 15 de noviembre al 21 de diciembre de 2026, según la ADBP. Entrada libre.',
-        'Luces: la Câmara fijó la inauguración para el domingo 29 de noviembre en la Praça do Comércio. Visit Lisboa las da hasta el 6 de enero.',
-        'Wonderland Lisboa: del 27 de noviembre de 2026 al 3 de enero de 2027, según Visit Lisboa, con entrada libre al recinto.',
+        'Mercado del Rossio, del 15 de noviembre al 21 de diciembre de 2026. Entrada libre.',
+        'Luces de Navidad, del 29 de noviembre de 2026 al 6 de enero de 2027. El árbol está en la Praça do Comércio.',
+        'Wonderland Lisboa, del 27 de noviembre de 2026 al 3 de enero de 2027. La entrada al recinto es gratuita.',
         'El 25 de diciembre y el 1 de enero cierran el Castelo de São Jorge, los Jerónimos y la Torre de Belém. El Oceanário abre, con horario especial.',
         'El 31 de diciembre hay música desde las 21:30 en la Praça do Comércio y fuegos sobre el Tajo a medianoche. La entrada es libre.',
         'Diciembre: unos 15 °C de máxima, 9 °C de mínima y una media de 10 días de lluvia.',
@@ -1235,15 +1235,15 @@ const articles: Record<string, Article> = {
       { tipo: 'parrafo', texto: 'Lo que más me gusta es bajar desde el Rossio hasta el Tajo al anochecer. Es un paseo llano de menos de un kilómetro, gratis y sin reserva. Si vienes después del 21 de diciembre, puedes hacer el mismo recorrido sin el mercado.' },
       { tipo: 'lista', items: [
         'Hasta el 21 de diciembre, empieza por el mercado del Rossio. Abre de domingo a jueves de 10:00 a 22:00 y los viernes, sábados y vísperas de festivo hasta las 23:00.',
-        'Baja por la Rua Augusta cuando ya sea de noche. En 2025 las luces se encendían todos los días a las 17:30; no hemos podido confirmar la hora de encendido de 2026.',
+        'Desde el Rossio, baja por la Rua Augusta al anochecer. Verás el arco al fondo de la calle iluminada.',
         'Termina en la Praça do Comércio, pasando bajo el Arco da Rua Augusta. Ahí está el árbol de Navidad de la ciudad, que se estrena con las luces.',
       ] },
-      { tipo: 'parrafo', texto: 'Si llueve se puede hacer igual, pero con calzado que agarre: el empedrado mojado resbala. Wonderland pide otra tarde: está en el Parque Eduardo VII (metro Parque o Marquês de Pombal) y a la vuelta puedes bajar andando por la Avenida da Liberdade hasta el Rossio.' },
+      { tipo: 'parrafo', texto: 'Si llueve se puede hacer igual, pero con calzado que agarre: el empedrado mojado resbala. Si quieres empezar por Wonderland, baja en Parque o Marquês de Pombal. Desde el Parque Eduardo VII puedes ir andando al Rossio por la Avenida da Liberdade.' },
       { tipo: 'enlace', texto: 'Si te gustan los pesebres, en la Basílica da Estrela y en la Sé hay dos de Machado de Castro que se ven todo el año.', href: '/blog/pesebres-lisboa', label: 'Pesebres en Lisboa' },
 
       { tipo: 'subtitulo', texto: 'Las luces de Navidad' },
-      { tipo: 'parrafo', texto: 'La Câmara Municipal de Lisboa fijó la inauguración para el domingo 29 de noviembre a las 18:30 en la Praça do Comércio, con este programa: Carlos Moedas encendía el árbol de la ciudad con un grupo de niños, la Orquestra Tejo tocaba una banda sonora original sincronizada con pirotecnia, cantaba Ana Moura y unos 300 drones dibujaban figuras en el cielo durante ocho minutos, antes de otra tanda de fuegos. Visit Lisboa da las luces como activas del 29 de noviembre al 6 de enero. La instalación la gestiona la Associação Turismo de Lisboa.' },
-      { tipo: 'parrafo', texto: 'La hora de la inauguración no indica a qué hora se encienden las luces cada noche. En 2025, según la Câmara, se encendían a las 17:30 y se apagaban a medianoche de domingo a jueves, a la 01:00 los viernes y sábados, y a las 02:00 el día de Navidad y en Nochevieja. Estuvieron en 46 calles, plazas y avenidas.' },
+      { tipo: 'parrafo', texto: 'El 29 de noviembre, a las 18:30, la Câmara de Lisboa programó el encendido del árbol en la Praça do Comércio. Carlos Moedas y un grupo de niños daban paso a la Orquestra Tejo y a Ana Moura. El programa incluía fuegos artificiales y ocho minutos de figuras en el cielo con unos 300 drones. La Associação Turismo de Lisboa gestiona la instalación de las luces, que se mantienen hasta el 6 de enero.' },
+      { tipo: 'parrafo', texto: 'Las 18:30 eran la hora del estreno. Para el resto de las noches de 2026 no hemos podido confirmar el horario. En 2025, según la Câmara, se encendían a las 17:30 y se apagaban a medianoche de domingo a jueves, a la 01:00 los viernes y sábados, y a las 02:00 el día de Navidad y en Nochevieja. Estuvieron en 46 calles, plazas y avenidas.' },
 
       { tipo: 'subtitulo', texto: 'Mercados de Navidad' },
       { tipo: 'tabla', texto: 'Fechas de 2025 y de 2026.', columnas: ['Mercado', 'Dónde', '2025', '2026'], filas: [
@@ -1258,9 +1258,9 @@ const articles: Record<string, Article> = {
       { tipo: 'enlace', texto: 'Rabanadas, filhós, bolo-rei y lo que se cena el 24.', href: '/blog/dulces-navidad-portugal', label: 'Dulces de Navidad en Portugal' },
 
       { tipo: 'subtitulo', texto: 'Wonderland Lisboa' },
-      { tipo: 'parrafo', texto: 'Es otro de mis planes de diciembre. Visit Lisboa lo presenta como el mayor mercado de Navidad del país: noria, pista de hielo, puestos de artesanía y comida en el Parque Eduardo VII. Entrar al recinto es gratis; la noria y otras atracciones se pagan aparte.' },
-      { tipo: 'parrafo', texto: 'Según Visit Lisboa, la edición de 2026 va del 27 de noviembre de 2026 al 3 de enero de 2027, con el tema «The Roots of Christmas». En 2025 fue del 28 de noviembre al 4 de enero.' },
-      { tipo: 'parrafo', texto: 'La taquilla de Wonderland publica horario especial de 10:00 a 16:00 el 24 y el 31 de diciembre. Consulta el día concreto antes de salir: la entrada al recinto es libre y las atracciones se pagan por separado.' },
+      { tipo: 'parrafo', texto: 'Otro de mis planes de diciembre es pasar la tarde en el Parque Eduardo VII. En Wonderland hay una noria, una pista de hielo y puestos de artesanía y comida. Puedes entrar a dar una vuelta sin comprar billete. La noria y otras atracciones se pagan aparte.' },
+      { tipo: 'parrafo', texto: 'La edición de este invierno va del 27 de noviembre de 2026 al 3 de enero de 2027. Si encuentras un calendario que termina el 4 de enero, fíjate en el año. Es el de la temporada anterior, que empezó el 28 de noviembre de 2025.' },
+      { tipo: 'parrafo', texto: 'El 24 y el 31 de diciembre el recinto abre de 10:00 a 16:00. El 25 de diciembre y el 1 de enero abre de 16:00 a medianoche. Si quieres subir a la noria, mira también las horas disponibles en la taquilla para ese día.' },
       { tipo: 'enlace', texto: 'Si vas con niños, tienes más planes en la guía de Lisboa con niños.', href: '/blog/lisboa-con-ninos', label: 'Lisboa con niños' },
 
       { tipo: 'subtitulo', texto: 'Excursión: Óbidos Vila Natal' },
@@ -1288,13 +1288,13 @@ const articles: Record<string, Article> = {
         ['Óbidos Vila Natal (2026)', '10:00-17:00', 'Cerrado', '10:00-17:00', 'Cerrado'],
         ['Metro (2025)', 'Hasta la 01:00', 'Desde las 6:30', 'Hasta la 01:00', 'Desde las 6:30'],
       ] },
-      { tipo: 'parrafo', texto: 'En 2025 el Gobierno dio tolerância de ponto (un día libre para los funcionarios) el 24 y el 31, y por eso los museos y monumentos de Museus e Monumentos de Portugal, entre ellos los Jerónimos y la Torre de Belém, cerraron también esos días. Para 2026 todavía no se sabe. Las horas del Oceanário son las que publica en su web; confírmalas antes de ir.' },
+      { tipo: 'parrafo', texto: 'En 2025 el Gobierno dio tolerância de ponto (un día libre para los funcionarios) el 24 y el 31, y por eso los museos y monumentos de Museus e Monumentos de Portugal, entre ellos los Jerónimos y la Torre de Belém, cerraron también esos días. Para 2026, confirma la apertura de cada monumento antes de reservar. Los horarios especiales del Oceanário sí están publicados.' },
       { tipo: 'enlace', texto: 'El 25 de diciembre, con el castillo y los Jerónimos cerrados, el Oceanário abre de 11:00 a 20:00. Precio según la hora y cómo comprar la entrada.', href: '/actividades/oceanario-lisboa', label: 'Entradas del Oceanário de Lisboa' },
       { tipo: 'parrafo', texto: 'Si quieres cenar fuera el 24 o el 25, confirma antes que el restaurante abre y reserva: en Portugal la noche del 24 es de cena familiar en casa.' },
       { tipo: 'enlace', texto: 'Esos días el metro es lo más fiable para moverte.', href: '/blog/metro-lisboa-guia', label: 'Metro de Lisboa' },
 
       { tipo: 'subtitulo', texto: 'Nochevieja en la Praça do Comércio' },
-      { tipo: 'parrafo', texto: 'Visit Lisboa anuncia para el 31 de diciembre de 2026 una fiesta gratuita en la Praça do Comércio (Terreiro do Paço). Empieza a las 21:30 y los fuegos se ven sobre el Tajo a medianoche. Para hacerte una idea de la afluencia, la Câmara calculó unas 135.000 personas en 2025.' },
+      { tipo: 'parrafo', texto: 'El 31 de diciembre de 2026 la fiesta de la Praça do Comércio empieza a las 21:30. La entrada es libre y a medianoche hay fuegos artificiales sobre el Tajo. Para hacerte una idea de cuánta gente cabe allí, el Ayuntamiento calculó que en la edición de 2025 se reunieron unas 135.000 personas.' },
       { tipo: 'parrafo', texto: 'Metro en 2025: funcionó hasta la 01:00, pero la estación Terreiro do Paço cerró a las 17:00 del día 31, y en Restauradores se cerró a las 22:00 el acceso a la estación de tren. Cuenta con llegar andando desde Baixa-Chiado o Rossio y queda con los tuyos en un punto fijo.' },
       { tipo: 'enlace', texto: 'Otros sitios para ver los fuegos, trenes de madrugada y la norma del alcohol, en la guía de Nochevieja.', href: '/blog/nochevieja-lisboa', label: 'Nochevieja en Lisboa 2026' },
       { tipo: 'enlace', texto: 'Si después quieres seguir la noche, aquí tienes las zonas de copas.', href: '/blog/vida-nocturna-lisboa', label: 'Vida nocturna en Lisboa' },
@@ -1458,8 +1458,8 @@ const articles: Record<string, Article> = {
     imageAlt: "Lisboa iluminada de noche vista desde lo alto, con el Tajo al fondo",
     categoria: "Planificación",
     fecha: "9 Oct 2026",
-    fechaActualizacion: "Actualizado el 17 de diciembre de 2026",
-    dateModified: "2026-12-17",
+    fechaActualizacion: "Actualizado el 18 de diciembre de 2026",
+    dateModified: "2026-12-18",
     minutos: 9,
     links: [
       { href: "/blog/lisboa-en-navidad", label: "Lisboa en Navidad 2026" },
@@ -1489,11 +1489,11 @@ const articles: Record<string, Article> = {
       { label: "IPMA: normal climatológica 1991-2020, Lisboa (PDF)", href: "https://www.ipma.pt/bin/file.data/climate-normal/cn_91-20_LISBOA_GEOFISICO.pdf" },
     ],
     contenido: [
-      { tipo: "parrafo", texto: "Si vas a ver los fuegos en la Praça do Comércio, busca también el nombre Terreiro do Paço en el plano. Es la misma plaza. Antes de salir, decide por dónde volverás al alojamiento y acuerda un punto de encuentro fuera del recinto." },
+      { tipo: "parrafo", texto: "En el plano del metro, la estación de la Praça do Comércio se llama Terreiro do Paço. El año pasado cerró a las 17:00 del día 31. Comprueba los avisos antes de salir y ten prevista la caminata desde Baixa-Chiado o Rossio. Si vais en grupo, quedad fuera de la plaza antes de entrar." },
       { tipo: 'lista', items: [
-        "Visit Lisboa anuncia para el 31 de diciembre de 2026 música con M80 a las 21:30 y un espectáculo de luz con 300 drones a las 23:55.",
-        "A las 00:00 empiezan los fuegos sobre el río. A las 00:10 le toca al DJ Mizzy Miles.",
-        "Metro en 2025: hasta la 01:00, como cualquier noche, pero la estación Terreiro do Paço cerró a las 17:00. CP puso trenes especiales de madrugada a Sintra y a Cascais.",
+        "El 31 de diciembre de 2026, la fiesta de M80 empieza a las 21:30. A las 23:55 hay un espectáculo de luz con 300 drones.",
+        "A medianoche se lanzan los fuegos sobre el Tajo. A las 00:10 empieza la sesión del DJ Mizzy Miles.",
+        "Para la vuelta, comprueba los avisos de Metro y CP. En 2025 el metro funcionó hasta la 01:00 y hubo trenes especiales de madrugada a Sintra y a Cascais.",
         "Llega pronto: en 2025 el recinto abrió a las 19:30, con registro en las seis entradas, y no se podía entrar con botellas de vidrio.",
         "Desde el 15 de febrero de 2026, en Lisboa no te pueden vender alcohol para beber en la calle de noche. El 31 es víspera de festivo, así que el corte empieza a medianoche.",
         "El 1 de enero de 2027 (viernes) cierran el Castelo, los Jerónimos, la Torre de Belém y la Gulbenkian. El Oceanário abre, con horario especial.",
@@ -1501,7 +1501,7 @@ const articles: Record<string, Article> = {
 
       { tipo: "subtitulo", texto: "La fiesta de la Praça do Comércio" },
       { tipo: "parrafo", texto: "Yo pasé un fin de año en la Praça do Comércio y es de las noches que más recuerdo de Lisboa. Los fuegos sobre el río son preciosos, y me acuerdo sobre todo de la energía de la música en directo y de la gente contenta." },
-      { tipo: "parrafo", texto: "La Câmara Municipal de Lisboa organiza la fiesta. En 2025 reunió a unas 135.000 personas. La tabla recoge aquella edición para que te hagas una idea de cómo se organizó el acceso y cuánto duró. Para la noche del 31 de diciembre de 2026, sigue el programa de arriba." },
+      { tipo: "parrafo", texto: "La fiesta la organiza la Câmara Municipal de Lisboa. En 2025 reunió a unas 135.000 personas. Aquella noche abrieron el recinto dos horas antes de la primera actuación. La tabla recoge ese precedente. Comprueba los accesos del 31 de diciembre de 2026 antes de salir." },
       { tipo: 'tabla', texto: "Programa de la Nochevieja 2025 («Viva 2026!»), como referencia.", columnas: ["Hora", "Qué hubo"], filas: [
         ["19:30", "Apertura del recinto al público"],
         ["21:30", "DJ Mojo y MC Márcio Jesus"],
@@ -1611,15 +1611,15 @@ const articles: Record<string, Article> = {
 
   'lisboa-en-enero': {
     titulo: "Lisboa en enero: tiempo, qué hacer y qué está cerrado (2027)",
-    descripcion: "Qué tiempo hace en Lisboa en enero según el IPMA, a qué hora se pone el sol, qué cierra el 1 de enero y los lunes, qué pasa en la ciudad ese mes y los precios y horarios de invierno de las visitas principales.",
+    descripcion: "Qué sigue abierto en Lisboa después de Nochevieja, cuándo se apagan las luces de la Baixa y cómo aprovechar la tarde antes de que anochezca.",
     seoTitle: "Lisboa en enero 2027: tiempo, qué hacer y qué cierra",
     metaDescription: "Máximas de 15 °C y 10 días de lluvia de media. Atardecer hacia las 17:30, qué cierra el 1 de enero y los lunes, qué hacer y precios de las entradas.",
     imagen: "/images/miradouro-atardecer.jpg",
     imageAlt: "Gente sentada al atardecer en un mirador de Lisboa, con el Castelo de São Jorge al fondo",
     categoria: "Planificación",
     fecha: "25 Oct 2026",
-    fechaActualizacion: "Actualizado el 1 de diciembre de 2026",
-    dateModified: "2026-12-01",
+    fechaActualizacion: "Actualizado el 18 de diciembre de 2026",
+    dateModified: "2026-12-18",
     minutos: 7,
     links: [
       { href: "/blog/nochevieja-lisboa", label: "Nochevieja en Lisboa 2026" },
@@ -1700,27 +1700,27 @@ const articles: Record<string, Article> = {
 
       { tipo: "subtitulo", texto: "Qué pasa en Lisboa en enero" },
       { tipo: "subseccion", texto: "Lo que queda de la Navidad" },
-      { tipo: "parrafo", texto: "Según Visit Lisboa, las luces de Navidad de la Baixa siguen encendidas hasta el 6 de enero, y Wonderland Lisboa, en el Parque Eduardo VII, cierra el 3. La primera semana del mes aún queda algo; a partir del día 7, ya no." },
+      { tipo: "parrafo", texto: "Si llegas el primer fin de semana de enero de 2027, aún puedes subir a la noria de Wonderland en el Parque Eduardo VII. El domingo 3 es el último día. Del 4 al 6 todavía puedes pasear bajo las luces de la Baixa." },
       { tipo: "enlace", texto: "Luces, mercados y Wonderland, con las fechas de esta temporada.", href: "/blog/lisboa-en-navidad", label: "Lisboa en Navidad 2026" },
       { tipo: "subseccion", texto: "Reyes y el bolo-rei" },
-      { tipo: "parrafo", texto: "El 6 de enero no es festivo en Portugal, así que ese día todo funciona con normalidad. Hasta Reyes, en las pastelerías verás el bolo-rei, la rosca de Navidad portuguesa, con fruta confitada y frutos secos." },
+      { tipo: "parrafo", texto: "El 6 de enero no es festivo en Portugal. Cada sitio sigue su horario habitual de los miércoles. Hasta Reyes, en las pastelerías verás el bolo-rei, la rosca de Navidad portuguesa, con fruta confitada y frutos secos." },
       { tipo: "subseccion", texto: "Mercadillos" },
       { tipo: 'lista', items: [
-        "Feira da Ladra: martes y sábados, en el Campo de Santa Clara, detrás de São Vicente de Fora. Visit Lisboa ya da sus fechas de enero de 2027.",
+        "Feira da Ladra. El primer mercadillo del año cae el sábado 2 de enero de 2027. Se monta los martes y sábados en el Campo de Santa Clara, detrás de São Vicente de Fora.",
         "Sábados da Ribeira: todos los sábados de 10:00 a 19:00, un mercado de artesanía, libros y antigüedades en el Mercado da Ribeira.",
       ] },
 
       { tipo: "subtitulo", texto: "Entradas y horarios de invierno" },
-      { tipo: "parrafo", texto: "Son los precios vigentes en octubre de 2026. Algunos sitios los cambian con el año nuevo, así que míralos antes de ir." },
+      { tipo: "parrafo", texto: "El horario del 1 de enero es la excepción. Para el resto del mes, estas son las tarifas de referencia. Los precios de los monumentos son de octubre de 2026 y los del Oceanário, de diciembre. Comprueba el importe de tu fecha cuando reserves." },
       { tipo: 'tabla', texto: "Precio de adulto y horario de invierno de las visitas principales.", columnas: ["Sitio", "Adulto", "Horario en enero", "Cierra"], filas: [
         ["Castelo de São Jorge", "17 €", "9:00 a 18:00 (murallas hasta las 17:30)", "1 de enero"],
         ["Torre de Belém", "15 €, con franja horaria", "Martes a domingo, 9:30 a 17:30", "Lunes y 1 de enero"],
         ["Jerónimos (claustro)", "18 €, con franja horaria", "Martes a domingo, 9:30 a 17:30", "Lunes y 1 de enero"],
-        ["Oceanário", "De 25,50 € a 29,90 €, según la hora", "Todos los días, 10:00 a 20:00", "Abre todos los días"],
+        ["Oceanário", "De 27 € a 37 €, según la hora", "De 09:00 a 20:00. El 1 de enero, de 11:00 a 20:00", "Abre todos los días"],
       ] },
       { tipo: "parrafo", texto: "Con estos horarios y el sol poniéndose antes de las seis, el castillo es mejor por la mañana: sus murallas cierran a las 17:30. La Torre y los Jerónimos tienen la última entrada a las 17:00." },
       { tipo: "enlace", texto: "Precios, franjas y dónde comprar, en la guía de la Torre.", href: "/actividades/torre-de-belem", label: "Torre de Belém: entradas y horario" },
-      { tipo: "enlace", texto: "Precios por franja y el descuento online, en la guía del Oceanário.", href: "/actividades/oceanario-lisboa", label: "Oceanário de Lisboa: entradas y horario" },
+      { tipo: "enlace", texto: "Compara las cuatro franjas de precio y consulta la hora de la última entrada.", href: "/actividades/oceanario-lisboa", label: "Oceanário de Lisboa: entradas y horario" },
 
       { tipo: "subtitulo", texto: "Si llueve" },
       { tipo: "parrafo", texto: "Con unos 10 días de lluvia al mes, lo normal es que te toque alguno. Sirve tener pensados un par de planes bajo techo y mover los miradores y los paseos a los ratos secos. El Oceanário es una buena opción, porque toda la visita es cubierta y abre todos los días." },
@@ -3854,13 +3854,13 @@ const articles: Record<string, Article> = {
     titulo: "Mejor época para visitar Lisboa: clima y qué cambia cada mes",
     seoTitle: "Mejor época para visitar Lisboa: clima y meses",
     metaDescription: "Cuándo viajar a Lisboa según clima: temperaturas y lluvia oficiales de IPMA, meses más secos, primavera, verano, otoño e invierno.",
-    descripcion: "No existe un único mejor mes para Lisboa. Esta guía usa las normales climáticas oficiales para elegir según calor, lluvia, playa, caminatas y eventos.",
+    descripcion: "En mayo, la máxima media en Lisboa es de 23,1 °C. En septiembre sube a 26,6 °C. Para elegir entre los dos meses importa cuánto tiempo vas a pasar caminando al sol.",
     imagen: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200",
     imageAlt: "Gente sentada en un mirador de Lisboa al atardecer, con el castillo sobre la colina al fondo",
     categoria: "Planificación",
     fecha: "25 Nov 2024",
-    fechaActualizacion: "Actualizado en septiembre de 2026",
-    dateModified: "2026-09-23",
+    fechaActualizacion: "Actualizado el 18 de diciembre de 2026",
+    dateModified: "2026-12-18",
     minutos: 9,
     links: [
       { href: "/blog/lisboa-cuando-llueve", label: "Qué hacer en Lisboa cuando llueve" },
@@ -3874,8 +3874,8 @@ const articles: Record<string, Article> = {
       { label: "Visit Lisboa — Festas de Lisboa", href: "https://www.visitlisboa.com/pt-pt/eventos/festas-de-lisboa-1" },
     ],
     contenido: [
-      { tipo: "parrafo", texto: "No hay un único «mejor mes» para Lisboa. Si quieres caminar sin tanto calor, mayo y septiembre son dos compromisos razonables. Si priorizas playa y poca lluvia, julio y agosto son los meses más secos. Si aceptas más lluvia a cambio de temperaturas más frescas, el invierno sigue siendo perfectamente visitable, pero exige un plan B." },
-      { tipo: "parrafo", texto: "La diferencia importante es separar clima de precio o cantidad de visitantes. El clima sí puede compararse con datos históricos; vuelos, hoteles y afluencia dependen de las fechas concretas y deben comprobarse cuando vayas a reservar. Esta guía no inventa un porcentaje fijo de ahorro por viajar en enero ni promete calles vacías." },
+      { tipo: "parrafo", texto: "Para recorrer Lisboa a pie elegiría mayo o septiembre. Si quieres pasar varios días en la playa, julio y agosto son los meses más secos. En invierno puedes encontrar buenas tardes para pasear, pero conviene tener a mano un museo o un mercado cubierto por si llueve." },
+      { tipo: "parrafo", texto: "Para comparar lo que cuesta el viaje, busca el mismo vuelo y el mismo alojamiento en las dos fechas que barajas. Las medias de temperatura y lluvia sirven para preparar la maleta. Dicen poco de lo que te va a costar el hotel o de la gente que habrá en la calle." },
 
       { tipo: "subtitulo", texto: "Qué dicen los datos oficiales del clima de Lisboa" },
       { tipo: "parrafo", texto: "Las normales climatológicas 1991-2020 del IPMA para Lisboa muestran un patrón muy claro: verano seco y cálido, otoño e invierno bastante más lluviosos y primavera de transición. La máxima media diaria pasa de 15,1 °C en enero a 28,8 °C en agosto; en mayo es 23,1 °C y en septiembre 26,6 °C." },
@@ -3887,7 +3887,7 @@ const articles: Record<string, Article> = {
 
       { tipo: "subtitulo", texto: "Junio: clima seco y una Lisboa distinta por las fiestas" },
       { tipo: "parrafo", texto: "Junio ya entra en el tramo seco: el IPMA registra 14,1 mm de precipitación media mensual y una máxima media diaria de 26,1 °C. Además, las Festas de Lisboa ocupan buena parte del mes con arraiais, música, sardinas y celebraciones de Santo António en barrios como Alfama, Bica, Bairro Alto, Castelo y Mouraria." },
-      { tipo: "parrafo", texto: "Eso convierte junio en una elección con personalidad propia. Puede interesarte precisamente por el ambiente de calle; si lo que buscas es silencio y una rutina urbana normal, conviene saber que algunas noches y barrios funcionan de otra manera durante las fiestas. El programa exacto cambia cada año, así que compruébalo en Visit Lisboa cuando se acerque el viaje." },
+      { tipo: "parrafo", texto: "En junio, la calle donde duermes importa tanto como el barrio. Si quieres salir a los arraiais, mira dónde se montan los escenarios. Si prefieres descansar, pregunta al alojamiento si las ventanas dan a una plaza con música. El programa de las Festas de Lisboa cambia cada año." },
 
       { tipo: "subtitulo", texto: "Julio y agosto: los más secos, pero también los más calurosos" },
       { tipo: "parrafo", texto: "Julio y agosto son la opción más previsible si tu prioridad es minimizar la lluvia. En las normales del IPMA, julio tiene 0,6 días al mes con al menos 1 mm de precipitación y agosto 1,1. Las máximas medias son 28,2 °C y 28,8 °C, respectivamente." },
@@ -4063,12 +4063,12 @@ const articles: Record<string, Article> = {
     titulo: "Dónde escuchar fado en Lisboa: casas, tascas y zonas",
     seoTitle: "Dónde escuchar fado en Lisboa: casas, tascas y zonas",
     metaDescription: "Dónde escuchar fado en Lisboa: tipos de experiencia, zonas, casas de fado con referencia oficial y qué comprobar antes de reservar.",
-    descripcion: "Guía práctica para escuchar fado en Lisboa sin reducirlo a una etiqueta de «auténtico» o «turístico»: formatos, zonas, lugares reconocidos y cómo elegir.",
+    descripcion: "¿Quieres cenar mientras escuchas fado o prefieres ir después de cenar? En Lisboa hay casas con menú, salas de conciertos y noches de fado vadio.",
     imagen: "/images/fado-tasca-noche.jpg",
     imageAlt: "Interior nocturno de una tasca de Lisboa asociada al ambiente del fado",
     categoria: "Cultura",
     fecha: "12 Nov 2024",
-    dateModified: "2026-09-21",
+    dateModified: "2026-12-18",
     minutos: 10,
     fuentes: [
       { label: "Visit Lisboa — Rota do Fado", href: "https://www.visitlisboa.com/pt-pt/lisbon-stories/1-fado-route/pois" },
@@ -4081,11 +4081,11 @@ const articles: Record<string, Article> = {
       { href: "/blog/chiado-bairro-alto-guia", label: "Chiado y Bairro Alto" },
     ],
     contenido: [
-      { tipo: "parrafo", texto: "Para escuchar fado en Lisboa primero conviene decidir qué tipo de experiencia buscas. Hay casas de fado con cena, espectáculos centrados en la música y sesiones más informales asociadas al llamado fado vadio. Ningún formato es automáticamente «real» o «falso»: cambian la estructura, el precio, la duración y el ambiente." },
-      { tipo: "parrafo", texto: "Alfama y Mouraria están muy ligadas a la historia del género, mientras que Bairro Alto y Chiado también concentran espacios donde escuchar fado. Visit Lisboa mantiene una Rota do Fado con lugares y referencias culturales que sirve como punto de partida para comprobar opciones vigentes." },
+      { tipo: "parrafo", texto: "Antes de reservar, pregunta a qué hora empieza a cantar el primer fadista y qué incluye el precio. En una casa de fado, la hora de la mesa puede ser bastante anterior a la de la música. Si solo quieres escuchar, busca una sesión con entrada. Para algo más informal, mira qué días hay fado vadio." },
+      { tipo: "parrafo", texto: "Alfama y Mouraria son dos buenos barrios para seguir la historia del fado durante el día. Por la noche también tienes salas en Bairro Alto y el Chiado. En las fuentes del final encontrarás la Rota do Fado con las casas y los lugares que puedes visitar por el camino." },
 
       { tipo: "subtitulo", texto: "Qué significa buscar «fado auténtico» en Lisboa" },
-      { tipo: "parrafo", texto: "La palabra «auténtico» se usa mucho en turismo, pero no es una categoría oficial. Una casa profesional con actuaciones programadas puede tener una relación profunda con la tradición, igual que una sesión informal puede variar de una noche a otra. Es más útil fijarse en el formato y en las condiciones reales que promete cada lugar." },
+      { tipo: "parrafo", texto: "Una casa con actuaciones programadas puede llevar décadas vinculada al fado. En una sesión de fado vadio, en cambio, el repertorio y las voces pueden cambiar de una noche a otra. Si el anuncio solo dice «fado auténtico», pregunta quién canta ese día y cuánto dura la sesión." },
 
       { tipo: "subtitulo", texto: "Tres formatos para escuchar fado" },
       { tipo: "lista", items: [
@@ -4095,21 +4095,21 @@ const articles: Record<string, Article> = {
       ]},
 
       { tipo: "subtitulo", texto: "Alfama: casas de fado y Museu do Fado" },
-      { tipo: "parrafo", texto: "Alfama concentra varias casas históricas y el Museu do Fado. Entre los lugares recogidos por fuentes oficiales de turismo aparecen Parreirinha de Alfama y Casa de Fado Marquês da Sé. Si eliges una casa con cena, revisa antes la reserva, el consumo mínimo, la hora de inicio y si el programa musical está incluido en el precio." },
+      { tipo: "parrafo", texto: "En Alfama puedes visitar el Museu do Fado y quedarte a cenar en el barrio. Al comparar dos casas, fíjate en el consumo mínimo por persona, si hay que reservar mesa y si la música se paga aparte." },
 
       { tipo: "enlace", texto: "Si te quedas en Alfama, la ficha de fado en Alfama resume qué comparar entre casas antes de reservar.", href: "/actividades/fado-en-alfama", label: "Fado en Alfama" },
       { tipo: "subtitulo", texto: "Mouraria: contexto histórico del fado" },
-      { tipo: "parrafo", texto: "La Rota do Fado de Visit Lisboa incluye puntos de Mouraria vinculados a Maria Severa y a la memoria histórica del género. Es una zona especialmente útil si quieres combinar una ruta cultural durante el día con música por la noche." },
+      { tipo: "parrafo", texto: "En Mouraria, empieza por la Rua do Capelão y el Largo da Severa. Son dos paradas de la Rota do Fado ligadas a Maria Severa. Puedes hacer el paseo de día y dejar la música para la noche." },
 
       { tipo: "subtitulo", texto: "Bairro Alto y Chiado: opciones céntricas" },
       { tipo: "parrafo", texto: "Bairro Alto y Chiado ofrecen formatos distintos, desde casas y tascas hasta espectáculos pensados específicamente para escuchar fado. Si tu alojamiento está en el centro, pueden ser más cómodos que desplazarte a otra zona solo por perseguir una supuesta experiencia «menos turística»." },
 
       { tipo: "subtitulo", texto: "Lugares con referencia oficial para empezar a comparar" },
       { tipo: "lista", items: [
-        "Parreirinha de Alfama: casa de fado histórica en Alfama recogida por Visit Lisboa.",
-        "Casa de Fado Marquês da Sé: incluida en la Rota do Fado de Visit Lisboa.",
-        "Sr. Vinho: casa de fado incluida en la Rota do Fado de Visit Lisboa.",
-        "Museu do Fado: no sustituye una noche de música en vivo, pero ayuda a entender la historia, intérpretes y guitarra portuguesa."
+        "Parreirinha de Alfama. Antes fue carbonería y casa de comidas. En los años cincuenta, Argentina Santos la convirtió en un lugar de referencia para escuchar fado en Alfama.",
+        "Casa de Fado Marquês da Sé. En esta sala de Alfama se escucha fado tradicional durante una cena de cocina portuguesa.",
+        "Sr. Vinho. Una casa de fado ligada a la fadista Maria da Fé y al poeta José Luís Gordo.",
+        "Museu do Fado. Para conocer las voces y la historia de la guitarra portuguesa antes de ir a escucharla en directo."
       ]},
 
       { tipo: "subtitulo", texto: "Qué comprobar antes de reservar" },
@@ -4348,13 +4348,13 @@ const articles: Record<string, Article> = {
     titulo: "Qué comprar en Lisboa: recuerdos que sí tienen sentido",
     seoTitle: "Qué comprar en Lisboa: souvenirs y regalos",
     metaDescription: "Qué comprar en Lisboa sin caer en souvenirs genéricos: cerámica actual, conservas, tiendas históricas y qué evitar con los azulejos antiguos.",
-    descripcion: "Ideas de recuerdos de Lisboa elegidas por procedencia, facilidad para llevar y relación real con la ciudad, con una advertencia importante sobre azulejos antiguos.",
+    descripcion: "Conservas, corcho y cerámica portuguesa. Qué mirar en la etiqueta, dónde encontrar tiendas con historia y por qué conviene dejar los azulejos antiguos en su sitio.",
     imagen: "/images/lisboa-originales/postales-souvenirs-lisboa.jpg",
     imageAlt: "Expositor de postales de Lisboa en una tienda de souvenirs, con tranvías amarillos, azulejos y sardinas ilustradas",
     categoria: "Consejos",
     fecha: "1 Nov 2024",
-    fechaActualizacion: "Actualizado en septiembre de 2026",
-    dateModified: "2026-09-23",
+    fechaActualizacion: "Actualizado el 18 de diciembre de 2026",
+    dateModified: "2026-12-18",
     minutos: 8,
     links: [
       { href: "/blog/azulejos-portugueses-historia", label: "Entender la historia de los azulejos portugueses" },
@@ -4368,12 +4368,12 @@ const articles: Record<string, Article> = {
       { label: "Visit Lisboa Shop — productos inspirados en azulejos y Lisboa", href: "https://shop.visitlisboa.com/es" },
     ],
     contenido: [
-      { tipo: "parrafo", texto: "Un buen recuerdo de Lisboa no necesita llevar un tranvía amarillo impreso. La forma más útil de elegir es pensar en tres cosas: si realmente está relacionado con Portugal, si sabes de dónde viene y si puedes llevarlo a casa sin convertir la maleta en un problema." },
-      { tipo: "parrafo", texto: "Por eso esta guía no ordena souvenirs del mejor al peor. Separa compras que tienen una relación clara con la ciudad de objetos genéricos que podrías encontrar en cualquier destino." },
+      { tipo: "parrafo", texto: "Una lata de sardinas de la Conserveira de Lisboa cabe en un rincón de la maleta. Una pieza de cerámica grande ya exige pensar cómo envolverla. Antes de comprar, mira quién la ha hecho, dónde y cómo la vas a llevar a casa." },
+      { tipo: "parrafo", texto: "Si buscas algo de una tienda de toda la vida, fíjate en el distintivo Lojas com História. Y si prefieres un azulejo, hay una precaución que merece la pena tomar antes de abrir la cartera." },
 
       { tipo: "subtitulo", texto: "Azulejos: compra piezas nuevas, no patrimonio arrancado de una fachada" },
-      { tipo: "parrafo", texto: "Los azulejos forman parte del paisaje de Lisboa, pero eso no convierte cualquier pieza antigua en un buen souvenir. Visit Lisboa advierte que azulejos históricos han desaparecido de sus lugares de origen por robos destinados a la venta ilícita y pide expresamente a los visitantes que no contribuyan comprándolos." },
-      { tipo: "parrafo", texto: "Si te gusta esa estética, busca cerámica contemporánea, reproducciones, posavasos, ilustraciones o piezas nuevas de procedencia clara. La tienda oficial de Visit Lisboa, por ejemplo, vende objetos actuales inspirados en azulejos; no necesitas comprar una pieza supuestamente antigua para llevarte ese lenguaje visual." },
+      { tipo: "parrafo", texto: "Si ves un azulejo antiguo suelto en un mercadillo, es difícil saber de qué pared salió. Visit Lisboa advierte de que se han arrancado piezas de fachadas para venderlas de forma ilegal y pide que no se compren." },
+      { tipo: "parrafo", texto: "Si te gusta el dibujo, busca una reproducción o una pieza de cerámica contemporánea con el nombre del taller. También encontrarás esos motivos en posavasos e ilustraciones, incluso en la tienda oficial de turismo." },
       { tipo: "enlace", texto: "Si quieres reconocer qué estás viendo antes de comprar una reproducción, esta guía explica cómo evolucionó la azulejería portuguesa.", href: "/blog/azulejos-portugueses-historia", label: "Historia de los azulejos portugueses" },
 
       { tipo: "subtitulo", texto: "Conservas: un recuerdo fácil de transportar y fácil de comprobar" },
@@ -4573,8 +4573,8 @@ const articles: Record<string, Article> = {
     imageAlt: "Calle estrecha de Lisboa llena de gente por la noche, entre bares iluminados",
     categoria: "Guías",
     fecha: "3 Feb 2026",
-    fechaActualizacion: "Actualizado en septiembre de 2026",
-    dateModified: "2026-09-21",
+    fechaActualizacion: "Actualizado el 18 de diciembre de 2026",
+    dateModified: "2026-12-18",
     minutos: 10,
     links: [
       { href: "/blog/chiado-bairro-alto-guia", label: "Guía de Chiado y Bairro Alto" },
@@ -4590,19 +4590,19 @@ const articles: Record<string, Article> = {
       { label: "Metro de Lisboa — horarios y frecuencias", href: "https://www.metrolisboa.pt/viajar/horarios-e-frequencias/" },
     ],
     contenido: [
-      { tipo: "parrafo", texto: "Para salir de noche en Lisboa, no necesitas elegir un único «mejor bar». Lo más útil es escoger la zona según el tipo de noche que buscas. Bairro Alto funciona bien para empezar entre bares y ambiente de calle; Bica conecta esa zona con Cais do Sodré; y Cais do Sodré concentra bares, restaurantes y espacios para continuar más tarde." },
+      { tipo: "parrafo", texto: "Si quieres ir de bar en bar, empieza en Bairro Alto. Cuando te apetezca cambiar de ambiente, baja por Bica hasta Cais do Sodré. Hacerlo en ese orden tiene una ventaja muy lisboeta. La cuesta te toca de bajada." },
       { tipo: "parrafo", texto: "Si prefieres algo menos centrado en beber o bailar, la noche también puede ser una cena tranquila, una casa de fado o un paseo por zonas iluminadas del centro. Esta guía está organizada por ambiente para que puedas decidir sin convertir la noche en una lista de locales que puede quedar desactualizada." },
 
       { tipo: "subtitulo", texto: "Bairro Alto: dónde empezar una noche de bares" },
-      { tipo: "parrafo", texto: "Visit Lisboa presenta Bairro Alto como uno de los centros clásicos de la vida nocturna de la ciudad, con bares y restaurantes repartidos por sus calles. La experiencia aquí está tanto dentro de los locales como en el ambiente exterior: la gente se mueve entre calles pequeñas y cambia de sitio según el momento." },
+      { tipo: "parrafo", texto: "En Bairro Alto los bares son pequeños y están muy cerca unos de otros. Antes de elegir dónde entrar, date una vuelta por las calles de alrededor. A veces basta con doblar una esquina para pasar de una calle llena a otra donde se puede conversar." },
       { tipo: "parrafo", texto: "Es una buena zona si quieres variedad sin depender de una reserva o de un único local. También sirve para una noche más corta: puedes cenar por Chiado, subir a Bairro Alto y volver sin necesidad de terminar en una discoteca." },
       { tipo: "subseccion", texto: "Qué ver en Bairro Alto de noche" },
       { tipo: "parrafo", texto: "No hace falta convertir el barrio en una ruta de monumentos. El interés nocturno está en recorrer sus calles, pasar por zonas como Rua da Atalaia y Rua do Norte, acercarte a miradores próximos y decidir sobre la marcha dónde entrar. Si quieres entender el barrio también de día, la guía de Chiado y Bairro Alto tiene más contexto histórico y urbano." },
       { tipo: "enlace", texto: "Para conocer el barrio más allá de la noche y no tratarlo solo como zona de bares.", href: "/blog/chiado-bairro-alto-guia", label: "Qué ver en Chiado y Bairro Alto" },
 
       { tipo: "subtitulo", texto: "Bica y Cais do Sodré: bajar hacia bares, restaurantes y Pink Street" },
-      { tipo: "parrafo", texto: "La transición más natural desde Bairro Alto es bajar hacia Bica y Cais do Sodré. Visit Lisboa describe precisamente ese recorrido como parte del patrón clásico de la noche lisboeta. Cais do Sodré añade una mezcla distinta: restaurantes, bares, la Rua Nova do Carvalho —conocida como Pink Street— y conexiones de transporte importantes." },
-      { tipo: "parrafo", texto: "Si tu prioridad es quedarte en una zona con muchas opciones juntas, Cais do Sodré suele ser más práctico que saltar entre barrios alejados. También es fácil encajarlo después de cenar o después de pasar por el Mercado da Ribeira." },
+      { tipo: "parrafo", texto: "Desde Bairro Alto se baja por Bica hacia el río. Al llegar a Cais do Sodré tienes bares y restaurantes en torno a la Rua Nova do Carvalho, la calle rosa que en los mapas también aparece como Pink Street. La estación está a unos pasos." },
+      { tipo: "parrafo", texto: "Si ya has cenado cerca del Mercado da Ribeira, puedes empezar aquí mismo. Te ahorras subir a Bairro Alto para volver a bajar más tarde. Comprueba a qué hora sale tu último metro, tren o barco antes de contar con la estación para la vuelta." },
 
       { tipo: "subtitulo", texto: "Bairro Alto o Cais do Sodré: cuál elegir" },
       { tipo: "lista", items: [
@@ -4613,8 +4613,8 @@ const articles: Record<string, Article> = {
       ] },
 
       { tipo: "subtitulo", texto: "Fado: una noche distinta en Alfama, Mouraria o Madragoa" },
-      { tipo: "parrafo", texto: "La noche lisboeta no es solo bares y discotecas. Visit Lisboa destaca el fado como una de las experiencias nocturnas de la ciudad y sitúa casas tradicionales en barrios como Alfama, además de otras zonas históricas. Si esta es tu prioridad, conviene elegir el local por la música y las condiciones de la sesión, no simplemente porque aparezca cerca de una calle de fiesta." },
-      { tipo: "enlace", texto: "La guía específica separa casas de fado, tascas y formatos para que puedas elegir sin mezclar experiencias distintas.", href: "/blog/donde-escuchar-fado-autentico", label: "Dónde escuchar fado en Lisboa" },
+      { tipo: "parrafo", texto: "Si lo que quieres es escuchar fado, elige primero la sesión y organiza la cena alrededor de ella. En Alfama hay casas tradicionales donde se cena entre actuaciones. Pregunta por la hora de la música y el consumo mínimo antes de reservar." },
+      { tipo: "enlace", texto: "Compara una cena con fado, un concierto y una noche de fado vadio.", href: "/blog/donde-escuchar-fado-autentico", label: "Dónde escuchar fado en Lisboa" },
 
       { tipo: "subtitulo", texto: "Qué hacer en Lisboa de noche si no quieres salir de fiesta" },
       { tipo: "lista", items: [
@@ -4943,7 +4943,7 @@ const articles: Record<string, Article> = {
       { tipo: "subtitulo", texto: "Los Mejores Azulejos de Lisboa: Una Ruta" },
       { tipo: "parrafo", texto: "Además del museo, Lisboa es en sí misma un museo de azulejos al aire libre. En Alfama, casi cada esquina tiene su sorpresa: fachadas de casas cubiertas de azulejos desgastados, escaleras interiores decoradas, pequeñas capillas con retablos de cerámica. El Mirador de Santa Luzia tiene los paneles históricos más fotografiados de la ciudad. La Iglesia de São Vicente de Fora tiene los paneles más narrativos." },
       { tipo: "parrafo", texto: "El arte también forma parte de las estaciones del Metro. Picoas tiene intervenciones de Maria Keil y Martins Correia; Parque reúne obras de Maria Keil, Françoise Schein y Federica Matta. Olaias destaca por la integración de arquitectura y arte. Consulta las fichas del Metro para identificar a los autores de cada estación; para entrar en la zona de andenes necesitas un título de transporte válido." },
-      { tipo: "parrafo", texto: "En la Feira da Ladra (martes y sábados) y en algunos anticuarios verás azulejos antiguos a la venta. Mejor no comprarlos: Visit Lisboa advierte de que muchas piezas históricas desaparecen de las fachadas por robos destinados a la venta ilegal. Si quieres llevarte uno, elige reproducciones o cerámica actual de procedencia clara." }
+      { tipo: "parrafo", texto: "Los martes y sábados, en la Feira da Ladra, y también en algunos anticuarios, verás azulejos antiguos sueltos. Evita comprarlos. Hay piezas que se arrancan de las fachadas para revenderlas. Si te gusta un motivo, busca una reproducción o cerámica actual de un taller que puedas identificar." }
     ]
   },
   "novedades-lisboa-2026": {
@@ -5200,7 +5200,7 @@ const articles: Record<string, Article> = {
 
       { tipo: "subtitulo", texto: "Qué cambia en la ciudad durante esos días" },
       { tipo: "parrafo", texto: "Semana Santa coincide con un periodo de vacaciones y desplazamientos familiares en Portugal. Viernes Santo es feriado y el domingo ya funciona con la lógica habitual de un domingo festivo. No asumiría horarios comerciales normales ni prometería que una atracción concreta abre: los calendarios cambian por institución." },
-      { tipo: "parrafo", texto: "En 2026, por ejemplo, Visit Lisboa anunció un Mercado da Páscoa en Praça Luís de Camões entre finales de marzo y abril. Eso demuestra que pueden aparecer actividades estacionales en el centro, pero no es una razón para anunciar el mismo mercado en 2027 antes de que exista una edición confirmada." },
+      { tipo: "parrafo", texto: "El Mercado da Páscoa de la Praça Luís de Camões se celebró del 28 de marzo al 12 de abril de 2026. Si estás preparando la Semana Santa de 2027, espera a que se publique la nueva convocatoria antes de contar con el mercado en tu ruta." },
 
       { tipo: "subtitulo", texto: "Qué comer en Pascua sin inventar una tradición lisboeta exclusiva" },
       { tipo: "parrafo", texto: "El folar y las almendras cubiertas de azúcar o chocolate forman parte de la gastronomía pascual portuguesa. Visit Portugal recuerda además que la forma y preparación del folar cambian según la región e incluso según la familia. Es mejor presentarlo como una tradición portuguesa que atribuir a Lisboa una receta única que no existe." },
@@ -5226,7 +5226,7 @@ const articles: Record<string, Article> = {
     imageAlt: "Vista panorámica de Alfama en Lisboa con tejados y el río Tajo al fondo",
     categoria: "Guías",
     fecha: "25 Mar 2026",
-    dateModified: "2026-09-21",
+    dateModified: "2026-12-18",
     minutos: 10,
     fuentes: [
       { label: "Visit Lisboa — Alfama", href: "https://www.visitlisboa.com/en/places/alfama" },
@@ -5241,8 +5241,8 @@ const articles: Record<string, Article> = {
       { href: "/que-ver-en-lisboa", label: "Qué ver en Lisboa y cómo ordenarlo" },
     ],
     contenido: [
-      { tipo: "parrafo", texto: "Alfama es uno de los barrios históricos más conocidos de Lisboa y se recorre mejor a pie. Su trama de calles estrechas, escaleras y pendientes conecta la zona de la Sé con miradores como Santa Luzia y Portas do Sol y con las subidas hacia el Castelo de São Jorge." },
-      { tipo: "parrafo", texto: "La clave no es intentar cubrir cada calle, sino ordenar el recorrido para no repetir cuestas. Si eliges tres o cuatro puntos de referencia, puedes dejar espacio para desviarte por callejones sin perder el sentido de la ruta." },
+      { tipo: "parrafo", texto: "Desde la Sé, sigue la cuesta hasta los miradores de Santa Luzia y Portas do Sol. Si vas a entrar en el Castelo de São Jorge, continúa hacia el castillo antes de bajar por las escaleras de Alfama. Así te ahorras subir dos veces." },
+      { tipo: "parrafo", texto: "Para el regreso, guarda en el mapa un punto junto al río. Entre los miradores y la orilla hay muchos callejones por los que puedes desviarte sin tener que volver sobre tus pasos." },
 
       { tipo: "subtitulo", texto: "Qué ver en Alfama" },
       { tipo: "lista", items: [
@@ -5258,7 +5258,7 @@ const articles: Record<string, Article> = {
       { tipo: "tip", texto: "Usa el mapa para fijar puntos, no para seguir cada giro al centímetro. En Alfama muchas calles son peatonales, tienen escaleras o cambian de pendiente muy rápido." },
 
       { tipo: "subtitulo", texto: "Miradores de Alfama: Santa Luzia y Portas do Sol" },
-      { tipo: "parrafo", texto: "Santa Luzia y Portas do Sol están muy cerca entre sí, así que no hace falta elegir solo uno. Visit Lisboa incluye Santa Luzia dentro de la ruta natural por Alfama; desde esta parte alta se entiende mejor la relación entre el barrio, los tejados y el río." },
+      { tipo: "parrafo", texto: "En Santa Luzia merece la pena apartarse un momento de la barandilla para ver los paneles de azulejos junto al jardín. Después, sigue hasta Portas do Sol. Desde allí se distinguen los tejados de Alfama y el Tajo. Los dos miradores quedan a pocos pasos uno del otro." },
       { tipo: "enlace", texto: "Si quieres comparar estas vistas con otros puntos altos de la ciudad, usa la guía específica de miradores.", href: "/blog/mejores-miradores-lisboa", label: "Ver los mejores miradores de Lisboa" },
 
       { tipo: "subtitulo", texto: "Castelo de São Jorge: cuándo añadirlo a la ruta" },
@@ -5331,8 +5331,8 @@ const articles: Record<string, Article> = {
     imageAlt: "Mesa junto a la puerta de una tasca lisboeta con luz cálida, ya de noche",
     categoria: "Cultura",
     fecha: "22 Mar 2026",
-    fechaActualizacion: "Actualizado en septiembre de 2026",
-    dateModified: "2026-09-21",
+    fechaActualizacion: "Actualizado el 18 de diciembre de 2026",
+    dateModified: "2026-12-18",
     minutos: 10,
     links: [
       { href: "/blog/donde-escuchar-fado-autentico", label: "Dónde escuchar fado en Lisboa" },
@@ -5350,12 +5350,12 @@ const articles: Record<string, Article> = {
       { tipo: "parrafo", texto: "Sobre su origen conviene ser preciso: no existe una teoría única demostrada. El Museu do Fado sitúa su aparición en los contextos populares de la Lisboa del siglo XIX, mientras UNESCO lo describe como una síntesis multicultural en la que confluyen tradiciones afrobrasileñas, géneros locales, músicas llegadas del interior de Portugal y modelos de canción urbana del siglo XIX." },
 
       { tipo: "subtitulo", texto: "Qué significa la palabra fado" },
-      { tipo: "parrafo", texto: "Visit Lisboa explica que «fado» viene del latín y remite a la idea de destino. Esa raíz encaja con muchos de sus temas: amores y desamores, celos, tragedias, ausencias y situaciones que parecen escapar al control de quien canta." },
+      { tipo: "parrafo", texto: "En portugués, «fado» también significa destino. La palabra viene del latín. Esa segunda lectura se oye en las letras que hablan de amores, celos y ausencias, de lo que le ocurre a alguien por mucho que intente evitarlo." },
       { tipo: "parrafo", texto: "Eso no significa que todo fado sea melancólico. La tradición incluye repertorios bohemios, satíricos y más ligeros. Por eso traducir fado simplemente como «música triste portuguesa» borra buena parte de lo que el género contiene." },
 
       { tipo: "subtitulo", texto: "Cuál es el origen del fado" },
       { tipo: "parrafo", texto: "Lo que sí está bien documentado es su presencia en la Lisboa popular del siglo XIX. El Museu do Fado lo sitúa en espacios de convivencia y ocio de la ciudad: calles, tabernas, retiros y otros lugares donde se cantaba de forma espontánea." },
-      { tipo: "parrafo", texto: "Las influencias anteriores son más difíciles de separar. Visit Lisboa recoge varias teorías históricas y UNESCO habla de una síntesis multicultural. La forma más rigurosa de contarlo es aceptar esa incertidumbre: el fado no tiene un único momento de invención ni un fundador conocido." },
+      { tipo: "parrafo", texto: "Es más difícil saber qué pasó antes de que el fado se oyera en las tabernas de Lisboa. Hay varias teorías sobre sus influencias y ninguna permite ponerle una fecha de nacimiento ni atribuir su invención a una sola persona." },
 
       { tipo: "subtitulo", texto: "Mouraria, Alfama y la Lisboa popular" },
       { tipo: "parrafo", texto: "La historia del fado quedó especialmente asociada a los barrios antiguos de Lisboa. Mouraria aparece ligada a Maria Severa, una de las figuras míticas del género en el siglo XIX; Alfama conserva una fuerte relación con casas de fado y espacios de interpretación; y la tradición también se extendió a otros barrios y escenarios de la ciudad." },
@@ -5366,7 +5366,7 @@ const articles: Record<string, Article> = {
       { tipo: "parrafo", texto: "La instrumentación puede ampliarse y el fado contemporáneo admite distintas interpretaciones, pero la relación entre voz, texto y guitarra sigue siendo central." },
 
       { tipo: "subtitulo", texto: "Maria Severa: entre historia y mito" },
-      { tipo: "parrafo", texto: "Maria Severa Onofriana, nacida en 1820 y fallecida en 1846, ocupa un lugar fundacional en el imaginario del fado. El Museu do Fado y Visit Lisboa recogen la historia de su relación con el Conde de Vimioso, que terminó convertida en uno de los grandes mitos culturales asociados al género." },
+      { tipo: "parrafo", texto: "Maria Severa Onofriana vivió apenas 26 años, de 1820 a 1846. El Museu do Fado recoge la historia de su relación con el conde de Vimioso. Aquel romance entre una fadista de Mouraria y un aristócrata acabó convertido en una de las grandes leyendas del fado." },
       { tipo: "parrafo", texto: "Su importancia no consiste en haber «inventado» el fado, algo que no puede sostenerse históricamente, sino en representar una etapa temprana en la que esta música circulaba por ambientes populares y bohemios de Lisboa." },
 
       { tipo: "subtitulo", texto: "Amália Rodrigues y la internacionalización" },
@@ -5498,13 +5498,13 @@ const articles: Record<string, Article> = {
     titulo: "Mouraria en Lisboa: historia, fado y cómo recorrer el barrio",
     seoTitle: "Mouraria en Lisboa: qué ver, historia y ruta",
     metaDescription: "Guía de Mouraria en Lisboa: origen tras 1147, relación con el fado, Rua do Capelão, diversidad de Martim Moniz y cómo recorrer la zona.",
-    descripcion: "Qué hace distinta a Mouraria, qué sabemos de su historia y del fado, y una ruta sencilla para recorrerla sin convertir el barrio en un cliché de autenticidad.",
+    descripcion: "Un paseo desde Martim Moniz hasta la Rua do Capelão y el Largo da Severa, con una parada en el mural de las Escadinhas de São Cristóvão.",
     imagen: "https://images.unsplash.com/photo-1548707309-dcebeab9ea9b?w=1200",
     imageAlt: "Tejados de la Lisboa histórica en la zona vecina a Mouraria",
     categoria: "Guías",
     fecha: "17 Mar 2026",
-    fechaActualizacion: "Actualizado en septiembre de 2026",
-    dateModified: "2026-09-23",
+    fechaActualizacion: "Actualizado el 18 de diciembre de 2026",
+    dateModified: "2026-12-18",
     minutos: 9,
     links: [
       { href: "/blog/fado-historia-origen", label: "Historia y origen del fado" },
@@ -5520,15 +5520,15 @@ const articles: Record<string, Article> = {
       { label: "Museu do Fado — história do fado", href: "https://www.museudofado.pt/historia-do-fado" },
     ],
     contenido: [
-      { tipo: "parrafo", texto: "Mouraria se entiende mejor como un barrio de capas que como «la Lisboa auténtica». Su nombre remite a la comunidad musulmana que quedó fuera del núcleo cristiano después de la conquista de Lisboa en 1147; siglos después, la zona quedó asociada al fado y hoy el entorno de Martim Moniz también refleja una diversidad migratoria muy visible." },
-      { tipo: "parrafo", texto: "Esas tres historias —Lisboa islámica, fado y ciudad multicultural— conviven en pocas calles. La visita gana mucho cuando sabes qué estás mirando y pierde cuando el barrio se reduce a una lista de tascas o a la idea de que aquí vive una Lisboa «más real» que en otros lugares." },
+      { tipo: "parrafo", texto: "Desde la plaza de Martim Moniz, entra por la Rua da Mouraria y busca el desvío hacia la Rua do Capelão. En pocos minutos pasas del bullicio de la plaza a las calles donde vivió Maria Severa, una de las primeras voces del fado de las que se tiene noticia." },
+      { tipo: "parrafo", texto: "El nombre del barrio cuenta una historia bastante anterior. Después de la conquista de Lisboa en 1147, parte de la población musulmana se instaló fuera de las murallas. Siglos después llegaron las casas de fado. Hoy, en las tiendas y restaurantes de Martim Moniz se oyen lenguas de muchos otros lugares." },
 
       { tipo: "subtitulo", texto: "Por qué se llama Mouraria" },
       { tipo: "parrafo", texto: "La documentación municipal relaciona la antigua Mouraria con el espacio destinado a los «mouros» expulsados del interior de la ciudad después de la conquista cristiana de 1147. El Gabinete de Estudos Olisiponenses sitúa la fundación del barrio inmediatamente después de esa conquista y documenta, entre otras actividades, una presencia importante de alfareros durante siglos." },
       { tipo: "parrafo", texto: "Eso no significa que el barrio actual sea una cápsula intacta del siglo XII. La zona cambió muchas veces: expansión urbana, demoliciones en el siglo XX, nuevas comunidades residentes, comercio y reurbanización han modificado su forma y su población." },
 
       { tipo: "subtitulo", texto: "Mouraria y el fado: relación fuerte, origen discutido" },
-      { tipo: "parrafo", texto: "Mouraria está profundamente ligada a la memoria del fado, pero conviene evitar una frase demasiado rotunda: no existe una teoría única demostrada sobre el origen del género. Visit Lisboa señala que algunos estudiosos identifican Mouraria como posible cuna del fado, mientras su propia Ruta de Fado recoge varias hipótesis sobre cómo pudo formarse." },
+      { tipo: "parrafo", texto: "¿Nació el fado en Mouraria? Algunos investigadores sitúan aquí su origen, pero hay varias hipótesis. Lo que sí puedes seguir por las calles del barrio es la historia de una de sus cantantes más conocidas." },
       { tipo: "parrafo", texto: "La conexión más concreta es Maria Severa, figura central de la historia temprana del fado, que vivió y murió en Mouraria. Rua do Capelão y Largo da Severa mantienen esa memoria en el recorrido urbano actual." },
       { tipo: "enlace", texto: "Si quieres separar lo documentado de los mitos sobre el género, aquí está la historia completa.", href: "/blog/fado-historia-origen", label: "Qué sabemos sobre el origen del fado" },
 
@@ -5843,9 +5843,9 @@ const AUDITED_ARTICLE_FAQS: Record<string, ArticleFaq[]> = {
     { q: '¿Merece la pena ir con niebla?', a: 'Yo cambiaría el día. Con niebla se pierden buena parte de las vistas. Si tu entrada lo permite (las de la web oficial se pueden cambiar), pásala al día más despejado.' },
   ],
   'lisboa-en-navidad': [
-    { q: '¿Hasta cuándo están las luces de Navidad de Lisboa en 2026?', a: 'Hasta el 6 de enero, según Visit Lisboa. La Câmara Municipal fijó la inauguración para el domingo 29 de noviembre de 2026 en la Praça do Comércio. En 2025 se encendían a las 17:30. No hemos podido confirmar la hora de encendido de 2026.' },
+    { q: '¿Hasta cuándo están las luces de Navidad de Lisboa en 2026?', a: 'Hasta el 6 de enero de 2027. La Câmara Municipal fijó la inauguración para el domingo 29 de noviembre de 2026 en la Praça do Comércio. En 2025 se encendían a las 17:30. No hemos podido confirmar la hora de encendido de 2026.' },
     { q: '¿Cuándo es el mercado de Navidad del Rossio en 2026?', a: 'Del 15 de noviembre al 21 de diciembre de 2026, según la organización (ADBP). Abre de 10:00 a 22:00 de domingo a jueves y hasta las 23:00 viernes, sábados y vísperas de festivo.' },
-    { q: '¿Cuándo es Wonderland Lisboa 2026?', a: 'Del 27 de noviembre de 2026 al 3 de enero de 2027, según Visit Lisboa. Entrar al recinto es gratis.' },
+    { q: '¿Cuándo es Wonderland Lisboa 2026?', a: 'Del 27 de noviembre de 2026 al 3 de enero de 2027. Entrar al recinto es gratis.' },
     { q: '¿Qué está abierto en Lisboa el 25 de diciembre?', a: 'Poco de lo turístico: cierran el Castelo de São Jorge, los Jerónimos y la Torre de Belém. El Oceanário abre de 11:00 a 20:00. Las luces de la Baixa se pueden ver igual.' },
     { q: '¿Cómo es la Nochevieja en Lisboa?', a: 'Hay una fiesta gratuita en la Praça do Comércio con fuegos artificiales sobre el Tajo a medianoche. En 2025 la estación de metro Terreiro do Paço cerró a las 17:00 del día 31, así que conviene llegar andando desde Baixa-Chiado o Rossio.' },
     { q: '¿Hace frío en Lisboa en diciembre?', a: 'Poco: la máxima media es de unos 15 °C y la mínima de unos 9 °C. Lo que hace falta es ropa para la lluvia, porque llueve una media de 10 días al mes.' },
@@ -5859,7 +5859,7 @@ const AUDITED_ARTICLE_FAQS: Record<string, ArticleFaq[]> = {
     { q: "¿Vale la pena sin niños?", a: "El recinto está pensado para niños. Sin ellos, pasear por el pueblo, subir a la muralla y tomar una ginja ya justifica el viaje, y es gratis." },
   ],
   'nochevieja-lisboa': [
-    { q: "¿Dónde se celebra la Nochevieja en Lisboa?", a: "En la Praça do Comércio (Terreiro do Paço), con entrada libre. Para el 31 de diciembre de 2026, Visit Lisboa anuncia música a las 21:30, drones a las 23:55, fuegos a medianoche y al DJ Mizzy Miles a las 00:10." },
+    { q: "¿Dónde se celebra la Nochevieja en Lisboa?", a: "En la Praça do Comércio (Terreiro do Paço), con entrada libre. El 31 de diciembre de 2026 hay música desde las 21:30, drones a las 23:55 y fuegos a medianoche. El DJ Mizzy Miles empieza a las 00:10." },
     { q: "¿Hay que pagar o reservar para entrar?", a: "No. En 2025 el recinto abrió a las 19:30 con registro en los accesos y no se podía entrar con botellas de vidrio." },
     { q: "¿Hasta qué hora funciona el metro en Nochevieja?", a: "En 2025, hasta la 01:00, y la estación Terreiro do Paço cerró a las 17:00. Para volver más tarde, CP puso trenes especiales de madrugada a Sintra y a Cascais, y Carris reforzó la red de madrugada." },
     { q: "¿Se puede comprar alcohol para beber en la calle?", a: "Desde el 15 de febrero de 2026, los comercios de Lisboa no pueden venderlo para tomar fuera a partir de medianoche los viernes, sábados y vísperas de festivo, como el 31 de diciembre, ni a partir de las 23:00 el resto de días. Dentro de bares y restaurantes, y en terraza sentado, sí." },
@@ -5870,8 +5870,8 @@ const AUDITED_ARTICLE_FAQS: Record<string, ArticleFaq[]> = {
     { q: "¿Qué tiempo hace en Lisboa en enero?", a: "Fresco y con lluvia, pero sin frío de verdad. Según el IPMA, la máxima media es de 15,1 °C y la mínima de 8,6 °C, y llueve una media de 10 días al mes." },
     { q: "¿A qué hora anochece en enero?", a: "El 1 de enero el sol se pone a las 17:25 y el 31 a las 17:56. Amanece hacia las 7:50." },
     { q: "¿Qué está cerrado el 1 de enero?", a: "Casi todos los monumentos: el Castelo, los Jerónimos, la Torre de Belém, la Gulbenkian, el MAAT y la Pena. El Oceanário abre de 11:00 a 20:00." },
-    { q: "¿El 6 de enero es festivo en Lisboa?", a: "No. Reyes no es festivo en Portugal, así que ese día todo abre con su horario normal." },
-    { q: "¿Siguen las luces de Navidad en enero?", a: "Sí, hasta el 6 de enero, según Visit Lisboa. Wonderland Lisboa cierra antes, el 3 de enero." },
+    { q: "¿El 6 de enero es festivo en Lisboa?", a: "No. El 6 de enero de 2027 cae en miércoles. Comprueba si el lugar que quieres visitar cierra ese día de la semana." },
+    { q: "¿Siguen las luces de Navidad en enero?", a: "Sí, hasta el 6 de enero de 2027. Wonderland Lisboa cierra antes, el 3 de enero." },
     { q: "¿Qué cierra los lunes?", a: "Los Jerónimos y la Torre de Belém cierran todos los lunes. El Castelo de São Jorge y el Oceanário abren todos los días." },
   ],
   'quinta-da-regaleira-entradas': [
@@ -6318,18 +6318,18 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     (placement) => placement.offer.type === 'stay22-barrios',
   );
   const showNewsletter = articleHasNewsletter(slug);
-  // Las cinco guías reutilizan el diseño de los pilotos solo en la compilación de prueba.
+  // Las nueve guías revisadas comparten la plantilla de lectura.
   const isManuelino = slug === 'arquitectura-manuelina-lisboa';
   const isNavegante = slug === 'tarjeta-navegante-lisboa';
-  const transportPreview = process.env.EEL_PREVIEW_TRANSPORTE === '1' && [
+  const lecturaRevisada = [
     'metro-lisboa-guia',
     'como-moverse-por-lisboa',
     'aeropuerto-lisboa-al-centro',
     'lisboa-card-vale-la-pena',
     'tram-28-historia-guia',
+    'lisboa-en-navidad',
+    'nochevieja-lisboa',
   ].includes(slug);
-  const holidayPreview = process.env.EEL_PREVIEW_FIESTAS === '1' &&
-    (slug === 'lisboa-en-navidad' || slug === 'nochevieja-lisboa');
   const isEditorialV2 = EDITORIAL_V2_SLUGS.has(slug);
   const heroImageAlt = heroAlt[slug] ?? article.imageAlt ?? article.titulo;
   const photos = EDITORIAL_DRAFTS[slug]?.fotos ?? sectionPhotos[slug] ?? {};
@@ -6400,7 +6400,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   return (
     <main
       id="main-content"
-      className={clsx('article-page bg-background-light', isEditorialV2 && 'article-v2', (isManuelino || isNavegante || transportPreview || holidayPreview) && styles.lectura, isManuelino && styles.claustro)}
+      className={clsx('article-page bg-background-light', isEditorialV2 && 'article-v2', styles.entrada, (isManuelino || isNavegante || lecturaRevisada) && styles.lectura, isManuelino && styles.claustro)}
     >
       <ArticleHero
         article={article}

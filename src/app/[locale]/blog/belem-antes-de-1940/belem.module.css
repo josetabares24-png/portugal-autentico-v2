@@ -99,14 +99,6 @@
   margin: 3.2rem 0 1.1rem;
 }
 .lead { font-size: 1.24rem !important; line-height: 1.7 !important; }
-.lead::first-letter {
-  float: left;
-  font-family: var(--eel-display-font);
-  font-size: 4.1em;
-  line-height: .82;
-  margin: .32rem .55rem 0 0;
-  color: var(--eel-sea-dark);
-}
 .money { white-space: nowrap; }
 
 .figure { margin: 2.2rem 0; }

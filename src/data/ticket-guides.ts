@@ -306,16 +306,16 @@ export const TICKET_GUIDES: Record<string, TicketGuide> = {
     article: {
       titulo: 'Oceanário de Lisboa: entradas, precios y horario (2026)',
       descripcion:
-        'Cuánto cuesta la entrada al Oceanário de Lisboa en 2026 según la hora, el descuento de la compra online, el horario de los días especiales, qué incluye el billete y cómo llegar en metro.',
-      seoTitle: 'Oceanário de Lisboa: entradas desde 25,50 € y horario',
+        'Si entras a las 16:00 en vez de a las 09:00, te ahorras 10 € por adulto. Aquí tienes las cuatro tarifas, los horarios de Navidad y cómo llegar desde Oriente.',
+      seoTitle: 'Oceanário de Lisboa: entradas desde 27 € y horario',
       metaDescription:
-        'Entrada de 25,50 € a 29,90 € según la hora. Horario, días especiales, qué incluye y cómo llegar en metro.',
+        'La entrada de adulto al Oceanário de Lisboa cuesta de 27 a 37 € según la hora. Compara tarifas, horarios de Navidad y cómo llegar en metro.',
       imagen: '/images/actividades/oceanario-de-lisboa.webp',
       imageAlt: 'Exterior del Oceanário de Lisboa visto desde el paseo del Parque das Nações',
       categoria: 'Entradas',
       fecha: '25 Oct 2026',
-      fechaActualizacion: 'Verificado el 24 de noviembre de 2026',
-      dateModified: '2026-11-24',
+      fechaActualizacion: 'Actualizado el 18 de diciembre de 2026',
+      dateModified: '2026-12-18',
       minutos: 6,
       links: [
         { href: '/blog/parque-das-nacoes-lisboa-que-ver', label: 'Qué ver en Parque das Nações' },
@@ -334,15 +334,15 @@ export const TICKET_GUIDES: Record<string, TicketGuide> = {
         {
           tipo: 'parrafo',
           texto:
-            'La entrada al Oceanário de Lisboa cuesta entre 25,50 € y 29,90 € para un adulto: depende de la hora a la que entres, y la franja más barata es la de la tarde. Abre todos los días de 10:00 a 20:00, con última entrada a las 19:00, y se llega en metro: línea roja hasta Oriente.',
+            'La entrada de adulto al Oceanário de Lisboa cuesta entre 27 y 37 €. La franja más barata empieza a las 16:00. Si entras a esa hora, tienes margen para ver el acuario sin ir pendiente del cierre. Para llegar en metro, toma la línea roja hasta Oriente.',
         },
         {
           tipo: 'lista',
           items: [
-            'Adulto (13 a 64 años): 29,90 € por la mañana, 27,70 € a mediodía y 25,50 € por la tarde.',
-            'Niños de 3 a 12 años, de 15,50 € a 17,70 €. Mayores de 65, de 17,70 € a 19,90 €. Hasta 2 años, gratis.',
-            'Online, en tickets.oceanario.pt, la web oficial puede tener ofertas puntuales: mira antes de pagar.',
-            'Todos los días de 10:00 a 20:00, última entrada a las 19:00. El 24, el 25 y el 31 de diciembre y el 1 de enero tienen horario especial.',
+            'Adultos de 13 a 64 años. La entrada cuesta 37 € a primera hora, 33 € desde las 10:00, 29 € desde las 12:00 y 27 € desde las 16:00.',
+            'Niños de 3 a 12 años, de 15 a 22 €. Tarifa sénior, de 17 a 25 €. Hasta los 2 años, gratis.',
+            'Antes de pagar en tickets.oceanario.pt, comprueba si hay alguna promoción para tu fecha.',
+            'El horario habitual es de 09:00 a 20:00, con la última entrada a las 19:00. Cambia el 24, el 25 y el 31 de diciembre y el 1 de enero.',
             'La visita lleva entre hora y media y dos horas, según el propio Oceanário.',
             'Cómo llegar: metro línea roja hasta Oriente y unos minutos a pie por el Parque das Nações.',
           ],
@@ -354,9 +354,10 @@ export const TICKET_GUIDES: Record<string, TicketGuide> = {
           texto: 'Precios de la visita al Oceanário de Lisboa en 2026, según la franja de entrada.',
           columnas: ['Franja de entrada', 'Adulto (13-64)', 'Niño (3-12)', 'Mayor de 65'],
           filas: [
-            ['10:00 a 11:30', '29,90 €', '17,70 €', '19,90 €'],
-            ['12:00 a 15:30', '27,70 €', '16,60 €', '18,80 €'],
-            ['16:00 a 18:30', '25,50 €', '15,50 €', '17,70 €'],
+            ['09:00 a 09:30', '37 €', '22 €', '25 €'],
+            ['10:00 a 11:30', '33 €', '19 €', '22 €'],
+            ['12:00 a 15:30', '29 €', '17 €', '19 €'],
+            ['16:00 a 19:00', '27 €', '15 €', '17 €'],
           ],
         },
         {
@@ -367,7 +368,7 @@ export const TICKET_GUIDES: Record<string, TicketGuide> = {
         {
           tipo: 'parrafo',
           texto:
-            'Si puedes elegir la hora, la tarde sale más barata: un adulto paga 4,40 € menos que por la mañana. La franja de tarde empieza a las 16:00 y la última entrada es a las 19:00, así que hay tiempo para la visita entera.',
+            'Dos adultos y un niño de 3 a 12 años pagarían 96 € a las 09:00 y 69 € a las 16:00. A las 19:00 la tarifa es la misma que a las 16:00, pero en un día normal solo te queda una hora para hacer la visita.',
         },
         {
           tipo: 'parrafo',
@@ -386,15 +387,15 @@ export const TICKET_GUIDES: Record<string, TicketGuide> = {
           texto: 'Dónde comprar la entrada al Oceanário de Lisboa.',
           columnas: ['Dónde', 'Precio adulto', 'Para quién'],
           filas: [
-            ['Web oficial (tickets.oceanario.pt)', 'De 25,50 € a 29,90 €, con las ofertas que tenga la web ese día', 'Quien quiere pagar lo mínimo'],
-            ['Taquilla del Oceanário', 'De 25,50 € a 29,90 €', 'Quien decide el mismo día, y quien tiene derecho a la entrada gratis por incapacidad, que solo se da aquí'],
+            ['Web oficial (tickets.oceanario.pt)', 'De 27 € a 37 €, con las ofertas que tenga la web ese día', 'Quien quiere elegir hora con antelación'],
+            ['Taquilla del Oceanário', 'De 27 € a 37 €', 'Quien decide el mismo día, y quien tiene derecho a la entrada gratis por incapacidad, que solo se da aquí'],
             ['Tiqets', 'El de su ficha, según la fecha', 'Quien prefiere comprar en español. El proveedor es el propio Oceanário'],
           ],
         },
         {
           tipo: 'parrafo',
           texto:
-            'La entrada de Tiqets no es reembolsable ni se puede cambiar de fecha. Si compras ahí, cualquier problema con esa entrada se resuelve con Tiqets, no con el Oceanário.',
+            'Si compras en Tiqets, revisa las condiciones de cambio y cancelación de la entrada que has elegido. Las gestiones de esa reserva se hacen con Tiqets.',
         },
 
         { tipo: 'subtitulo', texto: 'Horarios y días especiales' },
@@ -403,8 +404,8 @@ export const TICKET_GUIDES: Record<string, TicketGuide> = {
           texto: 'Horario del Oceanário de Lisboa.',
           columnas: ['Días', 'Abierto', 'Última entrada'],
           filas: [
-            ['Todos los días', '10:00 a 20:00', '19:00'],
-            ['24 y 31 de diciembre', '10:00 a 19:00', '18:00'],
+            ['Horario habitual', '09:00 a 20:00', '19:00'],
+            ['24 y 31 de diciembre', '09:30 a 19:00', '18:00'],
             ['25 de diciembre y 1 de enero', '11:00 a 20:00', '19:00'],
           ],
         },
@@ -445,7 +446,7 @@ export const TICKET_GUIDES: Record<string, TicketGuide> = {
         {
           tipo: 'parrafo',
           texto:
-            'Si el precio importa, por la tarde: de 16:00 a 18:30 es la franja más barata. Y es un buen plan para un día de lluvia, porque toda la visita es bajo techo.',
+            'Si vas por la tarde, intenta entrar antes de las 18:00 para tener dos horas de visita. El 24 y el 31 de diciembre conviene adelantar el plan una hora. El recorrido es bajo techo y se puede hacer aunque llueva.',
         },
         {
           tipo: 'enlace',
@@ -492,7 +493,7 @@ export const TICKET_GUIDES: Record<string, TicketGuide> = {
     faqs: [
       {
         q: '¿Cuánto cuesta la entrada al Oceanário de Lisboa en 2026?',
-        a: 'Depende de la hora. Un adulto paga 29,90 € de 10:00 a 11:30, 27,70 € de 12:00 a 15:30 y 25,50 € de 16:00 a 18:30. Los niños de 3 a 12 años, de 15,50 € a 17,70 €, y los mayores de 65, de 17,70 € a 19,90 €. Hasta 2 años, gratis.',
+        a: 'De 13 a 64 años se pagan 37 € de 09:00 a 09:30, 33 € de 10:00 a 11:30, 29 € de 12:00 a 15:30 y 27 € de 16:00 a 19:00. Los niños de 3 a 12 años pagan entre 15 y 22 €. La tarifa sénior va de 17 a 25 €. Hasta los 2 años, gratis.',
       },
       {
         q: '¿Hay descuento comprando online?',
@@ -500,11 +501,11 @@ export const TICKET_GUIDES: Record<string, TicketGuide> = {
       },
       {
         q: '¿A qué hora es más barato?',
-        a: 'Por la tarde, de 16:00 a 18:30: un adulto paga 25,50 €, 4,40 € menos que por la mañana.',
+        a: 'Desde las 16:00. La entrada de adulto cuesta 27 €, diez euros menos que a primera hora de la mañana.',
       },
       {
         q: '¿Abre los lunes y los festivos?',
-        a: 'Sí, todos los días de 10:00 a 20:00. El 24 y el 31 de diciembre cierra a las 19:00, y el 25 de diciembre y el 1 de enero abre de 11:00 a 20:00.',
+        a: 'Sí. El horario habitual es de 09:00 a 20:00. El 24 y el 31 de diciembre abre de 09:30 a 19:00. El 25 de diciembre y el 1 de enero abre de 11:00 a 20:00. La última entrada es una hora antes del cierre.',
       },
       {
         q: '¿Cuánto dura la visita?',
