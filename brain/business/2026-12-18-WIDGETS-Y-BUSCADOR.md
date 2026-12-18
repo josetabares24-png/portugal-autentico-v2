@@ -71,3 +71,12 @@ Fuente de los clics: el resumen de Search Console de noviembre que pegó José (
   - migración SEO: 2.011 comprobaciones, 0 fallos.
 - `smoke:editorial-template` sigue sin poder ejecutarse porque falta `.snapshots/editorial-phase2-dom-base.json`, como ya pasaba antes (D-088).
 
+## Maqueta del widget de GetYourGuide (solo Preview)
+
+José pidió ver los widgets: «me interesa los widgets mándame una previa a ver».
+
+- **Dónde.** Para comparar, la Preview pinta el widget oficial de GetYourGuide de la excursión a Sintra, Pena, Regaleira, Cabo da Roca y Cascais (`t440176`, la misma actividad que el botón). Va en «Excursiones desde Lisboa», dentro del bloque y encima del botón. Opción `gygWidgetTourId`; campaña `blog_excursiones-desde-lisboa_widget`.
+- **Consentimiento.** Solo aparece tras aceptar las cookies, porque su script mide. Sin aceptarlas, el bloque queda como siempre.
+- **Medición.** Los clics dentro del iframe no llegan a nuestro `affiliate_click`; solo los ve el panel de GetYourGuide, por la campaña.
+- **Estado.** Es maqueta para decidir. No está autorizada para producción.
+

@@ -68,6 +68,12 @@ export interface BlogBookingPlacement {
    * una fecha (mismos tours y enlaces que /free-tours-lisboa). D-097.
    */
   liveDates?: boolean;
+  /**
+   * Solo productos de GetYourGuide: id de actividad (`t…` sin la t) para
+   * pintar su widget oficial en el bloque, con consentimiento. Maqueta en
+   * Preview para que José compare (D-097); no autorizado para producción.
+   */
+  gygWidgetTourId?: string;
 }
 
 export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
@@ -295,6 +301,8 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'product', productId: 'sintra-completa' },
       beforeHeading: '2-cascais-medio-dia-que-sabe-a-mas',
+      // Misma actividad que el enlace (t440176): maqueta del widget de GYG.
+      gygWidgetTourId: '440176',
       intro: 'Si solo tienes un día, mira cuánto tiempo deja la excursión en cada parada y qué monumentos se pagan aparte.',
     },
   ],
