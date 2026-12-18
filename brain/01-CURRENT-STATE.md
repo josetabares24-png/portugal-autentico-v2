@@ -7,6 +7,8 @@ José: «Termina todo y main». Se fusiona la rama `claude/peaceful-galileo-7kbd
 
 La maqueta del widget de GetYourGuide no entra: se quitó del código antes del merge (L-009). D0 de E-032 a E-037: 18/12/2026.
 
+Merge `76ae6a5`, producción READY y verificada: 11 smokes contra producción sin fallos, 301 de Cristiano a Cascais, títulos nuevos servidos y sin errores de ejecución. Detalle en D-102.
+
 Sigue pendiente de José:
 - Search Console: pedir en Eliminaciones la retirada de `clerk.estabaenlisboa.com` si sigue apareciendo, y borrar la app en el panel de Clerk;
 - exports de los paneles de afiliados (Tiqets, GetYourGuide, GuruWalk y Stay22, 90 días).
