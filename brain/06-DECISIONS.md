@@ -1297,3 +1297,12 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
   - La tasa turística se menciona sin cifra: la web municipal no se puede leer desde el entorno y no se inventa.
   - Ningún hotel concreto: José no ha dormido en ellos. El módulo Stay22 por barrios sigue igual.
 - **L-003:** la tabla y las FAQ usan componentes existentes, pero añaden bloques visibles arriba. Capturas antes/después en móvil y ordenador en `docs/qa/2026-12-18-tanda4/`. En móvil la tabla se ve como tarjetas; se quitó la columna «Va bien para» (repetía la respuesta corta) para acortarla. **No se fusiona sin el visto bueno de José.**
+
+## D-102 — Publicación en main de D-097 a D-101, 18/12/2026
+
+**José:** «Termina todo y main», en respuesta a «¿Fusiono en main todo lo de la rama `claude/peaceful-galileo-7kbdde`, es decir, las decisiones D-097 a D-101, incluidos esos cambios visuales?». Es la autorización de merge y el visto bueno visual (L-003) de las capturas de `docs/qa/2026-12-18-reservas/`, `-seo/`, `-tanda2/`, `-tanda3/` y `-tanda4/`.
+
+- **Entra:** buscador natural y horas de GuruWalk en los artículos, salto al alojamiento en Nochevieja (D-097); rescate de indexación, novedades fusionadas y snippets (D-098); tandas 2, 3 y 4 de guías viejas (D-099, D-100, D-101), con la retirada de la casa de Cristiano Ronaldo (301 a Cascais).
+- **No entra: la maqueta del widget de GetYourGuide** en «Excursiones desde Lisboa» (commit `e42f0e1`). Se hizo solo para comparar en la Preview, el commit decía «no autorizado para producción» y D-097 deja GetYourGuide descartado por ahora. Con L-009, un producto comercial nuevo necesita su propia aprobación. Se retira el código antes del merge; se puede recuperar revirtiendo el commit de retirada si José lo aprueba con datos.
+- **QA antes del merge:** typecheck, lint, build, cronología y todos los smokes de la rama, sin fallos. Verificación en producción: en el estado actual.
+- **D0 de E-032 a E-037:** 18/12/2026.

@@ -80,3 +80,4 @@ José pidió ver los widgets: «me interesa los widgets mándame una previa a ve
 - **Medición.** Los clics dentro del iframe no llegan a nuestro `affiliate_click`; solo los ve el panel de GetYourGuide, por la campaña.
 - **Estado.** Es maqueta para decidir. No está autorizada para producción.
 
+- **Retirada antes del merge (18/12, D-102).** José autorizó publicar D-097 a D-101, pero la maqueta no formaba parte de esas decisiones y GetYourGuide sigue descartado por ahora (L-009). El código se quitó antes de fusionar; vuelve revirtiendo el commit de retirada si José lo aprueba.

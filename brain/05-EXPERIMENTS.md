@@ -314,9 +314,9 @@ José pidió terminar los experimentos y ver si funcionaron. Con los datos que h
 
 **Status: PROPUESTO, en Preview (D-089).** No empieza hasta que José apruebe y se publique: D0 = despliegue en producción. Baseline: las URL /blog/donde-aparcar-en-lisboa y /blog/donde-dejar-maletas-lisboa no existen (0 impresiones). Consultas a vigilar: «dónde aparcar en lisboa», «aparcar en lisboa barato/gratis/centro», «parking lisboa», «emel tarifas», «consigna lisboa», «consigna rossio/oriente», «dejar maletas aeropuerto lisboa», «taquillas maletas lisboa». HIPÓTESIS: las SERP las ocupan marketplaces y una guía independiente con datos oficiales puede entrar en primera página en 60–90 días; sin volúmenes medidos, no hay previsión de clics. Medir a +28 y +56 días: impresiones, posición y consultas por URL, y clics hacia Metro, Navegante, aeropuerto, Oriente y dónde alojarse. Riesgo: precios que cambian (tarifas de EMEL por fases); revisar cada trimestre.
 
-## E-032 — Reservas en el punto de decisión (propuesto), 18/12/2026
+## E-032 — Reservas en el punto de decisión (en marcha), 18/12/2026
 
-**Estado: PROPUESTO, en Preview (D-097).** Empieza el día que José apruebe y se publique (D0 = despliegue en producción).
+**Estado: EN MARCHA (D-097, publicado con D-102).** D0 = 18/12/2026, merge en main y despliegue en producción.
 
 **Baseline.**
 - Desde el despliegue de `833ada8` (18/12) ya se miden `affiliate_view`, `affiliate_click` y `booking_slot`. Los días entre el 18/12 y D0 son el periodo «antes», con la misma instrumentación: Navidad y Nochevieja con el bloque en `final`, y sin horas en el artículo.
@@ -336,9 +336,9 @@ José pidió terminar los experimentos y ver si funcionaron. Con los datos que h
 - Si la API de GuruWalk falla, el bloque lo dice y deja el botón de siempre.
 
 
-## E-033 — Rescate del lote antiguo y limpieza de indexación (propuesto), 18/12/2026
+## E-033 — Rescate del lote antiguo y limpieza de indexación (en marcha), 18/12/2026
 
-**Estado: PROPUESTO, en Preview (D-098).** D0 = despliegue en producción.
+**Estado: EN MARCHA (D-098, publicado con D-102).** D0 = 18/12/2026, merge en main y despliegue en producción.
 
 **Baseline (HECHO):**
 - En Search Console, a 14/12: 44 sin indexar, de las cuales 15 «Rastreada» y 10 «Descubierta», 2 en 404 y 1 sin contenido; 150 indexadas.
@@ -352,9 +352,9 @@ José pidió terminar los experimentos y ver si funcionaron. Con los datos que h
 
 **Riesgo:** atribuir a esto la indexación de las páginas en/pt, que siguen su propio ritmo. Leerlas aparte.
 
-## E-034 — Snippets en posición 4–10 (propuesto), 18/12/2026
+## E-034 — Snippets en posición 4–10 (en marcha), 18/12/2026
 
-**Estado: PROPUESTO, en Preview (D-098).** D0 = despliegue en producción.
+**Estado: EN MARCHA (D-098, publicado con D-102).** D0 = 18/12/2026, merge en main y despliegue en producción.
 
 **Baseline (6 meses hasta el 16/12):**
 
@@ -376,9 +376,9 @@ José pidió terminar los experimentos y ver si funcionaron. Con los datos que h
 - **18/12 (D-099):** monumentos y descubrimientos salen de este experimento y pasan a E-035, porque también cambia el cuerpo. E-034 queda con bacalhau y pasteles.
 - Pasteles comparte intención con /actividades/pasteis-de-belem. Si una pierde lo que gana la otra, se revisa la canibalización (D-098, pendiente).
 
-## E-035 — Tanda 2 de guías viejas reescritas (propuesto), 18/12/2026
+## E-035 — Tanda 2 de guías viejas reescritas (en marcha), 18/12/2026
 
-**Estado: PROPUESTO, en Preview (D-099).** D0 = despliegue en producción.
+**Estado: EN MARCHA (D-099, publicado con D-102).** D0 = 18/12/2026, merge en main y despliegue en producción.
 
 **Baseline (GSC, 6 meses hasta el 16/12):**
 
@@ -404,9 +404,9 @@ Consultas de Belém sin clics y con posición por encima de 28: «free tour bele
 - Los clics en el módulo no son ventas (L-009). La venta solo se confirma en el panel de Tiqets.
 
 
-## E-036 — Tanda 3: guías de entradas con datos de 2027 (propuesto), 18/12/2026
+## E-036 — Tanda 3: guías de entradas con datos de 2027 (en marcha), 18/12/2026
 
-**Estado: PROPUESTO, en Preview (D-100).** D0 = despliegue en producción.
+**Estado: EN MARCHA (D-100, publicado con D-102).** D0 = 18/12/2026, merge en main y despliegue en producción.
 
 **Baseline (GSC, 6 meses hasta el 16/12):**
 
@@ -435,9 +435,9 @@ Consultas de referencia:
 - Enero es temporada baja, y el aviso de menores gratis puede restar clics de familias a Tiqets en la Pena. Es una decisión de honestidad, no un error.
 - Los clics no son ventas (L-009).
 
-## E-037 — Tanda 4: Óbidos y alojamiento (propuesto), 18/12/2026
+## E-037 — Tanda 4: Óbidos y alojamiento (en marcha), 18/12/2026
 
-**Estado: PROPUESTO, en Preview (D-101).** D0 = despliegue en producción.
+**Estado: EN MARCHA (D-101, publicado con D-102).** D0 = 18/12/2026, merge en main y despliegue en producción.
 
 **Baseline (GSC, 6 meses hasta el 16/12):**
 

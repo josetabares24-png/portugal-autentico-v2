@@ -1697,13 +1697,6 @@ button:active:not(:disabled) {
   text-underline-offset: 3px;
 }
 
-/* Widget oficial de GetYourGuide dentro del bloque (maqueta D-097). Sin
-   marco propio: el iframe trae el suyo. */
-.article-content aside.article-booking .article-gyg-widget {
-  margin: 0 0 1rem;
-  max-width: 26rem;
-}
-
 /* Acceso desde «Lo esencial» al primer bloque de reserva del artículo
    (salto interno; el enlace de afiliado y su aviso están en el bloque). */
 .article-content .article-essential-booking,

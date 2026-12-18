@@ -1,3 +1,16 @@
+## 18 diciembre 2026 (noche) — D-097 a D-101 publicados en main (D-102)
+
+José: «Termina todo y main». Se fusiona la rama `claude/peaceful-galileo-7kbdde` con:
+- reservas en el punto de decisión, el buscador natural y Nochevieja (D-097);
+- el sprint de indexación y snippets (D-098);
+- las tandas 2, 3 y 4 de guías viejas (D-099, D-100, D-101), con la casa de Cristiano Ronaldo retirada (301 a Cascais).
+
+La maqueta del widget de GetYourGuide no entra: se quitó del código antes del merge (L-009). D0 de E-032 a E-037: 18/12/2026.
+
+Sigue pendiente de José:
+- Search Console: pedir en Eliminaciones la retirada de `clerk.estabaenlisboa.com` si sigue apareciendo, y borrar la app en el panel de Clerk;
+- exports de los paneles de afiliados (Tiqets, GetYourGuide, GuruWalk y Stay22, 90 días).
+
 ## 18 diciembre 2026 (noche) — Tanda 4: Óbidos, alojamiento y fuera la casa de Cristiano Ronaldo, en Preview (D-101, E-037)
 
 En la rama `claude/peaceful-galileo-7kbdde`, sin merge.
