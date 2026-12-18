@@ -1181,3 +1181,18 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **Después del merge (José):** en Search Console → Mejoras → Eventos, pulsar «Validar corrección». Google tarda días en volver a rastrear; el informe debería quedarse en 0 elementos.
 - Validación: typecheck y eslint OK; JSON-LD de la preview (`4fa9b4d`) sin ningún `Event` y texto visible idéntico al de producción.
 - **José autoriza el merge** el 11/12/2026 (PR #154).
+
+## D-097 — Reservas en el punto de decisión: buscador, horas de GuruWalk en el artículo y alojamiento en Nochevieja, 18/12/2026
+
+**José**, tras la propuesta de Codex: «Hazlo e incluye widget de ticket guruwalk o getyourguide donde creas conveniente para mejorar conversión». Detalle en [la nota](business/2026-12-18-WIDGETS-Y-BUSCADOR.md).
+
+- **Baseline (HECHO):** cinco de las consultas de ejemplo de Codex daban «No encontré una coincidencia». Navidad (44 clics en noviembre) solo ofrecía el free tour al final, después de las preguntas frecuentes. Nochevieja (32) tenía el alojamiento al final, aunque su sección «Dónde dormir» lo anunciaba.
+- **Decisión:**
+  - El buscador entiende día, compañía, idioma y tours por barrio. Nuevo evento `search` con consentimiento.
+  - El free tour de «Lisboa imprescindible» enseña las horas en español para una fecha (`liveDates`) en Navidad, Barrios y Chiado. Usa la misma API y los mismos enlaces con ref que /free-tours-lisboa.
+  - Navidad y Nochevieja pasan su bloque existente al cierre de la sección que lo justifica (mecanismo D-075).
+- **GetYourGuide, descartado por ahora:** sin datos de conversión, su widget depende de las cookies y trae su propio diseño (D-031, D-042). Se reconsidera si E-032 o el panel del partner muestran reservas.
+- **L-009:** ningún producto ni proveedor nuevo; los enlaces y campañas existentes no cambian.
+- **L-003:** es un cambio visual (bloque nuevo dentro del artículo y bloques que cambian de sitio). Va con capturas antes/después en móvil y ordenador, en `docs/qa/2026-12-18-reservas/`. **No se fusiona sin el visto bueno visual y la autorización de José.**
+- Medición en E-032.
+

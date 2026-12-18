@@ -63,6 +63,11 @@ export interface BlogBookingPlacement {
   /** Una o dos frases con el porqué, en la voz del artículo. */
   intro: string;
   ctaLabel?: string;
+  /**
+   * Solo free tours: el bloque añade el buscador de horas de GuruWalk para
+   * una fecha (mismos tours y enlaces que /free-tours-lisboa). D-097.
+   */
+  liveDates?: boolean;
 }
 
 export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
@@ -145,6 +150,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'free-tour', categoryId: 'imprescindible' },
       position: 'after-summary',
+      liveDates: true,
       intro:
         'Para ver las luces después del paseo, busca un recorrido de tarde que termine cerca del Rossio. Comprueba la hora y el punto final de cada ruta. Al acabar, tú decides la propina.',
     },
@@ -250,6 +256,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'free-tour', categoryId: 'imprescindible' },
       beforeHeading: 'alfama-el-barrio-que-sobrevivio-al-terremoto',
+      liveDates: true,
       intro:
         'Para una primera visita, un free tour por Baixa, Chiado y Rossio te ayuda a situarte en el centro antes de recorrerlo por tu cuenta.',
     },
@@ -264,6 +271,7 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'free-tour', categoryId: 'imprescindible' },
       beforeHeading: 'bairro-alto-que-cambia-al-subir',
+      liveDates: true,
       intro:
         'Si es tu primera vez en Lisboa, un free tour por Baixa, Chiado y Rossio te explica esta zona antes de que la recorras a tu aire.',
     },

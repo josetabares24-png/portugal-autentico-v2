@@ -81,6 +81,7 @@ export function resolveBookingBlocks(
         contentId,
         linkPlacement: 'article',
         articleSlug: slug,
+        liveDates: placement.liveDates,
         beforeHeading: placement.beforeHeading,
         position: placement.position,
       }];

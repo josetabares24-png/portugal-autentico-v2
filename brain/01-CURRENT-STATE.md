@@ -1,3 +1,44 @@
+## 18 diciembre 2026 — Reservas en el punto de decisión, en Preview (D-097, E-032)
+
+José pide ejecutar la propuesta estratégica de Codex e incluir un widget de reserva donde convenga.
+
+En la rama `claude/peaceful-galileo-7kbdde`, sin merge:
+- el buscador de la portada entiende día, compañía, idioma y tours por barrio (las consultas de Codex que daban vacío ya llevan a su ficha);
+- las horas de free tour de GuruWalk para una fecha dentro del bloque en Navidad, Barrios y Chiado;
+- el free tour de Navidad y el alojamiento de Nochevieja al cierre de su sección.
+
+GetYourGuide no entra: no hay datos de que convierta y su widget depende de las cookies. Capturas en `docs/qa/2026-12-18-reservas/`. Pendiente de José:
+- visto bueno visual y autorización de merge;
+- la lista de las 17 URL sin indexar de Search Console.
+
+[Nota](business/2026-12-18-WIDGETS-Y-BUSCADOR.md).
+
+## 17–18 diciembre 2026 — Trabajo de Codex directo en main (registro)
+
+José autorizó a Codex a publicar directamente. Commits:
+- `086f1b0` y `ec1e153`: prototipo manuelino y lectura en Navegante;
+- `6bba57e`: cinco guías de transporte y fechas de 77 artículos;
+- `5953266`: Navidad y Nochevieja con el programa 2026/27, horario del Oceanário;
+- `d702ecf`: menos Visit Lisboa y lectura en nueve guías;
+- `833ada8`: buscador conectado a 30 productos, free tours sin hora fuera del recuento, Castelo/BOL coherente, eventos `affiliate_view` y `booking_slot`.
+
+Producción READY, CI verde y sitemap con 150 URL.
+
+Notas:
+- `content/2026-12-17-PROTOTIPO-MANUELINO.md`
+- `content/2026-12-17-PILOTOS-LECTURA.md`
+- `content/2026-12-17-SEO-TRANSPORTE.md`
+- `content/2026-12-18-AUDITORIA-FIESTAS.md`
+- `content/2026-12-18-VOZ-EDITORIAL.md`
+- `business/2026-12-18-RESERVAS.md`
+
+Pendientes con fecha:
+- cierre del mercado del Rossio (22/12);
+- avisos de transporte de Nochevieja (antes del 31/12);
+- revalidar 1,92 € de la tarjeta bancaria en el metro;
+- medir `affiliate_view`/`affiliate_click` 28 días desde el 18/12;
+- doce imágenes de redes de más de 1 MB.
+
 ## 11 diciembre 2026 — Search Console: aviso de Eventos en «Belém antes de 1940» (D-096)
 
 El único `Event` de la web era la Exposição do Mundo Português dentro del `BlogPosting` del reportaje de Belém. Google lo validaba como un evento al que se puede ir y pedía entradas, organizador y estado. Pasa a `Thing` con `sameAs` a la Wikipedia; nada visible cambia. El smoke técnico vigila que no vuelva a aparecer un `Event`. José autoriza el merge (PR #154). Pendiente: «Validar corrección» en Search Console.

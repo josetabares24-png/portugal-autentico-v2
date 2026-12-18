@@ -52,6 +52,7 @@ This is the active learning register.
 | E-028 | Tanda inglesa 3: 10 guías (Olaias, Parque das Nações, Baixa, barrios, miradores, café, Lisboa Card, fado, manuelino, Belém) | Más guías prácticas y culturales con demanda en español amplían las consultas inglesas que encuentra la web | indexación a 2–3 semanas; impresiones y clics 28/60 d por URL /en/; clics de afiliado `web_en_*` | Preview (2/12) | producción + 21 días (indexación) y + 28 días |
 | E-029 | Tanda portuguesa 2: 10 guías bajo /pt-br/ (transporte, Oriente, pagar, Time Out, Volta, Graça, bonde 28, aplicativos, patinetes, free tours) | Con 15 guías, la edición pt-BR tiene masa suficiente para recibir búsquedas brasileñas | indexación a 2–3 semanas; impresiones y clics 28/60 d; clics `free-tours-lisboa-pt-br` | Preview (2/12) | producción + 21 días (indexación) y + 60 días |
 | E-030 | Reportaje «Belém antes de 1940» (historia con fuentes primarias, sin afiliación) | Un reportaje de historia sin competencia para viajeros en español capta consultas de cola larga y enlaces, y da a la guía de Belém un artículo hermano | indexación a 2–3 semanas; impresiones, consultas y clics 28/60 d; clics desde la guía de Belém y Pastéis (GA4 page_referrer) | LIVE (4/12) | 25/12 (indexación) y 1/1/2027 (+28 d) |
+| E-032 | Navidad, Nochevieja, Barrios, Chiado y buscador de la portada | Una reserva en la sección que la justifica, y con horas reales para una fecha, convierte más que un botón al final; un buscador que entiende «mañana», «con niños» o «en español» deja menos búsquedas vacías | affiliate_click / affiliate_view por artículo y `booking_slot`; clics con `affiliate_link_placement=article-dates`; eventos `search` con `has_results=false` | PROPUESTO (Preview, D-097) | +28 d desde D0 (separar Navidad y Nochevieja de los días normales) |
 
 ### E-008 visual iteration note — 2026-09-26
 
@@ -312,3 +313,25 @@ José pidió terminar los experimentos y ver si funcionaron. Con los datos que h
 ## E-031 — Guías «Dónde aparcar en Lisboa» y «Dónde dejar las maletas en Lisboa» (propuesto), 5/12/2026
 
 **Status: PROPUESTO, en Preview (D-089).** No empieza hasta que José apruebe y se publique: D0 = despliegue en producción. Baseline: las URL /blog/donde-aparcar-en-lisboa y /blog/donde-dejar-maletas-lisboa no existen (0 impresiones). Consultas a vigilar: «dónde aparcar en lisboa», «aparcar en lisboa barato/gratis/centro», «parking lisboa», «emel tarifas», «consigna lisboa», «consigna rossio/oriente», «dejar maletas aeropuerto lisboa», «taquillas maletas lisboa». HIPÓTESIS: las SERP las ocupan marketplaces y una guía independiente con datos oficiales puede entrar en primera página en 60–90 días; sin volúmenes medidos, no hay previsión de clics. Medir a +28 y +56 días: impresiones, posición y consultas por URL, y clics hacia Metro, Navegante, aeropuerto, Oriente y dónde alojarse. Riesgo: precios que cambian (tarifas de EMEL por fases); revisar cada trimestre.
+
+## E-032 — Reservas en el punto de decisión (propuesto), 18/12/2026
+
+**Estado: PROPUESTO, en Preview (D-097).** Empieza el día que José apruebe y se publique (D0 = despliegue en producción).
+
+**Baseline.**
+- Desde el despliegue de `833ada8` (18/12) ya se miden `affiliate_view`, `affiliate_click` y `booking_slot`. Los días entre el 18/12 y D0 son el periodo «antes», con la misma instrumentación: Navidad y Nochevieja con el bloque en `final`, y sin horas en el artículo.
+- En GA4 hay que leer, por `article_slug` y `booking_slot`, los clics por cada 100 vistas del enlace.
+- Buscador: antes del cambio no había evento de búsqueda. La referencia son las consultas de prueba de Codex, de las que cinco no daban resultado; quedan en `scripts/test-booking-search.mjs`.
+
+**Qué medir a +28 días.**
+- Clics por cada 100 vistas en Navidad (`body` contra el `final` del periodo anterior) y en Nochevieja (alojamiento).
+- Búsquedas por fecha (`free_tour_search` con `placement=article-dates`) y clics con `affiliate_link_placement=article-dates`.
+- Proporción de `search` sin resultado y sus términos.
+- En GuruWalk, reservas por la campaña `free-tour-centro` (utm_content con `-fecha-`).
+
+**Hipótesis.** Ninguno de estos datos demuestra una venta. Las reservas confirmadas se cruzan con el panel de GuruWalk y de Stay22.
+
+**Riesgos.**
+- Diciembre mezcla estacionalidad: comparar con la misma semana del periodo anterior cuando la haya.
+- Si la API de GuruWalk falla, el bloque lo dice y deja el botón de siempre.
+

@@ -1555,7 +1555,7 @@ const articles: Record<string, Article> = {
         "Alfama: cerca del río y de la plaza, pero con escaleras y cuestas. Con tacones o con niños, piénsalo.",
         "Si duermes lejos del centro, mira que tu hotel quede cerca de una estación de metro de las que siguen abiertas, y planea volver antes de la 01:00.",
       ] },
-      { tipo: "parrafo", texto: "Si ya tienes las fechas, al final de esta guía puedes ver qué queda libre en cada barrio para esa noche." },
+      { tipo: "parrafo", texto: "Si ya tienes las fechas, aquí debajo puedes ver qué queda libre en cada barrio para esa noche." },
 
       { tipo: "subtitulo", texto: "Cenar en Nochevieja" },
       { tipo: 'lista', items: [
