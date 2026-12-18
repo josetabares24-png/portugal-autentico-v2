@@ -1,3 +1,12 @@
+## 18 diciembre 2026 (noche) — Tanda 4: Óbidos, alojamiento y fuera la casa de Cristiano Ronaldo, en Preview (D-101, E-037)
+
+En la rama `claude/peaceful-galileo-7kbdde`, sin merge.
+- **Casa de Cristiano Ronaldo:** retirada a petición de José. 301 a la guía de Cascais. Solo atraía búsquedas de famosos (17 clics en 6 meses).
+- **Óbidos Vila Natal:** título y meta para «cómo llegar», datos comprobados el 18/12. El tren vuelve a parar en Óbidos desde el 13/12, pero sigue el autobús de sustitución hasta Torres Vedras. También corregido en la guía de Navidad.
+- **Dónde alojarse:** reescrita con respuesta corta, tabla de 12 zonas (metro, cuestas, ruido), sección del aeropuerto y 5 FAQ.
+
+Capturas en `docs/qa/2026-12-18-tanda4/`. Nada de D-097 a D-101 está en main.
+
 ## 18 diciembre 2026 (tarde) — Tanda 3: entradas de Pena, Regaleira y Jerónimos, y manuelino, en Preview (D-100, E-036)
 
 En la rama `claude/peaceful-galileo-7kbdde`, sin merge. Datos comprobados el 18/12 en las webs oficiales.

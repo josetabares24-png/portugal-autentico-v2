@@ -434,3 +434,37 @@ Consultas de referencia:
 **Riesgos:**
 - Enero es temporada baja, y el aviso de menores gratis puede restar clics de familias a Tiqets en la Pena. Es una decisión de honestidad, no un error.
 - Los clics no son ventas (L-009).
+
+## E-037 — Tanda 4: Óbidos y alojamiento (propuesto), 18/12/2026
+
+**Estado: PROPUESTO, en Preview (D-101).** D0 = despliegue en producción.
+
+**Baseline (GSC, 6 meses hasta el 16/12):**
+
+| Página | Clics | Impresiones | CTR | Posición |
+|---|---:|---:|---:|---:|
+| obidos-vila-natal | 45 | 4.102 | 1,10 % | 8,03 |
+| donde-alojarse-en-lisboa | 4 | 585 | 0,68 % | 33,09 |
+| casa-cristiano-ronaldo-portugal-quinta-da-marinha (retirada, 301) | 17 | 1.580 | 1,08 % | 7,72 |
+
+Consultas de referencia:
+- «óbidos vila natal como llegar»: 176 impresiones, posición 7,5, 0 clics.
+- «óbidos navidad como llegar»: 151 impresiones, 1 clic.
+- «obidos vila natal 2026»: 171 impresiones, posición 5,65.
+- «donde alojarse en lisboa»: 84 impresiones, posición 63.
+- «mejor zona para alojarse en lisboa»: 20 impresiones, posición 52.
+- «mejores barrios de lisboa»: 28 impresiones, posición 18,9.
+
+**Qué medir:**
+- Óbidos: CTR y clics hasta el 3 de enero, cuando acaba Vila Natal. La ventana es corta; si no da para comparar, se mide en la temporada de 2027.
+- Alojamiento: posición y clics 28 y 56 días tras D0. Clics en el módulo Stay22 (`affiliate_click` por `page_path`).
+- Cascais: que la 301 no le quite posición (hoy 180 impresiones, posición 27,6).
+
+**Señales de éxito:**
+- Óbidos: CTR ≥ 2 % en las consultas de «cómo llegar».
+- Alojamiento: posición media por debajo de 25 a los 56 días.
+
+**Riesgos:**
+- «Dónde alojarse en Lisboa» es una consulta muy disputada (medios grandes y Booking). Puede no moverse aunque la guía sea mejor.
+- Los clics no son ventas (L-009).
+- En noviembre de 2027, el título de Óbidos debe pasar a la edición 2027.

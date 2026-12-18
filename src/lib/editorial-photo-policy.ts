@@ -14,7 +14,6 @@ export const editorialPhotoReview: Record<string, { image: string | null; reason
   'playas-cerca-lisboa': { image: null, reason: 'Amarras y estuario del Tajo, sin playa visible.' },
   'patinetes-electricos-lisboa': { image: null, reason: 'Panorámica del Parque das Nações sin patinete ni infraestructura visible.' },
   'como-pagar-en-portugal': { image: null, reason: 'Una fachada no explica pagos ni muestra los medios de pago.' },
-  'casa-cristiano-ronaldo-portugal-quinta-da-marinha': { image: null, reason: 'Plaza de Cascais; no es la vivienda descrita.' },
   'restaurantes-romanticos-lisboa': { image: null, reason: 'Escena de un local de fado sin identificación como restaurante de la selección.' },
   'aeropuerto-lisboa-al-centro': { image: null, reason: 'Funicular de Bica; no representa una conexión con el aeropuerto.' },
 };

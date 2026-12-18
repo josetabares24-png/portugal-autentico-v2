@@ -22,9 +22,12 @@ function publicationDate(fecha) {
 }
 
 // 76 desde el 18/12/2026: «novedades-lisboa-2026» se fusionó con 301 en
-// «festivales-eventos-lisboa-2026» (D-098, 0 impresiones en 6 meses). Bajar
-// este mínimo solo con una retirada documentada así.
-assert.ok(articles.length >= 76, 'El catálogo debe conservar todas las publicaciones.');
+// «festivales-eventos-lisboa-2026» (D-098, 0 impresiones en 6 meses).
+// 75 desde el 18/12/2026: José decidió retirar
+// «casa-cristiano-ronaldo-portugal-quinta-da-marinha» (D-101; 17 clics en 6
+// meses, búsquedas sobre dónde vive un famoso). 301 a la guía de Cascais.
+// Bajar este mínimo solo con una retirada documentada así.
+assert.ok(articles.length >= 75, 'El catálogo debe conservar todas las publicaciones.');
 assert.equal(new Set(articles.map(a => a.id)).size, articles.length, 'No hay artículos duplicados.');
 const dated = articles.map(article => ({ ...article, published: publicationDate(article.fecha) }));
 assert.ok(dated.every(a => a.published), 'Todas las fechas de publicación deben ser válidas.');

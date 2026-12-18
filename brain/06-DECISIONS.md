@@ -1273,3 +1273,27 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
   - Las intros de la Pena (arriba) y de la Regaleira avisan de que, con menores desde enero, conviene la web oficial. Es honesto, aunque puede restar clics a Tiqets en familias.
 - **Anclajes:** `#precios-2026` (Jerónimos, 2 impresiones) y `#precios-de-2026` (Regaleira) pasan a `#precios`. No hay enlaces internos a ellos.
 - **L-003:** el módulo plegado del manuelino es un cambio de distribución. El resto es texto en componentes existentes. Capturas antes/después en móvil y ordenador en `docs/qa/2026-12-18-tanda3/`. **No se fusiona sin el visto bueno de José.**
+
+## D-101 — Tanda 4: Óbidos al día, guía de alojamiento reescrita y fuera la casa de Cristiano Ronaldo, 18/12/2026
+
+**José:** «Si empieza y quita lo de la casa de cristiano borremos eso creo que es mejor» (a «¿Empiezo la tanda 4 con Óbidos, la casa de Cristiano Ronaldo y la guía de alojamiento?»). Detalle en [el sprint](seo/2026-12-18-SPRINT-INDEXACION-Y-SNIPPETS.md), sección 11.
+
+- **Retirada de `casa-cristiano-ronaldo-portugal-quinta-da-marinha`:**
+  - GSC (6 meses al 16/12): 17 clics, 1.580 impresiones, posición 7,72.
+  - Todas las consultas son de famosos («dónde vive / casa de Cristiano Ronaldo»): no son viajeros y no dan ventas. El artículo no recibía enlaces internos salvo la lista de relacionados.
+  - Se quita del catálogo, de relacionados, de `media.ts` y de la política de fotos. 301 a `/blog/que-ver-cascais-desde-lisboa`, la guía más cercana de verdad (la Quinta da Marinha está en Cascais), en `seo-url-policy.json`.
+  - Cronología: mínimo a 75 con comentario. seo-migration pasa a 20 redirecciones y 148 URL en el sitemap.
+- **Óbidos Vila Natal**, datos comprobados el 18/12 en obidosvilanatal.pt, rodoviariadooeste.pt y cp.pt (hosts añadidos con permiso de José):
+  - Título y meta para «cómo llegar» (176 + 151 impresiones con 0–1 clics): Rápida Verde desde Campo Grande, 1 hora, 9,45 €, último regreso 21:45; entrada 12 € y niños 8 €; hasta el 3 de enero.
+  - Tren: desde el 13/12 vuelve a parar en Óbidos (Torres Vedras–Caldas), pero sigue el autobús de sustitución de CP entre Meleças y Torres Vedras (unas 2 h 10 min solo desde Meleças). Corregido también en la guía de Navidad, que aún decía que todo el tramo iba en autobús.
+  - Aviso del cierre del 16/12 por el temporal, horario de puertas con ejemplo, y una sola entrada para vales y sesiones (había un punto duplicado).
+  - El H2 «Cómo ir desde Lisboa: autobús Rápida Verde desde Campo Grande» no cambia: tiene impresiones y es el anclaje del bloque de Óbidos.
+- **Dónde alojarse en Lisboa** (585 impresiones, posición 33, 4 clics; «donde alojarse en lisboa» en posición 63):
+  - Respuesta corta arriba según el tipo de viaje, y tabla de 12 zonas con estación de metro, cuestas y ruido de noche.
+  - Párrafos de cada zona con voz humana y datos concretos: salida de Baixa-Chiado al Largo do Chiado, tranvía 28 en Graça, Rato para Príncipe Real, línea Roja directa a Saldanha y Oriente, transbordos en Alameda y São Sebastião, tren o tranvía 15 a Belém, fiestas de junio en Alfama y Mouraria.
+  - Nueva sección «Del aeropuerto a cada zona» (con lo ya verificado en la guía del aeropuerto) y una lista de comprobaciones antes de reservar.
+  - 5 FAQ y enlaces a las guías de Alfama, Chiado y Bairro Alto, Mouraria, Belém y el aeropuerto.
+  - `seoTitle` «Dónde alojarse en Lisboa: mejores zonas y cuáles evitar».
+  - La tasa turística se menciona sin cifra: la web municipal no se puede leer desde el entorno y no se inventa.
+  - Ningún hotel concreto: José no ha dormido en ellos. El módulo Stay22 por barrios sigue igual.
+- **L-003:** la tabla y las FAQ usan componentes existentes, pero añaden bloques visibles arriba. Capturas antes/después en móvil y ordenador en `docs/qa/2026-12-18-tanda4/`. En móvil la tabla se ve como tarjetas; se quitó la columna «Va bien para» (repetía la respuesta corta) para acortarla. **No se fusiona sin el visto bueno de José.**

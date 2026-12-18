@@ -76,6 +76,10 @@
     {
       "source": "/blog/novedades-lisboa-2026",
       "destination": "/blog/festivales-eventos-lisboa-2026"
+    },
+    {
+      "source": "/blog/casa-cristiano-ronaldo-portugal-quinta-da-marinha",
+      "destination": "/blog/que-ver-cascais-desde-lisboa"
     }
   ],
   "noindexPaths": [

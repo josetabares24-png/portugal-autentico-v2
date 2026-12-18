@@ -249,3 +249,26 @@ José: «Si» a la tanda 3 propuesta (Regaleira, Pena, Jerónimos y manuelino) y
 - typecheck, lint y build; cronología (76);
 - smokes sin fallos: titles, seo-migration (149 URL), sitemap, blog, editorial-navigation, technical-quality, free-tours, tiqets, grok-redesign, grok-rendered, english-pilot, activities, traveler-guides e itineraries;
 - `smoke:editorial-template` no arranca porque falta `.snapshots/editorial-phase2-dom-base.json` en el repo. Ya pasaba antes de esta tanda.
+
+## 11. Tanda 4: Óbidos, alojamiento y retirada de la casa de Cristiano Ronaldo (D-101, E-037)
+
+**Autoprompt usado:**
+- ¿Esta página la busca alguien que va a viajar? Si no, ¿por qué la mantenemos?
+- ¿El dato de transporte es el de hoy (horario de CP desde el 13/12) y no el de cuando se escribió?
+- ¿Respondo arriba, en una línea, lo que pregunta la consulta («cómo llegar», «qué zona elegir»)?
+- ¿Recomiendo algo que José no ha probado? Si es así, fuera.
+
+**Cuestionamiento:**
+- ¿Borrar la casa de Cristiano con 1.580 impresiones? Sí. Son búsquedas de famosos, sin intención de viaje, y diluyen el tema del sitio. Una 301 a Cascais conserva lo poco que tenga de enlaces sin prometer lo mismo.
+- ¿Cambiar el H2 de Óbidos que nombra la Rápida Verde? No. Tiene impresiones y el bloque de Óbidos se ancla en él.
+- ¿Poner la cifra de la tasa turística? No. La web municipal no se pudo leer y no se inventa; se dice que existe y que hay que mirarla en la reserva.
+- ¿Recomendar hoteles concretos? No. José no ha dormido en ellos; el módulo Stay22 busca por barrio.
+- ¿Tabla de 12 zonas en móvil? Se queda, pero sin la columna «Va bien para», que repetía la respuesta corta. Así cada tarjeta es más corta.
+
+**Capturas:** `docs/qa/2026-12-18-tanda4/` (alojamiento arriba y final; Óbidos arriba; móvil y ordenador; antes y después).
+
+**Comprobaciones:**
+- typecheck, lint y build; cronología (75);
+- smokes sin fallos: titles, seo-migration (148 URL, 20 redirecciones), sitemap, blog, editorial-navigation, technical-quality, free-tours, tiqets, grok-redesign, grok-rendered (26: una comprobación menos porque salió la ficha de fotos de Cristiano), english-pilot, activities, traveler-guides, itineraries y calculadora;
+- tests: booking-search, editorial-date, analytics y free-tour-options;
+- la URL de Cristiano responde 301 a `/blog/que-ver-cascais-desde-lisboa`.
