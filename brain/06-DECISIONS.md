@@ -1319,7 +1319,7 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
   - Fátima, Batalha, Nazaré y Óbidos (`t67767`): obidos-vila-natal.
   - Paseo gastronómico (`t603`, resuelto desde `gyg.me/9USjIETP`): time-out-market-lisboa y gastronomia-portuguesa-guia.
   - Espectáculo de fado y vino (`t887435`, resuelto desde `gyg.me/8aL5dndR`): donde-escuchar-fado-autentico.
-- **Dónde no:** los bloques de Tiqets (Oceanário, Jerónimos, Pena, Lisboa Card…), los free tours de GuruWalk y Stay22. Venden otro producto u otro proveedor; poner ahí una actividad de GetYourGuide recomendaría algo distinto del botón. El equivalente sería el widget de disponibilidad de Tiqets, que tiene otro aspecto: se propone aparte, con capturas. `/comprar-entradas` ya usa los dos widgets oficiales.
+- **Dónde no:** los bloques de Tiqets (Oceanário, Jerónimos, Pena, Lisboa Card…), los free tours de GuruWalk y Stay22. Venden otro producto u otro proveedor; poner ahí una actividad de GetYourGuide recomendaría algo distinto del botón. El equivalente sería el widget de disponibilidad de Tiqets, que tiene otro aspecto: se propone aparte, con capturas (D-105). *Corrección del 19/12: `/comprar-entradas` no usa widgets. Usa tarjetas propias con el precio «Desde» de la API de Tiqets, por D-042 («nunca un widget visible de un proveedor en el hub»). El componente `TiqetsWidget` existía, pero ninguna página lo cargaba.*
 - **Regla que sustituye:** «keep the single official GetYourGuide widget only in `Qué ver`» (pasarela del viajero, sept. 2026) y el «GetYourGuide, descartado por ahora» de D-097 dejan de valer para estos bloques. No eran LOCKED; José decide.
 - **Medición:** los clics dentro del iframe no llegan a nuestro `affiliate_click`. Se ven en el panel de GetYourGuide por campaña: `blog_<slug>_widget` para el widget, frente a la campaña del botón de cada bloque. Ver E-038.
 - **L-003:** capturas antes/después de los 7 bloques en móvil y ordenador, con las cookies aceptadas, en `docs/qa/2026-12-19-gyg/`. En móvil cada bloque pasa de unos 250–340 px a unos 625–740 px de alto. El widget trae su propio texto «Únase a nuestro programa de afiliados de viajes», que no se puede quitar. Para las capturas se añadieron al entorno `widget.getyourguide.com`, `cdn.getyourguide.com` y `gyg.me`, con permiso de José.
@@ -1347,3 +1347,38 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **Medición:** E-039.
 - **Publicado y verificado (19/12):** merge `fdfe925`, deploy de producción `dpl_2914BuaE7o2rvswahbiyjtH38HKu`. 12 smokes contra estabaenlisboa.com sin fallos (seo-migration: 2.014 comprobaciones, 148 URL del sitemap). Título, meta y enlaces nuevos servidos y sin errores de ejecución. Páginas 34 y 35 añadidas a la carpeta de revisión de Notion. Punto de vuelta atrás: `c9bf71c`.
 - **El título del Metro no se toca esta noche.** Se cambió el 25/10 (D-079) y lleva «2026». Se decide en la operación 2027 con el export de consultas por página: en posición 8,5 para una búsqueda de navegación como «metro lisboa», un CTR bajo puede ser normal.
+
+## D-105 — Widget de disponibilidad de Tiqets en las guías de entradas de Pena y Jerónimos (propuesta), 19/12/2026
+
+**Estado: PROPUESTA, sin publicar.** Rama `claude/peaceful-galileo-7kbdde`, solo en Preview. Falta el visto bueno visual de José (L-003). José: «Si tú crees conveniente hazlo, piensa bien», en respuesta a la oferta de preparar el widget de Tiqets con el estilo del de GetYourGuide que le gustó (D-103).
+
+- **Qué es:** el widget oficial de disponibilidad de Tiqets (calendario y horas) encima del botón, en el bloque de reserva. Es la misma entrada que el botón: el id sale del propio enlace (`-p<id>/`), así que no puede vender otra cosa. Solo con cookies aceptadas, como el de GetYourGuide. Sin consentimiento, el bloque queda exactamente igual que hoy.
+- **Dónde sí (piloto de 2):**
+  - `palacio-da-pena-entradas`: entrada Pena + parque, `1120392`. El texto ya dice «La hora que eliges es la de entrada al palacio».
+  - `monasterio-jeronimos-entradas`: claustro, `1012358`. El texto ya dice «Para el claustro, elige día y hora».
+  - En los dos, la siguiente decisión del lector es elegir día y hora, y el widget deja hacerlo sin salir de la página.
+- **Dónde no, por ahora, y por qué:**
+  - Lisboa Card: quien lee está calculando si le compensa; un calendario no ayuda a esa decisión.
+  - Oceanário en artículos de temporada o de plan (Navidad, enero, lluvia, niños, Oriente) y las entradas dentro de los itinerarios: menos intención de compra, y un bloque de unos 500 px se comería el artículo.
+  - Navegante: es la página que más trae (212 clics en 6 meses); no se arriesga.
+  - Regaleira: la Pena es allí una oferta secundaria.
+  - El catálogo `/comprar-entradas` sigue con D-042.
+- **Medición:** campaña propia `web_blog_<slug>_widget` (el botón sigue con `web_blog_<slug>`), para separar en el panel de Tiqets lo vendido desde el widget. Los clics dentro del iframe no generan `affiliate_click` en GA4 (ver AFFILIATE-MEASUREMENT). E-040.
+- **Técnica:**
+  - `tiqetsWidget: true` en el placement y `tiqetsProductIdFromUrl()` en `lib/affiliate.ts`.
+  - `TiqetsWidget` acepta `language` (`data-language="es"`). Sin él, el loader usa el idioma del navegador.
+  - `TiqetsScript` ya no usa `next/script`. El loader de Tiqets busca los `div[data-tiqets-widget]` una sola vez y `next/script` con `id` solo lo ejecuta una vez por visita, así que al pasar de un artículo a otro sin recargar el widget saldría vacío. Ahora se añade cada vez que se monta un widget; es seguro, porque el loader salta los que ya marcó con `data-initialized`.
+  - Moneda: Tiqets la decide por país (desde el servidor de pruebas sale USD; admite `currency=EUR`). No se fuerza: un visitante de México o Argentina vería euros.
+  - CSS: el mismo hueco que el widget de GetYourGuide (`max-width: 26rem`).
+  - Test nuevo: `npm run test:tiqets-widget` (solo esas dos guías, mismo producto que el botón, campaña propia, los 7 de GetYourGuide intactos).
+- **Lo que no se pudo ver desde el entorno:** el firewall de Tiqets responde 403 («Request filtered by WAF») a los navegadores automáticos, tanto en el loader (`widgets.tiqets.com`) como en la página del widget (`www.tiqets.com/widgets/availability/`). No se disfrazó el navegador para saltárselo.
+  - Consecuencia: no hay captura del «después» hecha aquí. José lo revisa en la Preview desde su móvil y su ordenador, con las cookies aceptadas.
+  - Tras publicar, desde aquí solo se puede verificar que el bloque monta el `div` correcto y pide el loader, no el iframe.
+- **Riesgo de diseño:** el loader crea el iframe con 500 px de alto y luego Tiqets lo ajusta a su contenido. En la Pena el bloque va en la segunda pantalla del móvil: «Horarios y días de cierre» baja más o menos esa altura. Alternativa si molesta (no construida): un enlace «Ver días y horas aquí» que cargue el widget al tocarlo.
+- **QA local (19/12):**
+  - typecheck, lint y build.
+  - 13 smokes: seo-migration con 2.014 comprobaciones, más blog, tiqets, technical-quality, editorial-navigation, grok-rendered, activities, titles, sitemap, traveler-guides, free-tours, itineraries y english-pilot.
+  - 6 tests (tiqets-widget, analytics, booking-search, english-bookings, blog-chronology 75, editorial-date).
+  - Comprobación en navegador: sin cookies, ni widget ni loader. Con cookies, un widget en cada guía con producto, partner, campaña e idioma correctos, y ninguno en el resto. El loader se vuelve a pedir tras navegar de Pena a Jerónimos sin recargar.
+- Capturas del «antes» (producción, cookies aceptadas, móvil y ordenador): `docs/qa/2026-12-19-tiqets/`.
+

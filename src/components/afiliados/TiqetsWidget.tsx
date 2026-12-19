@@ -10,13 +10,22 @@ import type { TiqetsWidgetConfig } from '@/data/bookings';
  * controla el contenedor para que el grid pueda encoger sin provocar
  * overflow; el contenido lo hidrata su loader cuando hay consentimiento.
  */
+interface TiqetsWidgetProps extends TiqetsWidgetConfig {
+  /**
+   * `data-language`. Sin él, el loader usa el idioma del navegador; en una
+   * página en español conviene fijarlo para que el widget no salga en otro.
+   */
+  language?: string;
+}
+
 function TiqetsWidgetImpl({
   productId,
   partner,
   campaign,
   layout,
   orientation,
-}: TiqetsWidgetConfig) {
+  language,
+}: TiqetsWidgetProps) {
   return (
     <div className="h-full min-w-0 overflow-hidden">
       <div
@@ -27,6 +36,7 @@ function TiqetsWidgetImpl({
         data-product-id={productId}
         data-partner={partner}
         data-tq-campaign={campaign}
+        data-language={language}
         suppressHydrationWarning
       />
     </div>

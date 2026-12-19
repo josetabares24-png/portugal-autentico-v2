@@ -104,6 +104,21 @@ export function buildAffiliateUrl(
  * garantiza que lleguen al destino. Para medir por artículo en GYG hay que
  * crear un enlace corto por campaña en su panel.
  */
+/**
+ * Id de producto de Tiqets a partir de un enlace a su ficha
+ * (`…-p1120392/?partner=…` → `1120392`). Devuelve null si el enlace no es
+ * una ficha de producto de Tiqets.
+ */
+export function tiqetsProductIdFromUrl(baseUrl: string): string | null {
+  try {
+    const url = new URL(baseUrl);
+    if (!url.hostname.endsWith('tiqets.com')) return null;
+    return url.pathname.match(/-p(\d+)\/?$/)?.[1] ?? null;
+  } catch {
+    return null;
+  }
+}
+
 export function withTiqetsCampaign(baseUrl: string, campaign: string): string {
   try {
     const url = new URL(baseUrl);

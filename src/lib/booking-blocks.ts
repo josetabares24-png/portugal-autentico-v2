@@ -3,7 +3,7 @@ import { getFreeTourAffiliateUrl, getFreeTourCategory } from '@/data/affiliate-l
 import type { BlogBookingPlacement, BookingBlockPosition } from '@/data/blog-booking-placements';
 import { bookingBlockContentId } from '@/data/blog-booking-placements';
 import { findProductById, resolveBookingLink } from '@/data/bookings';
-import { buildAffiliateUrl, withTiqetsCampaign } from '@/lib/affiliate';
+import { buildAffiliateUrl, tiqetsProductIdFromUrl, withTiqetsCampaign } from '@/lib/affiliate';
 import { STAY22_BARRIOS, buildStay22Url, stay22Campaign } from '@/data/stay22';
 
 // In a guide the next step is usually to compare dates or prices.
@@ -92,6 +92,7 @@ export function resolveBookingBlocks(
     if (!product || !link) return [];
     const campaign = link.provider === 'tiqets' ? `web_${surface}_${slug}` : link.campaign;
     const url = link.provider === 'tiqets' ? withTiqetsCampaign(link.url, campaign) : link.url;
+    const tiqetsProductId = link.provider === 'tiqets' ? tiqetsProductIdFromUrl(link.url) : null;
     return [{
       intro: placement.intro,
       kind: product.kind,
@@ -108,6 +109,14 @@ export function resolveBookingBlocks(
           tourId: placement.gygWidgetTourId,
           campaign: `${surface}_${slug}_widget`,
           fallbackHref: url,
+        },
+      } : {}),
+      ...(placement.tiqetsWidget && tiqetsProductId ? {
+        tiqetsWidget: {
+          productId: tiqetsProductId,
+          // Campaña propia para separar en el panel de Tiqets lo vendido
+          // desde el widget de lo vendido desde el botón (E-040).
+          campaign: `${campaign}_widget`,
         },
       } : {}),
       beforeHeading: placement.beforeHeading,

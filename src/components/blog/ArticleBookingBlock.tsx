@@ -6,6 +6,9 @@ import Link from 'next/link';
 import { ArticleFreeTourDates } from './ArticleFreeTourDates';
 import GetYourGuideScript from '@/components/afiliados/GetYourGuideScript';
 import { GetYourGuideWidget } from '@/components/afiliados/GetYourGuideWidget';
+import TiqetsScript from '@/components/afiliados/TiqetsScript';
+import { TiqetsWidget } from '@/components/afiliados/TiqetsWidget';
+import { TIQETS_PARTNER_ID } from '@/data/bookings';
 import { useCookieConsent } from '@/lib/consent';
 
 /*
@@ -52,6 +55,12 @@ export interface ArticleBookingBlockProps {
    * con consentimiento (su script mide); sin él, el bloque queda como siempre.
    */
   gygWidget?: { tourId: string; campaign: string; fallbackHref: string };
+  /**
+   * Widget oficial de disponibilidad de Tiqets (día y hora) del mismo
+   * producto que el botón. Solo con consentimiento; sin él, el bloque queda
+   * como siempre. Propuesta D-105.
+   */
+  tiqetsWidget?: { productId: string; campaign: string };
 }
 
 const PARTNER_LABEL: Record<ArticleBookingBlockProps['partner'], string> = {
@@ -77,6 +86,7 @@ export function ArticleBookingBlock({
   options,
   liveDates = false,
   gygWidget,
+  tiqetsWidget,
   slot = 'body',
 }: ArticleBookingBlockProps) {
   const consent = useCookieConsent();
@@ -94,6 +104,19 @@ export function ArticleBookingBlock({
           <div className="article-gyg-widget">
             <GetYourGuideScript />
             <GetYourGuideWidget tourIds={gygWidget.tourId} campaign={gygWidget.campaign} fallbackHref={gygWidget.fallbackHref} />
+          </div>
+        )}
+        {tiqetsWidget && partner === 'tiqets' && consent && (
+          <div className="article-tiqets-widget">
+            <TiqetsWidget
+              productId={tiqetsWidget.productId}
+              partner={TIQETS_PARTNER_ID}
+              campaign={tiqetsWidget.campaign}
+              layout="compact"
+              orientation="vertical"
+              language="es"
+            />
+            <TiqetsScript />
           </div>
         )}
         {options && options.length > 0 ? (

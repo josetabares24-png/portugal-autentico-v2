@@ -4,6 +4,14 @@ Updated: **2026-12-19**
 
 This is the only priority queue agents should use unless new live data invalidates it.
 
+## P0 — Visto bueno visual del widget de Tiqets (D-105)
+
+- José abre la Preview de la rama en el móvil y en el ordenador, acepta las cookies y mira el bloque de reserva en `/blog/palacio-da-pena-entradas` y `/blog/monasterio-jeronimos-entradas`.
+- Si da el OK: merge con el patrón habitual. Después, verificar en producción que el bloque monta el `div` y pide el loader; desde el entorno no se ve el iframe, por el firewall de Tiqets. José confirma en su móvil. Arranca E-040.
+- Si le parece demasiado alto: alternativa «Ver días y horas aquí», que carga el widget al tocarlo (no construida).
+- Si no le convence: se revierte el placement (`tiqetsWidget: true`) y el resto puede quedarse, porque solo se activa con ese campo.
+- Antes de D0: José descarga el export de 90 días de Tiqets por `tq_campaign` (baseline de E-040).
+
 ## P0 — Operación 2027 (del 26/12/2026 al 7/1/2027)
 
 Regla de la hoja de ruta: un título pasa a «2027» solo con el dato de 2027 comprobado. Si no se puede comprobar, se quita el año, sin inventar.
