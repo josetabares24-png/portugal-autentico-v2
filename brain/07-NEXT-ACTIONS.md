@@ -1,8 +1,32 @@
 # Next actions
 
-Updated: **2026-09-25**
+Updated: **2026-12-19**
 
 This is the only priority queue agents should use unless new live data invalidates it.
+
+## P0 — Operación 2027 (del 26/12/2026 al 7/1/2027)
+
+Regla de la hoja de ruta: un título pasa a «2027» solo con el dato de 2027 comprobado. Si no se puede comprobar, se quita el año, sin inventar.
+
+**Comprobado el 19/12 (búsqueda web; aml.pt, carris.pt y metrolisboa.pt no son accesibles desde el entorno):**
+- Los pases Navegante siguen igual en 2027: Municipal 30 €, Metropolitano 40 €, +65 20 €, familia 60 y 80 €. Lo decidió el Conselho Metropolitano (AML) en diciembre de 2026. Las cifras de 30 y 40 € que ya tiene la web siguen valiendo.
+- Los billetes sueltos de Carris Metropolitana (la de las afueras, no la de Lisboa) suben de media un 2,66 % el 1/1/2027.
+- Carris (Lisboa) y Metro: a 19/12 no hay tarifas sueltas de 2027 publicadas. La web dice billete 1,90 €, zapping 1,72 €, 24 h 7,25 €, contactless 1,92 € y a bordo 2,30 / 3,30 €.
+- Lisboa Card: la tienda oficial dice «precios válidos hasta el 31/03/2027».
+
+**Cuando Carris y Metro publiquen las tarifas de 2027:**
+1. Pedir a José que añada al entorno `www.metrolisboa.pt` y `www.carris.pt` (o que mande captura de las tablas).
+2. Inventario del 19/12: «1,72 €» sale 26 veces en 5 ficheros, «7,25 €» 19 veces, «1,90 €» 14, «3,30 €» 12, «1,92 €» 11, «11,40 €» 6 y «10,35 €» 3. Ficheros: `blog/[slug]/page.tsx`, `transport-guide.ts`, `editorial-transport.ts`, `editorial-pilot.ts`, `ticket-guides.ts`, `itineraries/lisboa-2-dias.ts` y `english-pilot-articles.json` (inglés, 9 apariciones de 1.72). Buscar también el formato inglés «€1.72».
+3. Navegante (212 clics en 6 meses, la página que más trae): tabla, cuentas del billete de 24 horas (el umbral de 4 o 5 viajes puede cambiar), H1 «cuánto cuesta en 2026», `descripcion` y título de la tabla. Cambio mínimo, con baseline.
+4. Metro (`seoTitle` «Metro Lisboa 2026…»), Cómo moverse por Lisboa (H1 «en 2026»), tranvía 28 («En 2026, pagar a bordo…»), presupuesto (H1 y `seoTitle` «en 2026»).
+
+**Sin depender de las tarifas (primera semana de enero):**
+- Cómo pagar en Portugal: revisar y pasar a 2027, o quitar el año.
+- Cómo moverse por Portugal: precios de CP 2027 (cp.pt sí es accesible).
+- Lisboa Card: «2026» → quitar el año o «precios hasta marzo de 2027».
+- Comer barato («revisados en 2026»): quitar el año o revisar.
+- Festivales: hacen falta las fechas de 2027 (NOS Alive, Santos Populares…). Si no están, sin año.
+- Después de Reyes: Navidad y Nochevieja. Óbidos pasa a la edición 2027 en noviembre (E-037).
 
 ## P0 — 1/12/2026: correo y aprobación de Preview
 

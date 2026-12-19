@@ -488,3 +488,17 @@ Consultas de referencia:
 - Diciembre y enero no son comparables con el resto del año.
 - Quien rechaza las cookies no ve el widget.
 - Los clics no son ventas (L-009).
+
+## E-039 — Tanda 5 (parte 1): Lisboa u Oporto y los 15 errores (en marcha), 19/12/2026
+
+**Hipótesis:** una comparación con respuesta directa, datos de tren y el nombre «Oporto» en el título sube a Lisboa u Oporto de la posición 13 a la primera página. Los 15 errores concretos mejoran el CTR de la guía de errores frente a la versión genérica.
+
+**Baseline:**
+- lisboa-vs-porto: 218 impresiones en 6 meses (17/06–16/12/2026), posición 13 (export de José del 18/12). En septiembre: 122 impresiones, 0 clics, posición 13,69.
+- errores-turistas-lisboa: no figura en el resumen guardado del export. Hay que sacar su fila del próximo export por página.
+
+**Qué mirar a 28 y 56 días desde el despliegue:** posición, impresiones y CTR de las dos URL. En Lisboa u Oporto, consultas con «oporto» frente a «porto». Clics a Cómo moverse por Portugal y a Portugal en 7 días (GA4 `article_inline_link`). Clics que llegan desde las tres páginas que ahora enlazan (Portugal, Lisboa y Gastronomía).
+
+**Riesgos:**
+- Navidad y Reyes cambian la demanda de viaje.
+- «porto» puede perder algo de visibilidad si Google ata la página a «oporto»; el texto mantiene «Porto Campanhã» y la URL.
