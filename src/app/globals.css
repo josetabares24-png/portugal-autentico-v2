@@ -1699,7 +1699,8 @@ button:active:not(:disabled) {
 
 /* Widget oficial de GetYourGuide dentro del bloque (D-103). Sin
    marco propio: el iframe trae el suyo. */
-.article-content aside.article-booking .article-gyg-widget {
+.article-content aside.article-booking .article-gyg-widget,
+.article-content aside.article-booking .article-tiqets-widget {
   margin: 0 0 1rem;
   max-width: 26rem;
 }

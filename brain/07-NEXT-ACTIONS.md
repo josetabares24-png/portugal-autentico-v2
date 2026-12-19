@@ -4,6 +4,12 @@ Updated: **2026-12-19**
 
 This is the only priority queue agents should use unless new live data invalidates it.
 
+## P0 — Widget de Tiqets publicado (D-105, E-040)
+
+- José dio el OK el 19/12 («Perfecto main»). Desde el entorno solo se puede verificar que el bloque monta el `div` y pide el loader; el iframe lo confirma José en su móvil, por el firewall de Tiqets.
+- José: export de 90 días de Tiqets por `tq_campaign` (baseline de E-040).
+- A los 28 días (16/01/2027): ventas de `web_blog_<slug>_widget` frente a `web_blog_<slug>`. Si el botón cae y el widget no lo compensa, se quita (`tiqetsWidget: true` en el placement).
+
 ## P0 — Operación 2027 (del 26/12/2026 al 7/1/2027)
 
 Regla de la hoja de ruta: un título pasa a «2027» solo con el dato de 2027 comprobado. Si no se puede comprobar, se quita el año, sin inventar.

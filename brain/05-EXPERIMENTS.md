@@ -502,3 +502,25 @@ Consultas de referencia:
 **Riesgos:**
 - Navidad y Reyes cambian la demanda de viaje.
 - «porto» puede perder algo de visibilidad si Google ata la página a «oporto»; el texto mantiene «Porto Campanhã» y la URL.
+
+## E-040 — Widget de disponibilidad de Tiqets en Pena y Jerónimos (en marcha), 19/12/2026
+
+**Estado: EN MARCHA (D-105).** José dio el visto bueno el 19/12 («Perfecto main»). D0 = 19/12/2026, despliegue en producción.
+
+**Hipótesis:** en las dos guías donde el texto ya pide elegir día y hora, ver el calendario y las horas sin salir de la página hace que más gente que acepta las cookies llegue a reservar que con el botón solo.
+
+**Baseline:** pendiente del export de 90 días del panel de Tiqets (ventas y comisión por `tq_campaign`), que José tiene que descargar: `web_blog_palacio-da-pena-entradas` y `web_blog_monasterio-jeronimos-entradas` antes de D0. Sin ese export no hay comparación honesta: las ventas de Tiqets son hoy DESCONOCIDAS, no cero.
+
+**Qué medir (panel de Tiqets, 28 y 56 días tras D0):**
+- ventas de las campañas `web_blog_<slug>_widget` de las dos guías;
+- ventas de la campaña del botón (`web_blog_<slug>`) antes y después;
+- en nuestra analítica, `affiliate_click` del botón en esos dos bloques: si cae mucho y el widget no lo compensa en ventas, se quita.
+
+**Señal de éxito:** las ventas de esos dos bloques (widget + botón) suben frente a los 28 días anteriores, con temporada comparable. Solo entonces se plantea ampliarlo a otro bloque, uno a uno.
+
+**Riesgos:**
+- Diciembre, Reyes y Semana Santa no son comparables con el resto del año.
+- Quien rechaza las cookies no ve el widget.
+- Los clics dentro del iframe no llegan a GA4; el dato bueno es el del panel de Tiqets.
+- Un bloque más alto puede restar lectura a lo que va debajo (horarios y cierres).
+

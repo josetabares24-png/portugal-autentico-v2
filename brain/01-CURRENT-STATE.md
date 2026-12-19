@@ -1,3 +1,15 @@
+## 19 diciembre 2026 — Widget de Tiqets en Pena y Jerónimos (D-105, E-040)
+
+José: «Si tú crees conveniente hazlo, piensa bien». Lo vio en la Preview y respondió «Perfecto main»: publicado tal cual. Es el calendario de Tiqets (día y hora) encima del botón, solo con cookies aceptadas, en dos guías:
+- Palacio da Pena;
+- Jerónimos.
+
+En el resto de bloques de Tiqets, no (razones en D-105).
+
+Hallazgo: el widget de Tiqets nunca se había usado. `/comprar-entradas` usa tarjetas propias (D-042); la nota de D-103 que decía lo contrario está corregida.
+
+El firewall de Tiqets bloquea los navegadores automáticos: el «después» se revisa en la Preview desde el móvil. Capturas del «antes» en `docs/qa/2026-12-19-tiqets/`.
+
 ## 19 diciembre 2026 (noche) — Tanda 5, parte 1: Lisboa u Oporto y los 15 errores (D-104, E-039)
 
 José se fue a dormir con «púleme la web, confío en ti». Publicado (solo texto, sin cambios de diseño):
@@ -17,7 +29,7 @@ José vio las capturas y pidió «ese tipo de estilo y widget por toda la web».
 - paseo gastronómico en Time Out Market y Gastronomía;
 - fado en la guía de fado.
 
-Solo con cookies aceptadas. Los bloques de Tiqets, GuruWalk y Stay22 no cambian: el siguiente paso sería proponer el widget de Tiqets, con capturas. Capturas en `docs/qa/2026-12-19-gyg/`.
+Solo con cookies aceptadas. Los bloques de Tiqets, GuruWalk y Stay22 no cambian. El widget de Tiqets se propone aparte (D-105). Capturas en `docs/qa/2026-12-19-gyg/`.
 
 En producción desde el merge `c9bf71c` («Quiero que dejes todo listo en main»). Verificado: 12 smokes contra el dominio sin fallos, widget visible en los 7 artículos (móvil y ordenador) y sin errores de ejecución. Detalle en D-103.
 

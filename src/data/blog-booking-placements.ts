@@ -74,6 +74,14 @@ export interface BlogBookingPlacement {
    * «Excursiones desde Lisboa» a petición de José (D-103).
    */
   gygWidgetTourId?: string;
+  /**
+   * Solo productos de Tiqets: pinta su widget oficial de disponibilidad
+   * (día y hora) encima del botón, con consentimiento. El id del producto
+   * sale del propio enlace (`-p<id>/`), así que el widget no puede vender
+   * otra entrada distinta de la del botón. Propuesta D-105: piloto en las
+   * dos guías donde el texto ya pide elegir día y hora.
+   */
+  tiqetsWidget?: boolean;
 }
 
 export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
@@ -89,6 +97,8 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'product', productId: 'pena-tiqets' },
       position: 'after-summary',
+      // «La hora que eliges…»: el widget de Tiqets enseña esas horas (D-105).
+      tiqetsWidget: true,
       intro:
         'La hora que eliges es la de entrada al palacio. Cuenta también la subida desde la puerta del parque. La entrada de Tiqets incluye el palacio y el parque y no admite cambios ni devoluciones. Si vas con menores de 18 a partir de enero, compra en la web oficial: allí sus entradas son gratis.',
     },
@@ -175,6 +185,8 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'product', productId: 'jeronimos' },
       position: 'after-summary',
+      // «Para el claustro, elige día y hora»: el widget lo deja hacer aquí (D-105).
+      tiqetsWidget: true,
       intro:
         'Para entrar en la iglesia no necesitas este billete. Para el claustro, elige día y hora. La entrada de Tiqets no se puede cambiar ni devolver.',
     },
