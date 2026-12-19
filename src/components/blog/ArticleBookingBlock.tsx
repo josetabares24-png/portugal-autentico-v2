@@ -4,6 +4,9 @@ import { ArrowUpRight } from 'lucide-react';
 import { BookingAnchor } from '@/components/afiliados/BookingAnchor';
 import Link from 'next/link';
 import { ArticleFreeTourDates } from './ArticleFreeTourDates';
+import GetYourGuideScript from '@/components/afiliados/GetYourGuideScript';
+import { GetYourGuideWidget } from '@/components/afiliados/GetYourGuideWidget';
+import { useCookieConsent } from '@/lib/consent';
 
 /*
  * Bloque de reserva dentro de un artículo.
@@ -44,6 +47,11 @@ export interface ArticleBookingBlockProps {
   options?: { id: string; label: string; url: string; campaign: string }[];
   /** Free tour: horas de GuruWalk para una fecha antes del botón (D-097). */
   liveDates?: boolean;
+  /**
+   * Widget oficial de GetYourGuide de la misma actividad que el botón. Solo
+   * con consentimiento (su script mide); sin él, el bloque queda como siempre.
+   */
+  gygWidget?: { tourId: string; campaign: string; fallbackHref: string };
 }
 
 const PARTNER_LABEL: Record<ArticleBookingBlockProps['partner'], string> = {
@@ -68,8 +76,10 @@ export function ArticleBookingBlock({
   disclosure = 'full',
   options,
   liveDates = false,
+  gygWidget,
   slot = 'body',
 }: ArticleBookingBlockProps) {
+  const consent = useCookieConsent();
   return (
     <aside id={`reserva-${contentId}`} data-cta-slot={slot} className="article-booking not-prose my-6 scroll-mt-28 border-l-2 border-terracotta pl-5">
       <div>
@@ -79,6 +89,12 @@ export function ArticleBookingBlock({
         <p className="article-booking-intro">{intro}</p>
         {liveDates && partner === 'guruwalk' && (
           <ArticleFreeTourDates articleSlug={articleSlug} contentId={contentId} campaign={campaign} slot={slot} />
+        )}
+        {gygWidget && partner === 'getyourguide' && consent && (
+          <div className="article-gyg-widget">
+            <GetYourGuideScript />
+            <GetYourGuideWidget tourIds={gygWidget.tourId} campaign={gygWidget.campaign} fallbackHref={gygWidget.fallbackHref} />
+          </div>
         )}
         {options && options.length > 0 ? (
           <ul className="article-booking-options grid grid-cols-2 gap-2" role="list">

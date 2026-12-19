@@ -1308,3 +1308,12 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **Merge:** commit `76ae6a5` en main (merge sin fast-forward de la rama, mismo árbol que el probado). Producción READY en Vercel (`dpl_2M9ochqrP3Nc7z3Vg4nXVWwKXRYi`). El despliegue anterior (`833ada8`) queda como punto de vuelta atrás.
 - **Verificado en producción el 18/12:** 11 smokes contra estabaenlisboa.com sin fallos (titles, seo-migration con 2.013 comprobaciones, 148 URL y 20 redirecciones, sitemap, blog, editorial-navigation, technical-quality, free-tours, english-pilot, grok-rendered, itineraries y activities). La URL de Cristiano responde 301 a Cascais; alojamiento, Óbidos, Pena y Nochevieja sirven sus títulos nuevos; el widget de GetYourGuide no aparece; ningún error de ejecución en Vercel en los 30 minutos siguientes.
 - **D0 de E-032 a E-037:** 18/12/2026.
+
+## D-103 — Widget oficial de GetYourGuide en «Excursiones desde Lisboa», 19/12/2026
+
+**José:** «Súbelo», justo después de que se le dijera que lo único que no se había subido era el widget de prueba de GetYourGuide.
+
+- **Qué es:** el widget oficial de GetYourGuide de la excursión a Sintra, Pena, Regaleira, Cabo da Roca y Cascais (`t440176`, la misma actividad que el botón), dentro del bloque de reserva de «Excursiones desde Lisboa». Solo aparece tras aceptar las cookies. Es el código de `e42f0e1`, que se había retirado antes del merge de D-102.
+- **Conflicto que se señala:** la regla de la pasarela del viajero (sept. 2026, en este archivo) dice «keep the single official GetYourGuide widget only in `Qué ver`». D-097 dejó GetYourGuide «descartado por ahora» por falta de datos de conversión. No es una decisión LOCKED; la decide José.
+- **Medición:** los clics dentro del iframe no llegan a nuestro `affiliate_click`. Solo se ven en el panel de GetYourGuide, con la campaña `blog_excursiones-desde-lisboa_widget`. El botón del bloque sigue midiéndose como siempre.
+- **Estado:** preparado en la rama, con QA sin fallos. Pendiente de la confirmación de José antes del merge.

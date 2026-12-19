@@ -103,6 +103,13 @@ export function resolveBookingBlocks(
       contentId,
       linkPlacement: link.usedPlacement,
       articleSlug: slug,
+      ...(placement.gygWidgetTourId && link.provider === 'getyourguide' ? {
+        gygWidget: {
+          tourId: placement.gygWidgetTourId,
+          campaign: `${surface}_${slug}_widget`,
+          fallbackHref: url,
+        },
+      } : {}),
       beforeHeading: placement.beforeHeading,
       position: placement.position,
     }];

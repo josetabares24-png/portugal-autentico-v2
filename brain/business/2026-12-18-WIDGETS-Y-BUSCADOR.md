@@ -81,3 +81,4 @@ José pidió ver los widgets: «me interesa los widgets mándame una previa a ve
 - **Estado.** Es maqueta para decidir. No está autorizada para producción.
 
 - **Retirada antes del merge (18/12, D-102).** José autorizó publicar D-097 a D-101, pero la maqueta no formaba parte de esas decisiones y GetYourGuide sigue descartado por ahora (L-009). El código se quitó antes de fusionar; vuelve revirtiendo el commit de retirada si José lo aprueba.
+- **Vuelve a la rama (19/12, D-103).** José pidió «Súbelo». El código está restaurado y probado; se fusiona cuando confirme, sabiendo que contradice la regla de «widget solo en Qué ver».
