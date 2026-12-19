@@ -8,7 +8,7 @@ En el resto de bloques de Tiqets, no (razones en D-105).
 
 Hallazgo: el widget de Tiqets nunca se había usado. `/comprar-entradas` usa tarjetas propias (D-042); la nota de D-103 que decía lo contrario está corregida.
 
-El firewall de Tiqets bloquea los navegadores automáticos: el «después» se revisa en la Preview desde el móvil. Capturas del «antes» en `docs/qa/2026-12-19-tiqets/`.
+En producción desde el merge `47e9234`, verificado: 12 smokes sin fallos, bloque correcto con y sin cookies y sin errores de ejecución. El firewall de Tiqets bloquea los navegadores automáticos, así que el iframe lo confirma José en su móvil. Capturas del «antes» en `docs/qa/2026-12-19-tiqets/`.
 
 ## 19 diciembre 2026 (noche) — Tanda 5, parte 1: Lisboa u Oporto y los 15 errores (D-104, E-039)
 
