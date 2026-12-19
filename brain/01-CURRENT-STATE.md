@@ -1,3 +1,12 @@
+## 19 diciembre 2026 (noche) — Tanda 5, parte 1: Lisboa u Oporto y los 15 errores (D-104, E-039)
+
+José se fue a dormir con «púleme la web, confío en ti». Publicado (solo texto, sin cambios de diseño):
+- **Lisboa u Oporto:** reescrita con respuesta directa, tabla de 6 filas, tiempos de tren del horario de CP vigente desde el 13/12 y 4 FAQ. Misma URL.
+- **15 errores al visitar Lisboa:** 15 errores concretos (cierres de los lunes y del 1/1, pagar el tranvía a bordo, una Navegante por persona, couvert, hora de cenar…). Ya no repite tarifas de 2026.
+- **Tres enlaces internos:** hacia Lisboa u Oporto, hacia los 15 errores y hacia Vinos portugueses.
+
+Operación 2027: los títulos con precios **no** se tocan todavía. Carris y Metro no han publicado las tarifas de 2027; los pases siguen a 30 y 40 €. Checklist en `07-NEXT-ACTIONS.md`.
+
 ## 19 diciembre 2026 — Widget oficial de GetYourGuide en 7 bloques (D-103, E-038)
 
 José vio las capturas y pidió «ese tipo de estilo y widget por toda la web». Se publica el widget de GetYourGuide (foto, título, duración y nota, encima del botón) en los 7 bloques que ya vendían una actividad de GetYourGuide:

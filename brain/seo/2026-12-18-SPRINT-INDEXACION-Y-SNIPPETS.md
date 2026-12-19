@@ -272,3 +272,10 @@ José: «Si» a la tanda 3 propuesta (Regaleira, Pena, Jerónimos y manuelino) y
 - smokes sin fallos: titles, seo-migration (148 URL, 20 redirecciones), sitemap, blog, editorial-navigation, technical-quality, free-tours, tiqets, grok-redesign, grok-rendered (26: una comprobación menos porque salió la ficha de fotos de Cristiano), english-pilot, activities, traveler-guides, itineraries y calculadora;
 - tests: booking-search, editorial-date, analytics y free-tour-options;
 - la URL de Cristiano responde 301 a `/blog/que-ver-cascais-desde-lisboa`.
+
+## 12. Tanda 5, parte 1 (D-104, E-039), 19/12/2026
+
+- **Lisboa u Oporto.** Título y meta con «Oporto», que es como se busca en España, y una respuesta en la primera frase: «Primera vez y cuatro días o menos: Lisboa». Tiempos de tren del horario de CP del 13/12. Antes: 218 impresiones en 6 meses, posición 13.
+- **15 errores.** Meta con cuatro errores concretos en lugar de «Consejos actualizados para 2026», que caducaba el 1/1.
+- **Enlaces:** tres nuevos, cada uno donde responde a la siguiente pregunta del lector.
+- **Operación 2027.** No se cambia ningún título con precio: falta la tarifa suelta de 2027 de Carris y Metro. Checklist en `07-NEXT-ACTIONS.md`.
