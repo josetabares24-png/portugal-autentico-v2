@@ -8,6 +8,8 @@ José vio las capturas y pidió «ese tipo de estilo y widget por toda la web».
 
 Solo con cookies aceptadas. Los bloques de Tiqets, GuruWalk y Stay22 no cambian: el siguiente paso sería proponer el widget de Tiqets, con capturas. Capturas en `docs/qa/2026-12-19-gyg/`.
 
+En producción desde el merge `c9bf71c` («Quiero que dejes todo listo en main»). Verificado: 12 smokes contra el dominio sin fallos, widget visible en los 7 artículos (móvil y ordenador) y sin errores de ejecución. Detalle en D-103.
+
 ## 18 diciembre 2026 (noche) — D-097 a D-101 publicados en main (D-102)
 
 José: «Termina todo y main». Se fusiona la rama `claude/peaceful-galileo-7kbdde` con:
