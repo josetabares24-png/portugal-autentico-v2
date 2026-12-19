@@ -1308,3 +1308,19 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **Merge:** commit `76ae6a5` en main (merge sin fast-forward de la rama, mismo árbol que el probado). Producción READY en Vercel (`dpl_2M9ochqrP3Nc7z3Vg4nXVWwKXRYi`). El despliegue anterior (`833ada8`) queda como punto de vuelta atrás.
 - **Verificado en producción el 18/12:** 11 smokes contra estabaenlisboa.com sin fallos (titles, seo-migration con 2.013 comprobaciones, 148 URL y 20 redirecciones, sitemap, blog, editorial-navigation, technical-quality, free-tours, english-pilot, grok-rendered, itineraries y activities). La URL de Cristiano responde 301 a Cascais; alojamiento, Óbidos, Pena y Nochevieja sirven sus títulos nuevos; el widget de GetYourGuide no aparece; ningún error de ejecución en Vercel en los 30 minutos siguientes.
 - **D0 de E-032 a E-037:** 18/12/2026.
+
+## D-103 — Widget oficial de GetYourGuide en los bloques que venden una actividad de GetYourGuide, 19/12/2026
+
+**José:** «Súbelo» (sobre el widget de prueba que había quedado fuera de D-102) y, tras ver las capturas antes/después: «Ahhhh así si. Ese tipo de estilo y widget es lo que quieres [quiero] por toda la web».
+
+- **Qué es:** el widget oficial de GetYourGuide (foto, título, duración y nota) dentro del bloque de reserva, encima del botón, con la misma actividad que el botón. Solo aparece tras aceptar las cookies; sin ellas, el bloque queda como antes. Código de `e42f0e1` (opción `gygWidgetTourId`), retirado antes de D-102 y recuperado aquí.
+- **Dónde (7 bloques en 7 artículos):**
+  - Excursión a Sintra, Pena, Regaleira, Cabo da Roca y Cascais (`t440176`): excursiones-desde-lisboa, sintra-desde-lisboa y palacio-da-pena-entradas.
+  - Fátima, Batalha, Nazaré y Óbidos (`t67767`): obidos-vila-natal.
+  - Paseo gastronómico (`t603`, resuelto desde `gyg.me/9USjIETP`): time-out-market-lisboa y gastronomia-portuguesa-guia.
+  - Espectáculo de fado y vino (`t887435`, resuelto desde `gyg.me/8aL5dndR`): donde-escuchar-fado-autentico.
+- **Dónde no:** los bloques de Tiqets (Oceanário, Jerónimos, Pena, Lisboa Card…), los free tours de GuruWalk y Stay22. Venden otro producto u otro proveedor; poner ahí una actividad de GetYourGuide recomendaría algo distinto del botón. El equivalente sería el widget de disponibilidad de Tiqets, que tiene otro aspecto: se propone aparte, con capturas. `/comprar-entradas` ya usa los dos widgets oficiales.
+- **Regla que sustituye:** «keep the single official GetYourGuide widget only in `Qué ver`» (pasarela del viajero, sept. 2026) y el «GetYourGuide, descartado por ahora» de D-097 dejan de valer para estos bloques. No eran LOCKED; José decide.
+- **Medición:** los clics dentro del iframe no llegan a nuestro `affiliate_click`. Se ven en el panel de GetYourGuide por campaña: `blog_<slug>_widget` para el widget, frente a la campaña del botón de cada bloque. Ver E-038.
+- **L-003:** capturas antes/después de los 7 bloques en móvil y ordenador, con las cookies aceptadas, en `docs/qa/2026-12-19-gyg/`. En móvil cada bloque pasa de unos 250–340 px a unos 625–740 px de alto. El widget trae su propio texto «Únase a nuestro programa de afiliados de viajes», que no se puede quitar. Para las capturas se añadieron al entorno `widget.getyourguide.com`, `cdn.getyourguide.com` y `gyg.me`, con permiso de José.
+- **QA:** typecheck, lint, build, 15 smokes y 4 tests sin fallos. Durante el trabajo un `gygWidgetTourId` cayó por error en un bloque de Tiqets del Oceanário (sin efecto, porque solo se pinta con GetYourGuide); se corrigió y se auditó cada bloque contra su producto.

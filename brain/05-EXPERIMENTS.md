@@ -468,3 +468,23 @@ Consultas de referencia:
 - «Dónde alojarse en Lisboa» es una consulta muy disputada (medios grandes y Booking). Puede no moverse aunque la guía sea mejor.
 - Los clics no son ventas (L-009).
 - En noviembre de 2027, el título de Óbidos debe pasar a la edición 2027.
+
+## E-038 — Widget oficial de GetYourGuide en 7 bloques (en marcha), 19/12/2026
+
+**Estado: EN MARCHA (D-103).** D0 = 19/12/2026, merge en main y despliegue en producción.
+
+**Hipótesis:** con foto, nota y duración a la vista, más gente que acepta las cookies entra en la ficha y reserva que con el botón solo.
+
+**Baseline:** pendiente del export de 90 días del panel de GetYourGuide que José tiene que descargar (clics, reservas y comisión por campaña de cada bloque antes del 19/12). Sin ese export no hay comparación honesta.
+
+**Qué medir (panel de GetYourGuide, 28 días tras D0):**
+- clics y reservas de las campañas `blog_<slug>_widget` de los 7 artículos;
+- clics y reservas de la campaña del botón de esos bloques, antes y después;
+- en nuestra analítica, `affiliate_click` del botón en esos bloques: si cae mucho y el widget no lo compensa en reservas, se quita.
+
+**Señal de éxito:** las reservas de esos 7 bloques (widget + botón) suben frente a los 28 días anteriores, con temporada comparable.
+
+**Riesgos:**
+- Diciembre y enero no son comparables con el resto del año.
+- Quien rechaza las cookies no ve el widget.
+- Los clics no son ventas (L-009).

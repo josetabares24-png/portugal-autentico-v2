@@ -68,6 +68,12 @@ export interface BlogBookingPlacement {
    * una fecha (mismos tours y enlaces que /free-tours-lisboa). D-097.
    */
   liveDates?: boolean;
+  /**
+   * Solo productos de GetYourGuide: id de actividad (`t…` sin la t) para
+   * pintar su widget oficial en el bloque, con consentimiento. Publicado en
+   * «Excursiones desde Lisboa» a petición de José (D-103).
+   */
+  gygWidgetTourId?: string;
 }
 
 export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
@@ -89,6 +95,8 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'product', productId: 'sintra-completa' },
       beforeHeading: 'que-dia-ir-mira-el-tiempo',
+      // Misma actividad que el enlace (t440176): widget oficial de GYG (D-103).
+      gygWidgetTourId: '440176',
       intro:
         'Si prefieres no cuadrar tren, autobús y hora de entrada, hay excursiones de día completo desde Lisboa. Mira en la ficha si incluyen la entrada a la Pena y cuánto tiempo dejan allí.',
     },
@@ -114,6 +122,8 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
       // desde Lisboa» (pantalla 8-9); ahora va justo antes. No va arriba del
       // todo porque la excursión no incluye la Vila Natal.
       beforeHeading: 'como-ir-desde-lisboa-autobus-rapida-verde-desde-campo-grande',
+      // Misma actividad que el enlace (t67767): widget oficial de GYG (D-103).
+      gygWidgetTourId: '67767',
       intro:
         'Si no quieres cuadrar el autobús (en esta guía tienes cómo ir por tu cuenta), hay excursiones guiadas de un día que paran en Óbidos. Esta termina allí después de Fátima, Batalha y Nazaré, con poco tiempo en el pueblo y sin la entrada a la Vila Natal: compruébalo en la ficha antes de reservar.',
     },
@@ -203,6 +213,8 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
       // pantalla 7-8). No va arriba del todo porque no es la respuesta a la
       // búsqueda: el mercado no se reserva.
       beforeHeading: 'menu-y-puestos-que-comida-hay-y-cuanto-puedes-gastar',
+      // Misma actividad que el enlace (t603): widget oficial de GYG (D-103).
+      gygWidgetTourId: '603',
       intro:
         'Si más que un food hall buscas probar cocina portuguesa con alguien que te explique qué pides, un tour gastronómico es otra forma de hacerlo. No es lo mismo que comer en el mercado: revisa en la ficha qué incluye.',
     },
@@ -213,6 +225,8 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
   'gastronomia-portuguesa-guia': [
     {
       offer: { type: 'product', productId: 'tour-gastronomico' },
+      // Misma actividad que el enlace (t603): widget oficial de GYG (D-103).
+      gygWidgetTourId: '603',
       intro:
         'Si prefieres probar varios de estos platos en una tarde y que alguien te explique qué es cada uno, un tour gastronómico lo resuelve. No sustituye a la tasca del mediodía: es otra forma de empezar.',
     },
@@ -323,6 +337,8 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'product', productId: 'sintra-completa' },
       beforeHeading: 'que-comprobar-la-noche-anterior',
+      // Misma actividad que el enlace (t440176): widget oficial de GYG (D-103).
+      gygWidgetTourId: '440176',
       intro: 'Si prefieres salir de Lisboa con el transporte organizado, compara el punto de encuentro y las entradas incluidas con lo que pagarías por libre.',
     },
   ],
@@ -330,6 +346,8 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'product', productId: 'sintra-completa' },
       beforeHeading: '2-cascais-medio-dia-que-sabe-a-mas',
+      // Misma actividad que el enlace (t440176): widget oficial de GYG (D-103).
+      gygWidgetTourId: '440176',
       intro: 'Si solo tienes un día, mira cuánto tiempo deja la excursión en cada parada y qué monumentos se pagan aparte.',
     },
   ],
@@ -350,6 +368,8 @@ export const BLOG_BOOKING_PLACEMENTS: Record<string, BlogBookingPlacement[]> = {
     {
       offer: { type: 'product', productId: 'fado' },
       beforeHeading: 'como-comportarse-durante-el-fado',
+      // Misma actividad que el enlace (t887435): widget oficial de GYG (D-103).
+      gygWidgetTourId: '887435',
       intro: 'Si ya tienes mesa para cenar, mira a qué hora empieza la sesión y cuánto dura. Comprueba qué incluye la entrada antes de contar con la cena.',
     },
   ],

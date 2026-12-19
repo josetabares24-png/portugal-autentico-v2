@@ -1,3 +1,13 @@
+## 19 diciembre 2026 — Widget oficial de GetYourGuide en 7 bloques (D-103, E-038)
+
+José vio las capturas y pidió «ese tipo de estilo y widget por toda la web». Se publica el widget de GetYourGuide (foto, título, duración y nota, encima del botón) en los 7 bloques que ya vendían una actividad de GetYourGuide:
+- excursión a Sintra en Excursiones, Sintra y Pena;
+- Fátima y Óbidos en la página de Óbidos;
+- paseo gastronómico en Time Out Market y Gastronomía;
+- fado en la guía de fado.
+
+Solo con cookies aceptadas. Los bloques de Tiqets, GuruWalk y Stay22 no cambian: el siguiente paso sería proponer el widget de Tiqets, con capturas. Capturas en `docs/qa/2026-12-19-gyg/`.
+
 ## 18 diciembre 2026 (noche) — D-097 a D-101 publicados en main (D-102)
 
 José: «Termina todo y main». Se fusiona la rama `claude/peaceful-galileo-7kbdde` con:
