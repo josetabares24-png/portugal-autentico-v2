@@ -1345,3 +1345,5 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 - **No se hizo:** playas-cerca-lisboa (temporada de verano; sus fuentes no son accesibles desde el entorno) ni lisboa-en-pareja (sin señal). `/quiz` sigue en 404 a propósito (D-098) y la URL .html de Oriente ya redirige.
 - **L-003:** solo texto y bloques que ya existen (párrafo, lista, tabla, enlace, FAQ); ningún cambio de diseño. Capturas antes/después en móvil y ordenador en `docs/qa/2026-12-19-tanda5/`.
 - **Medición:** E-039.
+- **Publicado y verificado (19/12):** merge `fdfe925`, deploy de producción `dpl_2914BuaE7o2rvswahbiyjtH38HKu`. 12 smokes contra estabaenlisboa.com sin fallos (seo-migration: 2.014 comprobaciones, 148 URL del sitemap). Título, meta y enlaces nuevos servidos y sin errores de ejecución. Páginas 34 y 35 añadidas a la carpeta de revisión de Notion. Punto de vuelta atrás: `c9bf71c`.
+- **El título del Metro no se toca esta noche.** Se cambió el 25/10 (D-079) y lleva «2026». Se decide en la operación 2027 con el export de consultas por página: en posición 8,5 para una búsqueda de navegación como «metro lisboa», un CTR bajo puede ser normal.

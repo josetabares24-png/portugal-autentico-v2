@@ -7,6 +7,8 @@ José se fue a dormir con «púleme la web, confío en ti». Publicado (solo tex
 
 Operación 2027: los títulos con precios **no** se tocan todavía. Carris y Metro no han publicado las tarifas de 2027; los pases siguen a 30 y 40 €. Checklist en `07-NEXT-ACTIONS.md`.
 
+En producción desde el merge `fdfe925`, verificado: 12 smokes contra el dominio sin fallos y sin errores de ejecución. En Notion, páginas 34 y 35 de la carpeta de revisión.
+
 ## 19 diciembre 2026 — Widget oficial de GetYourGuide en 7 bloques (D-103, E-038)
 
 José vio las capturas y pidió «ese tipo de estilo y widget por toda la web». Se publica el widget de GetYourGuide (foto, título, duración y nota, encima del botón) en los 7 bloques que ya vendían una actividad de GetYourGuide:
