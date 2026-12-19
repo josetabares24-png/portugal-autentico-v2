@@ -1,10 +1,10 @@
-## 19 diciembre 2026 — Propuesta: widget de Tiqets en Pena y Jerónimos (D-105, E-040), SIN PUBLICAR
+## 19 diciembre 2026 — Widget de Tiqets en Pena y Jerónimos (D-105, E-040)
 
-José: «Si tú crees conveniente hazlo, piensa bien». Preparado en la rama, solo en Preview, a la espera de su visto bueno visual. Es el calendario de Tiqets (día y hora) encima del botón, solo con cookies aceptadas, en dos guías:
+José: «Si tú crees conveniente hazlo, piensa bien». Lo vio en la Preview y respondió «Perfecto main»: publicado tal cual. Es el calendario de Tiqets (día y hora) encima del botón, solo con cookies aceptadas, en dos guías:
 - Palacio da Pena;
 - Jerónimos.
 
-En el resto de bloques de Tiqets, no (razones en D-105). Producción no cambia.
+En el resto de bloques de Tiqets, no (razones en D-105).
 
 Hallazgo: el widget de Tiqets nunca se había usado. `/comprar-entradas` usa tarjetas propias (D-042); la nota de D-103 que decía lo contrario está corregida.
 

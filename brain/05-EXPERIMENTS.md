@@ -503,9 +503,9 @@ Consultas de referencia:
 - Navidad y Reyes cambian la demanda de viaje.
 - «porto» puede perder algo de visibilidad si Google ata la página a «oporto»; el texto mantiene «Porto Campanhã» y la URL.
 
-## E-040 — Widget de disponibilidad de Tiqets en Pena y Jerónimos (propuesto), 19/12/2026
+## E-040 — Widget de disponibilidad de Tiqets en Pena y Jerónimos (en marcha), 19/12/2026
 
-**Estado: PROPUESTO (D-105).** No empieza hasta que José dé el visto bueno visual y se publique. D0 = día del despliegue.
+**Estado: EN MARCHA (D-105).** José dio el visto bueno el 19/12 («Perfecto main»). D0 = 19/12/2026, despliegue en producción.
 
 **Hipótesis:** en las dos guías donde el texto ya pide elegir día y hora, ver el calendario y las horas sin salir de la página hace que más gente que acepta las cookies llegue a reservar que con el botón solo.
 

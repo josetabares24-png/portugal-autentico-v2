@@ -1350,7 +1350,7 @@ Pendiente de José: clave de Brevo (401 en `/api/contact`) y export de GSC del 2
 
 ## D-105 — Widget de disponibilidad de Tiqets en las guías de entradas de Pena y Jerónimos (propuesta), 19/12/2026
 
-**Estado: PROPUESTA, sin publicar.** Rama `claude/peaceful-galileo-7kbdde`, solo en Preview. Falta el visto bueno visual de José (L-003). José: «Si tú crees conveniente hazlo, piensa bien», en respuesta a la oferta de preparar el widget de Tiqets con el estilo del de GetYourGuide que le gustó (D-103).
+**Estado: APROBADA y publicada (19/12).** José vio la Preview en su móvil y respondió «Perfecto main» (visto bueno visual, L-003): tal cual, widget visible, no la variante «al tocar». José: «Si tú crees conveniente hazlo, piensa bien», en respuesta a la oferta de preparar el widget de Tiqets con el estilo del de GetYourGuide que le gustó (D-103).
 
 - **Qué es:** el widget oficial de disponibilidad de Tiqets (calendario y horas) encima del botón, en el bloque de reserva. Es la misma entrada que el botón: el id sale del propio enlace (`-p<id>/`), así que no puede vender otra cosa. Solo con cookies aceptadas, como el de GetYourGuide. Sin consentimiento, el bloque queda exactamente igual que hoy.
 - **Dónde sí (piloto de 2):**
