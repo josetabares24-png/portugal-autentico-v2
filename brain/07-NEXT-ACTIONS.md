@@ -13,6 +13,8 @@ Regla de la hoja de ruta: un título pasa a «2027» solo con el dato de 2027 co
 - Los billetes sueltos de Carris Metropolitana (la de las afueras, no la de Lisboa) suben de media un 2,66 % el 1/1/2027.
 - Carris (Lisboa) y Metro: a 19/12 no hay tarifas sueltas de 2027 publicadas. La web dice billete 1,90 €, zapping 1,72 €, 24 h 7,25 €, contactless 1,92 € y a bordo 2,30 / 3,30 €.
 - Lisboa Card: la tienda oficial dice «precios válidos hasta el 31/03/2027».
+- CP, trenes urbanos de Lisboa (Sintra, Cascais): el PDF oficial sigue «em vigor desde 1 de janeiro de 2026» a 19/12 (ida y vuelta Lisboa–Sintra o Cascais 5,10 €). Volver a mirarlo después del 1/1 en `cp.pt/info/documents/d/cp/precos-comboios-urbanos-lisboa`.
+- Nochevieja: comprobado el 19/12 en Visit Lisboa que el programa de 2026/27 del artículo es el oficial (m80 21:30, drones 23:55, fuegos 00:00, Mizzy Miles 00:10).
 
 **Cuando Carris y Metro publiquen las tarifas de 2027:**
 1. Pedir a José que añada al entorno `www.metrolisboa.pt` y `www.carris.pt` (o que mande captura de las tablas).
