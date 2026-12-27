@@ -8,8 +8,8 @@ import type { TravelPillarGuide } from '@/components/traveler/TravelPillarPage';
  * cada medio; esta da los precios oficiales en una tabla y manda a la guía
  * que resuelve cada caso.
  *
- * Precios: tarifas 2026 de Carris, Metro de Lisboa y CP y tabla de precios
- * de Lisboa Card (abril 2026 - marzo 2027), comprobadas el 9/10/2026.
+ * Precios: tarifas 2027 de Carris, Metro de Lisboa y CP y tabla de precios
+ * de Lisboa Card (abril 2026 - marzo 2027), comprobadas el 27/12/2026.
  * Si cambia alguna, se cambia aquí y en la fecha de `dateModified`.
  */
 export const transportGuide = {
@@ -17,17 +17,17 @@ export const transportGuide = {
   eyebrow: 'Billetes, precios y trayectos',
   title: 'Transporte en Lisboa',
   description:
-    'Transporte en Lisboa en 2026: qué billete comprar, precios oficiales de metro, bus, tranvía y tren, y cómo ir desde el aeropuerto o a Sintra y Cascais.',
+    'Transporte en Lisboa: qué billete comprar, precios oficiales de metro, bus, tranvía y tren, y cómo ir desde el aeropuerto o a Sintra y Cascais.',
   lead:
     'Lo que he escrito sobre moverse por Lisboa, reunido en una página: qué billete comprar, cuánto cuesta cada trayecto y qué guía leer para cada caso.',
   shortAnswer:
-    'Compra una tarjeta Navegante ocasional por persona (0,50 €) y cárgala con zapping. Cada viaje en metro, autobús o tranvía te sale a 1,72 €, y el tren a Sintra o Cascais a 2,05 €. Del aeropuerto sale la Línea Roja del metro; para la Baixa o Alfama tendrás que cambiar de línea.',
+    'Compra una tarjeta Navegante ocasional por persona (0,50 €) y cárgala con zapping. Desde el 1 de enero de 2027, cada viaje en metro, autobús o tranvía te sale a 1,79 €, y el tren a Sintra o Cascais a 2,15 €. Del aeropuerto sale la Línea Roja del metro; para la Baixa o Alfama tendrás que cambiar de línea.',
   heroImage: '/images/lisboa-originales/tranvia-turistico-baixa-lisboa-02.webp',
   heroAlt: 'Tranvía amarillo por una calle de la Baixa de Lisboa',
   heroWidth: 900,
   heroHeight: 675,
   datePublished: '2026-10-09',
-  dateModified: '2026-10-09',
+  dateModified: '2026-12-27',
   topics: [
     'Transporte en Lisboa',
     'Metro de Lisboa',
@@ -39,7 +39,7 @@ export const transportGuide = {
     {
       label: 'Qué billete comprar',
       title: 'Navegante con zapping',
-      text: 'Una tarjeta por persona, 0,50 €. Con zapping pagas 1,72 € por viaje en metro, bus y tranvía. Pagando el tranvía a bordo, 3,30 €.',
+      text: 'Una tarjeta por persona, 0,50 €. Desde enero de 2027, con zapping pagas 1,79 € por viaje en metro, bus y tranvía. Pagando el tranvía a bordo, 3,50 €.',
     },
     {
       label: 'Desde el aeropuerto',
@@ -49,37 +49,37 @@ export const transportGuide = {
     {
       label: 'Un día de mucho moverte',
       title: 'Billete de 24 horas',
-      text: '7,25 € en Carris y Metro. Compensa a partir del quinto viaje del día: con cuatro, el zapping sigue saliendo más barato.',
+      text: 'Desde enero de 2027: 7,55 € en Carris y Metro. Compensa a partir del quinto viaje del día: con cuatro, el zapping sigue saliendo más barato.',
     },
     {
       label: 'Sintra o Cascais',
       title: 'Tren de CP',
-      text: 'A Sintra desde Rossio y a Cascais desde Cais do Sodré. 2,55 € el billete sencillo, o 2,05 € con zapping en la misma Navegante.',
+      text: 'A Sintra desde Rossio y a Cascais desde Cais do Sodré. Desde enero de 2027: 2,60 € el billete sencillo, o 2,15 € con zapping en la misma Navegante.',
     },
   ],
   sections: [
     {
       id: 'precios',
-      eyebrow: 'Tarifas oficiales 2026',
+      eyebrow: 'Tarifas oficiales desde enero de 2027',
       title: 'Precios del transporte en Lisboa',
       intro:
-        'Son las tarifas de adulto que publican Carris, Metro de Lisboa y CP para 2026, y las de la Lisboa Card. Las comprobé el 9 de octubre de 2026.',
+        'Tarifas de adulto de Carris, Metro y CP desde el 1 de enero de 2027. Hasta el 31 de diciembre de 2026: sencillo 1,90 €, zapping 1,72 € (CP 2,05 €), contactless 1,92 €, 24 h 7,25 €, con barco 10,35 €, con CP 11,40 €, tren sencillo a Sintra o Cascais 2,55 €, bus a bordo 2,30 €, tranvía 3,30 € y ascensores 4,30 €. La Lisboa Card mantiene su tarifa de temporada 2026–2027.',
       table: {
-        caption: 'Precios oficiales consultados el 9 de octubre de 2026. Fuentes al final de la página.',
+        caption: 'Tarifas de transporte desde el 1 de enero de 2027. Fuentes al final de la página.',
         columns: ['Billete', 'Precio', 'Para qué sirve'],
         rows: [
           ['Tarjeta Navegante ocasional', '0,50 €', 'Es la tarjeta donde cargas los billetes. Dura un año y no trae viajes.'],
-          ['Zapping (metro, bus, tranvía)', '1,72 € por viaje', 'Saldo en la Navegante. Se carga desde 3 €.'],
-          ['Billete Carris/Metro', '1,90 €', 'Una hora en bus, tranvía y metro, pero solo una entrada al metro.'],
-          ['Tarjeta bancaria en el metro', '1,92 € por viaje', 'Pagas en el torniquete. Una tarjeta o móvil por persona.'],
-          ['24 horas Carris/Metro', '7,25 €', 'Viajes sin límite durante 24 horas desde que lo validas.'],
-          ['24 horas Carris/Metro/Transtejo', '10,35 €', 'Lo mismo más el barco a Cacilhas.'],
-          ['24 horas Carris/Metro/CP', '11,40 €', 'Lo mismo más los trenes de cercanías, incluidos los de Sintra y Cascais.'],
-          ['Tren Lisboa–Sintra o Lisboa–Cascais', '2,55 € (5,10 € ida y vuelta)', 'Billete sencillo de CP, cargado en la Navegante.'],
-          ['Zapping en el tren de CP', '2,05 € por viaje', 'El mismo saldo que usas en el metro.'],
-          ['Autobús pagando a bordo', '2,30 €', 'Si subes sin tarjeta.'],
-          ['Tranvía pagando a bordo', '3,30 €', 'Si subes sin tarjeta.'],
-          ['Ascensores y funiculares a bordo', '4,30 €', 'Hasta dos viajes.'],
+          ['Zapping (metro, bus, tranvía)', '1,79 € por viaje', 'Saldo en la Navegante. Se carga desde 3 €.'],
+          ['Billete Carris/Metro', '2,00 €', 'Una hora en bus, tranvía y metro, pero solo una entrada al metro.'],
+          ['Tarjeta bancaria en el metro', '1,99 € por viaje', 'Pagas en el torniquete. Una tarjeta o móvil por persona.'],
+          ['24 horas Carris/Metro', '7,55 €', 'Viajes sin límite durante 24 horas desde que lo validas.'],
+          ['24 horas Carris/Metro/Transtejo', '10,80 €', 'Lo mismo más el barco a Cacilhas.'],
+          ['24 horas Carris/Metro/CP', '11,85 €', 'Lo mismo más los trenes de cercanías, incluidos los de Sintra y Cascais.'],
+          ['Tren Lisboa–Sintra o Lisboa–Cascais', '2,60 € (5,20 € ida y vuelta)', 'Billete sencillo de CP, cargado en la Navegante.'],
+          ['Zapping en el tren de CP', '2,15 € por viaje', 'El mismo saldo que usas en el metro.'],
+          ['Autobús pagando a bordo', '2,35 €', 'Si subes sin tarjeta.'],
+          ['Tranvía pagando a bordo', '3,50 €', 'Si subes sin tarjeta.'],
+          ['Ascensores y funiculares a bordo', '4,40 €', 'Hasta dos viajes.'],
           ['Lisboa Card 24 / 48 / 72 h', '31 / 51 / 62 €', 'Transporte sin límite, trenes a Sintra y Cascais incluidos, y entrada en museos.'],
         ],
       },
@@ -111,11 +111,11 @@ export const transportGuide = {
         },
         {
           title: 'Un día de muchos trayectos',
-          text: 'El de 24 horas Carris/Metro (7,25 €). Si ese día vas a Sintra o Cascais y te mueves mucho por Lisboa, mira el que incluye CP (11,40 €).',
+          text: 'El de 24 horas Carris/Metro (7,55 €). Si ese día vas a Sintra o Cascais y te mueves mucho por Lisboa, mira el que incluye CP (11,85 €).',
         },
         {
           title: 'Un solo trayecto en metro',
-          text: 'Paga con tu tarjeta bancaria en el torniquete (1,92 €) y no compres Navegante.',
+          text: 'Paga con tu tarjeta bancaria en el torniquete (1,99 €) y no compres Navegante.',
         },
         {
           title: 'Muchos museos en pocos días',
@@ -132,7 +132,7 @@ export const transportGuide = {
       eyebrow: 'Tranvías y elevadores',
       title: 'Tranvía 28, elevadores y funiculares',
       paragraphs: [
-        'El 28 es una línea normal de Carris, así que con la Navegante pagas 1,72 € en lugar de los 3,30 € a bordo. Los elevadores y funiculares cuestan 4,30 € a bordo. El de Santa Justa tiene el mirador cerrado: compruébalo antes de ir.',
+        'El 28 es una línea normal de Carris, así que con la Navegante pagas 1,79 € en lugar de los 3,50 € a bordo. Los elevadores y funiculares cuestan 4,40 € a bordo. Santa Justa tiene una tarifa a bordo distinta (6,30 € desde enero de 2027) y el mirador cerrado: compruébalo antes de ir.',
       ],
       links: [
         { href: '/blog/tram-28-historia-guia', label: 'Tranvía 28: ruta, paradas y cómo evitar colas' },
@@ -158,7 +158,7 @@ export const transportGuide = {
       eyebrow: 'Fuera de Lisboa',
       title: 'Tren a Sintra y a Cascais, y barco a Cristo Rei',
       paragraphs: [
-        'Los dos trenes salen del centro: a Sintra desde Rossio y a Cascais desde Cais do Sodré. Con zapping, cada trayecto cuesta 2,05 €. En Sintra, para subir a la Pena desde la estación está el autobús 434, que va aparte. A Cristo Rei se llega cruzando el río en barco hasta Cacilhas y siguiendo en autobús.',
+        'Los dos trenes salen del centro: a Sintra desde Rossio y a Cascais desde Cais do Sodré. Con zapping, cada trayecto cuesta 2,15 €. En Sintra, para subir a la Pena desde la estación está el autobús 434, que va aparte. A Cristo Rei se llega cruzando el río en barco hasta Cacilhas y siguiendo en autobús.',
       ],
       links: [
         { href: '/blog/sintra-desde-lisboa', label: 'Sintra desde Lisboa: tren, autobús 434 y hora de la Pena' },
@@ -173,7 +173,7 @@ export const transportGuide = {
       eyebrow: 'Tarjeta turística',
       title: '¿Y la Lisboa Card?',
       paragraphs: [
-        'Incluye todo el transporte de la tabla, también los trenes a Sintra y Cascais, más la entrada en más de 50 museos y monumentos. Solo para moverte no compensa: con zapping, 31 € son 18 viajes. Sale a cuenta si en esas horas vas a entrar en varios sitios de pago. Por ejemplo, Jerónimos (18 €), Torre de Belém (15 €) y un día de transporte (7,25 €) ya suman 40,25 €.',
+        'Incluye todo el transporte de la tabla, también los trenes a Sintra y Cascais, más la entrada en más de 50 museos y monumentos. Solo para moverte no compensa: con zapping, 31 € equivalen a algo más de 17 viajes. Sale a cuenta si en esas horas vas a entrar en varios sitios de pago. Por ejemplo, Jerónimos (18 €), Torre de Belém (15 €) y un día de transporte (7,55 €) ya suman 40,55 €.',
       ],
       links: [
         { href: '/blog/lisboa-card-vale-la-pena', label: 'Lisboa Card: qué incluye y cuándo vale la pena' },
@@ -187,7 +187,7 @@ export const transportGuide = {
     },
     {
       question: '¿El zapping vale para el metro y el tranvía en el mismo viaje?',
-      answer: 'Cada viaje zapping vale para un solo operador. Metro y luego tranvía son dos viajes: 3,44 € en total.',
+      answer: 'Cada viaje zapping vale para un solo operador. Metro y luego tranvía son dos viajes: 3,58 € en total.',
     },
     {
       question: '¿La Lisboa Card incluye el tren a Sintra y a Cascais?',
@@ -195,10 +195,13 @@ export const transportGuide = {
     },
     {
       question: '¿Puedo pagar el metro con la tarjeta del banco?',
-      answer: 'Sí, con tarjetas Visa o Mastercard contactless, o con el móvil. Son 1,92 € por viaje y tienes que usar la misma tarjeta o el mismo móvil para entrar y para salir.',
+      answer: 'Sí, con tarjetas Visa o Mastercard contactless, o con el móvil. Son 1,99 € por viaje y tienes que usar la misma tarjeta o el mismo móvil para entrar y para salir.',
     },
   ],
   sources: [
+    { label: 'Metro: tarifas desde el 1 de enero de 2027', href: 'https://www.metrolisboa.pt/2026/12/18/novas-tarifas-2027/' },
+    { label: 'Carris: nuevas tarifas 2027', href: 'https://www.carris.pt/descubra/novas-tarifas-2027/' },
+    { label: 'CP: precios 2027 (PDF)', href: 'https://www.cp.pt/info/documents/20117/1040237/precos-comboios-urbanos-lisboa.pdf/f11d1091-7b93-3dbf-6244-bc652e19cc32?download=true&t=1797585048046&version=1.0#page=1' },
     { label: 'Carris: tarifas 2026', href: 'https://www.carris.pt/descubra/novo-tarifario-2026/' },
     { label: 'Metro de Lisboa: nuevas tarifas 2026', href: 'https://www.metrolisboa.pt/2025/12/19/novas-tarifas-2026/' },
     { label: 'Metro de Lisboa: comprar billetes y Navegante', href: 'https://www.metrolisboa.pt/comprar/' },
