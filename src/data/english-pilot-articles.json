@@ -6,12 +6,12 @@
     "description": "Choose the Metro, a taxi or an app-based ride according to your address, luggage and arrival time.",
     "image": "/images/lisboa-originales/estacion-olaias-lisboa/estacion-olaias-lisboa-anden-columnas.jpg",
     "imageAlt": "Platform at Olaias, on the Red Metro line from Lisbon Airport",
-    "answer": "The Metro is a practical first choice when your accommodation is close to a station and you arrive while it is running. A taxi or app-based ride can be easier with heavy luggage, a late arrival or an address up a steep hill. Plan the journey to your accommodation’s exact address, including the final walk.",
+    "answer": "Fares below apply from 1 January 2027. Until 31 December 2026: single ticket €1.90, contactless €1.92. The Metro is a practical first choice when your accommodation is close to a station and you arrive while it is running. A taxi or app-based ride can be easier with heavy luggage, a late arrival or an address up a steep hill. Plan the journey to your accommodation’s exact address, including the final walk.",
     "essentials": [
       ["Metro line", "Red line from Aeroporto"],
       ["Usual Metro hours", "06:30–01:00; check service notices"],
-      ["Single Carris/Metro ticket", "€1.90, plus the reusable card if needed"],
-      ["Contactless Metro fare", "€1.92 per journey"],
+      ["Single Carris/Metro ticket", "€2.00, plus the reusable card if needed"],
+      ["Contactless Metro fare", "€1.99 per journey"],
       ["For late arrivals", "Check a taxi or app-based ride"],
       ["Before leaving", "Save your accommodation’s exact address"]
     ],
@@ -56,7 +56,7 @@
         "id": "paying",
         "title": "Paying for the first journey",
         "paragraphs": [
-          "A reusable navegante occasional card can hold a Carris/Metro ticket, a day ticket or zapping credit. These products work differently: pick one before loading the card. The €1.90 ticket and the €1.92 contactless Metro journey are separate options, not two names for the same ticket.",
+          "A reusable navegante occasional card can hold a Carris/Metro ticket, a day ticket or zapping credit. These products work differently: pick one before loading the card. The €2.00 ticket and the €1.99 contactless Metro journey are separate options, not two names for the same ticket.",
           "A bank card or supported payment device can avoid the vending-machine queue. Each traveller needs their own contactless means of payment. Use the same card or device to enter and leave; a physical card and its phone-wallet version are not interchangeable for that journey. Check your bank’s foreign-currency fees separately."
         ],
         "links": [
@@ -81,6 +81,9 @@
       }
     ],
     "sources": [
+      ["Metro Lisboa: 2027 fares", "https://www.metrolisboa.pt/2026/12/18/novas-tarifas-2027/"],
+      ["Carris: 2027 fares", "https://www.carris.pt/descubra/novas-tarifas-2027/"],
+
       ["Metro Lisboa: fares", "https://www.metrolisboa.pt/en/buy/"],
       [
         "Metro Lisboa: hours",
@@ -91,7 +94,9 @@
         "https://www.lisbonairport.pt/en/lis/access-parking/getting-to-and-from-the-airport/public-transportation"
       ]
     ],
-    "caption": "Olaias, on the Red line that serves the airport."
+    "caption": "Olaias, on the Red line that serves the airport.",
+    "reviewed": "2026-12-27",
+    "checked": "2026-12-27"
   },
   {
     "slug": "lisbon-metro-guide",
@@ -100,14 +105,14 @@
     "description": "How to choose a ticket, use contactless payment and navigate the four Metro lines without confusing the fare options.",
     "image": "/images/lisboa-originales/estacion-olaias-lisboa/estacion-olaias-lisboa-hero-techo-colores.jpg",
     "imageAlt": "The colourful ceiling of Olaias Metro station in Lisbon",
-    "answer": "Lisbon has four Metro lines: Blue, Yellow, Green and Red. Normal operating hours are 06:30–01:00. For occasional travel, compare a €1.90 Carris/Metro ticket, €1.72 Metro zapping journey or €1.92 contactless journey; each option has different payment and validity rules.",
+    "answer": "Fares below apply from 1 January 2027. Until 31 December 2026: single €1.90, zapping €1.72, contactless €1.92, 24 hours €7.25. Lisbon has four Metro lines: Blue, Yellow, Green and Red. Normal operating hours are 06:30–01:00. For occasional travel, compare a €2.00 Carris/Metro ticket, €1.79 Metro zapping journey or €1.99 contactless journey; each option has different payment and validity rules.",
     "essentials": [
       ["Lines", "Blue · Yellow · Green · Red"],
       ["Normal hours", "06:30–01:00"],
-      ["Carris/Metro ticket", "€1.90"],
-      ["Zapping Metro journey", "€1.72"],
-      ["Contactless journey", "€1.92"],
-      ["Carris/Metro 24-hour ticket", "€7.25"]
+      ["Carris/Metro ticket", "€2.00"],
+      ["Zapping Metro journey", "€1.79"],
+      ["Contactless journey", "€1.99"],
+      ["Carris/Metro 24-hour ticket", "€7.55"]
     ],
     "sections": [
       {
@@ -129,16 +134,16 @@
         "title": "Which ticket should you choose?",
         "paragraphs": [
           "For a small number of Metro journeys, a bank card is simple because you can tap at the gates. Zapping can make sense if you already have a reusable card and want credit for compatible operators; each operator applies its own rules and fare.",
-          "The Carris/Metro 24-hour ticket is a different product. At €7.25 it is worth comparing with the journeys you will actually make, especially if you combine Metro and Carris. A day spent walking through Baixa and Alfama may not justify it. Do not assume the Metro-only contactless fare pays for buses or trams too."
+          "The Carris/Metro 24-hour ticket is a different product. At €7.55 it is worth comparing with the journeys you will actually make, especially if you combine Metro and Carris. A day spent walking through Baixa and Alfama may not justify it. Do not assume the Metro-only contactless fare pays for buses or trams too."
         ],
         "columns": ["Journey", "Option"],
         "rows": [
-          ["Occasional Metro ride", "€1.92 contactless"],
-          ["Reusable card with Metro credit", "€1.72 per zapping journey"],
-          ["Single Carris/Metro ticket", "€1.90; check its validity rules"],
+          ["Occasional Metro ride", "€1.99 contactless"],
+          ["Reusable card with Metro credit", "€1.79 per zapping journey"],
+          ["Single Carris/Metro ticket", "€2.00; check its validity rules"],
           [
             "Several Carris and Metro journeys",
-            "Compare the €7.25 24-hour ticket"
+            "Compare the €7.55 24-hour ticket"
           ]
         ]
       },
@@ -187,6 +192,9 @@
       }
     ],
     "sources": [
+      ["Metro Lisboa: 2027 fares", "https://www.metrolisboa.pt/2026/12/18/novas-tarifas-2027/"],
+      ["Carris: 2027 fares", "https://www.carris.pt/descubra/novas-tarifas-2027/"],
+
       ["Metro Lisboa: fares", "https://www.metrolisboa.pt/en/buy/"],
       [
         "Metro Lisboa: map",
@@ -200,7 +208,9 @@
         "Metro Lisboa: occasional card",
         "https://www.metrolisboa.pt/en/buy/viva-viagem-card/"
       ]
-    ]
+    ],
+    "reviewed": "2026-12-27",
+    "checked": "2026-12-27"
   },
   {
     "slug": "lisbon-3-day-itinerary",
@@ -471,17 +481,17 @@
     "slug": "lisbon-navegante-card",
     "category": "Getting around",
     "title": "Lisbon Navegante card: zapping, 24-hour tickets and prices",
-    "description": "Which card to buy for a few days in Lisbon: the €0.50 Navegante with zapping credit, the 24-hour ticket, contactless or the Lisboa Card, with 2026 fares.",
+    "description": "Which card to buy for a few days in Lisbon: the €0.50 Navegante with zapping credit, the 24-hour ticket, contactless or the Lisboa Card, with fares from January 2027.",
     "image": "/images/lisboa-originales/electrico-15e-caf-lisboa.jpg",
     "imageAlt": "Tram 15E in Lisbon, used with Navegante and Carris tickets",
-    "answer": "For a few days in Lisbon, buy one Navegante occasional card per person (€0.50) and load it with zapping credit: each Metro, bus or tram journey then costs €1.72. On a day with five or more journeys, the 24-hour Carris/Metro ticket (€7.25) works out cheaper. Avoid paying on board a tram: the same journey costs €3.30.",
+    "answer": "Fares below apply from 1 January 2027. Until 31 December 2026: single €1.90, zapping €1.72 (CP €2.05), contactless €1.92, day tickets €7.25/€10.35/€11.40, on-board bus €2.30 and tram €3.30. A single train to Sintra or Cascais is €2.55. For a few days in Lisbon, buy one Navegante occasional card per person (€0.50) and load it with zapping credit: each Metro, bus or tram journey then costs €1.79. On a day with five or more journeys, the 24-hour Carris/Metro ticket (€7.55) works out cheaper. Avoid paying on board a tram: the same journey costs €3.50.",
     "essentials": [
       ["The card", "€0.50 per person, reusable for a year"],
-      ["Zapping journey", "€1.72 Metro and Carris · €2.05 CP trains"],
-      ["24-hour Carris/Metro", "€7.25"],
-      ["24-hour Carris/Metro/CP", "€11.40, with the Sintra and Cascais lines"],
-      ["Contactless at the Metro gates", "€1.92 per journey"],
-      ["Paying on board", "€2.30 bus · €3.30 tram"]
+      ["Zapping journey", "€1.79 Metro and Carris · €2.15 CP trains"],
+      ["24-hour Carris/Metro", "€7.55"],
+      ["24-hour Carris/Metro/CP", "€11.85, with the Sintra and Cascais lines"],
+      ["Contactless at the Metro gates", "€1.99 per journey"],
+      ["Paying on board", "€2.35 bus · €3.50 tram"]
     ],
     "sections": [
       {
@@ -496,14 +506,14 @@
             "Three to seven days, mostly walking",
             "Navegante + zapping; load €10–15 and top up when needed"
           ],
-          ["A day with many journeys", "24-hour Carris/Metro ticket, €7.25"],
+          ["A day with many journeys", "24-hour Carris/Metro ticket, €7.55"],
           [
             "Arriving at the airport",
             "Buy the card at Aeroporto Metro station and load zapping"
           ],
           [
             "A day in Sintra or Cascais",
-            "Zapping also works on CP trains, €2.05 per journey"
+            "Zapping also works on CP trains, €2.15 per journey"
           ],
           [
             "Many museums in one to three days",
@@ -511,7 +521,7 @@
           ],
           [
             "One Metro ride and nothing else",
-            "Tap a contactless bank card, €1.92"
+            "Tap a contactless bank card, €1.99"
           ]
         ]
       },
@@ -528,8 +538,8 @@
         "id": "when-24-hours-pays",
         "title": "When the 24-hour ticket pays off",
         "paragraphs": [
-          "With €1.90 single tickets, the 24-hour ticket (€7.25) is cheaper from the fourth journey: 4 × €1.90 = €7.60. With zapping at €1.72, four journeys cost €6.88 and are still cheaper; the fifth takes you to €8.60. Up to four journeys in a day, zapping; five or more, the 24-hour ticket.",
-          "Watch the changes. A zapping journey is valid for one operator, so Metro and then tram are two deductions (€3.44). The €1.90 single ticket covers both if you make them within 60 minutes. On a day of many Metro and tram changes, the 24-hour ticket removes the problem.",
+          "With €2.00 single tickets, the 24-hour ticket (€7.55) is cheaper from the fourth journey: 4 × €2.00 = €8.00. With zapping at €1.79, four journeys cost €7.16 and are still cheaper; the fifth takes you to €8.95. Up to four journeys in a day, zapping; five or more, the 24-hour ticket.",
+          "Watch the changes. A zapping journey is valid for one operator, so Metro and then tram are two deductions (€3.58). The €2.00 single ticket covers both if you make them within 60 minutes. On a day of many Metro and tram changes, the 24-hour ticket removes the problem.",
           "The 24 hours start from the first validation, not at midnight. Activate it at 15:00 and it lasts until 15:00 the next day."
         ]
       },
@@ -537,9 +547,9 @@
         "id": "sintra-cascais-ferry",
         "title": "Sintra, Cascais and the ferry to Cacilhas",
         "paragraphs": [
-          "Trains to Sintra (from Rossio) and Cascais (from Cais do Sodré) are run by CP, and the Navegante works on them. With zapping, each train journey costs €2.05; without it, a return trip from Lisbon to Sintra or Cascais costs €5.10.",
-          "The 24-hour Carris/Metro/CP ticket (€11.40) costs €4.15 more than the Carris/Metro one, almost exactly the two train journeys with zapping (€4.10). It only pays off if you will also move around a lot in Lisbon that day.",
-          "In Sintra, bus 434 up to Pena is not included in any of these tickets. CP sells a Train & Bus day ticket for €14 that covers the Sintra line and buses 434 and 435. For Cacilhas, across the river, use the 24-hour ticket with Transtejo (€10.35) or zapping."
+          "Trains to Sintra (from Rossio) and Cascais (from Cais do Sodré) are run by CP, and the Navegante works on them. With zapping, each train journey costs €2.15; without it, a return trip from Lisbon to Sintra or Cascais costs €5.20.",
+          "The 24-hour Carris/Metro/CP ticket (€11.85) costs €4.30 more than the Carris/Metro one, exactly the two train journeys with zapping (€4.30). It only pays off if you will also move around a lot in Lisbon that day.",
+          "In Sintra, bus 434 up to Pena is not included in any of these tickets. CP sells a Train & Bus day ticket for €14 that covers the Sintra line and buses 434 and 435. For Cacilhas, across the river, use the 24-hour ticket with Transtejo (€10.80) or zapping."
         ],
         "links": [["Pena Palace tickets", "/en/pena-palace-tickets"]]
       },
@@ -548,7 +558,7 @@
         "title": "And the Lisboa Card?",
         "paragraphs": [
           "The Lisboa Card is not a Navegante: it is the tourist card sold by Turismo de Lisboa. It includes public transport, CP trains to Sintra and Cascais among them, and entry to more than 50 museums and monuments. It costs €31 for 24 hours, €51 for 48 and €62 for 72; for children aged 4 to 15, €21, €28 and €35.",
-          "An example with official prices: Jerónimos (€18), Belém Tower (€15) and a day of transport (€7.25) add up to €40.25, against €31 for the 24-hour card. If you will only walk and see one museum, it does not pay off.",
+          "An example with official prices: Jerónimos (€18), Belém Tower (€15) and a day of transport (€7.55) add up to €40.55, against €31 for the 24-hour card. If you will only walk and see one museum, it does not pay off.",
           "For Jerónimos and Belém Tower you must book a time slot with your card number, which you only have after exchanging the voucher for the physical card. The big national monuments close on Mondays, so do not activate the card on a Monday."
         ]
       },
@@ -567,6 +577,10 @@
       }
     ],
     "sources": [
+      ["Metro Lisboa: 2027 fares", "https://www.metrolisboa.pt/2026/12/18/novas-tarifas-2027/"],
+      ["Carris: 2027 fares", "https://www.carris.pt/descubra/novas-tarifas-2027/"],
+      ["CP: 2027 urban train fares", "https://www.cp.pt/info/documents/20117/1040237/precos-comboios-urbanos-lisboa.pdf/f11d1091-7b93-3dbf-6244-bc652e19cc32?download=true&t=1797585048046&version=1.0#page=1"],
+
       [
         "Metro Lisboa: occasional Navegante card",
         "https://www.metrolisboa.pt/en/buy/viva-viagem-card/"
@@ -592,8 +606,8 @@
         "https://shop.visitlisboa.com/pt/products/lisboa-card"
       ]
     ],
-    "reviewed": "2026-12-02",
-    "checked": "2026-11-24"
+    "reviewed": "2026-12-27",
+    "checked": "2026-12-27"
   },
   {
     "slug": "getting-around-lisbon",
@@ -602,12 +616,12 @@
     "description": "Which transport to use for each journey in Lisbon: Metro across the city, trams as an experience, buses, trains to Belém, Sintra and Cascais, and taxis.",
     "image": "/images/funicular-bica-turistas.jpg",
     "imageAlt": "People waiting next to the Bica funicular on a steep Lisbon street",
-    "answer": "On a first visit, walk between nearby neighbourhoods and use the Metro for longer distances. Take the train to Sintra or Cascais, and compare tram, train or bus for Belém. Keep a taxi or ride-hailing app for luggage, late nights and awkward connections. In Lisbon, the hill you avoid matters as much as the distance.",
+    "answer": "Fares below apply from 1 January 2027. Until 31 December 2026: single €1.90, zapping €1.72, contactless €1.92, day tickets €7.25/€10.35/€11.40. On a first visit, walk between nearby neighbourhoods and use the Metro for longer distances. Take the train to Sintra or Cascais, and compare tram, train or bus for Belém. Keep a taxi or ride-hailing app for luggage, late nights and awkward connections. In Lisbon, the hill you avoid matters as much as the distance.",
     "essentials": [
       ["Metro hours", "06:30–01:00"],
-      ["Carris/Metro single ticket", "€1.90, valid for 60 minutes"],
-      ["Zapping journey", "€1.72"],
-      ["24-hour Carris/Metro", "€7.25"],
+      ["Carris/Metro single ticket", "€2.00, valid for 60 minutes"],
+      ["Zapping journey", "€1.79"],
+      ["24-hour Carris/Metro", "€7.55"],
       ["Belém", "Tram 15E, train from Cais do Sodré or bus"],
       ["Sintra · Cascais", "CP trains from Rossio · Cais do Sodré"]
     ],
@@ -665,7 +679,7 @@
         "id": "tickets-taxis-night",
         "title": "Tickets, taxis and getting back at night",
         "paragraphs": [
-          "The Navegante occasional card (€0.50) holds single tickets or zapping credit, and each traveller needs their own. For several journeys, compare the 24-hour tickets: Carris/Metro €7.25, with the Cacilhas ferry €10.35, with CP trains €11.40. Contactless at the Metro gates costs €1.92 per journey and covers only the Metro.",
+          "The Navegante occasional card (€0.50) holds single tickets or zapping credit, and each traveller needs their own. For several journeys, compare the 24-hour tickets: Carris/Metro €7.55, with the Cacilhas ferry €10.80, with CP trains €11.85. Contactless at the Metro gates costs €1.99 per journey and covers only the Metro.",
           "Taxis, Uber and Bolt are good for one-off journeys: arriving with luggage, coming back late or skipping a hill. At the airport, use the official ranks and pick-up zones or the app, not someone offering a ride inside the terminal. The Metro does not run all night, so if you go out in Bairro Alto, Cais do Sodré or Santos, decide beforehand how you will get back."
         ],
         "links": [
@@ -675,6 +689,9 @@
       }
     ],
     "sources": [
+      ["Metro Lisboa: 2027 fares", "https://www.metrolisboa.pt/2026/12/18/novas-tarifas-2027/"],
+      ["Carris: 2027 fares", "https://www.carris.pt/descubra/novas-tarifas-2027/"],
+
       ["Metro Lisboa: buying tickets", "https://www.metrolisboa.pt/en/buy/"],
       [
         "Metro Lisboa: contactless bank cards",
@@ -698,24 +715,24 @@
         "https://www.lisbonairport.pt/en/lis/access-parking/getting-to-and-from-the-airport/public-transportation?language=en"
       ]
     ],
-    "reviewed": "2026-12-02",
-    "checked": "2026-09-15"
+    "reviewed": "2026-12-27",
+    "checked": "2026-12-27"
   },
   {
     "slug": "lisbon-tram-28",
     "category": "Getting around",
     "title": "Lisbon Tram 28: route, stops, fares and queues",
-    "description": "A practical guide to Lisbon’s Tram 28: the route, the most useful stops on a first visit, 2026 fares and how to check service changes before you queue.",
+    "description": "A practical guide to Lisbon’s Tram 28: the route, the most useful stops on a first visit, fares from January 2027 and how to check service changes before you queue.",
     "image": "/images/tranvia-28.jpg",
     "imageAlt": "Yellow Lisbon tram in a narrow street of the historic centre",
-    "answer": "Tram 28, Carris line 28E, runs through several of Lisbon’s most visited neighbourhoods: Graça, Alfama, Baixa, Chiado, Estrela and Campo de Ourique. It is useful transport but often full. Ride the stretch that saves you a climb, board with a loaded card rather than paying €3.30 on board, and check the official route on the day: works and events often change it.",
+    "answer": "Fares below apply from 1 January 2027. Until 31 December 2026: on-board €3.30, zapping €1.72, single €1.90 and 24 hours €7.25. Tram 28, Carris line 28E, runs through several of Lisbon’s most visited neighbourhoods: Graça, Alfama, Baixa, Chiado, Estrela and Campo de Ourique. It is useful transport but often full. Ride the stretch that saves you a climb, board with a loaded card rather than paying €3.50 on board, and check the official route on the day: works and events often change it.",
     "essentials": [
       ["Line", "28E, run by Carris"],
       ["Usual route", "Martim Moniz – Campo de Ourique (Prazeres)"],
-      ["Paying on board", "€3.30"],
-      ["Zapping journey", "€1.72"],
-      ["Carris/Metro single ticket", "€1.90"],
-      ["24-hour Carris/Metro", "€7.25"]
+      ["Paying on board", "€3.50"],
+      ["Zapping journey", "€1.79"],
+      ["Carris/Metro single ticket", "€2.00"],
+      ["24-hour Carris/Metro", "€7.55"]
     ],
     "sections": [
       {
@@ -740,9 +757,9 @@
       },
       {
         "id": "fares",
-        "title": "What it costs in 2026",
+        "title": "What it costs from January 2027",
         "paragraphs": [
-          "Carris charges €3.30 to pay on board a tram in 2026. With a valid ticket, a Carris/Metro single costs €1.90, a zapping journey €1.72 and the 24-hour Carris/Metro ticket €7.25. Touch the card on the reader every time you board, also with a 24-hour ticket."
+          "Carris charges €3.50 to pay on board a tram from 1 January 2027. With a valid ticket, a Carris/Metro single costs €2.00, a zapping journey €1.79 and the 24-hour Carris/Metro ticket €7.55. Touch the card on the reader every time you board, also with a 24-hour ticket."
         ],
         "links": [["Navegante card and fares", "/en/lisbon-navegante-card"]]
       },
@@ -765,6 +782,9 @@
       }
     ],
     "sources": [
+      ["Metro Lisboa: 2027 fares", "https://www.metrolisboa.pt/2026/12/18/novas-tarifas-2027/"],
+      ["Carris: 2027 fares", "https://www.carris.pt/descubra/novas-tarifas-2027/"],
+
       [
         "Carris: line 28E, route and timetable",
         "https://www.carris.pt/viaje/carreiras/28e/"
@@ -774,8 +794,8 @@
         "https://www.carris.pt/en/discover/prices-table-2026/"
       ]
     ],
-    "reviewed": "2026-12-02",
-    "checked": "2026-09-21"
+    "reviewed": "2026-12-27",
+    "checked": "2026-12-27"
   },
   {
     "slug": "lisbon-oriente-station",

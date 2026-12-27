@@ -6,12 +6,12 @@
     "description": "Como escolher entre metrô, táxi ou carro por aplicativo na chegada a Lisboa, de acordo com o endereço, a bagagem e o horário do voo.",
     "image": "/images/lisboa-originales/estacion-olaias-lisboa/estacion-olaias-lisboa-anden-columnas.jpg",
     "imageAlt": "Plataforma de Olaias, na linha Vermelha do metrô que serve o aeroporto de Lisboa",
-    "answer": "O metrô é uma boa primeira opção quando a hospedagem fica perto de uma estação e você chega enquanto ele está funcionando. Táxi ou carro por aplicativo podem ser mais fáceis com muita bagagem, chegada tarde ou endereço no alto de uma ladeira. Planeje o trajeto até o endereço exato, incluindo a última caminhada.",
+    "answer": "As tarifas abaixo valem a partir de 1º de janeiro de 2027. Até 31 de dezembro de 2026: passagem € 1,90, aproximação € 1,92. O metrô é uma boa primeira opção quando a hospedagem fica perto de uma estação e você chega enquanto ele está funcionando. Táxi ou carro por aplicativo podem ser mais fáceis com muita bagagem, chegada tarde ou endereço no alto de uma ladeira. Planeje o trajeto até o endereço exato, incluindo a última caminhada.",
     "essentials": [
       ["Linha do metrô", "Vermelha, a partir da estação Aeroporto"],
       ["Horário habitual do metrô", "6h30–1h; confira os avisos"],
-      ["Passagem Carris/Metro", "€ 1,90, mais o cartão reutilizável"],
-      ["Metrô por aproximação", "€ 1,92 por viagem"],
+      ["Passagem Carris/Metro", "€ 2,00, mais o cartão reutilizável"],
+      ["Metrô por aproximação", "€ 1,99 por viagem"],
       ["Chegada tarde", "Táxi ou carro por aplicativo"],
       ["Antes de sair", "Salve o endereço exato da hospedagem"]
     ],
@@ -59,7 +59,7 @@
         "id": "pagando-a-primeira-viagem",
         "title": "Pagando a primeira viagem",
         "paragraphs": [
-          "O cartão Navegante ocasional, reutilizável, pode carregar uma passagem Carris/Metro, um bilhete de 24 horas ou saldo zapping. São produtos diferentes: escolha um antes de carregar o cartão. A passagem de € 1,90 e a viagem de metrô por aproximação de € 1,92 são opções separadas, não dois nomes para a mesma coisa.",
+          "O cartão Navegante ocasional, reutilizável, pode carregar uma passagem Carris/Metro, um bilhete de 24 horas ou saldo zapping. São produtos diferentes: escolha um antes de carregar o cartão. A passagem de € 2,00 e a viagem de metrô por aproximação de € 1,99 são opções separadas, não dois nomes para a mesma coisa.",
           "Um cartão bancário por aproximação evita a fila das máquinas, mas cada pessoa precisa do seu. Use o mesmo cartão ou celular na entrada e na saída: o cartão físico e a versão dele na carteira digital do celular não são intercambiáveis nessa viagem. Confira com o seu banco as tarifas de compras em euros."
         ],
         "links": [
@@ -87,6 +87,9 @@
       }
     ],
     "sources": [
+      ["Metro Lisboa: tarifas 2027", "https://www.metrolisboa.pt/2026/12/18/novas-tarifas-2027/"],
+      ["Carris: tarifas 2027", "https://www.carris.pt/descubra/novas-tarifas-2027/"],
+
       ["Metro Lisboa: tarifas", "https://www.metrolisboa.pt/en/buy/"],
       [
         "Metro Lisboa: horários",
@@ -98,8 +101,8 @@
       ]
     ],
     "caption": "Olaias, na linha Vermelha que serve o aeroporto.",
-    "reviewed": "2026-12-02",
-    "checked": "2026-10-22"
+    "reviewed": "2026-12-27",
+    "checked": "2026-12-27"
   },
   {
     "slug": "metro-de-lisboa",
@@ -108,14 +111,14 @@
     "description": "Como escolher a passagem, usar o pagamento por aproximação e se orientar nas quatro linhas do metrô de Lisboa sem confundir as tarifas.",
     "image": "/images/lisboa-originales/estacion-olaias-lisboa/estacion-olaias-lisboa-hero-techo-colores.jpg",
     "imageAlt": "O teto colorido da estação Olaias do metrô de Lisboa",
-    "answer": "O metrô de Lisboa tem quatro linhas, Azul, Amarela, Verde e Vermelha, e funciona normalmente das 6h30 à 1h. Para viagens avulsas, compare a passagem Carris/Metro (€ 1,90), a viagem zapping (€ 1,72) e o pagamento por aproximação (€ 1,92): cada opção tem regras próprias de pagamento e validade.",
+    "answer": "As tarifas abaixo valem a partir de 1º de janeiro de 2027. Até 31 de dezembro de 2026: passagem € 1,90, zapping € 1,72, aproximação € 1,92, 24 h € 7,25. O metrô de Lisboa tem quatro linhas, Azul, Amarela, Verde e Vermelha, e funciona normalmente das 6h30 à 1h. Para viagens avulsas, compare a passagem Carris/Metro (€ 2,00), a viagem zapping (€ 1,79) e o pagamento por aproximação (€ 1,99): cada opção tem regras próprias de pagamento e validade.",
     "essentials": [
       ["Linhas", "Azul · Amarela · Verde · Vermelha"],
       ["Horário normal", "6h30–1h"],
-      ["Passagem Carris/Metro", "€ 1,90"],
-      ["Viagem zapping", "€ 1,72"],
-      ["Por aproximação", "€ 1,92"],
-      ["24 horas Carris/Metro", "€ 7,25"]
+      ["Passagem Carris/Metro", "€ 2,00"],
+      ["Viagem zapping", "€ 1,79"],
+      ["Por aproximação", "€ 1,99"],
+      ["24 horas Carris/Metro", "€ 7,55"]
     ],
     "sections": [
       {
@@ -137,16 +140,16 @@
         "title": "Qual passagem escolher",
         "paragraphs": [
           "Para poucas viagens de metrô, o cartão bancário é simples: você aproxima nas catracas. O zapping compensa se você já tem um cartão reutilizável e quer saldo para os operadores compatíveis; cada operador aplica suas regras e tarifas.",
-          "O bilhete de 24 horas Carris/Metro é outro produto. Por € 7,25, vale comparar com as viagens que você realmente vai fazer, principalmente se combinar metrô com os ônibus e bondes da Carris. Um dia caminhando pela Baixa e por Alfama pode não justificá-lo. A tarifa por aproximação do metrô não paga ônibus nem bonde."
+          "O bilhete de 24 horas Carris/Metro é outro produto. Por € 7,55, vale comparar com as viagens que você realmente vai fazer, principalmente se combinar metrô com os ônibus e bondes da Carris. Um dia caminhando pela Baixa e por Alfama pode não justificá-lo. A tarifa por aproximação do metrô não paga ônibus nem bonde."
         ],
         "columns": ["Viagem", "Opção"],
         "rows": [
-          ["Viagem avulsa de metrô", "€ 1,92 por aproximação"],
-          ["Cartão reutilizável com saldo", "€ 1,72 por viagem zapping"],
-          ["Passagem Carris/Metro", "€ 1,90; confira a validade"],
+          ["Viagem avulsa de metrô", "€ 1,99 por aproximação"],
+          ["Cartão reutilizável com saldo", "€ 1,79 por viagem zapping"],
+          ["Passagem Carris/Metro", "€ 2,00; confira a validade"],
           [
             "Várias viagens de Carris e metrô",
-            "Compare o bilhete de 24 horas, € 7,25"
+            "Compare o bilhete de 24 horas, € 7,55"
           ]
         ]
       },
@@ -195,6 +198,9 @@
       }
     ],
     "sources": [
+      ["Metro Lisboa: tarifas 2027", "https://www.metrolisboa.pt/2026/12/18/novas-tarifas-2027/"],
+      ["Carris: tarifas 2027", "https://www.carris.pt/descubra/novas-tarifas-2027/"],
+
       ["Metro Lisboa: tarifas", "https://www.metrolisboa.pt/en/buy/"],
       [
         "Metro Lisboa: mapa",
@@ -209,8 +215,8 @@
         "https://www.metrolisboa.pt/en/buy/viva-viagem-card/"
       ]
     ],
-    "reviewed": "2026-12-02",
-    "checked": "2026-11-24"
+    "reviewed": "2026-12-27",
+    "checked": "2026-12-27"
   },
   {
     "slug": "cartao-navegante-lisboa",
@@ -219,17 +225,17 @@
     "description": "Qual cartão comprar para alguns dias em Lisboa: o Navegante de € 0,50 com zapping, o bilhete de 24 horas, o pagamento por aproximação ou o Lisboa Card.",
     "image": "/images/lisboa-originales/electrico-15e-caf-lisboa.jpg",
     "imageAlt": "Bonde da linha 15E em Lisboa, usado com o cartão Navegante e as passagens da Carris",
-    "answer": "Para alguns dias em Lisboa, compre um cartão Navegante ocasional por pessoa (€ 0,50) e carregue saldo zapping: cada viagem de metrô, ônibus ou bonde sai por € 1,72. Num dia com cinco viagens ou mais, o bilhete de 24 horas Carris/Metro (€ 7,25) fica mais barato. Evite pagar a bordo do bonde: a mesma viagem custa € 3,30.",
+    "answer": "As tarifas abaixo valem a partir de 1º de janeiro de 2027. Até 31 de dezembro de 2026: passagem € 1,90, zapping € 1,72 (CP € 2,05), aproximação € 1,92, bilhetes diários € 7,25/€ 10,35/€ 11,40, a bordo ônibus € 2,30 e bonde € 3,30. Trem simples a Sintra ou Cascais € 2,55. Para alguns dias em Lisboa, compre um cartão Navegante ocasional por pessoa (€ 0,50) e carregue saldo zapping: cada viagem de metrô, ônibus ou bonde sai por € 1,79. Num dia com cinco viagens ou mais, o bilhete de 24 horas Carris/Metro (€ 7,55) fica mais barato. Evite pagar a bordo do bonde: a mesma viagem custa € 3,50.",
     "essentials": [
       ["O cartão", "€ 0,50 por pessoa, reutilizável por um ano"],
-      ["Viagem zapping", "€ 1,72 metrô e Carris · € 2,05 trens da CP"],
-      ["24 horas Carris/Metro", "€ 7,25"],
+      ["Viagem zapping", "€ 1,79 metrô e Carris · € 2,15 trens da CP"],
+      ["24 horas Carris/Metro", "€ 7,55"],
       [
         "24 horas Carris/Metro/CP",
-        "€ 11,40, com as linhas de Sintra e Cascais"
+        "€ 11,85, com as linhas de Sintra e Cascais"
       ],
-      ["Por aproximação no metrô", "€ 1,92 por viagem"],
-      ["Pagando a bordo", "€ 2,30 ônibus · € 3,30 bonde"]
+      ["Por aproximação no metrô", "€ 1,99 por viagem"],
+      ["Pagando a bordo", "€ 2,35 ônibus · € 3,50 bonde"]
     ],
     "sections": [
       {
@@ -246,7 +252,7 @@
           ],
           [
             "Um dia com muitas viagens",
-            "Bilhete de 24 horas Carris/Metro, € 7,25"
+            "Bilhete de 24 horas Carris/Metro, € 7,55"
           ],
           [
             "Chegando ao aeroporto",
@@ -254,7 +260,7 @@
           ],
           [
             "Um dia em Sintra ou Cascais",
-            "O zapping também vale nos trens da CP, € 2,05 por viagem"
+            "O zapping também vale nos trens da CP, € 2,15 por viagem"
           ],
           [
             "Muitos museus em um a três dias",
@@ -262,7 +268,7 @@
           ],
           [
             "Uma viagem de metrô e nada mais",
-            "Aproxime um cartão bancário, € 1,92"
+            "Aproxime um cartão bancário, € 1,99"
           ]
         ]
       },
@@ -279,8 +285,8 @@
         "id": "quando-compensa-24-horas",
         "title": "Quando o bilhete de 24 horas compensa",
         "paragraphs": [
-          "Com passagens avulsas de € 1,90, o bilhete de 24 horas (€ 7,25) fica mais barato a partir da quarta viagem: 4 × € 1,90 = € 7,60. Com zapping a € 1,72, quatro viagens custam € 6,88 e ainda saem mais em conta; a quinta leva a € 8,60. Até quatro viagens por dia, zapping; cinco ou mais, o bilhete de 24 horas.",
-          "Atenção às baldeações. Uma viagem zapping vale para um só operador, então metrô e depois bonde são dois descontos (€ 3,44). A passagem avulsa de € 1,90 cobre as duas se forem feitas em até 60 minutos. Num dia de muitas trocas entre metrô e bonde, o bilhete de 24 horas resolve o problema.",
+          "Com passagens avulsas de € 2,00, o bilhete de 24 horas (€ 7,55) fica mais barato a partir da quarta viagem: 4 × € 2,00 = € 8,00. Com zapping a € 1,79, quatro viagens custam € 7,16 e ainda saem mais em conta; a quinta leva a € 8,95. Até quatro viagens por dia, zapping; cinco ou mais, o bilhete de 24 horas.",
+          "Atenção às baldeações. Uma viagem zapping vale para um só operador, então metrô e depois bonde são dois descontos (€ 3,58). A passagem avulsa de € 2,00 cobre as duas se forem feitas em até 60 minutos. Num dia de muitas trocas entre metrô e bonde, o bilhete de 24 horas resolve o problema.",
           "As 24 horas contam a partir da primeira validação, não à meia-noite. Se você ativar às 15h, ele vale até as 15h do dia seguinte."
         ]
       },
@@ -288,9 +294,9 @@
         "id": "sintra-cascais-cacilhas",
         "title": "Sintra, Cascais e o barco para Cacilhas",
         "paragraphs": [
-          "Os trens para Sintra (saindo do Rossio) e para Cascais (saindo do Cais do Sodré) são da CP, e o Navegante funciona neles. Com zapping, cada viagem de trem custa € 2,05; sem zapping, a ida e volta de Lisboa a Sintra ou a Cascais custa € 5,10.",
-          "O bilhete de 24 horas Carris/Metro/CP (€ 11,40) custa € 4,15 a mais que o Carris/Metro, quase exatamente as duas viagens de trem com zapping (€ 4,10). Só compensa se você também for se deslocar muito por Lisboa nesse dia.",
-          "Em Sintra, o ônibus 434 que sobe até a Pena não está incluído em nenhum desses bilhetes. A CP vende um bilhete diário Train & Bus por € 14, que cobre a linha de Sintra e os ônibus 434 e 435. Para Cacilhas, do outro lado do rio, use o bilhete de 24 horas com Transtejo (€ 10,35) ou zapping."
+          "Os trens para Sintra (saindo do Rossio) e para Cascais (saindo do Cais do Sodré) são da CP, e o Navegante funciona neles. Com zapping, cada viagem de trem custa € 2,15; sem zapping, a ida e volta de Lisboa a Sintra ou a Cascais custa € 5,20.",
+          "O bilhete de 24 horas Carris/Metro/CP (€ 11,85) custa € 4,30 a mais que o Carris/Metro, exatamente as duas viagens de trem com zapping (€ 4,30). Só compensa se você também for se deslocar muito por Lisboa nesse dia.",
+          "Em Sintra, o ônibus 434 que sobe até a Pena não está incluído em nenhum desses bilhetes. A CP vende um bilhete diário Train & Bus por € 14, que cobre a linha de Sintra e os ônibus 434 e 435. Para Cacilhas, do outro lado do rio, use o bilhete de 24 horas com Transtejo (€ 10,80) ou zapping."
         ],
         "links": [
           [
@@ -304,7 +310,7 @@
         "title": "E o Lisboa Card?",
         "paragraphs": [
           "O Lisboa Card não é um Navegante: é o cartão turístico vendido pelo Turismo de Lisboa. Inclui o transporte público, inclusive os trens da CP para Sintra e Cascais, e a entrada em mais de 50 museus e monumentos. Custa € 31 por 24 horas, € 51 por 48 e € 62 por 72; para crianças de 4 a 15 anos, € 21, € 28 e € 35.",
-          "Um exemplo com preços oficiais: Jerónimos (€ 18), Torre de Belém (€ 15) e um dia de transporte (€ 7,25) somam € 40,25, contra € 31 do cartão de 24 horas. Se você só vai passear e ver um museu, não compensa.",
+          "Um exemplo com preços oficiais: Jerónimos (€ 18), Torre de Belém (€ 15) e um dia de transporte (€ 7,55) somam € 40,55, contra € 31 do cartão de 24 horas. Se você só vai passear e ver um museu, não compensa.",
           "Para os Jerónimos e a Torre de Belém é preciso reservar horário com o número do cartão, que você só tem depois de trocar o voucher pelo cartão físico. Os grandes monumentos nacionais fecham às segundas-feiras, então não ative o cartão numa segunda."
         ]
       },
@@ -325,6 +331,10 @@
       }
     ],
     "sources": [
+      ["Metro Lisboa: tarifas 2027", "https://www.metrolisboa.pt/2026/12/18/novas-tarifas-2027/"],
+      ["Carris: tarifas 2027", "https://www.carris.pt/descubra/novas-tarifas-2027/"],
+      ["CP: tarifas urbanas 2027", "https://www.cp.pt/info/documents/20117/1040237/precos-comboios-urbanos-lisboa.pdf/f11d1091-7b93-3dbf-6244-bc652e19cc32?download=true&t=1797585048046&version=1.0#page=1"],
+
       [
         "Metro Lisboa: cartão Navegante ocasional",
         "https://www.metrolisboa.pt/en/buy/viva-viagem-card/"
@@ -350,8 +360,8 @@
         "https://shop.visitlisboa.com/pt/products/lisboa-card"
       ]
     ],
-    "reviewed": "2026-12-02",
-    "checked": "2026-11-24"
+    "reviewed": "2026-12-27",
+    "checked": "2026-12-27"
   },
   {
     "slug": "lisboa-em-3-dias",
@@ -572,12 +582,12 @@
     "description": "Qual transporte usar em cada trajeto em Lisboa: metrô para cruzar a cidade, bonde como experiência, ônibus, trens para Belém, Sintra e Cascais, e táxi.",
     "image": "/images/funicular-bica-turistas.jpg",
     "imageAlt": "Turistas ao lado do elevador da Bica, em Lisboa",
-    "answer": "Na primeira visita, caminhe entre bairros próximos e use o metrô para distâncias maiores. Pegue o trem para Sintra ou Cascais e compare bonde, trem ou ônibus para Belém. Deixe o táxi ou o aplicativo para malas, voltas tarde da noite e conexões complicadas. Em Lisboa, a ladeira que você evita conta tanto quanto a distância.",
+    "answer": "As tarifas abaixo valem a partir de 1º de janeiro de 2027. Até 31 de dezembro de 2026: passagem € 1,90, zapping € 1,72, aproximação € 1,92, bilhetes diários € 7,25/€ 10,35/€ 11,40. Na primeira visita, caminhe entre bairros próximos e use o metrô para distâncias maiores. Pegue o trem para Sintra ou Cascais e compare bonde, trem ou ônibus para Belém. Deixe o táxi ou o aplicativo para malas, voltas tarde da noite e conexões complicadas. Em Lisboa, a ladeira que você evita conta tanto quanto a distância.",
     "essentials": [
       ["Horário do metrô", "6h30–1h"],
-      ["Passagem Carris/Metro", "€ 1,90, válida por 60 minutos"],
-      ["Viagem com zapping", "€ 1,72"],
-      ["Bilhete de 24 horas Carris/Metro", "€ 7,25"],
+      ["Passagem Carris/Metro", "€ 2,00, válida por 60 minutos"],
+      ["Viagem com zapping", "€ 1,79"],
+      ["Bilhete de 24 horas Carris/Metro", "€ 7,55"],
       ["Belém", "Bonde 15E, trem a partir do Cais do Sodré ou ônibus"],
       ["Sintra · Cascais", "Trens da CP a partir do Rossio · do Cais do Sodré"]
     ],
@@ -645,7 +655,7 @@
         "id": "passagens-taxi-noite",
         "title": "Passagens, táxi e volta à noite",
         "paragraphs": [
-          "O cartão Navegante ocasional (€ 0,50) carrega passagens avulsas ou saldo de zapping, e cada viajante precisa do seu. Para vários trajetos, compare os bilhetes de 24 horas: Carris/Metro € 7,25, com o barco para Cacilhas € 10,35, com os trens da CP € 11,40. O pagamento por aproximação nas catracas do metrô custa € 1,92 por viagem e vale só para o metrô.",
+          "O cartão Navegante ocasional (€ 0,50) carrega passagens avulsas ou saldo de zapping, e cada viajante precisa do seu. Para vários trajetos, compare os bilhetes de 24 horas: Carris/Metro € 7,55, com o barco para Cacilhas € 10,80, com os trens da CP € 11,85. O pagamento por aproximação nas catracas do metrô custa € 1,99 por viagem e vale só para o metrô.",
           "Táxi, Uber e Bolt resolvem trajetos pontuais: chegar com malas, voltar tarde ou pular uma ladeira. No aeroporto, use os pontos oficiais ou o aplicativo, não alguém oferecendo corrida dentro do terminal. O metrô não funciona a noite toda: se for sair no Bairro Alto, no Cais do Sodré ou em Santos, decida antes como vai voltar."
         ],
         "links": [
@@ -655,6 +665,9 @@
       }
     ],
     "sources": [
+      ["Metro Lisboa: tarifas 2027", "https://www.metrolisboa.pt/2026/12/18/novas-tarifas-2027/"],
+      ["Carris: tarifas 2027", "https://www.carris.pt/descubra/novas-tarifas-2027/"],
+
       ["Metro Lisboa: comprar passagens", "https://www.metrolisboa.pt/en/buy/"],
       [
         "Metro Lisboa: cartões bancários por aproximação",
@@ -678,8 +691,8 @@
         "https://www.lisbonairport.pt/en/lis/access-parking/getting-to-and-from-the-airport/public-transportation?language=en"
       ]
     ],
-    "reviewed": "2026-12-02",
-    "checked": "2026-09-15"
+    "reviewed": "2026-12-27",
+    "checked": "2026-12-27"
   },
   {
     "slug": "estacao-do-oriente-lisboa",
@@ -1019,17 +1032,17 @@
     "slug": "bonde-28-lisboa",
     "category": "Como se locomover",
     "title": "Bonde 28 em Lisboa: percurso, paradas, preço e filas",
-    "description": "Guia prático do bonde 28 de Lisboa: percurso, paradas mais úteis na primeira visita, preços de 2026 e como conferir mudanças antes de entrar na fila.",
+    "description": "Guia prático do bonde 28 de Lisboa: percurso, paradas mais úteis na primeira visita, preços a partir de janeiro de 2027 e como conferir mudanças antes de entrar na fila.",
     "image": "/images/tranvia-28.jpg",
     "imageAlt": "Bonde amarelo de Lisboa numa rua estreita do centro histórico",
-    "answer": "O bonde 28, linha 28E da Carris, passa por vários dos bairros mais visitados de Lisboa: Graça, Alfama, Baixa, Chiado, Estrela e Campo de Ourique. É um transporte útil, mas costuma estar cheio. Use o trecho que poupa uma subida, embarque com o cartão carregado em vez de pagar € 3,30 a bordo e confira o percurso oficial no dia: obras e eventos mudam o trajeto com frequência.",
+    "answer": "As tarifas abaixo valem a partir de 1º de janeiro de 2027. Até 31 de dezembro de 2026: a bordo € 3,30, zapping € 1,72, passagem € 1,90 e 24 h € 7,25. O bonde 28, linha 28E da Carris, passa por vários dos bairros mais visitados de Lisboa: Graça, Alfama, Baixa, Chiado, Estrela e Campo de Ourique. É um transporte útil, mas costuma estar cheio. Use o trecho que poupa uma subida, embarque com o cartão carregado em vez de pagar € 3,50 a bordo e confira o percurso oficial no dia: obras e eventos mudam o trajeto com frequência.",
     "essentials": [
       ["Linha", "28E, da Carris"],
       ["Percurso habitual", "Martim Moniz – Campo de Ourique (Prazeres)"],
-      ["Pagando a bordo", "€ 3,30"],
-      ["Viagem com zapping", "€ 1,72"],
-      ["Passagem Carris/Metro", "€ 1,90"],
-      ["Bilhete de 24 horas Carris/Metro", "€ 7,25"]
+      ["Pagando a bordo", "€ 3,50"],
+      ["Viagem com zapping", "€ 1,79"],
+      ["Passagem Carris/Metro", "€ 2,00"],
+      ["Bilhete de 24 horas Carris/Metro", "€ 7,55"]
     ],
     "sections": [
       {
@@ -1054,9 +1067,9 @@
       },
       {
         "id": "precos",
-        "title": "Quanto custa em 2026",
+        "title": "Quanto custa a partir de janeiro de 2027",
         "paragraphs": [
-          "A Carris cobra € 3,30 para pagar a bordo do bonde em 2026. Com bilhete válido, a passagem Carris/Metro custa € 1,90, a viagem com zapping € 1,72 e o bilhete de 24 horas Carris/Metro € 7,25. Encoste o cartão no validador sempre que embarcar, também com o bilhete de 24 horas."
+          "A Carris cobra € 3,50 para pagar a bordo do bonde a partir de 1º de janeiro de 2027. Com bilhete válido, a passagem Carris/Metro custa € 2,00, a viagem com zapping € 1,79 e o bilhete de 24 horas Carris/Metro € 7,55. Encoste o cartão no validador sempre que embarcar, também com o bilhete de 24 horas."
         ],
         "links": [
           ["Cartão Navegante: qual escolher", "/pt-br/cartao-navegante-lisboa"]
@@ -1088,6 +1101,9 @@
       }
     ],
     "sources": [
+      ["Metro Lisboa: tarifas 2027", "https://www.metrolisboa.pt/2026/12/18/novas-tarifas-2027/"],
+      ["Carris: tarifas 2027", "https://www.carris.pt/descubra/novas-tarifas-2027/"],
+
       [
         "Carris: linha 28E, percurso e horários",
         "https://www.carris.pt/viaje/carreiras/28e/"
@@ -1097,8 +1113,8 @@
         "https://www.carris.pt/en/discover/prices-table-2026/"
       ]
     ],
-    "reviewed": "2026-12-02",
-    "checked": "2026-09-21"
+    "reviewed": "2026-12-27",
+    "checked": "2026-12-27"
   },
   {
     "slug": "graca-lisboa",
